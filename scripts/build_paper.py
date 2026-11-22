@@ -37,6 +37,7 @@ body { margin: 0; background: #f9f9f7; color: #0b0b0b;
   font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
 main { max-width: 780px; margin: 0 auto; padding: 40px 24px 80px; background: #fcfcfb; }
 h1 { font-size: 26px; line-height: 1.25; }
+.authors { font-size: 17px; color: #52514e; margin-top: -0.4em; }
 h2 { font-size: 19px; margin-top: 2em; border-bottom: 1px solid #e1e0d9; padding-bottom: 4px; }
 h3 { font-size: 16px; }
 figure { margin: 1.5em 0; text-align: center; break-inside: avoid; }
@@ -49,9 +50,11 @@ th, td { border-bottom: 1px solid #e1e0d9; padding: 4px 10px; text-align: left; 
 th { border-bottom: 2px solid #c3c2b7; }
 code { font-size: 13px; }
 @media print {
+  @page { size: A4; margin: 20mm 18mm; }
   body, main { background: #fff; }
   main { max-width: none; padding: 0; }
   h2 { break-after: avoid; }
+  figure img { max-height: 190mm; width: auto; }
 }
 """
 

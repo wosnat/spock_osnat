@@ -1,5 +1,7 @@
 # High-light-inducible (hli) genes in *Prochlorococcus*: light response or broad stress response?
 
+<p class="authors">Osnat Weissberg</p>
+
 ## Question
 
 *Prochlorococcus* MED4 carries 23 genes encoding small high-light-inducible proteins (HLIPs). We ask whether their transcripts respond to light, and whether they respond across stresses other than light. Where the available experiments allow it, we also ask whether that response is independent of light. The analysis is restricted to MED4 and is exploratory: it reuses published transcriptome experiments, several of which were inspected while the analysis was planned.
@@ -50,7 +52,7 @@ We also tested 200 random gene sets of the same size in each test, to estimate h
 
 For each gene we also recorded its domain and ontology annotations, its immediate genomic neighbours and whether another *hli* gene encodes an identical protein, and how widely its ortholog group is found among the 123 organisms in the knowledge graph (101 of them picocyanobacterial genomes), and in which *Prochlorococcus* clades (high-light or low-light, as recorded for each organism). Domain annotations, protein length and simple sequence composition were compared between the gene groups found by clustering, as an uncorrected screen of about 15 features. For the time courses we report, at each time point, the percentage of measured *hli* genes called up and called down, with the percentage of ribosomal-protein genes called down as a growth reference. Finally, we compared the strength of the *hli* response across studies with each study's background light intensity, using Spearman rank correlation. The time-course and light-level analyses are also exploratory.
 
-All numbers reported here are produced by scripts in the analysis repository, and every figure is generated from saved tables.
+**Knowledge graph, software and AI assistance.** The knowledge graph is built with BioCypher from published *Prochlorococcus* and *Alteromonas* studies and public annotation resources (release kg-0.1.0-alpha.9, built 1 November 2026; https://github.com/wosnat/multiomics_biocypher_kg). It was queried through the multiomics_explorer Python package and its MCP server (version 0.1.0-alpha.6). The analysis was carried out with Spock (version 0.2.0-alpha.2; https://github.com/TheSherLab/spock), a research template for the AI coding agent Claude Code (Anthropic). Under the author's direction, Claude agents wrote and ran the analysis scripts, produced the figures and drafted the text. The work followed a written proposal that fixed the questions, experiment groups and set-level tests in advance; the gene-level analyses were added later, as noted above. The proposal and each stage of the analysis were checked by a separate reviewing agent that re-derived their claims from the saved files. The author reviewed every stage and takes responsibility for the content. All numbers reported here are produced by scripts in the analysis repository, and every figure is generated from saved tables.
 
 ## Results
 
