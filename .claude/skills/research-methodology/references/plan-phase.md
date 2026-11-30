@@ -59,6 +59,18 @@ threshold, for a plan they had not been shown.)*
    own gene set or mixes platforms. It may send you back to step 3. *(N-import:
    inherited TCDB substrates and a "Medium" tier full of helicases surfaced
    only after the plan was locked; the module went through seven versions.)*
+   **Whenever DE values feed the analysis, run `de_table_qc` here** — once per
+   organism, with the target locus tags — before any experiment is chosen. Per
+   experiment × time point, it gives the KG's caveats and notes, the
+   table's sign fraction and extreme-value counts, how many targets the
+   table reports, what a missing gene means there (`absent_gene_means`), and
+   paralog hints. Record in `decisions_log.md` each experiment
+   dropped or restricted, and why. Don't re-implement these checks.
+   *(hli light stress: a 34-gene filtered phosphate table and a caveated
+   coculture table were found only in the analysis milestone, after three
+   hand-rolled checks.)* In control-validated mode, `targets_reported` (and
+   `by_target`) in a significant-only table counts the significant targets —
+   that is the answer data; read only the table-level fields there.
 5. **Set the framing** — control-validated mode only (below). Offer a
    plain-language explainer for any statistic or method the researcher hasn't
    used.

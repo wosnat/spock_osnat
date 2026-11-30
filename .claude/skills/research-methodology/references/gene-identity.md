@@ -27,6 +27,22 @@ When paralogs exist (multiple locus tags share a gene name):
 - Use `gene_overview` on all locus tags to confirm they are
   distinct genes
 
+**Identical paralogs ("twins") in DE tables.** Near-identical copies can share
+one microarray probe, and on RNA-seq the reads can be split between them, so
+the table holds the same value twice or lists only one copy. `de_table_qc`
+flags both per target and per table: `targets_duplicated_with_paralog`
+(identical values) and `missing_targets_with_reported_paralog` (missing while
+its paralog is listed); `verbose=True` names the pairs (`target_paralog_flags`).
+The KG holds no probe map, so twins are an inference, and the rule is:
+- A duplicated pair is one measurement, not two — collapse it in any
+  set-level count or test, or run the set-level result both ways.
+- In a significant-only or filtered **array** table, a twin missing while its
+  paralog is listed is *undefined*, not "not significant".
+- Elsewhere, a missing twin keeps the table's own `absent_gene_means`.
+*(hli light stress: coding the unlisted twin "ns" split one response into
+two false clusters; PMM0815–0818 / PMM1396–1399 are identical on the phage
+microarray and on the low-salinity RNA-seq.)*
+
 See [Anti-hallucination — Paralog conflation](anti-hallucination.md#11-paralog-conflation)
 for a concrete failure example.
 

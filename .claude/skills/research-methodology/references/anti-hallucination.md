@@ -111,9 +111,33 @@ gene reads "up" — and `table_scope = all_detected_genes` does not rule this
 out. *Case (Alteromonas coculture):* four 2016 experiments had 0% negative
 log2FC across 740–2,295 genes; a claimed "motility direction flips by partner"
 partly rested on them. **Check:** before any direction claim, the sign
-distribution over *all* rows, not the rollup counts. `significant_down = 0`
-alone is not the tell (sparse proteomics can have none); a real all-gene table
-is roughly 40–55% negative. A table far from that is reported, not used.
+distribution over *all* rows, not the rollup counts — `de_table_qc`
+`negative_fraction` per time point (also `list_experiments(verbose=True)`
+`table_stats`). `significant_down = 0` alone is not the tell (sparse
+proteomics can have none); a real all-gene table is roughly 40–55% negative.
+Read the fraction with `table_scope` and `table_scope_detail`: the MIT1002 tables
+above are an up-only published subset, which the scope says, not a caveat. A
+table far from 40–55% that its scope doesn't explain is reported, not used.
+
+### 3.4 Ignoring the KG's caveats on a table
+
+The KG reviews every DE table: `data_caveats` (problems visible in the
+published data), `fold_change_provenance` (what the KG did to the table),
+`data_notes`, and, where the table allows it, `low_signal_reason` on
+individual edges. *Case (hli light stress):* the 2016 MED4 coculture table —
+82% negative, 265 genes with |log2FC| > 10, 562 with a zero arm — now carries
+three caveats. The analysis found the problem by hand and dropped the table,
+and its hli "down" call did not survive collapsing twins. **Check:**
+DE, `gene_response_profile` and enrichment results carry a caveat
+`warnings` line — never drop it from a script's log (for `pathway_enrichment` in
+Python it is `result.to_envelope()["warnings"]`). Read each caveat's meaning
+(`caveat_descriptions` in `de_table_qc`) and act on it:
+`fold_change_inflated_at_low_counts` → never rank or filter by size
+(`exclude_low_signal=True` drops flagged edges);
+`conditions_not_normalized_to_each_other` → compare genes within the
+experiment only; `significance_rule_differs_from_paper` → KG counts won't
+match the paper's. Low-signal fields that are `None` mean *not assessed*, not
+zero.
 
 ## Category 4: Knowledge boundary violations
 
@@ -146,7 +170,9 @@ A layer, condition or time point has no data, and that is read as biology —
 and "protein persists while mRNA is gone" would have been a false claim. Data
 also go missing through detection limits, sample loss, depth, multi-mapper
 filtering of identical paralogs, or platforms covering different genes.
-**Check:** was it measured? Missing is no information, not zero. Write "no
+**Check:** was it measured? `de_table_qc` `absent_gene_means` says, per
+table, what a missing gene can mean (`not_detected`, `not_on_array`,
+`not_significant`, `outside_published_subset`, or a combination). Missing is no information, not zero. Write "no
 protein detected", "no RNA-seq data", not "absent" or "not expressed".
 
 ## Category 5: Source-of-truth verification failures
@@ -188,7 +214,8 @@ Before presenting a finding:
 3. **Complete or truncated?** Check `truncated` / `total_matching`.
 4. **Across studies?** Direction and rank only; magnitude within one platform
    and study; never p-values.
-5. **A direction (up / down)?** The all-row sign distribution is two-sided.
+5. **A direction (up / down)?** The all-row sign distribution is two-sided,
+   and the table's caveats allow it (`de_table_qc`).
 6. **Absence?** "In the KG" / "in this experiment"; and was it measured?
 7. **KG or my own knowledge?** Labelled which.
 8. **Would another paralog assignment change it?** Then verify the assignment.

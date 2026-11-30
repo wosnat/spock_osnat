@@ -145,12 +145,9 @@ settings = get_settings()
 uri = settings.neo4j_uri
 
 # --- env / creds present? (distinct hint #1: env unset) ---
-if not settings.neo4j_username or not settings.neo4j_password:
-    red("✗ KG credentials are not set.")
-    yellow("   NEO4J_USERNAME / NEO4J_PASSWORD are empty.")
-    yellow("   Fix: cp .env.example .env  then fill in the operator-provided values.")
-    yellow("        (The MCP reads .env from the repo root — see the README.)")
-    sys.exit(2)
+# A local dev KG may run without auth, so empty credentials are only an error
+# when the connection then fails.
+no_creds = not settings.neo4j_username or not settings.neo4j_password
 
 # --- connect (distinct hint #2: off-subnet / unreachable) ---
 conn = GraphConnection(settings)
@@ -161,6 +158,16 @@ except Exception as e:
     conn_err = e
 else:
     conn_err = None
+
+if not reachable and no_creds:
+    red("✗ KG credentials are not set.")
+    yellow("   NEO4J_USERNAME / NEO4J_PASSWORD are empty.")
+    yellow("   Fix: cp .env.example .env  then fill in the operator-provided values.")
+    yellow("        (The MCP reads .env from the repo root — see the README.)")
+    sys.exit(2)
+
+if no_creds:
+    yellow(f"⚠ No KG credentials set; connected without auth to {uri} (local dev KG?).")
 
 if not reachable:
     red(f"✗ Cannot reach the KG at {uri}")

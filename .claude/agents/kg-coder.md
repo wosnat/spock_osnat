@@ -41,4 +41,5 @@ what you returned.
 3. Outputs — each file with row counts (and figure files).
 4. Candidate anomalies — anything odd in the data, stated as facts with file,
    column and number ("12 of 40 rows have log2fc = 0 exactly"), no explanation.
+   Include every caveat `warnings` line a KG call returned, verbatim.
 5. Anything you could not do, and why.
