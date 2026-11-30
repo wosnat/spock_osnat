@@ -171,7 +171,7 @@ dated variants. Git history is the record of earlier versions, and the decide
 commit captures the state that was approved.
 
 **The index.** `analyses/<slug>/index.html` lists every report, grouped by
-milestone (summary first), plus links to `paper.md` and `proposal.md`. It is
+milestone (summary first), after `overview.html`, `paper.html`, `paper.md` and `proposal.md`. It is
 generated, never hand-written. Rebuild it whenever a page is added, renamed or
 retitled:
 

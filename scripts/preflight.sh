@@ -8,7 +8,9 @@
 #   1. Triple      — template / explorer / KG versions, printed on one line.
 #   2. Contract    — kg_release_info: installed explorer satisfies KG.mcp_min_version,
 #                    the load-bearing schema shape is present, and the KG's
-#                    deployment_role is 'production' (warns if alpha/staging/other).
+#                    deployment_role is 'production' (warns if alpha/staging/other);
+#                    and the reverse: the KG is at least [tool.spock] kg_min_version
+#                    from pyproject.toml (RED if older; a local dev KG only warns).
 #   3. API smoke   — GraphConnection() + gene_overview([...]): import + Neo4j auth
 #                    + a real round-trip.
 #

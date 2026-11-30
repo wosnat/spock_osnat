@@ -126,8 +126,8 @@ checks — those are the author's decide-gate checklist, not your job.
 - **Default to uncertainty when you cannot verify.** If you suspect a problem but
   cannot confirm it from the files, mark it **unverified** and say exactly what to
   check. Do not upgrade a hunch to a Blocker.
-- **Stay in scope and in lens.** No files outside {REVIEW_FOLDER}; only the
-  dimensions in {REVIEW_LENS}.
+- **Stay in scope and in lens.** No files outside {REVIEW_FOLDER} and the
+  trusted inputs; only the dimensions in {REVIEW_LENS}.
 - **Do not redo the analysis, do not rewrite anything, do not fabricate
   findings.** You report; the author dispositions.
 - **A clean verdict is valid.** If you cannot find a real problem, say so —

@@ -25,7 +25,9 @@ When paralogs exist (multiple locus tags share a gene name):
 - In tables: always include locus_tag column; add a suffix like
   "katA-1", "katA-2" when presenting results
 - Use `gene_overview` on all locus tags to confirm they are
-  distinct genes
+  distinct genes — except in a control-validated Plan, where its
+  `significant_up_count` / `significant_down_count` are answer data: use
+  `resolve_gene` or `gene_details` until the plan is approved
 
 **Identical paralogs ("twins") in DE tables.** Near-identical copies can share
 one microarray probe, and on RNA-seq the reads can be split between them, so
@@ -39,9 +41,14 @@ The KG holds no probe map, so twins are an inference, and the rule is:
 - In a significant-only or filtered **array** table, a twin missing while its
   paralog is listed is *undefined*, not "not significant".
 - Elsewhere, a missing twin keeps the table's own `absent_gene_means`.
-- `gene_response_profile` / `response_matrix` with `paralog_aware=True` mark
-  a missing twin `paralog_reported` instead of `not_responded` / `not_known`.
-  Duplicated pairs are not collapsed for you.
+- `gene_response_profile` / `response_matrix` with `paralog_aware=True` are
+  broader than this rule: `paralog_reported` marks a missing gene whenever
+  *any* member of its ortholog group is listed, in any table, and overrides
+  `not_responded` / `not_known`. Keep `paralog_reported` (as undefined) only
+  in a significant-only or filtered array table where `de_table_qc`
+  `target_paralog_flags` confirms an identical pair; recode every other
+  `paralog_reported` cell to the table's `absent_gene_means`. Duplicated
+  pairs are not collapsed for you.
 *(hli light stress: coding the unlisted twin "ns" split one response into
 two false clusters; PMM0815–0818 / PMM1396–1399 are identical on the phage
 microarray and on the low-salinity RNA-seq.)*

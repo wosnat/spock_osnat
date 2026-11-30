@@ -108,6 +108,30 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   `NEO4J_PASSWORD` are an error only when the connection then fails.
 - **The explorer pin line shows a branch** when the explorer is pulled from one.
 
+### Fixed — from the release QA cold read
+
+- **Plan step 4 no longer shows the answer in control-validated mode.** In
+  tables that list only significant genes, whether a target is reported is the
+  answer, and `de_table_qc` returns it in every target field, `summary=True`
+  included. Control-validated plans pass the control genes; the table-level
+  fields don't depend on the genes passed. `gene_overview` (which carries
+  significant counts) waits until the plan is approved there too.
+- **`paralog_aware=True` follows the twin rule.** Its `paralog_reported` cell
+  covers any ortholog-group member in any table; it is kept only where an
+  identical pair is confirmed in a significant-only or filtered array table,
+  and recoded to the table's `absent_gene_means` elsewhere.
+- **Low-signal edges with `response_matrix`**, which has no
+  `exclude_low_signal`: leave the caveated experiment out.
+- **The evaluation critic can read what it checks:** `decisions_log.md`,
+  `proposal.md` and the milestone's `paper.md` section are in its scope. A
+  Plan delta pass uses a fresh `proposal-critic`, never a general agent.
+- **`kg-coder` reads `statistical-rigor` and "Verifying the method"**, and
+  knows where Python-only functions are documented.
+- **The decide-gate checklist is finalized after the critic**, and pages are
+  rebuilt after the dispositions.
+- **`analyses/README.md`, the README and `CLAUDE.md`** describe the current
+  Plan, layout and commits.
+
 ## [0.2.0-alpha.2] — 2026-11-01
 
 Third dogfood harvest, from the analysis of which nitrogen compounds

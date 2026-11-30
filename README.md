@@ -148,13 +148,14 @@ a Claude chat.
 
 **Green** = you're clear to start. **Red** = it tells you exactly what's wrong,
 with a specific hint for the three common problems: credentials not set, not on
-the lab subnet, or a version mismatch. Fix it before starting a research chat.
+the lab subnet, or a version mismatch (the explorer too old for the KG, or the
+KG too old for the template). Fix it before starting a research chat.
 
 ### 5. Start an analysis
 
 Open a new Claude chat and ask your research question. The `research-methodology`
 skill loads automatically and guides the work through a two-phase arc: a **Plan**
-phase (question → KG entries → enumerated framing, converged into `proposal.md`)
+phase (a five-step conversation with you, ending in a reviewed `proposal.md`)
 and a **Run** phase (methods → analysis → evaluation). Everything Claude produces
 is saved under `analyses/` in **your** copy. Claude commits every iteration as it
 goes (with the `usage/` logs, which help improve the tools), marks each step you

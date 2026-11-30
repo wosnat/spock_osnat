@@ -60,17 +60,27 @@ threshold, for a plan they had not been shown.)*
    inherited TCDB substrates and a "Medium" tier full of helicases surfaced
    only after the plan was locked; the module went through seven versions.)*
    **Whenever DE values feed the analysis, run `de_table_qc` here** — once per
-   organism, with the target locus tags — before any experiment is chosen. Per
-   experiment × time point, it gives the KG's caveats and notes, the
-   table's sign fraction and extreme-value counts, how many targets the
-   table reports, what a missing gene means there (`absent_gene_means`), and
-   paralog hints. Record in `decisions_log.md` each experiment
-   dropped or restricted, and why. Don't re-implement these checks.
-   *(hli light stress: a 34-gene filtered phosphate table and a caveated
-   coculture table were found only in the analysis milestone, after three
-   hand-rolled checks.)* In control-validated mode, `targets_reported` (and
-   `by_target`) in a significant-only table counts the significant targets —
-   that is the answer data; read only the table-level fields there.
+   organism, before any experiment is chosen. Per experiment × time point, it
+   gives the KG's caveats (and, with `verbose=True`, `data_notes` and
+   `table_scope_detail`), the table's sign fraction and extreme-value counts,
+   what a missing gene means there (`absent_gene_means`), and for the genes
+   passed, how many the table reports and paralog hints. Record in
+   `decisions_log.md` each experiment dropped or restricted, and why. Don't
+   re-implement these checks. *(hli light stress: a 34-gene filtered phosphate
+   table and a caveated coculture table were found only in the analysis
+   milestone, after three hand-rolled checks.)*
+   - **Exploratory mode:** pass the target locus tags.
+   - **Control-validated mode:** in any table that lists only significant or
+     responding genes (`table_scope` `significant_only`,
+     `significant_any_timepoint`, `filtered_subset`), whether a target is
+     reported *is* the answer. Every target field shows it — `by_target`,
+     `targets_reported`, `targets_never_reported`, `missing_targets`, the
+     paralog flags — and `summary=True` still returns `by_target`. So pass the
+     control genes, not the targets: the table-level fields are the same
+     whatever genes are passed. Target paralog hints are free only from
+     `table_scope=['all_detected_genes']` tables; for the rest, ask the
+     question in [Looking at the data](#looking-at-the-data-before-the-plan-is-set)
+     first.
 5. **Set the framing** — control-validated mode only (below). Offer a
    plain-language explainer for any statistic or method the researcher hasn't
    used.
@@ -248,5 +258,6 @@ After the five steps are agreed, in order:
    the close is a design review, not a sign-off. *(N-import: four approval
    prompts in a row were answered with design input.)*
 
-Then populate `paper.md` Question and Background, and make the Plan approval
+Then populate `paper.md` Question and Background, update `overview.html` with
+the approved plan, and make the Plan approval
 commit (contents in [step-protocol.md — Commits](step-protocol.md#commits)).

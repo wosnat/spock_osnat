@@ -115,7 +115,7 @@ distribution over *all* rows, not the rollup counts — `de_table_qc`
 `negative_fraction` per time point (also `list_experiments(verbose=True)`
 `table_stats`). `significant_down = 0` alone is not the tell (sparse
 proteomics can have none); a real all-gene table is roughly 40–55% negative.
-Read the fraction with `table_scope` and `table_scope_detail`: the MIT1002 tables
+Read the fraction with `table_scope` and `table_scope_detail` (`verbose=True`): the MIT1002 tables
 above are an up-only published subset, which the scope says, not a caveat. A
 table far from 40–55% that its scope doesn't explain is reported, not used.
 
@@ -134,7 +134,9 @@ DE, `gene_response_profile` and enrichment results carry a caveat
 DataFrames). Read each caveat's meaning
 (`caveat_descriptions` in `de_table_qc`) and act on it:
 `fold_change_inflated_at_low_counts` → never rank or filter by size
-(`exclude_low_signal=True` drops flagged edges);
+(`exclude_low_signal=True` on `differential_expression_by_gene` and
+`gene_response_profile` drops flagged edges; `response_matrix` has no such
+option, so leave the experiment out of its `experiment_ids`);
 `conditions_not_normalized_to_each_other` → compare genes within the
 experiment only; `significance_rule_differs_from_paper` → KG counts won't
 match the paper's. Low-signal fields that are `None` mean *not assessed*, not

@@ -26,7 +26,7 @@ file only when there are findings.
 | methods milestone | automatic when it emits a data file later milestones read; otherwise on demand | data-integrity + interpretation | `critic` |
 | analysis milestone | automatic — the heavy gate | data-integrity + interpretation | `critic` |
 | evaluation milestone | automatic | interpretation (plus data-integrity on any new computation) | `critic` |
-| any of the above | a **delta pass** when claims grew after the pass | as above, over the new work only | fresh agent |
+| any of the above | a **delta pass** when claims grew after the pass | as above, over the new work only | a fresh `proposal-critic` for the proposal, a fresh `critic` otherwise |
 
 **Proposal.** A framing flaw propagates through all three milestones, so it is
 reviewed before the Run. The critic weighs testability, confounders, and
@@ -100,7 +100,11 @@ decide-gate checklist.
    plain sentences: what it set out to do and its main judgment calls);
    `{REVIEW_LENS}` (from the table; for other on-demand runs, data files →
    include data-integrity); `{TRUSTED_INPUTS}` (earlier outputs it builds on —
-   e.g. the analysis `data/` for an evaluation review; empty for the proposal).
+   e.g. the analysis `data/` for an evaluation review, plus `proposal.md` and
+   `decisions_log.md`, which the label check reads; for the proposal,
+   `decisions_log.md` without its "seen early" lines, never `spike/` output on
+   target genes). For a milestone, `{REVIEW_FOLDER}` includes this milestone's
+   section of `paper.md`.
 3. **Record the result.** Findings → copy them verbatim into
    `critical_review.md` in the reviewed folder (`proposal_critical_review.md`
    for the proposal), each with your disposition: fixed (what changed),

@@ -154,8 +154,9 @@ and ask in one line: test it here, or a follow-up? A deferred one goes into
 
 ## decide
 
-1. **Finalize `notebook.md`** and end it with the
-   [decide-gate checklist](research-notebook.md#decide-gate-checklist).
+1. **Bring `notebook.md` up to date.** Its
+   [decide-gate checklist](research-notebook.md#decide-gate-checklist) is
+   finalized after step 5, once the code-review and critic QC-gate lines exist.
 2. **Update `overview.html`**: where we are, this milestone's decisions and
    findings, links to its reports.
 3. **Update `paper.md`.** Agree the storyline of this milestone's section with
@@ -182,7 +183,9 @@ and ask in one line: test it here, or a follow-up? A deferred one goes into
    "independent" support that re-read the same arrays, and "explains" for a
    partial split all reached the critic.)* Then dispatch the critic via the
    `critical-review` skill, which says which milestones get which lens, and
-   how to handle and record its findings.
+   how to handle and record its findings. After the dispositions, finalize the
+   decide-gate checklist and rebuild `reports/`, the index and `paper.html` if
+   anything changed.
 6. **Present:** link `overview.html` and `index.html` first, then the notebook,
    the `paper.md` diff, new friction entries and any `critical_review.md` with
    your dispositions. Wait for explicit approval or a redirect.

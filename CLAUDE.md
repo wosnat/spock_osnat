@@ -16,8 +16,9 @@ edited here).
 
 ```
 .claude/skills/research-methodology/   # Domain rules + the Plan→Run research arc (reference skill)
+.claude/skills/critical-review/        # Fresh-context critic dispatch for the proposal and each milestone
 .claude/skills/recipes/                # On-demand analysis protocols land here as methods are formalized (none yet)
-.claude/agents/                        # kg-coder (Run-phase coding subagent) + critic (read-only reviewer) + proposal-critic (Plan-phase reviewer, no access to results)
+.claude/agents/                        # kg-coder (Run-phase coding subagent) + critic (reviewer; reports, never edits) + proposal-critic (Plan-phase reviewer, no access to results)
 .mcp.json                              # Registers the multiomics-kg MCP server (uv run)
 .env / .env.example                    # KG credentials (gitignored; copy the example)
 hooks/                                 # Usage-logging hook (writes into usage/)
