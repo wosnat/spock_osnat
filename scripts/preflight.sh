@@ -121,7 +121,14 @@ explorer_pin = "unknown"
 try:
     import tomllib
     data = tomllib.loads(pathlib.Path("pyproject.toml").read_text())
-    explorer_pin = data["tool"]["uv"]["sources"]["multiomics-explorer"].get("tag", "?")
+    src = data["tool"]["uv"]["sources"]["multiomics-explorer"]
+    explorer_pin = src.get("tag") or (f"branch {src['branch']}" if "branch" in src else "?")
+except Exception:
+    pass
+
+kg_min_version = None
+try:
+    kg_min_version = data["tool"]["spock"]["kg_min_version"]
 except Exception:
     pass
 
@@ -225,6 +232,26 @@ if version_compat_failed:
     yellow("   Either upgrade the explorer (git pull upstream main && uv sync)")
     yellow("   or use a KG release whose mcp_min_version your explorer satisfies.")
     sys.exit(4)
+
+# --- reverse contract: is the KG new enough for this template's skills? ---
+# The KG checks the explorer (mcp_min_version); nothing checks the KG. An older
+# KG lacks data the skills rely on (e.g. DE-table caveats), and tools then
+# return empty fields that read as "clean" rather than failing.
+if kg_min_version:
+    from packaging.version import Version, InvalidVersion
+    try:
+        kg_too_old = Version(kg_version) < Version(kg_min_version)
+    except InvalidVersion:
+        kg_too_old = None
+    if kg_role == "local-dev" and (kg_too_old or kg_too_old is None):
+        yellow(f"⚠ KG {kg_version} is a local dev build; can't check it against the minimum {kg_min_version}.")
+    elif kg_too_old is None:
+        yellow(f"⚠ Can't compare KG version '{kg_version}' with the minimum {kg_min_version}.")
+    elif kg_too_old:
+        red(f"✗ KG {kg_version} is older than this template needs ({kg_min_version}).")
+        yellow("   The skills rely on KG data an older release doesn't have.")
+        yellow("   Point NEO4J_URI at a current KG release, or ask the operator to deploy one.")
+        sys.exit(4)
 
 if verdict == "warn":
     fails = [a for a in report.get("asserts", []) if not a.get("passed")]

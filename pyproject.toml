@@ -33,6 +33,12 @@ dependencies = [
 [tool.uv.sources]
 multiomics-explorer = { git = "https://github.com/wosnat/multiomics_explorer.git", branch = "main" }
 
+# The oldest KG release this template's skills work with. The KG only checks
+# the explorer's version (mcp_min_version); this is the reverse check, run by
+# preflight. Bump it with the explorer pin when the skills need new KG data.
+[tool.spock]
+kg_min_version = "0.1.0-alpha.10"
+
 # NOTE: intentionally NOT a buildable package. This repo is a cloned
 # workspace, not a pip artifact — pyproject.toml exists only to declare
 # dependencies for `uv sync`. No [build-system] / [tool.hatch...wheel].

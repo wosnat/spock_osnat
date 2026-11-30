@@ -129,8 +129,9 @@ individual edges. *Case (hli light stress):* the 2016 MED4 coculture table —
 three caveats. The analysis found the problem by hand and dropped the table,
 and its hli "down" call did not survive collapsing twins. **Check:**
 DE, `gene_response_profile` and enrichment results carry a caveat
-`warnings` line — never drop it from a script's log (for `pathway_enrichment` in
-Python it is `result.to_envelope()["warnings"]`). Read each caveat's meaning
+`warnings` line — never drop it from a script's log (in Python,
+`result.warnings` on enrichment results and `df.attrs["warnings"]` on
+DataFrames). Read each caveat's meaning
 (`caveat_descriptions` in `de_table_qc`) and act on it:
 `fold_change_inflated_at_low_counts` → never rank or filter by size
 (`exclude_low_signal=True` drops flagged edges);

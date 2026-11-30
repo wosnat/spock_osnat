@@ -39,6 +39,9 @@ The KG holds no probe map, so twins are an inference, and the rule is:
 - In a significant-only or filtered **array** table, a twin missing while its
   paralog is listed is *undefined*, not "not significant".
 - Elsewhere, a missing twin keeps the table's own `absent_gene_means`.
+- `gene_response_profile` / `response_matrix` with `paralog_aware=True` mark
+  a missing twin `paralog_reported` instead of `not_responded` / `not_known`.
+  Duplicated pairs are not collapsed for you.
 *(hli light stress: coding the unlisted twin "ns" split one response into
 two false clusters; PMM0815–0818 / PMM1396–1399 are identical on the phage
 microarray and on the low-salinity RNA-seq.)*

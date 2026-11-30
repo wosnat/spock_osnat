@@ -71,6 +71,43 @@ the Plan phase wrote a whole proposal before walking the researcher through it.
   written for a named reader (`artifacts.md` — "Who reads which file");
   `decisions_log.md` is the researcher's and is written in plain language.
 
+### Changed — DE tables are checked before their values are read
+
+From the hli light-stress analysis, which found a caveated coculture table, a
+34-gene filtered table and identical-paralog twins by hand, late, in the
+analysis milestone. The KG now reviews every DE table, and the explorer's new
+`de_table_qc` reports it.
+
+- **Plan step 4 runs `de_table_qc`** on the target genes whenever DE values feed
+  the analysis, once per organism, before any experiment is chosen. Experiments
+  dropped or restricted are recorded in `decisions_log.md`.
+- **New anti-hallucination check 3.4, the KG's caveats on a table.** Every DE,
+  `gene_response_profile` and enrichment result carries a caveat `warnings` line;
+  scripts log it, and each caveat's meaning decides what the table can still be
+  used for. Check 3.3 (sign distribution) now reads `negative_fraction` together
+  with the table's scope, and 4.4 (missing is not zero) reads `absent_gene_means`.
+- **Identical paralogs ("twins")** in DE tables: a duplicated pair is one
+  measurement; a twin missing from a filtered array table is undefined, not
+  "not significant" (`gene-identity.md`).
+- **Up / down / not-responded calls come from `response_matrix`**
+  (`group_by='timepoint'`, `paralog_aware=True`), not hand-coded from
+  `table_scope`.
+- **`kg-coder` reports every caveat `warnings` line verbatim** in its run
+  manifest.
+- **Tools:** `de_table_qc` and `kegg_module_completeness` are on the allow-list;
+  `proposal-critic` gets `kegg_module_completeness` (annotation data) but not
+  `de_table_qc`, whose target counts in a significant-only table are answer data.
+
+### Changed — preflight
+
+- **Preflight checks the KG is new enough** for the skills:
+  `[tool.spock] kg_min_version` in `pyproject.toml`. The KG checked the
+  explorer's version, but nothing checked the KG's; an older KG lacks the caveat
+  data, and its empty fields read as "clean". A local dev KG gets a warning.
+- **A local KG without credentials passes.** Empty `NEO4J_USERNAME` /
+  `NEO4J_PASSWORD` are an error only when the connection then fails.
+- **The explorer pin line shows a branch** when the explorer is pulled from one.
+
 ## [0.2.0-alpha.2] — 2026-11-01
 
 Third dogfood harvest, from the analysis of which nitrogen compounds
