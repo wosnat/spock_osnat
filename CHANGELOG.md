@@ -131,6 +131,25 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   rebuilt after the dispositions.
 - **`analyses/README.md`, the README and `CLAUDE.md`** describe the current
   Plan, layout and commits.
+- **New python-api-guide row: don't regex-parse KG free text** without
+  asserting every row matched.
+
+### Upgrade notes — explorer main and the KG after alpha.9
+
+Re-running four analyses (85 scripts) on the new stack: nothing fails, and no
+explorer API change broke a script. Things that change without an error:
+- **Caveat warnings** appear on any DE call that includes a caveated table (e.g.
+  the 2016 MED4–HOT1A3 coculture). Scripts that discard the envelope never see
+  them; log `result["warnings"]` / `df.attrs["warnings"]`.
+- **New columns:** `organism_name` on `genes_by_ontology` / `genes_in_cluster`
+  rows, `low_signal_reason` on DE rows, `data_caveats`, `fold_change_type`,
+  `low_signal_basis`, `table_stats` … on `list_experiments`. Code that writes
+  every column gets wider CSVs.
+- **KG content:** PMM1317 is renamed hli6 → hli13; the 2016 coculture light
+  level and the 2025 coculture `control_timing` changed; EC/KO annotations,
+  publication–gene links and phage organisms changed; diel-cluster
+  `temporal_pattern` text is reworded, which empties any regex that parsed the
+  old wording.
 
 ## [0.2.0-alpha.2] — 2026-11-01
 
