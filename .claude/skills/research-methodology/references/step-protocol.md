@@ -27,6 +27,7 @@ place).
 |---|---|---|
 | Iteration | after every round that changed files, before presenting it | `<slug> <phase>: iteration — <what changed>` |
 | Approval | only after the researcher's explicit approval | `<slug> <phase>: approved — <advance rationale>` |
+| Exploration approval | an exploration added after the milestone's core was approved, once its delta pass is done and the researcher approves it | `<slug> <phase>: approved exploration — <what it adds>` |
 
 `<phase>` is `plan`, `methods`, `analysis` or `evaluation`. The main thread
 commits, never the coding subagent. Commit everything the round produced,
@@ -151,6 +152,17 @@ and how independent the test data is. If the researcher asks to close the
 milestone while such a finding is open, log the moment and the prediction first
 and ask in one line: test it here, or a follow-up? A deferred one goes into
 `paper.md` as a suggested follow-up, naming the data its test needs.
+
+**Explorations after the core result.** Exploration is often the most
+interesting part of a milestone; don't cut it short. Once the milestone's core
+result has passed its critic, run decide on the core and approve it then.
+Further explorations continue in the same milestone: each gets a delta critic
+pass over its own claims only, its `paper.md` and `overview.html` updates, and
+its own approval commit. Nothing already approved is re-reviewed or re-approved,
+and the researcher is not asked to close the milestone. An exploration that
+turns into a new question is offered once as a follow-up analysis. *(hli light
+stress: about ten explorations after the core reopened one milestone through
+three full critic passes and repeated "approve?" questions.)*
 
 ## decide
 

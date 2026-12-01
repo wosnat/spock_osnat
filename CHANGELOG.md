@@ -132,6 +132,10 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   from the explorer package in the venv, the files the MCP server serves.
   `proposal-critic` does the same; its two resource-reader tools, which
   subagents never received, are removed.
+- **Explorations after the core result are approved one by one.** The core of
+  a milestone is approved once it passes its critic; each later exploration gets
+  a delta pass and its own approval commit, so a growing milestone is never
+  re-reviewed or re-approved as a whole.
 - **A critic's stray writes are caught.** `critical-review` commits before a
   pass and runs `git status` after it, reverting anything the critic changed;
   the critic keeps its shell for counts.

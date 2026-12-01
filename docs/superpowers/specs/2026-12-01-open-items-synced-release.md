@@ -161,6 +161,12 @@ each is sorted in or out as it is discussed.
 - **Proposal.** In `step-protocol.md` explore: after the first critic pass,
   offer to close the milestone and move further explorations to evaluation or a
   follow-up analysis, each with a short delta pass.
+- **Decision (2026-12-01): done, differently.** Exploration stays in its
+  milestone (it is often the most interesting part); moving it to evaluation
+  would muddle evaluation's job. What changed is approval: the core result is
+  approved once it passes its critic, and each later exploration gets its own
+  delta pass and its own approval commit. Nothing approved is re-reviewed; no
+  "close the milestone?" question.
 
 ### R2. `scripts/paper_fig.py`
 
