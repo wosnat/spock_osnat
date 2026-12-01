@@ -87,6 +87,7 @@ decide-gate checklist.
 
 1. **Identify** the analysis root and the folder under review (for the
    proposal, `proposal.md` at the root).
+   Commit first, so the working tree is clean when the critic starts.
 2. **Dispatch a fresh agent** — `proposal-critic` for the proposal, `critic`
    otherwise — filling the template in [critical-reviewer.md](critical-reviewer.md).
    Never continue an earlier critic; one that remembers the last pass isn't
@@ -105,6 +106,10 @@ decide-gate checklist.
    `decisions_log.md` without its "seen early" lines, never `spike/` output on
    target genes). For a milestone, `{REVIEW_FOLDER}` includes this milestone's
    section of `paper.md`.
+   When the critic returns, run `git status`. The `critic` has a shell for its
+   counts and must not write files; anything it changed or created shows up
+   here. Revert it (`git checkout -- <file>`, delete new files), and note in
+   the review record what it touched.
 3. **Record the result.** Findings → copy them verbatim into
    `critical_review.md` in the reviewed folder (`proposal_critical_review.md`
    for the proposal), each with your disposition: fixed (what changed),

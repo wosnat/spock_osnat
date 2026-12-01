@@ -201,6 +201,9 @@ each is sorted in or out as it is discussed.
 
 - `critic` has Bash (for short read-only counts). Its text now says it *must
   not* write files. Keep, or disallow Bash and lose the counts?
+- **Decision (2026-12-01): done.** Keep the shell; `critical-review` commits
+  before dispatch and runs `git status` after every pass, reverting anything the
+  critic wrote. (The read-only rule is Claude's safeguard, not the researcher's.)
 
 ### R9. Release day
 

@@ -132,6 +132,9 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   from the explorer package in the venv, the files the MCP server serves.
   `proposal-critic` does the same; its two resource-reader tools, which
   subagents never received, are removed.
+- **A critic's stray writes are caught.** `critical-review` commits before a
+  pass and runs `git status` after it, reverting anything the critic changed;
+  the critic keeps its shell for counts.
 - **The decide-gate checklist is finalized after the critic**, and pages are
   rebuilt after the dispositions.
 - **`analyses/README.md`, the README and `CLAUDE.md`** describe the current
