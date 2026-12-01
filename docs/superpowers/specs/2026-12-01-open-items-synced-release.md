@@ -180,6 +180,11 @@ each is sorted in or out as it is discussed.
   `paper.md` from KG publications, next to `build_paper.py`.
 
 **Decision for R2–R4 (2026-12-01): build all three now, with tests and review.**
+**Done:** `scripts/paper_fig.py`, `scripts/build_references.py`, the display-decisions
+section in `figures-and-reports.md` (not a `recipes/` skill: one short pattern),
+`tests/` (68 tests). A fresh review found 6 defects and a delta review 3 more
+(plus doc corrections); all fixed with a failing test first. Checked on real
+data: all 60 KG publications, and the 12 hli cite keys reproduced.
 
 ### R4. Display overrides (pattern doc)
 
