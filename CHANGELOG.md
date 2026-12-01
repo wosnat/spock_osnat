@@ -130,6 +130,8 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
 - **`kg-coder` reads explorer docs as files.** It has no MCP resource reader
   (confirmed in a test run; ntcA logged the same), so `docs://` pages are read
   from the explorer package in the venv, the files the MCP server serves.
+  `proposal-critic` does the same; its two resource-reader tools, which
+  subagents never received, are removed.
 - **The decide-gate checklist is finalized after the critic**, and pages are
   rebuilt after the dispositions.
 - **`analyses/README.md`, the README and `CLAUDE.md`** describe the current

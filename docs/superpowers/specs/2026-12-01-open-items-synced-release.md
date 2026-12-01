@@ -18,6 +18,9 @@ KG `main` @ `90e3652d` (→ kg-0.1.0-alpha.10), template 0.2.0-alpha.2 +
 
 ## Explorer
 
+**Decision (2026-12-01):** all explorer items are candidates for alpha.7;
+each is sorted in or out as it is discussed.
+
 ### E1. Over-representation analysis (ORA) of a custom gene set
 
 - **Problem.** `pathway_enrichment` picks each table's background from
@@ -38,8 +41,16 @@ KG `main` @ `90e3652d` (→ kg-0.1.0-alpha.10), template 0.2.0-alpha.2 +
     output;
   - flags for untestable or approximate cases: too few set genes measured, a
     significant-only table, a filtered subset.
-- **Decide.** Parameter on `pathway_enrichment` or a new function? In
-  alpha.7 or later?
+- **Options (for the explorer to decide):**
+  - **A. A parameter on `pathway_enrichment`**, `gene_sets={name: [...]}` in
+    place of `ontology`. One entry point researchers already use, but many of
+    its ~25 parameters (`level`, `tree`, `evidence`, `tcdb_call`,
+    `module_type` …) don't apply to a custom set, and the per-time-point grain
+    and per-set families would make its output mean different things by mode.
+  - **B. A sibling `gene_set_enrichment(organism, gene_sets, experiment_ids,
+    direction, background, timepoint_filter, …)`** on the same background code.
+    A short signature; the new behaviour doesn't touch `pathway_enrichment`.
+- **Decide.** In alpha.7 or later. The API shape is the explorer's call.
 
 ### E2. Twin mode in the call matrix
 
@@ -182,6 +193,9 @@ KG `main` @ `90e3652d` (→ kg-0.1.0-alpha.10), template 0.2.0-alpha.2 +
 - It lists `ListMcpResourcesTool` and `ReadMcpResourceTool`; subagents don't get
   them (tested on `kg-coder`). Remove them, or tell it to read `docs://` pages as
   files the way `kg-coder` now does.
+- **Decision (2026-12-01): done.** Removed; it reads `docs://` pages as files.
+  A critic checking tool use needs the tool's page, and the pages hold no
+  expression values.
 
 ### R8. Critic shell access
 
