@@ -163,9 +163,13 @@ def test_year_label_tolerates_strings_and_floats(year, label):
     assert br.cite_keys([pub("d", ["A Smith"], year=year)]) == {"d": f"Smith ({label})"}
 
 
-def test_reference_escapes_brackets_angles_and_backticks():
-    line = br.format_reference(pub("10.1/x", ["A Smith"], title="[Fe-S] <i>clusters</i> `x`"))
-    assert "\\[Fe-S\\] \\<i>clusters\\</i> \\`x\\`." in line
+def test_reference_renders_special_characters_literally_in_paper_html():
+    import markdown
+    line = br.format_reference(pub("10.1/x", ["A_B Smith*"], title="[Fe-S] <i>clusters</i> `x` and 5 < 6"))
+    html = markdown.markdown("- " + line, extensions=["tables", "fenced_code", "sane_lists"])
+    assert "\\" not in html and "<i>" not in html and "<code>" not in html
+    assert "A_B Smith* (2006)" in html
+    assert "[Fe-S] &lt;i" in html and "`x` and 5 &lt; 6" in html
 
 
 def test_normalize_doi_strips_prefixes():
@@ -191,3 +195,25 @@ def test_cli_cite_override(tmp_path, monkeypatch):
     t = pd.read_csv(tmp_path / "references.csv")
     assert t.cite.tolist() == ["Smith Lab (2016)"]
     assert (tmp_path / "references.md").read_text(encoding="utf-8").splitlines()[-1].startswith("- Ann Smith (2016).")
+
+
+@pytest.mark.parametrize("name, family", [
+    ("José Neto", "Neto"),           # two tokens: Neto is the surname
+    ("Smith Junior", "Smith"),       # a suffix, like Jr.
+    ("Anne Team", "Team"),           # a person, not a group
+])
+def test_family_name_delta_review_cases(name, family):
+    assert br.family_name(name) == family
+
+
+def test_cli_rejects_a_cite_override_for_a_doi_not_in_the_run(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(br, "fetch_publications", fake_fetch)
+    with pytest.raises(SystemExit):
+        br.main([str(tmp_path), "--doi", "10.1/a", "--cite-override", "10.9/typo=Foo"])
+    assert "10.9/typo" in capsys.readouterr().err
+    assert not (tmp_path / "references.csv").exists()
+
+
+def test_match_found_refuses_kg_dois_differing_only_in_case():
+    with pytest.raises(ValueError, match="differ only in case"):
+        br._match_found(["10.1/a"], [pub("10.1/A", ["A B"]), pub("10.1/a", ["C D"])])

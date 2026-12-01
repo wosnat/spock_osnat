@@ -142,7 +142,7 @@ size, never cropped (it overrides a `savefig.bbox="tight"` setting), which would
 change the printed width and so the text size. With the same matplotlib
 version, reruns are byte-identical, so git stays clean. The 8 pt check reads the
 font size you set: sub- and superscripts in math text (`$NH_4^+$`) render
-smaller, so give such labels 10 pt.
+smaller (× 0.7), so give such labels at least 11.5 pt to keep the scripts at 8.
 
 ```python
 import sys

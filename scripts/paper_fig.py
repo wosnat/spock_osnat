@@ -110,6 +110,8 @@ def save_paper_figure(fig, stem, width: float | None = None, min_pt: float = MIN
     """
     check_figure(fig, width=width, min_pt=min_pt)
     stem = Path(stem)
+    if stem.suffix.lower() in {".png", ".svg"}:  # 'fig1.png' -> fig1.png + fig1.svg
+        stem = stem.with_suffix("")
     stem.parent.mkdir(parents=True, exist_ok=True)
     rc = {"svg.hashsalt": "spock-paper-figure", "savefig.bbox": "standard", "savefig.pad_inches": 0}
     with matplotlib.rc_context(rc):

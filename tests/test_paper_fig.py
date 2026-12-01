@@ -160,3 +160,8 @@ def test_edge_check_runs_at_print_resolution_and_restores_dpi():
     fig.get_tightbbox = lambda *a, **k: (seen.append(fig.get_dpi()), orig(*a, **k))[1]
     pf.check_figure(fig)
     assert seen == [pf.DPI] and fig.get_dpi() == before
+
+
+def test_save_does_not_double_a_png_or_svg_extension(tmp_path):
+    pf.save_paper_figure(good_figure(), tmp_path / "fig1.png")
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["fig1.png", "fig1.svg"]

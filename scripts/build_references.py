@@ -23,11 +23,13 @@ from pathlib import Path
 import pandas as pd
 
 PARTICLES = {"van", "von", "der", "den", "de", "del", "della", "di", "da", "du", "la", "le", "ter", "ten", "dos", "das"}
-SUFFIXES = {"jr", "jr.", "sr", "sr.", "ii", "iii", "iv"}
+SUFFIXES = {"jr", "jr.", "sr", "sr.", "ii", "iii", "iv", "junior", "júnior"}
 # Portuguese/Spanish generational names belong to the family name ("Barreto Filho").
-GENERATIONAL = {"filho", "filha", "neto", "neta", "sobrinho", "júnior", "junior"}
+GENERATIONAL = {"filho", "filha", "neto", "neta", "sobrinho"}
 GROUP_WORDS = {"consortium", "group", "project", "collaboration", "initiative", "team", "network"}
-MD_SPECIAL = str.maketrans({c: "\\" + c for c in "*_[]<`"})
+# Python-Markdown (scripts/build_paper.py) backslash-escapes these; '<' has no
+# backslash escape there, so it becomes an entity.
+MD_SPECIAL = str.maketrans({**{c: "\\" + c for c in "*_[]`"}, "<": "&lt;"})
 
 
 def family_name(full_name: str) -> str:
@@ -41,7 +43,7 @@ def family_name(full_name: str) -> str:
     if "," in name:
         return name.split(",")[0].strip()
     parts = name.split(" ")
-    if any(p.lower() in GROUP_WORDS for p in parts):
+    if len(parts) >= 3 and any(p.lower() in GROUP_WORDS for p in parts):  # 'X Genome Consortium'
         return name
     while len(parts) > 1 and parts[-1].lower() in SUFFIXES:
         parts.pop()
@@ -50,7 +52,7 @@ def family_name(full_name: str) -> str:
             parts.pop()
         return " ".join(parts)
     i = len(parts) - 1
-    if i > 0 and parts[i].lower() in GENERATIONAL:
+    if i > 1 and parts[i].lower() in GENERATIONAL:  # 'Marcelo Barreto Filho'; 'José Neto' is Neto
         i -= 1
     while i > 1 and parts[i - 1].lower() in PARTICLES:
         i -= 1
@@ -154,6 +156,9 @@ def normalize_doi(raw: str) -> str:
 def _match_found(dois: list[str], found: list[dict]) -> tuple[list[dict], list[str]]:
     """DOIs are case-insensitive: match on casefold, keep the KG's spelling."""
     by_key = {p["doi"].casefold(): p for p in found}
+    if len(by_key) != len(found):
+        clash = sorted({p["doi"] for p in found if sum(q["doi"].casefold() == p["doi"].casefold() for q in found) > 1})
+        raise ValueError(f"KG DOIs differ only in case, can't tell them apart: {clash}")
     hits = {d.casefold() for d in dois} & by_key.keys()
     return [by_key[k] for k in sorted(hits)], [d for d in dois if d.casefold() not in by_key]
 
@@ -182,13 +187,19 @@ def main(argv: list[str] | None = None) -> int:
         doi, sep, who = o.partition("=")
         if not sep or not who.strip():
             ap.error(f"--cite-override needs DOI=NAME, got {o!r}")
-        overrides[normalize_doi(doi).casefold()] = who.strip()
+        key = normalize_doi(doi).casefold()
+        if key in overrides and overrides[key] != who.strip():
+            ap.error(f"two --cite-override values for {doi}")
+        overrides[key] = who.strip()
     if not dois:
         ap.error("give --doi or --dois-from")
     pubs, missing = fetch_publications(sorted(dois))
     if missing:
         print(f"Not in the KG (nothing written): {missing}", file=sys.stderr)
         return 1
+    unused = sorted(set(overrides) - {p["doi"].casefold() for p in pubs})
+    if unused:
+        ap.error(f"--cite-override for DOIs not in this run (typo?): {unused}")
     pubs = [dict(p, cite_override=overrides.get(p["doi"].casefold())) for p in pubs]
     t = build(pubs)
     t.to_csv(args.analysis / "references.csv", index=False, encoding="utf-8")
