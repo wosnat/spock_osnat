@@ -125,3 +125,38 @@ def test_save_refuses_a_failing_figure_and_writes_nothing(tmp_path):
 def test_save_creates_the_folder(tmp_path):
     pf.save_paper_figure(good_figure(), tmp_path / "figures" / "paper" / "fig2")
     assert (tmp_path / "figures" / "paper" / "fig2.png").exists()
+
+
+# ---- from the code review
+def test_save_keeps_exact_width_when_rcparams_say_tight(tmp_path):
+    with matplotlib.rc_context({"savefig.bbox": "tight"}):
+        fig = good_figure()
+        pf.save_paper_figure(fig, tmp_path / "fig1")
+    with Image.open(tmp_path / "fig1.png") as im:
+        assert im.size[0] == round(7.2 * 300)
+
+
+def test_save_keeps_a_dot_in_the_stem(tmp_path):
+    pf.save_paper_figure(good_figure(), tmp_path / "figS2_N_0.5uM")
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["figS2_N_0.5uM.png", "figS2_N_0.5uM.svg"]
+
+
+def test_column_figure_saves_without_naming_the_width(tmp_path):
+    pf.save_paper_figure(good_figure(width=pf.COL_W, height=2.5), tmp_path / "col")
+    with Image.open(tmp_path / "col.png") as im:
+        assert im.size[0] == round(3.5 * 300)
+
+
+def test_default_width_check_names_both_allowed_widths():
+    with pytest.raises(pf.FigureCheckError, match="7.2 or 3.5"):
+        pf.check_figure(good_figure(width=6.0))
+
+
+def test_edge_check_runs_at_print_resolution_and_restores_dpi():
+    fig = good_figure()
+    before = fig.get_dpi()
+    seen = []
+    orig = fig.get_tightbbox
+    fig.get_tightbbox = lambda *a, **k: (seen.append(fig.get_dpi()), orig(*a, **k))[1]
+    pf.check_figure(fig)
+    assert seen == [pf.DPI] and fig.get_dpi() == before

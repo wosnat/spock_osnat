@@ -128,19 +128,66 @@ def test_cli_needs_some_dois(tmp_path):
         br.main([str(tmp_path)])
 
 
-# ---- live KG (skipped when no KG is reachable)
-def _kg_reachable():
+# ---- live KG (skipped when no KG is reachable; checked only when this test runs)
+def _require_kg():
     try:
         import multiomics_explorer as me
         me.kg_release_info()
-        return True
-    except Exception:
-        return False
+    except Exception as e:
+        pytest.skip(f"no KG reachable: {type(e).__name__}")
 
 
-@pytest.mark.skipif(not _kg_reachable(), reason="no KG reachable")
 def test_live_fetch_finds_a_known_publication_and_reports_a_missing_one():
+    _require_kg()
     found, missing = br.fetch_publications(["10.1128/JB.01097-06", "10.0000/not-a-real-doi"])
     assert [p["doi"] for p in found] == ["10.1128/JB.01097-06"]
     assert missing == ["10.0000/not-a-real-doi"]
     assert br.build(found).cite.tolist() == ["Steglich et al. (2006)"]
+
+
+# ---- from the code review
+@pytest.mark.parametrize("name, family", [
+    ("Marcelo Malisano Barreto Filho", "Barreto Filho"),
+    ("João Silva Neto", "Silva Neto"),
+    ("Smith J", "Smith"),
+    ("Steglich CJ", "Steglich"),
+    ("Prochlorococcus Genome Consortium", "Prochlorococcus Genome Consortium"),
+])
+def test_family_name_review_cases(name, family):
+    assert br.family_name(name) == family
+
+
+@pytest.mark.parametrize("year, label", [(2006, "2006"), (2006.0, "2006"), ("2006", "2006"), ("2006.0", "2006"),
+                                         (None, "n.d."), ("", "n.d."), (float("nan"), "n.d.")])
+def test_year_label_tolerates_strings_and_floats(year, label):
+    assert br.cite_keys([pub("d", ["A Smith"], year=year)]) == {"d": f"Smith ({label})"}
+
+
+def test_reference_escapes_brackets_angles_and_backticks():
+    line = br.format_reference(pub("10.1/x", ["A Smith"], title="[Fe-S] <i>clusters</i> `x`"))
+    assert "\\[Fe-S\\] \\<i>clusters\\</i> \\`x\\`." in line
+
+
+def test_normalize_doi_strips_prefixes():
+    for raw in ["https://doi.org/10.1/AbC", "http://dx.doi.org/10.1/AbC", "doi:10.1/AbC", " 10.1/AbC "]:
+        assert br.normalize_doi(raw) == "10.1/AbC"
+
+
+def fake_fetch_case(dois):
+    kg = {"10.1128/JB.01097-06": pub("10.1128/JB.01097-06", ["Claudia Steglich", "B C", "D E"])}
+    found = [kg[k] for k in kg if k.casefold() in {d.casefold() for d in dois}]
+    return br._match_found(dois, found)
+
+
+def test_cli_matches_doi_case_insensitively_and_keeps_kg_spelling(tmp_path, monkeypatch):
+    monkeypatch.setattr(br, "fetch_publications", fake_fetch_case)
+    assert br.main([str(tmp_path), "--doi", "https://doi.org/10.1128/jb.01097-06"]) == 0
+    assert pd.read_csv(tmp_path / "references.csv").doi.tolist() == ["10.1128/JB.01097-06"]
+
+
+def test_cli_cite_override(tmp_path, monkeypatch):
+    monkeypatch.setattr(br, "fetch_publications", fake_fetch)
+    assert br.main([str(tmp_path), "--doi", "10.1/a", "--cite-override", "10.1/a=Smith Lab"]) == 0
+    t = pd.read_csv(tmp_path / "references.csv")
+    assert t.cite.tolist() == ["Smith Lab (2016)"]
+    assert (tmp_path / "references.md").read_text(encoding="utf-8").splitlines()[-1].startswith("- Ann Smith (2016).")

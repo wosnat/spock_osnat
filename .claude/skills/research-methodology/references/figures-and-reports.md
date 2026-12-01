@@ -136,10 +136,13 @@ inconsistent and hard to read.)*
 
 Build paper figures with `scripts/paper_fig.py`, not by hand. It lays out in
 inches at print size and saves with `save_paper_figure`, which first checks the
-figure: exact width (`PAGE_W` 7.2 in, or `COL_W` 3.5 in), no text below 8 pt,
-nothing drawn past the edge. Then it writes PNG + SVG at that exact size: no
-`bbox_inches="tight"`, which would change the printed width and so the text
-size. Reruns are byte-identical, so git stays clean.
+figure at print resolution: width 7.2 in (`PAGE_W`) or 3.5 in (`COL_W`), no text
+below 8 pt, nothing drawn past the edge. Then it writes PNG + SVG at that exact
+size, never cropped (it overrides a `savefig.bbox="tight"` setting), which would
+change the printed width and so the text size. With the same matplotlib
+version, reruns are byte-identical, so git stays clean. The 8 pt check reads the
+font size you set: sub- and superscripts in math text (`$NH_4^+$`) render
+smaller, so give such labels 10 pt.
 
 ```python
 import sys
@@ -153,6 +156,8 @@ ax = axes_at(fig, 0.6, 0.5, 3.0, 2.4)     # left, bottom, width, height, inches
 panel_letter(fig, 0.05, 0.05, "a")        # inches from the top-left corner
 clean_spines(ax)
 save_paper_figure(fig, FIG / "paper" / "fig1")   # FigureCheckError if it won't read in print
+
+col = figure(2.6, width=COL_W)            # a one-column figure, saved the same way
 ```
 
 ## Milestone reports — `<milestone>/reports/` and the analysis `index.html`

@@ -155,13 +155,16 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
 - **`scripts/paper_fig.py`**: the paper-figure frame. Layout in inches at print
   size, panel letters, and `save_paper_figure`, which refuses a figure of the
   wrong width, with text under 8 pt or with anything drawn past the edge, then
-  writes PNG + SVG at the exact size (no tight cropping) and byte-reproducibly.
+  writes PNG + SVG at the exact size (never cropped, even with a global
+  `savefig.bbox="tight"`), byte-reproducibly for one matplotlib version.
   Replaces the inline `check_figure` in `figures-and-reports.md`.
 - **`scripts/build_references.py`**: `references.md` / `references.csv` for
-  paper.md from KG publications: author–year cite keys with 2006a / 2006b,
-  name particles and suffixes handled, markdown escaped, and a stop when a DOI
-  is not in the KG. On the hli analysis it reproduces the hand-built cite keys
-  for all 12 publications.
+  paper.md from KG publications: author–year cite keys with 2006a / 2006b;
+  particles, suffixes, "Filho"-type names, "Family Initials" and group names
+  parsed, `--cite-override` for the rest; DOIs matched case-insensitively; a
+  stop when a DOI is not in the KG. It reproduces the hli analysis's
+  hand-built cite keys for all 12 publications, and gives sensible keys for all
+  60 KG publications.
 - **Display decisions** (`figures-and-reports.md`): the `display_overrides.py`
   pattern — display only, keyed by id, cited to `decisions_log.md`, drop vs
   mark, toy-tested.

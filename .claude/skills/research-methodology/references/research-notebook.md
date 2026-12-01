@@ -149,8 +149,9 @@ type, use). Two sources only:
 - **KG publications** — resolved through `list_publications`, cited by DOI.
   Build the list with `scripts/build_references.py analyses/<slug> --dois-from
   <experiments CSV>`: author–year cite keys (2006a / 2006b when they collide)
-  and full reference lines in `references.md`, ready for paper.md. It stops if a
-  DOI is not in the KG.
+  and full reference lines in `references.md`, ready for paper.md. DOIs match
+  case-insensitively (a `https://doi.org/` prefix is fine); it stops if one is
+  not in the KG. A name it splits wrongly gets `--cite-override DOI=NAME`.
 - **Literature outside the KG** — only through a web search the researcher
   authorised, for citations only, never data. Record the authorisation in
   `decisions_log.md`, check each record, and list these after the KG sources,

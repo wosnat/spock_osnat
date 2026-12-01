@@ -24,29 +24,55 @@ import pandas as pd
 
 PARTICLES = {"van", "von", "der", "den", "de", "del", "della", "di", "da", "du", "la", "le", "ter", "ten", "dos", "das"}
 SUFFIXES = {"jr", "jr.", "sr", "sr.", "ii", "iii", "iv"}
-MD_SPECIAL = str.maketrans({"*": r"\*", "_": r"\_"})
+# Portuguese/Spanish generational names belong to the family name ("Barreto Filho").
+GENERATIONAL = {"filho", "filha", "neto", "neta", "sobrinho", "júnior", "junior"}
+GROUP_WORDS = {"consortium", "group", "project", "collaboration", "initiative", "team", "network"}
+MD_SPECIAL = str.maketrans({c: "\\" + c for c in "*_[]<`"})
 
 
 def family_name(full_name: str) -> str:
-    """Family name from 'Given Middle Family', 'Family, Given', with particles kept and suffixes dropped."""
+    """Family name from 'Given Middle Family', 'Family, Given' or 'Family Initials'.
+
+    Particles are kept ("van der Meer"), suffixes dropped ("Smith Jr." -> "Smith"),
+    generational names kept with the family ("Barreto Filho"), and a group name
+    ("... Consortium") returned whole. Anything else: pass --cite-override.
+    """
     name = " ".join(full_name.split())
     if "," in name:
         return name.split(",")[0].strip()
     parts = name.split(" ")
+    if any(p.lower() in GROUP_WORDS for p in parts):
+        return name
     while len(parts) > 1 and parts[-1].lower() in SUFFIXES:
         parts.pop()
+    if len(parts) > 1 and _is_initials(parts[-1]) and not _is_initials(parts[0]):
+        while len(parts) > 1 and _is_initials(parts[-1]):  # 'Steglich CJ', 'van der Meer J'
+            parts.pop()
+        return " ".join(parts)
     i = len(parts) - 1
+    if i > 0 and parts[i].lower() in GENERATIONAL:
+        i -= 1
     while i > 1 and parts[i - 1].lower() in PARTICLES:
         i -= 1
     return " ".join(parts[i:])
 
 
+def _is_initials(token: str) -> bool:
+    letters = token.replace(".", "").replace("-", "")
+    return 0 < len(letters) <= 3 and letters.isalpha() and letters.isupper()
+
+
 def _year(p) -> str:
     y = p.get("year")
-    return "n.d." if y is None or (isinstance(y, float) and pd.isna(y)) else str(int(y))
+    try:
+        return str(int(float(y)))
+    except (TypeError, ValueError, OverflowError):  # None, "", NaN, junk
+        return "n.d."
 
 
 def _base_key(p) -> str:
+    if p.get("cite_override"):
+        return p["cite_override"]
     a = [x for x in (p.get("authors") or []) if x and x.strip()]
     if not a:
         who = "Anonymous"
@@ -116,13 +142,27 @@ def read_dois(csv_path, column: str) -> list[str]:
     return sorted({d.strip() for d in df[column].dropna() if d.strip()})
 
 
+def normalize_doi(raw: str) -> str:
+    """'https://doi.org/10.1/X', 'doi:10.1/X', ' 10.1/X ' -> '10.1/X' (case kept)."""
+    d = raw.strip()
+    for prefix in ("https://doi.org/", "http://doi.org/", "https://dx.doi.org/", "http://dx.doi.org/", "doi:"):
+        if d.lower().startswith(prefix):
+            return d[len(prefix):].strip()
+    return d
+
+
+def _match_found(dois: list[str], found: list[dict]) -> tuple[list[dict], list[str]]:
+    """DOIs are case-insensitive: match on casefold, keep the KG's spelling."""
+    by_key = {p["doi"].casefold(): p for p in found}
+    hits = {d.casefold() for d in dois} & by_key.keys()
+    return [by_key[k] for k in sorted(hits)], [d for d in dois if d.casefold() not in by_key]
+
+
 def fetch_publications(dois: list[str]) -> tuple[list[dict], list[str]]:
-    """(publications found in the KG, DOIs not found)."""
+    """(publications found in the KG, DOIs not found), matched case-insensitively."""
     import multiomics_explorer as me
     res = me.list_publications(publication_dois=list(dois), limit=None)
-    found = [p for p in res["results"] if p["doi"] in set(dois)]
-    have = {p["doi"] for p in found}
-    return found, [d for d in dois if d not in have]
+    return _match_found(dois, res["results"])
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -131,16 +171,25 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--doi", action="append", default=[], help="a publication DOI (repeatable)")
     ap.add_argument("--dois-from", type=Path, help="CSV with a DOI column, e.g. methods/data/experiments.csv")
     ap.add_argument("--column", default="publication_doi", help="DOI column in --dois-from (default publication_doi)")
+    ap.add_argument("--cite-override", action="append", default=[], metavar="DOI=NAME",
+                    help="the author part of a cite key, when the name isn't parsed right (repeatable)")
     args = ap.parse_args(argv)
-    dois = set(d.strip() for d in args.doi if d.strip())
+    dois = {normalize_doi(d) for d in args.doi if d.strip()}
     if args.dois_from:
-        dois |= set(read_dois(args.dois_from, args.column))
+        dois |= {normalize_doi(d) for d in read_dois(args.dois_from, args.column)}
+    overrides = {}
+    for o in args.cite_override:
+        doi, sep, who = o.partition("=")
+        if not sep or not who.strip():
+            ap.error(f"--cite-override needs DOI=NAME, got {o!r}")
+        overrides[normalize_doi(doi).casefold()] = who.strip()
     if not dois:
         ap.error("give --doi or --dois-from")
     pubs, missing = fetch_publications(sorted(dois))
     if missing:
         print(f"Not in the KG (nothing written): {missing}", file=sys.stderr)
         return 1
+    pubs = [dict(p, cite_override=overrides.get(p["doi"].casefold())) for p in pubs]
     t = build(pubs)
     t.to_csv(args.analysis / "references.csv", index=False, encoding="utf-8")
     lines = ["<!-- generated by scripts/build_references.py; copy into paper.md References -->", "",

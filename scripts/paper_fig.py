@@ -64,12 +64,26 @@ def _visible_texts(fig):
     return [t for t in fig.findobj(matplotlib.text.Text) if t.get_visible() and t.get_text().strip()]
 
 
-def check_figure(fig, width: float = PAGE_W, min_pt: float = MIN_PT) -> None:
-    """Raise FigureCheckError if the figure will not read in print."""
-    fig.canvas.draw()  # tick labels exist only after a draw
+def check_figure(fig, width: float | None = None, min_pt: float = MIN_PT) -> None:
+    """Raise FigureCheckError if the figure will not read in print.
+
+    width=None accepts either print width (PAGE_W or COL_W); pass one to require it.
+    Checked at print resolution (DPI), where text extents differ slightly from screen.
+    """
+    allowed = (PAGE_W, COL_W) if width is None else (width,)
     w, _ = fig.get_size_inches()
-    if abs(w - width) >= 0.01:
-        raise FigureCheckError(f"figure width {w:.2f} in, expected {width}")
+    if not any(abs(w - a) < 0.01 for a in allowed):
+        raise FigureCheckError(f"figure width {w:.2f} in, expected {' or '.join(str(a) for a in allowed)}")
+    screen_dpi = fig.get_dpi()
+    fig.set_dpi(DPI)
+    try:
+        _check_text(fig, min_pt)
+    finally:
+        fig.set_dpi(screen_dpi)
+
+
+def _check_text(fig, min_pt: float) -> None:
+    fig.canvas.draw()  # tick labels exist only after a draw
     texts = _visible_texts(fig)
     small = [t.get_text() for t in texts if t.get_fontsize() < min_pt]
     if small:
@@ -86,17 +100,19 @@ def check_figure(fig, width: float = PAGE_W, min_pt: float = MIN_PT) -> None:
         raise FigureCheckError(f"content outside the figure (cut off in print), inches past each edge: {over}")
 
 
-def save_paper_figure(fig, stem, width: float = PAGE_W, min_pt: float = MIN_PT) -> None:
+def save_paper_figure(fig, stem, width: float | None = None, min_pt: float = MIN_PT) -> None:
     """Check the figure, then write <stem>.png (300 dpi) and <stem>.svg at its exact size, and close it.
 
-    No bbox_inches="tight": cropping changes the printed width and so the text size.
+    Never cropped: bbox_inches="tight" (even set globally in rcParams) would change
+    the printed width and so the text size. A dot in the stem is kept ("fig_0.5uM").
     The SVG is byte-reproducible (fixed id salt, no date), so a rerun with the
     same data leaves git clean.
     """
     check_figure(fig, width=width, min_pt=min_pt)
     stem = Path(stem)
     stem.parent.mkdir(parents=True, exist_ok=True)
-    with matplotlib.rc_context({"svg.hashsalt": "spock-paper-figure"}):
-        fig.savefig(stem.with_suffix(".png"), dpi=DPI)
-        fig.savefig(stem.with_suffix(".svg"), metadata={"Date": None})
+    rc = {"svg.hashsalt": "spock-paper-figure", "savefig.bbox": "standard", "savefig.pad_inches": 0}
+    with matplotlib.rc_context(rc):
+        fig.savefig(stem.parent / f"{stem.name}.png", dpi=DPI)
+        fig.savefig(stem.parent / f"{stem.name}.svg", metadata={"Date": None})
     plt.close(fig)
