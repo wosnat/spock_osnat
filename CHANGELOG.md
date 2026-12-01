@@ -153,8 +153,9 @@ explorer API change broke a script. Things that change without an error:
   `ValueError` when `organism` is given; the generic `Phage` organism is
   replaced by six named cyanophages (e.g. `Prochlorococcus phage P-SSP7`), so
   code matching `Phage` as a partner or organism name finds nothing.
-- **KG content:** MED4 hli genes are renamed hli1–hli22 as in the papers (e.g.
-  PMM1317 hli6 → hli13); the 2016 coculture light
+- **KG content:** the paper numbers hli1–hli22 now resolve to one MED4 gene
+  each with `resolve_gene` (most `gene_name`s stay `hli`), and PMM1317's
+  `gene_name` changed hli6 → hli13; the 2016 coculture light
   level and the 2025 coculture `control_timing` changed; EC/KO annotations,
   publication–gene links and phage organisms changed; diel-cluster
   `temporal_pattern` text is reworded, which empties any regex that parsed the

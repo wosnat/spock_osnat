@@ -71,7 +71,7 @@ requires KG alpha.10 and lists named cyanophages as Breaking. Preflight green;
 44 tools = allow-list; `de_table_qc` and docs unchanged; the local KG holds the
 assembly data (71 complete genomes, 47 draft or chromosome-level). No analysis
 script matches the old `Phage` name. Added: anti-hallucination rule on gene
-absence in draft genomes; upgrade notes for the cyanophage rename and hli1–hli22.
+absence in draft genomes; upgrade notes for the cyanophage rename and the hli paper numbers.
 
 ## Left for release day
 
