@@ -13,7 +13,7 @@ stay in this repo. Code is promoted only after it was rewritten in two or more
 analyses, with its tests.
 
 Versions at the time of writing: explorer `main` @ `3b79e91` (→ v0.1.0-alpha.7),
-KG `main` @ `90e3652d` (→ kg-0.1.0-alpha.10), template 0.2.0-alpha.2 +
+KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 0.2.0-alpha.2 +
 `[Unreleased]` (→ 0.2.0-alpha.3).
 
 ## Explorer
@@ -100,6 +100,69 @@ each is sorted in or out as it is discussed.
 - **Proposal.** Add a line each under Breaking, or a short "may change your
   output" list.
 
+### E7. Is this KO valid in KEGG? (from K4)
+
+- **Problem.** A KO node exists only when some gene carries it, so a KO that is
+  absent from the KG may be a typo or a real KO that no genome in the KG
+  carries. The difference matters for "strain X lacks enzyme Y". The KG keeps
+  KEGG's full KO list (`cache/data/kegg/raw/list_ko.txt`), but outside the graph.
+- **Options (for the explorer to decide):**
+  - **A. In the explorer:** ship the KO list with the package (or fetch it
+    once) and answer in `search_ontology` / `not_found` as "valid in KEGG, no
+    gene in the KG".
+  - **B. In the graph:** the KG publishes the list as a small `Schema_info`
+    artifact and the explorer reads it.
+- **Decide.** Which; the KG publishes it for B on request.
+
+### E8. Docs pages behind the alpha.10 annotation changes (from K5, K6)
+
+- **Problem.** `analysis/annotation_evidence.md` ("Live state") still lists
+  `uniprot` as a curated source. In alpha.10 `curated` means NCBI or Cyanorak
+  only, and UniProt-only annotations read `family_inferred` (Pfam: `signature`).
+  Nothing says that no Swiss-Prot entry is loaded (every `Protein` reads
+  `is_reviewed = 'not reviewed'`), or that a missing `transmembrane_regions` /
+  `protein_id` means "not annotated" (Cyanorak-only genes have no RefSeq protein,
+  so no UniProt join).
+- **Proposal.** Update `annotation_evidence.md`; a line in `guide/concepts.md`
+  on what absence of `transmembrane_regions` / `protein_id` means; point at
+  TCDB (`Gene_has_tcdb_family`) for transport substrates over GO MF.
+- **Decide.** In alpha.7 (docs only; must match the KG it ships with).
+
+### E9. `adjusted_p_value` that is a placeholder (from K2)
+
+- **Problem.** In 23 experiments from 8 papers the source table marks
+  significance with asterisks and has no p-values, so the KG stores a
+  placeholder: 0.01, 0.05 or **0.1** on marked genes (by paper) and 1.0 on the
+  rest. A script that filters `padj < 0.05` drops every significant gene in
+  Biller 2016, Biller 2018 and Fang 2019 (placeholder 0.1) without error, and
+  the single-`*` genes in Tolonen 2006 / Thompson 2011 read 1.0. The only
+  signal today is a `data_notes` sentence.
+- **Evidence.** Checked on the rebuilt KG 2026-12-02: 23 experiments, 9
+  distinct notes; values per paper as above.
+- **Options (for the explorer to decide):**
+  - **A. A warning on DE results** (`differential_expression_by_gene`,
+    `gene_response_profile`, `de_table_qc`) naming the experiments whose
+    `adjusted_p_value` is a placeholder, like the caveat warnings. Needs a
+    structured marker from the KG (K9), not a parse of `data_notes`.
+  - **B. Return `padj = null`** for those experiments (the significance call
+    stays in `significant` / `expression_status`). Safer, but breaking.
+- Either way, a line in `analysis/expression.md`.
+- **Decide.** Which; in alpha.7 if K9 lands in alpha.10.
+
+### E10. `fold_change_provenance` surfaced like the caveats (from K3)
+
+- **Problem.** `de_table_qc` returns `caveat_descriptions` and DE results carry a
+  caveat `warnings` line, but `fold_change_provenance` gets neither. 12
+  experiments carry `significance_rule_differs_from_paper` (Pandhal 2007 ×2,
+  Coe 2024 ×2, the extended light/dark preprint ×2, Biller 2017 ×2, Doré 2021,
+  syn9 infection ×3): the KG's significant set is not the paper's, so a
+  significant count compared against the paper disagrees.
+- **Proposal.** `provenance_descriptions` in `de_table_qc`, and a warning line
+  for the provenance values that change what `significant` means
+  (`significance_rule_differs_from_paper`, `sign_reversed_by_kg`, …; the KG's
+  vocabulary descriptions say which).
+- **Decide.** In alpha.7?
+
 ## KG
 
 ### K1. Growth phase of the control arm
@@ -108,6 +171,13 @@ each is sorted in or out as it is discussed.
   the control arm's state (e.g. dying axenic MED4 in the 2025 coculture) is in
   `design_notes` free text.
 - **Status.** On the KG backlog (commit `2975112f`).
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** closed without a new field (commit `f5bc051d`, backlog item
+  checked off 2026-11-30). `design_notes` is required on every `baseline` /
+  `mixed` experiment and is in `experimentFullText`; all 28 name the control
+  arm's sampling time and growth phase (Weissberg 2025: day-14 axenic control,
+  dying). The validator now warns when one names no `growth_phase` term. A
+  filterable field would only add exact filtering over 28 experiments; reopen
+  if an analysis needs to filter on it.
 
 ### K2. Tolonen 2006: list-based significance
 
@@ -115,11 +185,40 @@ each is sorted in or out as it is discussed.
   |log2FC| rank 6 is `not_significant`. The experiments carry no caveat.
 - **Proposal.** `significance_rule_differs_from_paper` or a new caveat, plus a
   `data_notes` line.
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** `data_notes` added; no provenance tag, because the KG call
+  *is* the paper's rule. The paper defines DE as Goldenspike q < 0.01 (`**` in
+  its tables), and the KG reproduces its counts (MIT9313 on urea: 69 genes, as
+  in Fig. 5). Significance in this paper comes from Goldenspike q-values, not
+  from fold change, so a large |log2FC| can be not significant: MED4 ntcA
+  (PMM0246) on urea, log2FC −2.27 at rank 6, has no asterisk in the source
+  table, i.e. q ≥ 0.05. ntcA is significant at 6, 12 and 24 h of N deprivation.
+  The real defect was `adjusted_p_value`: the table has no q-values, so the KG
+  stored a stand-in, 0.01 on `**` and 1.0 on everything else, *including* the
+  single-`*` genes (0.01 < q < 0.05). The same stand-in is used in 8 papers
+  (Tolonen 2006, Thompson 2011, Steglich 2006, Lindell 2007, Biller 2016,
+  Biller 2018, Coe 2024, Fang 2019). All 23 of their experiments now say so in
+  `data_notes`: filter on `significant` / `expression_status`, never on
+  `adjusted_p_value`. In Thompson 2011, `*` also means q < 0.01 (with a
+  fold change below 2).
+- **Checked (2026-12-02, rebuilt KG):** all 23 notes present. The placeholder
+  for a marked gene is not always 0.01: 0.05 in Steglich 2006 and Lindell 2007,
+  0.1 in Biller 2016, Biller 2018 and Fang 2019. → E9, K9.
 
 ### K3. Pandhal 2007 HL vs LL proteomics: 6 significant vs ~15 in the paper
 
 - **Problem.** The table description says about 15; the KG holds 6. No caveat.
 - **Proposal.** Check against the paper; caveat or `data_notes`.
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** already flagged. Both Pandhal experiments carry
+  `fold_change_provenance: [significance_rule_differs_from_paper,
+  computed_by_kg]`. That is a separate list from `data_caveats`, which stays
+  `[]` because the published data has no problem; the KG's call differs.
+  `table_scope_detail` says why. The paper calls ~15 proteins using ratio
+  bounds, p-value, error factor, peptide count and a ProQuant re-analysis; the
+  KG applies only absolute log2FC ≥ 0.322 and p < 0.05, which marks 6 (HL vs
+  LL) and 10 (ML vs LL). Read the paper for its own list. Suggest the skill
+  read `fold_change_provenance` alongside `data_caveats`.
+- **Checked (2026-12-02, rebuilt KG):** confirmed; 12 experiments carry
+  `significance_rule_differs_from_paper`, not only Pandhal's two. → E10, R10.
 
 ### K4. KEGG-valid KOs missing from the KG
 
@@ -130,27 +229,118 @@ each is sorted in or out as it is discussed.
   2026-12-01 for these five.
 - **Proposal.** Load the full KO list (no genes needed), or a flag on a lookup
   saying "valid in KEGG, no gene in the KG".
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** confirmed absent by design: a KO node exists only when some
+  gene carries it. The five differ:
+  - **tnaA (K01667), tpl (K01668), PAL (K10775):** no gene in any of the 118
+    genomes carries the KO, the EC or the product name, so absence of a gene is
+    real as far as these annotations go.
+  - **ArgZ (K27545 / K27542):** the genes exist. BP-1 `tll0507` and PCC 7002
+    `SYNPCC7002_A0271` are named `argZ` with EC 4.3.1.12, but carry no KO,
+    because eggNOG (our only KO source) predates these KOs. A KofamScan run
+    would add them; not in alpha.10.
+  - **Full KO list:** not loading ~27K gene-less KO nodes into the ontology,
+    because they would inflate `KeggTerm` listings and enrichment universes. For
+    "typo vs valid KO" the KG keeps KEGG's full list in step 6
+    (`cache/data/kegg/raw/list_ko.txt`, not in the graph). A
+    `kegg_ko_exists`-style lookup belongs in the explorer, or as a small
+    `Schema_info` artifact if the explorer wants it in the graph. Explorer's call;
+    say which and the KG will publish it.
 
 ### K5. hli annotation gaps
 
 - PMM0815 and PMM1396 have no `protein_id` (twin copies sharing one UniProt
   entry?). TX50_RS09730 has no GO/Pfam/InterPro; PF31213 has no descriptive
   name; PMM0816/PMM1397 show 0 TM regions where 16 of 23 hli have one.
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):**
+  - **PMM0815 / PMM1396 `protein_id`:** expected. These are 42-amino-acid
+    ORFs only Cyanorak calls; NCBI's annotation does not, so there is no RefSeq
+    protein to name. They are among the 3,837 Cyanorak-only genes. Both
+    carry a sequence (`sequence_source = 'cyanorak'`), Cyanorak coordinates and
+    `Gene_encodes_protein` → `uniprot:Q7TTK4` (one UniProt entry for the
+    identical twins). Numbering: PMM0815 = hli19, PMM1396 = hli9 (in
+    `all_identifiers`).
+  - **TX50_RS09730** (56 aa, "possible high light inducible protein"): real.
+    InterProScan 6 / InterPro 111.0 finds no match in any member database,
+    HliA Pfam included, so it has no Pfam, InterPro or InterPro-derived GO. Its
+    function comes only from Cyanorak (role, TIGR role) and eggNOG (COG).
+  - **PF31213:** fixed in alpha.10. It is named "High light-inducible protein
+    HliA" (`short_name` HliA, 498 genes); 1,871 Pfam nodes had been named only
+    by accession.
+  - **TM regions:** `transmembrane_regions` is UniProt's Phobius feature joined
+    through the RefSeq protein. For PMM0816 / PMM1397 (Q7TTI0, 86 aa) UniProt
+    itself has no TM feature, so this is upstream, not a KG drop. For PMM0815 /
+    PMM1396 UniProt has one (Q7TTK4, 20..38), but the gene-level merge joins
+    UniProt on `protein_id`, which they lack. Treat `transmembrane_regions`
+    absence as "not annotated", not "no helix". A KG-side TM predictor run on
+    every protein would fix both; it is not on the KG backlog yet, so say if an
+    analysis needs it.
 
 ### K6. Curated GO "branched-chain amino acid transporter" on urea transporters
 
 - MED4 urtC/urtE (PMM0972/PMM0974) carry go:0015658 (curated) but are urea
   porters (TCDB 3.A.1.4). Check the source of the curation.
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** fixed in alpha.10; the cause was wider. The term comes from
+  UniProt, which the KG counted as a curated source. But every UniProt entry
+  the KG loads is unreviewed TrEMBL, whose GO is assigned automatically (urt
+  proteins share the LivM / LivF-like branched-chain transporter signatures,
+  which InterProScan also hits). UniProt is no
+  longer a curated source: UniProt-only annotations read `family_inferred`
+  (Pfam: `signature`), and 142,813 gene annotation edges moved off `curated`
+  (EC 47,783, Pfam 35,534, GO MF 26,915 / CC 16,487 / BP 16,094). urtC / urtE
+  now read `family_inferred` for go:0015658. `curated` now means NCBI or
+  Cyanorak only. For the urea call use `Gene_has_tcdb_family` (urtA →
+  3.A.1.4.4, the urea porter).
+  The check also found that **no Swiss-Prot entry is loaded** (the UniProt
+  download asks for `reviewed:false`). MED4 has 382 reviewed entries, none in the
+  KG; e.g. psbA PMM0223 / Q7V365 has no `Protein` node. Every `Protein` reads
+  `is_reviewed = 'not reviewed'`. This is a known issue in the alpha.10 changelog;
+  the fix (load both, let reviewed entries read curated) comes in a later
+  release.
 
 ### K7. Zinser 2009 clusters (unverified since the rebuild)
 
 - Cluster sizes summed to 1697 vs `total_gene_count` 1756. The KG has since
   fixed cluster gene counts (`c74c294d`) and the peak text; recheck.
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** rechecked on the current build: Zinser 2009
+  `med4_diel_clusters` `total_gene_count` 1,697 = sum of `member_count` over its
+  18 clusters (1,697). The 59 dropped rows were RNA probes and an intergenic
+  region that resolve to no gene. Peak times are now Table 1 clock hours (h = 0
+  is midnight), all 16 periodic clusters carry one, and cluster 1 membership
+  matches Table S1. hli `22_explore_diel_figs.py` needs the new wording (see
+  Analyses). Side note: the two Coe 2024 analyses read 2,029 distinct genes vs
+  2,030 summed members, so one gene sits in two clusters; it is distinct-count
+  vs membership, not an error.
 
 ### K8. Release metadata
 
 - `kg_release_info` returns an empty `release_notes_url` and null
   `release_highlights` on the dev build; check they are filled in the release.
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** expected on dev (`version = 0.0.0-dev`). `/release-kg` stamps
+  both at release time: `release_notes_url` = the tag's GitHub Release, and
+  `release_highlights` / `release_breaking` are extracted from the CHANGELOG
+  section and checked by the release's verify step (non-empty highlights). The
+  alpha.10 CHANGELOG has 5 Highlights and 6 Breaking bullets ready. Recheck on
+  the staged build at release.
+
+### K9. A structured marker for placeholder p-values (for E9)
+
+- **Problem.** The 23 placeholder-`adjusted_p_value` experiments say so only in
+  `data_notes` free text, which the explorer can't act on reliably.
+- **Proposal.** A `fold_change_provenance` value (e.g.
+  `adjusted_p_value_is_a_significance_mark`) with a vocabulary description, or
+  a field holding the placeholder value. Unlike K2's declined tag, this one
+  marks a value that is not what its name says.
+- **Decide.** In alpha.10? E9 depends on it.
+
+### K10. The build stamp names a commit the data doesn't match
+
+- **Problem.** The rebuilt local KG reports `git_sha_short = de785500`, which
+  does not contain `4d813be3`, yet its data has `4d813be3`'s changes (the 23
+  notes, UniProt off `curated`): it was built from uncommitted files. A
+  release built that way can't be traced to its source.
+- **Proposal.** `/release-kg` refuses to stamp a build from a dirty tree, or
+  stamps it `-dirty`.
+- **Decide.** Before the alpha.10 build.
 
 ## This repo (template)
 
@@ -201,6 +391,23 @@ data: all 60 KG publications, and the 12 hli cite keys reproduced.
 - Drop the `paralog_reported` recode and the "leave the experiment out" advice
   once the explorer handles them.
 
+### R10. Research rules from the KG replies (K2, K3, K5, K6)
+
+What a field means goes to the explorer's docs (E8, E9, E10); the skill keeps
+only the research rule and points there. Short additions, in this release:
+
+- **`anti-hallucination.md` §3.4:** read `fold_change_provenance` with the
+  caveats. `significance_rule_differs_from_paper` → a significant count or list
+  is the KG's, not the paper's; compare with the paper's own list. A
+  `data_notes` line saying `adjusted_p_value` is a placeholder → never filter,
+  rank or word strength by it (the padj scale in `statistical-rigor.md` does not
+  apply).
+- **§4.2 (absence):** a missing `transmembrane_regions`, `protein_id` or
+  `is_reviewed` value is "not annotated", not a property of the protein.
+- **`kg-coder` manifest:** record `data_notes` lines about `adjusted_p_value`
+  next to the caveat warnings.
+- Shrink to a pointer once E9 / E10 ship.
+
 ### R7. `proposal-critic` tool list
 
 - It lists `ListMcpResourcesTool` and `ReadMcpResourceTool`; subagents don't get
@@ -221,6 +428,8 @@ data: all 60 KG publications, and the 12 hli cite keys reproduced.
 ### R9. Release day
 
 1. KG kg-0.1.0-alpha.10 with `mcp_min_version = "0.1.0a7"`; deploy as `production`.
+   Check `release_notes_url` / `release_highlights` are filled (K8) and
+   `git_sha_short` is the tag's commit (K10).
 2. Explorer v0.1.0-alpha.7.
 3. Here: `tag = "v0.1.0-alpha.7"`, re-lock, `VERSION` 0.2.0-alpha.3, date the
    changelog.
