@@ -127,6 +127,9 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   Plan delta pass uses a fresh `proposal-critic`, never a general agent.
 - **`kg-coder` reads `statistical-rigor` and "Verifying the method"**, and
   knows where Python-only functions are documented.
+- **`kg-coder` reads explorer docs as files.** It has no MCP resource reader
+  (confirmed in a test run; ntcA logged the same), so `docs://` pages are read
+  from the explorer package in the venv, the files the MCP server serves.
 - **The decide-gate checklist is finalized after the critic**, and pages are
   rebuilt after the dispositions.
 - **`analyses/README.md`, the README and `CLAUDE.md`** describe the current
