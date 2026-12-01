@@ -156,6 +156,14 @@ KG reflects what was annotated and loaded.
 **Write** "in experiment X, N genes were differentially expressed under
 nitrogen limitation" — anchor every claim to its experiments and conditions.
 
+**A gene missing from a genome.** A draft assembly (`contig` or `scaffold`
+level) can miss a gene that the strain carries, so in a draft genome a
+missing gene is not evidence of absence. **Check:** before any "strain X lacks
+gene Y" claim, read `list_organisms` `assembly_level` and
+`checkm_completeness`. Restrict a presence/absence comparison to closed genomes
+(`assembly_levels=['complete_genome']`, or `chromosome`), or report the draft
+strains separately as "not found in a draft assembly".
+
 ### 4.3 Literature claims without KG support
 
 "Gene X was shown to … (Smith et al. 2020)" from memory, about a paper not in
@@ -219,7 +227,8 @@ Before presenting a finding:
    and study; never p-values.
 5. **A direction (up / down)?** The all-row sign distribution is two-sided,
    and the table's caveats allow it (`de_table_qc`).
-6. **Absence?** "In the KG" / "in this experiment"; and was it measured?
+6. **Absence?** "In the KG" / "in this experiment"; and was it measured? For a
+   gene missing from a genome: is the assembly closed?
 7. **KG or my own knowledge?** Labelled which.
 8. **Would another paralog assignment change it?** Then verify the assignment.
 9. **A tool capability, citation or field meaning from memory?** Check the

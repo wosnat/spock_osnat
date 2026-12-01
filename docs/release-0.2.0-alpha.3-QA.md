@@ -8,7 +8,7 @@ against the production KG are left for release day (below).
 | | Version |
 |---|---|
 | Template | 0.2.0-alpha.2 + `[Unreleased]` (to become 0.2.0-alpha.3) |
-| Explorer | `main` @ `235b786` (to become v0.1.0-alpha.7) |
+| Explorer | `main` @ `235b786`, re-checked at `3b79e91` (to become v0.1.0-alpha.7) |
 | KG | `0.0.0-dev`, `main` @ `90e3652d`, role `local-dev` (to become kg-0.1.0-alpha.10) |
 | Python | 3.12 |
 
@@ -62,6 +62,16 @@ against the production KG are left for release day (below).
 No explorer API change broke a script. The caveat warning on the 2016 coculture
 table is returned but discarded by hli's and ntcA's `fetch_de`. Upgrade notes
 are in the changelog. New python-api-guide row on regex-parsing KG free text.
+
+## Re-check at explorer `3b79e91` (2026-12-01)
+
+One new commit: genome assembly quality on `list_organisms` (`assembly_level`,
+CheckM, an `assembly_levels` filter) and the changelog for alpha.7, which now
+requires KG alpha.10 and lists named cyanophages as Breaking. Preflight green;
+44 tools = allow-list; `de_table_qc` and docs unchanged; the local KG holds the
+assembly data (71 complete genomes, 47 draft or chromosome-level). No analysis
+script matches the old `Phage` name. Added: anti-hallucination rule on gene
+absence in draft genomes; upgrade notes for the cyanophage rename and hli1–hli22.
 
 ## Left for release day
 

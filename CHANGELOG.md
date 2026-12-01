@@ -133,6 +133,10 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   Plan, layout and commits.
 - **New python-api-guide row: don't regex-parse KG free text** without
   asserting every row matched.
+- **Gene absence in a draft genome** (anti-hallucination 4.2 and the self-check):
+  read `list_organisms` `assembly_level` / `checkm_completeness` before "strain X
+  lacks Y"; compare presence across closed genomes, or report draft strains
+  separately.
 
 ### Upgrade notes — explorer main and the KG after alpha.9
 
@@ -145,7 +149,12 @@ explorer API change broke a script. Things that change without an error:
   rows, `low_signal_reason` on DE rows, `data_caveats`, `fold_change_type`,
   `low_signal_basis`, `table_stats` … on `list_experiments`. Code that writes
   every column gets wider CSVs.
-- **KG content:** PMM1317 is renamed hli6 → hli13; the 2016 coculture light
+- **Breaking (explorer):** a locus tag from another organism raises
+  `ValueError` when `organism` is given; the generic `Phage` organism is
+  replaced by six named cyanophages (e.g. `Prochlorococcus phage P-SSP7`), so
+  code matching `Phage` as a partner or organism name finds nothing.
+- **KG content:** MED4 hli genes are renamed hli1–hli22 as in the papers (e.g.
+  PMM1317 hli6 → hli13); the 2016 coculture light
   level and the 2025 coculture `control_timing` changed; EC/KO annotations,
   publication–gene links and phage organisms changed; diel-cluster
   `temporal_pattern` text is reworded, which empties any regex that parsed the
