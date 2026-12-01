@@ -179,6 +179,8 @@ each is sorted in or out as it is discussed.
 - From hli `21_references.py`: reference list and in-text cite keys for
   `paper.md` from KG publications, next to `build_paper.py`.
 
+**Decision for R2–R4 (2026-12-01): build all three now, with tests and review.**
+
 ### R4. Display overrides (pattern doc)
 
 - From hli `display_overrides.py`: researcher relabels and drops applied to

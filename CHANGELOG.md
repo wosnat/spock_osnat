@@ -150,6 +150,24 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   lacks Y"; compare presence across closed genomes, or report draft strains
   separately.
 
+### Added — shared helpers from the hli analysis
+
+- **`scripts/paper_fig.py`**: the paper-figure frame. Layout in inches at print
+  size, panel letters, and `save_paper_figure`, which refuses a figure of the
+  wrong width, with text under 8 pt or with anything drawn past the edge, then
+  writes PNG + SVG at the exact size (no tight cropping) and byte-reproducibly.
+  Replaces the inline `check_figure` in `figures-and-reports.md`.
+- **`scripts/build_references.py`**: `references.md` / `references.csv` for
+  paper.md from KG publications: author–year cite keys with 2006a / 2006b,
+  name particles and suffixes handled, markdown escaped, and a stop when a DOI
+  is not in the KG. On the hli analysis it reproduces the hand-built cite keys
+  for all 12 publications.
+- **Display decisions** (`figures-and-reports.md`): the `display_overrides.py`
+  pattern — display only, keyed by id, cited to `decisions_log.md`, drop vs
+  mark, toy-tested.
+- **`tests/`** for the template's scripts; a bare `uv run pytest` runs them
+  (`testpaths`), and each analysis's tests run by path.
+
 ### Upgrade notes — explorer main and the KG after alpha.9
 
 Re-running four analyses (85 scripts) on the new stack: nothing fails, and no

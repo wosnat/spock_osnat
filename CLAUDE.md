@@ -25,6 +25,9 @@ hooks/                                 # Usage-logging hook (writes into usage/)
 scripts/preflight.sh                   # DOA gate: version triple + KG contract + API smoke
 scripts/build_report_index.py          # analyses/<slug>/index.html: every report + the paper
 scripts/build_paper.py                 # analyses/<slug>/paper.html: paper.md with figures embedded
+scripts/build_references.py            # analyses/<slug>/references.md: paper.md references from KG publications
+scripts/paper_fig.py                   # paper-figure frame: fixed width, >= 8 pt, nothing cut off, PNG + SVG
+tests/                                 # the template's own tests (`uv run pytest`)
 analyses/                              # YOUR research output (one dir per analysis)
 usage/                                 # Usage logs (committed — ride along with your pushes)
 VERSION / CHANGELOG.md                 # Template version + history

@@ -42,3 +42,8 @@ kg_min_version = "0.1.0-alpha.10"
 # NOTE: intentionally NOT a buildable package. This repo is a cloned
 # workspace, not a pip artifact — pyproject.toml exists only to declare
 # dependencies for `uv sync`. No [build-system] / [tool.hatch...wheel].
+
+# A bare `pytest` at the repo root runs the template's own tests. Each analysis's
+# tests run with an explicit path: `uv run pytest analyses/<slug>/methods/tests`.
+[tool.pytest.ini_options]
+testpaths = ["tests"]

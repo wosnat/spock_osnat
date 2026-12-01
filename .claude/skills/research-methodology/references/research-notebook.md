@@ -147,6 +147,10 @@ and state once the KG release and explorer version. With more than a handful of
 experiments, add Table S1 (experiment, publication, organism, platform, table
 type, use). Two sources only:
 - **KG publications** — resolved through `list_publications`, cited by DOI.
+  Build the list with `scripts/build_references.py analyses/<slug> --dois-from
+  <experiments CSV>`: author–year cite keys (2006a / 2006b when they collide)
+  and full reference lines in `references.md`, ready for paper.md. It stops if a
+  DOI is not in the KG.
 - **Literature outside the KG** — only through a web search the researcher
   authorised, for citations only, never data. Record the authorisation in
   `decisions_log.md`, check each record, and list these after the KG sources,

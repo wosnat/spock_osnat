@@ -82,6 +82,30 @@ Applied on top of dataviz's mark specs and anti-patterns:
 - **Captions state what is plotted, from which experiments, and n.** A caption is
   description, not interpretation (Rule 9).
 
+## Display decisions: relabels, regrouping and drops
+
+The researcher often decides how a result is *shown* without changing how it
+was computed: an experiment split by time point for grouping, a label that
+names the reference sample, an unreliable table dropped from the figures. Keep
+these in one module per analysis (`display_overrides.py` in the milestone's
+`scripts/`), applied when a figure, table or report script reads its data:
+- **Display only.** Labels, groups, order, and which rows are shown. Never a
+  test, p-value or call, and never a rewrite of the `data/` CSVs: the data stay
+  what the method produced, and the override is visible in one place.
+- **Keyed by id, not by label text:** `experiment_id`, plus the time point for
+  per-time-point rows, so a reworded KG label doesn't silently stop matching.
+- **Each override cites its `decisions_log.md` entry** in a comment.
+- **Drop and mark are separate.** `drop(df)` removes a dropped experiment's rows
+  from figures and computations that should exclude it; `mark(df)` keeps them
+  in full tables with a `dropped` column saying why. A summary that changes when
+  rows are dropped is recomputed and checked against the original.
+- **Toy-tested:** applying twice gives the same frame, unknown ids pass
+  through untouched, and no numeric column changes.
+
+*(hli light stress: one split experiment, two relabelled starvation series and
+two dropped tables were applied to every table and figure from one module, with
+the data CSVs untouched.)*
+
 ## Paper figures — a separate set, made for the storyline
 
 The figures made while exploring are drafts for the researcher. **They are not
@@ -110,20 +134,25 @@ inconsistent and hard to read.)*
 - **Look before showing.** Render each PNG at print size and `paper.html`, and
   look: overlapping labels, text too small, colours that cannot be told apart.
 
+Build paper figures with `scripts/paper_fig.py`, not by hand. It lays out in
+inches at print size and saves with `save_paper_figure`, which first checks the
+figure: exact width (`PAGE_W` 7.2 in, or `COL_W` 3.5 in), no text below 8 pt,
+nothing drawn past the edge. Then it writes PNG + SVG at that exact size: no
+`bbox_inches="tight"`, which would change the printed width and so the text
+size. Reruns are byte-identical, so git stays clean.
+
 ```python
-import matplotlib.text
+import sys
+from pathlib import Path
+ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
+sys.path.insert(0, str(ROOT / "scripts"))
+from paper_fig import COL_W, figure, axes_at, panel_letter, clean_spines, save_paper_figure
 
-PAGE_W, COL_W, MIN_PT = 7.2, 3.5, 8
-
-def check_figure(fig, width=PAGE_W, min_pt=MIN_PT) -> None:
-    """Call before save_figure: fails on a figure that will not read in print.
-    Size the figure at the final width; bbox_inches="tight" then only trims margins."""
-    fig.canvas.draw()  # tick labels exist only after a draw
-    w, _ = fig.get_size_inches()
-    assert abs(w - width) < 0.01, f"figure width {w:.2f} in, expected {width}"
-    small = [t.get_text() for t in fig.findobj(matplotlib.text.Text)
-             if t.get_text().strip() and t.get_visible() and t.get_fontsize() < min_pt]
-    assert not small, f"text below {min_pt} pt: {small[:5]}"
+fig = figure(3.2)                         # 7.2 in wide, 3.2 in tall
+ax = axes_at(fig, 0.6, 0.5, 3.0, 2.4)     # left, bottom, width, height, inches
+panel_letter(fig, 0.05, 0.05, "a")        # inches from the top-left corner
+clean_spines(ax)
+save_paper_figure(fig, FIG / "paper" / "fig1")   # FigureCheckError if it won't read in print
 ```
 
 ## Milestone reports — `<milestone>/reports/` and the analysis `index.html`
