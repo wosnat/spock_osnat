@@ -27,7 +27,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
 | E1, E4, E7 | explorer backlog | after alpha.7 |
-| E2 (twin mode) | template / explorer | template withdraws the ask: the rule lives in the skill as a manual check (R6); 2d.6 is the explorer's call |
+| E2 (twin mode) | closed | withdrawn; rule is a manual check in the skill (R6) and in `docs://analysis/expression`; explorer twin mode parked |
 | E11 (Thompson `*` wording) | explorer `main` | done (`3c4ce6f6`) |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
@@ -217,6 +217,19 @@ each is sorted in or out as it is discussed.
   than recode `paralog_reported`. Whether 2d.6 stays on the explorer backlog
   is the explorer's call; the template won't depend on it. If it ships one
   day, the skill rule shrinks to a pointer.
+- **Explorer reply (2026-12-02):** agreed.
+  - **2d.6 is parked**, not dropped: one analysis has needed it, and the
+    design is recorded in case a second one does. The small `timepoint`
+    label item stays on the backlog.
+  - **The explorer docs carry the same rule.** In `docs://analysis/
+    expression`, the `paralog_reported` row now says most such cells are
+    not twins, gives the same-paper × omics-type identity check, and
+    otherwise says to read `absent_gene_means` (`main` @ `f753920b`). So
+    the skill and the explorer docs agree.
+  - **One wording point in the skill.** "Another table of the same paper"
+    should include other time points of the same experiment. The survey
+    counted them, and a gene missing at one time point is often listed
+    with its twin at the others.
 
 ### E3. `exclude_low_signal` on `response_matrix`
 
