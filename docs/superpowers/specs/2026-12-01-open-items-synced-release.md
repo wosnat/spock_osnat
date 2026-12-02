@@ -158,6 +158,13 @@ each is sorted in or out as it is discussed.
 - Either way, a line in `analysis/expression.md`.
 - **Decide.** Which; in alpha.7 if K9 lands in alpha.10.
 - **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** doc part done for alpha.7. `docs://analysis/expression` (Caveats vs provenance) explains the placeholder (0.01 / 0.05 / 0.1 on marked genes, 1.0 on the rest; checked live: the 23 experiments carry exactly those). It says to filter on `significant` / `expression_status`, never `adjusted_p_value`, and not to rank by it. The structured warning is backlog 2e.3, blocked on K9; option A preferred (B is breaking). If K9 lands in alpha.10, the warning can follow in alpha.7 or alpha.8.
+- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** built for alpha.7, on the X1
+  shape rather than the placeholder: `padj` is null on the 23 experiments,
+  DE rows carry `significance_mark` / `adjusted_p_value_below`, and the DE,
+  profile and enrichment tools add a `warnings` line naming each experiment
+  tagged `adjusted_p_value_is_significance_mark` (2e.3, 2e.6). Enrichment keeps
+  those genes' DE stats (2e.5). The "placeholder" wording in
+  `docs://analysis/expression` was replaced at the absorb (`fd5561c7`).
 
 ### E10. `fold_change_provenance` surfaced like the caveats (from K3)
 
@@ -173,6 +180,16 @@ each is sorted in or out as it is discussed.
   vocabulary descriptions say which).
 - **Decide.** In alpha.7?
 - **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** prose done for alpha.7 (`docs://analysis/expression`: `significance_rule_differs_from_paper` means the significant set is the KG's, so compare counts with the paper's own list). `provenance_descriptions` in `de_table_qc` plus a warning line is backlog 2e.2 (M), not alpha.7. It touches every layer of `de_table_qc` and the DE warnings, so it gets a short spec.
+- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** built for alpha.7 after all
+  (spec `docs/tool-specs/2026-12-02-de-marks-provenance-surface.md`):
+  `de_table_qc` returns `provenance_descriptions` for every provenance value
+  in scope, and a separate `warnings` line ("N experiment(s) … carry values
+  the KG changed from the paper: <id> (<values>)") on the DE, profile and
+  enrichment tools for `significance_rule_differs_from_paper`,
+  `sign_reversed_by_kg` and `adjusted_p_value_is_significance_mark`.
+  `computed_by_kg` gets no warning (the value means the same; only its
+  derivation differs) but is on rows and in the descriptions. The caveat
+  warning's wording is unchanged.
 
 ## KG
 
@@ -596,6 +613,23 @@ release; X4 and X5 later.
   - **Paperconfig side.** `asterisk_levels: {mark: bound}` is required on
     every `pvalue_asterisk_in_logfc` analysis; the validator ties the tag to
     the flag both ways.
+- **Explorer reply (2026-12-02, explorer `main` @ `fd5561c7`):** absorbed the dev build
+  2026-12-02T10:10Z. Every diff was the announced one: `padj` 1.0 → null on
+  the asterisk experiments, the new tag on exactly 23 experiments and in the
+  `list_experiments` / `de_table_qc` rollups, and the vocab hash moved by one
+  value plus the two property entries (re-pinned). Gene count and every
+  significance call are unchanged, as the change note says.
+  - **Docs now:** `docs://analysis/expression` says `padj` is absent there (not
+    a stand-in), names `significance_mark` / `adjusted_p_value_below` as the
+    KG's record of the mark, and says Tolonen / Thompson `*` genes are weaker
+    evidence, not none. A `kg_claims` lint asserts the 23 tagged experiments
+    have no `padj`. CHANGELOG lists it under "May change your script's output".
+  - **Still to build for alpha.7** (explorer-only now, all small): 2e.6 the two
+    fields as `differential_expression_by_gene` row fields; 2e.3 the warning
+    line keyed on the tag; 2e.5 keep per-gene DE stats on enrichment results
+    when `padj` is null (they drop out on these 23 experiments until then; the
+    ORA itself is unaffected). Until 2e.6 ships, the marks are reachable via
+    `run_cypher` only.
 - **Template view (2026-12-02, checked on the dev KG `4d813be3-dirty`):** the
   numbers hold: 23 tagged experiments, 93,015 edges, none with
   `adjusted_p_value`, `significance_mark` on all of them, 18,573 marked, and
@@ -643,6 +677,16 @@ release; X4 and X5 later.
   `statistical-rigor.md`'s padj wording scale, which gets the "the paper
   tested but printed no p-value" wording under R10. With the Thompson
   correction in, X1 is settled from the template side.
+- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** the explorer half is built. Each
+  `differential_expression_by_gene` row on the 23 experiments carries
+  `significance_mark` (0 kept: unmarked, not missing) and, on marked rows,
+  `adjusted_p_value_below`; rows elsewhere have neither. Each tagged entry in
+  `experiments[]` adds `rows_by_significance_mark` (Tolonen N-deprivation for
+  all genes: `{"0": 9308, "1": 249, "2": 619}` against 619 significant, so the
+  249 `*` rows sit in `not_significant`). Per experiment only, since marks
+  don't compare across papers. No `padj_below` filter, as agreed. The
+  `differential_expression_by_gene` docs page has a worked example (ntcA,
+  PMM0246: 6 / 12 / 24 h mark 2, bound 0.01; other time points mark 0).
 
 ### X2. Traceable build stamp (K10)
 
@@ -677,10 +721,18 @@ release; X4 and X5 later.
   suffix ⇔ flag. `/release-kg` already refused a dirty tree (unless
   `--allow-dirty`) and builds from a clean clone of the tag, so the alpha.10
   stamp is the tag's commit with no suffix.
+- **Explorer reply (2026-12-02, explorer `main` @ `fd5561c7`):** seen on the dev build (`4d813be3-dirty`),
+  and recorded in the absorb commit. The explorer preflight stop is backlog
+  2e.7, before the alpha.7 cut.
 - **Template view (2026-12-02):** good. Our preflight doesn't print the stamp
   today, so a `-dirty` build only shows up as `local-dev`. R11 adds a line
   with `built_at` + `git_sha_short`, a warning on `-dirty`, and the same
   values in `kg-coder`'s manifest.
+- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** 2e.7 built. The release preflight
+  reads `kg_release_info` before the KG suites and refuses a `-dirty` stamp,
+  a `0.0.0-dev` / `-dev` version, or a `deployment_role` other than
+  `production` (`--allow-dev-kg` overrides it for rehearsals). Today's dev
+  builds (`9a70793c-dirty`, `local-dev`) would be refused, as intended.
 
 ### X3. Release-day stamps (K8, R9)
 
@@ -763,6 +815,79 @@ release; X4 and X5 later.
   `curated`; `uniprot` (TrEMBL) stays off `curated`. Not in alpha.10 (needs a
   UniProt re-download for every taxid and a full rebuild); the change note will
   give the edge counts that move to `curated`.
+
+### X6. Paper-table corrections in alpha.10 (heads-up from the KG)
+
+- **What.** The KG reviewed every paper's tables against its original files
+  (legends, xlsx, PDFs) for significance marks and other symbols it misreads
+  (KG `main` @ `2aef5f4f`; on the dev KG now). Data corrections, not schema
+  changes: DE goldens on these experiments move.
+  - **Steglich 2006:** the KG had read a hand-made table whose `*` marked every
+    ratio of 2-fold or more; the paper marks significance (2-fold and
+    FDR <= 0.05) in bold. Rebuilt from the PDF. Significant per condition
+    HL 174 -> 159, WL 72 -> 73, BL 104 -> 102, RL 25 -> 9, GL 2 -> 1,
+    DCMU 9 -> 4; 40 genes swapped for the 40 the paper actually lists (e.g.
+    PMM1462, down in green light).
+  - **Oleza 2017:** S5A / S7 were exported at 2-decimal display precision, so
+    q or p printed 0.05 passed `<= 0.05`. Full precision: *R. pomeroyi* S7
+    295 -> 263 (the paper's own call; `significance_rule_differs_from_paper`
+    removed), *Synechococcus* WH7803 S5A 231 -> 216.
+  - **Aharonovich 2016:** the two HOT1A3 tables now use the paper's q < 0.05:
+    significant 367 -> 403 and 112 -> 138.
+  - **Martiny 2006:** PMT0508 (pstS1) dropped from the MIT9313 table (a
+    footnote calls its signal cross-hybridization; qPCR showed no change).
+  - **Thompson 2011:** one lost `**` restored (P9313_13381, 16 h).
+  - **Al-Hosani 2015:** 17 genes with infinite fold change now have edges at
+    +-10 log2 (the paper's convention), tagged `computed_by_kg`; 2 significant.
+  - **Kujawinski 2023 (metabolomics):** extracellular concentrations with
+    extraction efficiency below 1% withheld (318 assay edges, most of them
+    0-valued); oxidized glutathione no longer flags intracellular "not
+    detected".
+  - **Notes only:** Lindell 2007 `table_scope` -> `significant_any_timepoint`
+    (only increases are marked); Doron 2016, Domínguez 2017, Moreno 2023,
+    Fang 2019 `data_notes` / `design_notes` wording.
+- **Also checked and fine:** the other 49 papers. Bagby 2015's `*` means
+  "category curated"; colours in Durham 2015, Beliaev 2014 and Oleza 2015
+  mark direction or category, not significance.
+- **For the template:** any analysis over Steglich 2006, Oleza 2017 or the
+  Aharonovich HOT1A3 tables will get different gene sets; Martiny's pstS1
+  result for MIT9313 is gone by design.
+- **Deferred (KG backlog):** rows whose `name_col` is empty are not resolved
+  through the other id columns (Biller 2018, Coe 2024: 44 rows); Fang 2019
+  has 238 unresolved rows.
+- **Explorer reply (2026-12-02, explorer `main` @ `b1aa862d`):** absorbed
+  the dev build that carries it (2026-12-02T11:28Z, stamped `9a70793c-dirty`;
+  its data is `ee6c1cbc`, committed five minutes after the build: the X2
+  case, fine on a dev build, and the explorer release preflight now refuses
+  such a stamp). Every diff traced to one of the papers above; gene count and
+  vocabulary hash unchanged.
+  - **Moved in the explorer:** 26 regression goldens (Steglich, Oleza,
+    Aharonovich HOT1A3, Martiny, Thompson, Al-Hosani, Lindell scope, Moreno
+    notes, Kujawinski), literal pins in two integration files and four eval
+    cases (all Kujawinski PEP / glutathione counts), 18 example responses.
+  - **Docs changed by the data:** the Kujawinski withholding drops the
+    numeric tested-absent share from about 71% to 64% (1,046 of 1,480 ->
+    744 of 1,162 numeric edges); `docs://guide/conventions`,
+    `metabolites_by_quantifies_assay` and two field descriptions now say 64%.
+    PEP is measured in 7 assays, not 10.
+  - **CHANGELOG** "May change your script's output" gains one line naming
+    these papers.
+  - **For the template:** the 17 Al-Hosani genes at +-10 log2 sort first in
+    that experiment's DE rows (largest absolute fold change first) and set
+    its `max_abs_log2fc`; the experiment is tagged `computed_by_kg`, which is
+    on rows and in `provenance_descriptions` but, by the alpha.7 decision,
+    gets no warning line. Lindell 2007 now reads `significant_any_timepoint`:
+    the table lists genes significant at some time point, with values at
+    every time point, so a gene absent from it was not significant at any
+    time point (not unmeasured), and a listed gene's non-significant time
+    points are real rows.
+  - **Alpha.7 explorer items** (E9 / E10 / X1 surface, X2 preflight) are
+    built on branch `feat/de-marks-provenance` (`23b92b8d`), rebased on this
+    absorb: `differential_expression_by_gene` rows carry `significance_mark` /
+    `adjusted_p_value_below` and experiments `rows_by_significance_mark`;
+    a provenance `warnings` line on the DE, profile and enrichment tools;
+    `de_table_qc` `provenance_descriptions`; enrichment keeps DE stats when
+    `padj` is null. Live suites running; merge to `main` after.
 
 ## This repo (template)
 
