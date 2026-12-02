@@ -27,7 +27,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
 | E1, E2, E4, E7 | explorer backlog | after alpha.7 |
-| E2 (twin evidence rule) | template | asked (explorer survey under E2) |
+| E2 (twin evidence rule) | template | answered: A, tightened, + C; skill line waits for agreement |
 | E11 (Thompson `*` wording) | explorer `main` | done (`3c4ce6f6`) |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
@@ -133,6 +133,49 @@ each is sorted in or out as it is discussed.
     - whether RNA-seq stays out of the undefined case. Your rule limits it
       to arrays, but 22 of the 42 pairs are RNA-seq-only matches.
   - **Default.** It stays `paralog_aware=False` until the rule is settled.
+- **Template view (2026-12-02, checked on the dev KG):** A, tightened, with
+  C as an override; and drop the array-only limit.
+  - **Per paper, the hli pairs are all-or-nothing.** Same log2FC at the same
+    time point, by publication:
+
+    | Pair | Identical every time | Different every time | Mixed |
+    |---|---|---|---|
+    | PMM0815 / PMM1396 | Lindell 2007 array (8/8), 2022 low-salinity RNA-seq (1/1) | 2016, 2017 coculture RNA-seq (1, 3) | none |
+    | PMM0816 / PMM1397 | the same two (8/8, 1/1) | 2016, 2017, 2026 RNA-seq (1, 3, 4) | none |
+    | PMM0817 / PMM1135 | none | 7 papers | Lindell 2007 (1 same / 7 diff), 2015 array (1 / 2) |
+
+    So identity follows how a paper measured the pair: its probe design or
+    how its pipeline split reads. It doesn't follow the gene pair. A
+    chance tie shows up as a mixed paper.
+  - **The rule, for the explorer to word:** the cell is undefined when, in
+    the same publication, the pair has rows together at one time point or
+    more, and is identical at every time point where both have rows. One
+    differing time point in that paper rules it out, which removes the
+    chance ties without a minimum count. The 2022 RNA-seq pair rests on a
+    single time point: keep it, but return the count of identical time
+    points so a script can be stricter.
+  - **Drop the array-only limit.** The skill said "array" because arrays
+    share probes, but the 2022 low-salinity RNA-seq can't separate the hli
+    twins either, while the other RNA-seq papers can. The per-paper check
+    tests the same thing directly, on any platform (proteomics too, where a
+    shared peptide does the same).
+  - **No evidence in the paper → `absent_gene_means`.** If no other table
+    in the paper lists both genes, the cell keeps the table's own meaning
+    unless the caller passes the pair (C). Undefined needs evidence;
+    "might be a twin" is not enough.
+  - **Return the evidence.** For each undefined cell, return the table
+    that shows the pair identical (experiment id, n time points). A
+    methods sentence can then cite it.
+  - **Collapse:** merge a pair into one row only in a table where it is
+    identical (direct evidence in that table). The rule above is for
+    undefined cells only.
+  - **Default** `paralog_aware=False` until it ships: fine.
+  - **Skill now (R6):** the recode says keep `paralog_reported` where
+    `de_table_qc` `target_paralog_flags` "confirms an identical pair". As
+    the survey points out, a missing twin has no row, so its own table
+    can't confirm that. Until E2 ships, the skill's check should read
+    "identical in another table of the same paper". That is a one-line
+    change once the explorer agrees on A.
 
 ### E3. `exclude_low_signal` on `response_matrix`
 
