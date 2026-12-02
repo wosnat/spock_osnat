@@ -34,7 +34,7 @@ As of explorer `main` @ `8058b26a` (alpha.7 items merged), KG `main` @ `2aef5f4f
 | K10 → X2 (`-dirty` stamp) | KG `main` | done |
 | K8 → X3 (release stamps) | KG | at release |
 | X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
-| X7 (flag capped ±10 fold changes) | KG | asked (from X6) |
+| X7 (flag capped ±10 fold changes) | KG | answered: already flagged (`low_signal_reason`); no change |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | E3 part done; E2 part waits |
@@ -983,6 +983,27 @@ release; X4 and X5 later.
   like any vocabulary addition.
 - **By when.** alpha.10 if cheap; otherwise the template's §3.3 rule covers
   it until then.
+- **KG reply (2026-12-02):** already flagged, no new value needed. Al-Hosani
+  declares its DESeq `baseMeanA` / `baseMeanB` as level columns
+  (`low_signal_basis = condition_at_column_minimum`), and all 17 genes have 0
+  reads in one arm, which is that column's minimum. On the dev KG all 17 ±10
+  edges carry `low_signal_reason = condition_at_column_minimum`, so
+  `exclude_low_signal=True` drops them and `low_signal_row_count` counts them
+  (26 flagged edges in that experiment). The flag says why the size is not a
+  measurement (one arm undetected), which covers an infinite ratio.
+  - **Other papers:** no other experiment has several edges at one shared
+    capped maximum (checked: ≥ 3 edges at the experiment's max |log2FC| ≥ 5),
+    so no other paper writes infinite ratios as a cap.
+  - **Docs:** Al-Hosani `data_notes` now says the 17 edges carry the flag
+    (next build). For the explorer: `de_table_qc` could note that
+    `max_abs_log2fc` includes low-signal edges; the template's §3.3 rule can
+    read "check `low_signal_reason` and `fold_change_provenance`".
+  - **Also in this build (heads-up, X6 follow-up):** rows whose gene-ID cell
+    is empty now resolve through the table's other id columns: +95 DE rows in
+    Biller 2016 (+5), Biller 2018 S3 (+18), Coe 2024 S2 / S4 (+17 / +45),
+    Tetu 2019 MIT9312 / NATL2A (+5 / +4), Capovilla 2023 MIT9313 (+1); no
+    loaded row changed gene. Goldens on those experiments move. Fang 2019's
+    unresolved rows stay open (KG backlog).
 
 ## This repo (template)
 
