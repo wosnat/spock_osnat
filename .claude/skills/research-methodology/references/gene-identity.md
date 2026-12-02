@@ -35,20 +35,28 @@ the table holds the same value twice or lists only one copy. `de_table_qc`
 flags both per target and per table: `targets_duplicated_with_paralog`
 (identical values) and `missing_targets_with_reported_paralog` (missing while
 its paralog is listed); `verbose=True` names the pairs (`target_paralog_flags`).
-The KG holds no probe map, so twins are an inference, and the rule is:
-- A duplicated pair is one measurement, not two — collapse it in any
-  set-level count or test, or run the set-level result both ways.
-- In a significant-only or filtered **array** table, a twin missing while its
-  paralog is listed is *undefined*, not "not significant".
-- Elsewhere, a missing twin keeps the table's own `absent_gene_means`.
-- `gene_response_profile` / `response_matrix` with `paralog_aware=True` are
-  broader than this rule: `paralog_reported` marks a missing gene whenever
-  *any* member of its ortholog group is listed, in any table, and overrides
-  `not_responded` / `not_known`. Keep `paralog_reported` (as undefined) only
-  in a significant-only or filtered array table where `de_table_qc`
-  `target_paralog_flags` confirms an identical pair; recode every other
-  `paralog_reported` cell to the table's `absent_gene_means`. Duplicated
-  pairs are not collapsed for you.
+The KG holds no probe map, so twins are an inference. Whether a paper can
+tell a pair apart depends on how it measured them (probe design, how its
+pipeline split reads, shared peptides), so the evidence comes from the same
+paper. The rule:
+- A pair duplicated in a table (same log2FC and padj) is one measurement
+  there, not two — collapse it in any set-level count or test, or run the
+  set-level result both ways.
+- A twin missing from a significant-only or filtered table while its paralog
+  is listed (`missing_targets_with_reported_paralog`) is *undefined*, not
+  "not significant", only if another table **of the same paper and omics
+  type** lists both and they are identical at every time point where both
+  have rows. Name that table when you call the cell undefined. A single
+  identical time point is thin evidence; say so.
+- Otherwise, including when no other table of that paper lists both, the
+  missing twin keeps the table's own `absent_gene_means`. A pair that matches
+  at some time points and differs at others in one paper is a chance tie,
+  not a twin.
+- Use `paralog_aware=False` (the default) on `gene_response_profile` /
+  `response_matrix`. `paralog_aware=True` marks a missing gene
+  `paralog_reported` whenever any ortholog-group member is listed, in any
+  table — far broader than this rule — and overrides `not_responded` /
+  `not_known`. The rare twin cell is set by hand, per the rule above.
 *(hli light stress: coding the unlisted twin "ns" split one response into
 two false clusters; PMM0815–0818 / PMM1396–1399 are identical on the phage
 microarray and on the low-salinity RNA-seq.)*

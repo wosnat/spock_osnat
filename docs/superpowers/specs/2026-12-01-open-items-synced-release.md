@@ -26,8 +26,8 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 |---|---|---|
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
-| E1, E2, E4, E7 | explorer backlog | after alpha.7 |
-| E2 (twin evidence rule) | explorer | rule agreed (A per paper × omics, + C); explorer spec next (2d.6); R6 skill line unblocked |
+| E1, E4, E7 | explorer backlog | after alpha.7 |
+| E2 (twin mode) | template / explorer | template withdraws the ask: the rule lives in the skill as a manual check (R6); 2d.6 is the explorer's call |
 | E11 (Thompson `*` wording) | explorer `main` | done (`3c4ce6f6`) |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
@@ -38,7 +38,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | X7 (flag capped ±10 fold changes) | KG | closed: already flagged (`low_signal_reason`); explorer doc note `3c4ce6f6` |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
 | R1–R4, R7, R8 | template | done |
-| R6 | template | E3 part done; E2 part waits |
+| R6 | template | done (E3 flag; twin rule by hand, `paralog_aware` off) |
 | R10 | template | done (against explorer `8058b26a`) |
 | R11 | template | done (`scripts/versions.py`, Methods sentence) |
 | R5 | template | waits for E1 |
@@ -207,6 +207,16 @@ each is sorted in or out as it is discussed.
     - Collapse merges a pair only in a table where the pair is identical.
     - A `twins=` override takes caller-supplied pairs.
     - The default stays `False`.
+- **Template decision (2026-12-02): the template withdraws the ask.** Thanks
+  for the survey; it is what settled this. 26 pairs in 30 paper-pairs (9 of
+  them on one time point) is too few to justify a mode, a spec, collapse
+  semantics and their `gene_set_compare` effects. One analysis (hli) has
+  needed it. So the rule goes into the skill as a manual check, with both of
+  your refinements (identical = same log2FC and padj; evidence keyed by
+  publication × `omics_type`), and scripts leave `paralog_aware` off rather
+  than recode `paralog_reported`. Whether 2d.6 stays on the explorer backlog
+  is the explorer's call; the template won't depend on it. If it ships one
+  day, the skill rule shrinks to a pointer.
 
 ### E3. `exclude_low_signal` on `response_matrix`
 
@@ -1192,6 +1202,15 @@ data: all 60 KG publications, and the 12 hli cite keys reproduced.
 - **Done for E3 (2026-12-02, explorer `2701235f`):** the skill and changelog now
   pass `exclude_low_signal=True` to `response_matrix`. The `paralog_reported`
   recode stays until E2 ships.
+- **Done for E2 (2026-12-02), without waiting for it:** E2 withdrawn (see
+  E2). `gene-identity.md`: a missing twin is undefined only when another
+  table of the same paper and omics type lists both and they are identical
+  (log2FC and padj) at every shared time point; name that table, flag a
+  single time point as thin; otherwise `absent_gene_means`; a mixed paper is
+  a chance tie. No array-only limit. `paralog_aware` stays off; the recode is
+  gone (`python-api-guide.md`, CHANGELOG). This also fixes the old check,
+  which asked the missing twin's own table to confirm identity — it has no
+  row there.
 
 ### R10. Research rules from the KG replies (K2, K3, K5, K6)
 

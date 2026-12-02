@@ -87,10 +87,11 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   used for. Check 3.3 (sign distribution) now reads `negative_fraction` together
   with the table's scope, and 4.4 (missing is not zero) reads `absent_gene_means`.
 - **Identical paralogs ("twins")** in DE tables: a duplicated pair is one
-  measurement; a twin missing from a filtered array table is undefined, not
-  "not significant" (`gene-identity.md`).
+  measurement; a twin missing from a filtered table is undefined, not
+  "not significant", when the same paper (same omics type) shows the pair
+  identical in another table (`gene-identity.md`).
 - **Up / down / not-responded calls come from `response_matrix`**
-  (`group_by='timepoint'`, `paralog_aware=True`), not hand-coded from
+  (`group_by='timepoint'`), not hand-coded from
   `table_scope`.
 - **`kg-coder` reports every `warnings` line verbatim** (caveat and
   provenance) in its run manifest.
@@ -130,10 +131,14 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   included. Control-validated plans pass the control genes; the table-level
   fields don't depend on the genes passed. `gene_overview` (which carries
   significant counts) waits until the plan is approved there too.
-- **`paralog_aware=True` follows the twin rule.** Its `paralog_reported` cell
-  covers any ortholog-group member in any table; it is kept only where an
-  identical pair is confirmed in a significant-only or filtered array table,
-  and recoded to the table's `absent_gene_means` elsewhere.
+- **The twin rule is per paper, and `paralog_aware` stays off.** A survey of
+  the KG's 42 identical paralog pairs showed identity follows how a paper
+  measured the pair, not the pair: the hli twins are identical at every time
+  point in some papers (array and RNA-seq) and different at every one in
+  others. A missing twin is undefined only when another table of the same
+  paper and omics type shows the pair identical. `paralog_aware=True` marks
+  far more than that, so scripts leave it off instead of recoding its
+  `paralog_reported` cells; the few twin cells are set by hand.
 - **Low-signal edges with `response_matrix`:** pass `exclude_low_signal=True`
   (explorer alpha.7); a dropped cell reads `not_known`.
 - **The evaluation critic can read what it checks:** `decisions_log.md`,
