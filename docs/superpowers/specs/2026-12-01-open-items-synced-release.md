@@ -142,7 +142,7 @@ each is sorted in or out as it is discussed.
     |---|---|---|---|
     | PMM0815 / PMM1396 | Lindell 2007 array (8/8), 2022 low-salinity RNA-seq (1/1) | 2016, 2017 coculture RNA-seq (1, 3) | none |
     | PMM0816 / PMM1397 | the same two (8/8, 1/1) | 2016, 2017, 2026 RNA-seq (1, 3, 4) | none |
-    | PMM0817 / PMM1135 | none | 7 papers | Lindell 2007 (1 same / 7 diff), 2015 array (1 / 2) |
+    | PMM0817 / PMM1135 | none | 8 papers | Lindell 2007 (1 same / 7 diff), 2015 array (1 / 2) |
 
     So identity follows how a paper measured the pair: its probe design or
     how its pipeline split reads. It doesn't follow the gene pair. A
