@@ -20,13 +20,14 @@ KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 
 ## Status (2026-12-02)
 
 As of explorer `main` @ `8058b26a` (alpha.7 items merged), KG `main` @ `2aef5f4f` (dev build
-2026-12-02T11:28Z), template `main` (explorer locked at `2701235f`).
+2026-12-02T11:28Z), template `main` (explorer locked at `8058b26a`).
 
 | Item | Where | State |
 |---|---|---|
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
 | E1, E2, E4, E7 | explorer backlog | after alpha.7 |
+| E11 (Thompson `*` wording) | explorer docs | asked |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
 | K6 (UniProt off `curated`) | KG `main` | done; in alpha.10 |
@@ -37,7 +38,7 @@ As of explorer `main` @ `8058b26a` (alpha.7 items merged), KG `main` @ `2aef5f4f
 | K4 → X4, X5 | KG backlog | after alpha.10 |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | E3 part done; E2 part waits |
-| R10 | template | waits for the explorer branch to merge |
+| R10 | template | done (against explorer `8058b26a`) |
 | R11 | template | done (`scripts/versions.py`, Methods sentence) |
 | R5 | template | waits for E1 |
 | R9 | template | release day |
@@ -215,6 +216,21 @@ each is sorted in or out as it is discussed.
   `computed_by_kg` gets no warning (the value means the same; only its
   derivation differs) but is on rows and in the descriptions. The caveat
   warning's wording is unchanged.
+
+### E11. Thompson `*` is not "weaker evidence" (docs, from X1)
+
+- **Need.** `docs://analysis/expression` (Caveats vs provenance) says the
+  marks below the paper's DE call (Tolonen `*`, Thompson `*`) are "weaker
+  evidence, not none". True for Tolonen (`*` q < 0.05 vs `**` q < 0.01); not
+  for Thompson, whose `*` genes pass q < 0.01 and miss only the fold-change
+  cutoff. The KG corrected the same wording in its change note (X1). A
+  researcher reading the explorer page would drop Thompson `*` genes from a
+  q-based comparison they belong in.
+- **Ask.** Reword per paper, e.g. "Tolonen `*`: q < 0.05, weaker than its
+  `**`; Thompson `*`: q < 0.01 but below the paper's fold-change cutoff, so
+  a q-based comparison counts it and an effect-size one doesn't." The
+  `verbose` `data_notes` already say which.
+- **By when.** alpha.7 if the docs are still open; one sentence.
 
 ## KG
 
@@ -1050,6 +1066,28 @@ only the research rule and points there. Short additions, in this release:
   infinite ratio; check provenance before ranking or quoting the largest
   changes. Write R10 once explorer branch `feat/de-marks-provenance` is on
   `main`, against its docs.
+- **Done (2026-12-02, explorer `8058b26a`, checked live on the dev KG):**
+  - `statistical-rigor.md`: "no padj" split into "no test" and "the paper
+    marked significance" with the marked / unmarked wording; the "What to
+    flag" line says the same.
+  - `anti-hallucination.md` §3.4: a provenance paragraph pointing at
+    `provenance_descriptions` and `docs://analysis/expression`, with the
+    rules: `significance_rule_differs_from_paper`; null `padj` (filter on
+    `significant`); the paper's call vs the bound; Biller 2016 / 2018 and
+    Fang 2019 unknown at 0.05; marks compared within one experiment;
+    Tolonen vs Thompson `*` and checking the mark before "unresponsive";
+    ±10 with `computed_by_kg`. The ±10 rule went to §3.4, not §3.3: the
+    skill's §3.3 is about sign, and there is no extreme-value section.
+  - §4.2: a missing `transmembrane_regions` / `protein_id` / `is_reviewed`
+    is "not annotated" (`is_reviewed` is null on all 330,531 genes).
+  - `kg-coder` manifest and the API-guide row: log every `warnings` line,
+    caveat and provenance.
+  - CHANGELOG: the rules, plus upgrade notes for the null `padj` and the
+    X6 corrections.
+  - Live: a MED4 DE call returns the provenance line next to the caveat
+    line; `de_table_qc` returns `provenance_descriptions`; 17 edges at ±10.
+  - When X7 lands, the ±10 rule shrinks to "`exclude_low_signal=True`
+    drops them".
 
 ### R7. `proposal-critic` tool list
 

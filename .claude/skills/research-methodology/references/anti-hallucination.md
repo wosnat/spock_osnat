@@ -142,6 +142,33 @@ experiment only; `significance_rule_differs_from_paper` → KG counts won't
 match the paper's. Low-signal fields that are `None` mean *not assessed*, not
 zero.
 
+**Provenance** (`fold_change_provenance`) says what the KG did to the
+published table, and comes as its own `warnings` line; keep it in the log
+next to the caveat line. Meanings: `provenance_descriptions` in `de_table_qc`
+and `docs://analysis/expression` (Caveats vs provenance). The rules:
+- `significance_rule_differs_from_paper` → the significant set is the KG's;
+  compare a count or list with the paper's own list.
+- `adjusted_p_value_is_significance_mark` (23 experiments, 8 papers) → `padj`
+  is null, so a `padj` filter silently drops them; filter on `significant`,
+  never rank by `padj`. Wording: `statistical-rigor.md`.
+  - The primary call is the paper's (`significant`). `adjusted_p_value_below`
+    is for one job, putting several studies on one q threshold; say which a
+    result uses. A study whose marks certify only q < 0.1 (Biller 2016,
+    Biller 2018, Fang 2019) has *unknown* status at 0.05: leave it out of a
+    "q < 0.05 in every study" comparison and say so, don't count it as no.
+  - Compare `significance_mark` values within one experiment only (mark 3 is
+    the only mark in Biller 2018 but the strictest of three in Lindell).
+  - Some marked genes read `not_significant`, so `response_matrix` calls them
+    `not_responded`: Tolonen `*` (q < 0.05, weaker than its `**`) and
+    Thompson `*` (q < 0.01, missing only the fold-change cutoff — not weaker
+    statistics). Check `significance_mark` before calling a gene in Tolonen,
+    Thompson or Lindell unresponsive.
+- `computed_by_kg` with a log2FC of exactly ±10 (Al-Hosani 2015) → the
+  paper's cap for an infinite ratio (no reads in one arm), not a
+  measurement. It sorts first and gets no warning (`extreme_fc_count` counts
+  only above 10), so check provenance before ranking or quoting the largest
+  changes.
+
 ## Category 4: Knowledge boundary violations
 
 ### 4.1 Asserting absence
@@ -155,6 +182,11 @@ KG reflects what was annotated and loaded.
 "MED4 has N nitrogen-responsive genes" when N came from one experiment.
 **Write** "in experiment X, N genes were differentially expressed under
 nitrogen limitation" — anchor every claim to its experiments and conditions.
+
+**A missing annotation value.** A gene with no `transmembrane_regions`,
+`protein_id` or `is_reviewed` is "not annotated", not a soluble, untranslated
+or unreviewed protein. No Swiss-Prot entry is loaded, so `is_reviewed` is
+null on every gene and says nothing either way.
 
 **A gene missing from a genome.** A draft assembly (`contig` or `scaffold`
 level) can miss a gene that the strain carries, so in a draft genome a

@@ -92,8 +92,19 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
 - **Up / down / not-responded calls come from `response_matrix`**
   (`group_by='timepoint'`, `paralog_aware=True`), not hand-coded from
   `table_scope`.
-- **`kg-coder` reports every caveat `warnings` line verbatim** in its run
-  manifest.
+- **`kg-coder` reports every `warnings` line verbatim** (caveat and
+  provenance) in its run manifest.
+- **Provenance rules in check 3.4.** What the KG did to a table now comes as
+  its own `warnings` line. On the 23 experiments whose papers marked
+  significance with asterisks, `padj` is null: filter on `significant`, word
+  a marked gene as "significant in the source study (q < …); no p-value
+  reported" (`statistical-rigor.md`), compare marks within one experiment,
+  use `adjusted_p_value_below` only to put studies on one q threshold, and
+  check the mark before calling a Tolonen / Thompson / Lindell gene
+  unresponsive. A log2FC of exactly ±10 with `computed_by_kg` is a paper's
+  cap for an infinite ratio, not a measurement.
+- **Check 4.2:** a missing `transmembrane_regions`, `protein_id` or
+  `is_reviewed` is "not annotated".
 - **Tools:** `de_table_qc` and `kegg_module_completeness` are on the allow-list;
   `proposal-critic` gets `kegg_module_completeness` (annotation data) but not
   `de_table_qc`, whose target counts in a significant-only table are answer data.
@@ -188,7 +199,18 @@ Re-running four analyses (85 scripts) on the new stack: nothing fails, and no
 explorer API change broke a script. Things that change without an error:
 - **Caveat warnings** appear on any DE call that includes a caveated table (e.g.
   the 2016 MED4–HOT1A3 coculture). Scripts that discard the envelope never see
-  them; log `result["warnings"]` / `df.attrs["warnings"]`.
+  them; log `result["warnings"]` / `df.attrs["warnings"]`. A second line
+  names experiments whose values the KG changed from the paper
+  (`fold_change_provenance`).
+- **`padj` is null on 23 experiments** (8 papers that marked significance
+  with asterisks; earlier builds stored a stand-in 0.01 / 0.05 / 0.1 / 1.0).
+  A `padj < 0.05` filter now returns nothing from them; filter on
+  `significant`. Their DE rows gain `significance_mark` and
+  `adjusted_p_value_below`.
+- **Paper-table corrections (KG):** Steglich 2006 rebuilt from the paper
+  (33 hli calls changed), Oleza 2017 and Aharonovich HOT1A3 significant
+  counts, Martiny pstS1 dropped, Al-Hosani ±10 values tagged
+  `computed_by_kg`, Lindell 2007 now `significant_any_timepoint`.
 - **New columns:** `organism_name` on `genes_by_ontology` / `genes_in_cluster`
   rows, `low_signal_reason` on DE rows, `data_caveats`, `fold_change_type`,
   `low_signal_basis`, `table_stats` … on `list_experiments`. Code that writes

@@ -85,7 +85,8 @@ include an example for those too.
 
 ## What to flag
 
-- Studies without adjusted p-values (report as fold-change only)
+- Studies without adjusted p-values: report as fold-change only, unless
+  the study marked significance (see the wording below)
 - Borderline significance (padj near 0.05)
 - Duplicate KG entries for the same gene/condition (different
   contrasts — investigate, don't cherry-pick)
@@ -98,7 +99,15 @@ include an example for those too.
 - padj < 0.01: "significant"
 - padj < 0.05: "nominally significant" or "borderline significant"
 - padj = 0.05: "at the conventional threshold" — flag explicitly
-- No padj: "fold-change of X (no statistical test available)"
+- No padj because the study ran no test: "fold-change of X (no statistical
+  test available)"
+- No padj because the paper marked significance with asterisks
+  (`fold_change_provenance` has `adjusted_p_value_is_significance_mark`): the
+  study did test. A marked gene: "significant in the source study (q < 0.01,
+  its `**` mark); no p-value reported", with the bound from
+  `adjusted_p_value_below`, or the paper's legend when the mark has no bound.
+  An unmarked gene: "not marked in the source study", never "not significant
+  (padj = 1)". Read the provenance before writing either sentence.
 - Never write "consistent with [mechanism]" for data without
   statistical support — use "suggestive of" or "potentially
   related to"

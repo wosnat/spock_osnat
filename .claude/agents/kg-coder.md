@@ -52,7 +52,8 @@ what you returned.
 3. Outputs — each file with row counts (and figure files).
 4. Candidate anomalies — anything odd in the data, stated as facts with file,
    column and number ("12 of 40 rows have log2fc = 0 exactly"), no explanation.
-   Include every caveat `warnings` line a KG call returned, verbatim.
+   Include every `warnings` line a KG call returned (caveat and
+   provenance), verbatim.
 5. Anything you could not do, and why.
 6. Versions — run `uv run python scripts/versions.py --out
    analyses/<slug>/<milestone>/versions.json` once per milestone run (KG build,
