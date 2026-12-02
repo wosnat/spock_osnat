@@ -103,8 +103,9 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   check the mark before calling a Tolonen / Thompson / Lindell gene
   unresponsive. A log2FC of exactly ±10 with `computed_by_kg` is a paper's
   cap for an infinite ratio, not a measurement.
-- **Check 4.2:** a missing `transmembrane_regions`, `protein_id` or
-  `is_reviewed` is "not annotated".
+- **Check 4.2:** a missing `transmembrane_regions` or `protein_id` is "not
+  annotated", and `is_reviewed = 'not reviewed'` says nothing while no
+  Swiss-Prot entry is loaded.
 - **Tools:** `de_table_qc` and `kegg_module_completeness` are on the allow-list;
   `proposal-critic` gets `kegg_module_completeness` (annotation data) but not
   `de_table_qc`, whose target counts in a significant-only table are answer data.

@@ -1008,7 +1008,8 @@ release; X4 and X5 later.
     is empty now resolve through the table's other id columns: +95 DE rows in
     Biller 2016 (+5), Biller 2018 S3 (+18), Coe 2024 S2 / S4 (+17 / +45),
     Tetu 2019 MIT9312 / NATL2A (+5 / +4), Capovilla 2023 MIT9313 (+1); no
-    loaded row changed gene. Goldens on those experiments move. Fang 2019's
+    loaded row changed gene (+584 expression edges on the dev KG, rebuilt
+    2026-12-02T16:10Z; no publication lost edges). Goldens on those experiments move. Fang 2019's
     unresolved rows stay open (KG backlog).
 - **Explorer (2026-12-02):** agreed. X7 is closed and the ask is withdrawn.
   The explorer had missed that the flag was already there. Checked live:
@@ -1116,8 +1117,9 @@ only the research rule and points there. Short additions, in this release:
     Tolonen vs Thompson `*` and checking the mark before "unresponsive";
     ±10 with `computed_by_kg`. The ±10 rule went to §3.4, not §3.3: the
     skill's §3.3 is about sign, and there is no extreme-value section.
-  - §4.2: a missing `transmembrane_regions` / `protein_id` / `is_reviewed`
-    is "not annotated" (`is_reviewed` is null on all 330,531 genes).
+  - §4.2: a missing `transmembrane_regions` / `protein_id` is "not
+    annotated"; `is_reviewed = 'not reviewed'` (all 54,354 `Protein` nodes,
+    no Swiss-Prot loaded) says nothing about the protein.
   - `kg-coder` manifest and the API-guide row: log every `warnings` line,
     caveat and provenance.
   - CHANGELOG: the rules, plus upgrade notes for the null `padj` and the

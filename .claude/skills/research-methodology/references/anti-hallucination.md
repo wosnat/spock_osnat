@@ -183,10 +183,12 @@ KG reflects what was annotated and loaded.
 **Write** "in experiment X, N genes were differentially expressed under
 nitrogen limitation" — anchor every claim to its experiments and conditions.
 
-**A missing annotation value.** A gene with no `transmembrane_regions`,
-`protein_id` or `is_reviewed` is "not annotated", not a soluble, untranslated
-or unreviewed protein. No Swiss-Prot entry is loaded, so `is_reviewed` is
-null on every gene and says nothing either way.
+**A missing annotation value.** A gene with no `transmembrane_regions` or
+`protein_id` is "not annotated", not a soluble or untranslated protein: TM
+regions come from UniProt joined through the RefSeq protein, so a gene
+without one (e.g. a Cyanorak-only ORF) has none to show. Likewise
+`is_reviewed`: no Swiss-Prot entry is loaded yet, so every `Protein` reads
+`'not reviewed'`, which says nothing about the protein.
 
 **A gene missing from a genome.** A draft assembly (`contig` or `scaffold`
 level) can miss a gene that the strain carries, so in a draft genome a
