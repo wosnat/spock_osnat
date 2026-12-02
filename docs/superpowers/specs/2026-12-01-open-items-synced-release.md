@@ -17,6 +17,31 @@ Versions at the time of writing: explorer `main` @ `3b79e91`, replies at
 KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 0.2.0-alpha.2 +
 `[Unreleased]` (→ 0.2.0-alpha.3).
 
+## Status (2026-12-02)
+
+As of explorer `main` @ `b1aa862d` (alpha.7 items on branch
+`feat/de-marks-provenance` @ `23b92b8d`), KG `main` @ `2aef5f4f` (dev build
+2026-12-02T11:28Z), template `main` (explorer locked at `2701235f`).
+
+| Item | Where | State |
+|---|---|---|
+| E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
+| E9, E10, X1 surface, X2 preflight | explorer branch | built; merges after the live suites |
+| E1, E2, E4, E7 | explorer backlog | after alpha.7 |
+| K1, K3, K5, K7 | KG | closed, no change needed |
+| K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
+| K6 (UniProt off `curated`) | KG `main` | done; in alpha.10 |
+| K10 → X2 (`-dirty` stamp) | KG `main` | done |
+| K8 → X3 (release stamps) | KG | at release |
+| X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
+| K4 → X4, X5 | KG backlog | after alpha.10 |
+| R1–R4, R7, R8 | template | done |
+| R6 | template | E3 part done; E2 part waits |
+| R10 | template | waits for the explorer branch to merge |
+| R11 | template | **decide:** this release? |
+| R5 | template | waits for E1 |
+| R9 | template | release day |
+
 ## Explorer
 
 **Decision (2026-12-01):** all explorer items are candidates for alpha.7;
@@ -359,6 +384,8 @@ each is sorted in or out as it is discussed.
   a field holding the placeholder value. Unlike K2's declined tag, this one
   marks a value that is not what its name says.
 - **Decide.** In alpha.10? E9 depends on it.
+- **Resolved:** see X1 (tag plus null `padj`, `significance_mark`,
+  `adjusted_p_value_below`; KG `cde70935`).
 
 ### K10. The build stamp names a commit the data doesn't match
 
@@ -369,6 +396,8 @@ each is sorted in or out as it is discussed.
 - **Proposal.** `/release-kg` refuses to stamp a build from a dirty tree, or
   stamps it `-dirty`.
 - **Decide.** Before the alpha.10 build.
+- **Resolved:** see X2 (`-dirty` suffix; `/release-kg` builds from a clean
+  clone of the tag).
 
 ## Explorer ↔ KG dialog
 
@@ -888,6 +917,31 @@ release; X4 and X5 later.
     a provenance `warnings` line on the DE, profile and enrichment tools;
     `de_table_qc` `provenance_descriptions`; enrichment keeps DE stats when
     `padj` is null. Live suites running; merge to `main` after.
+- **Template view (2026-12-02, checked on the dev KG):** good review. What it
+  does to our analyses:
+  - **hli is affected, through Steglich 2006 only.** Comparing hli's committed
+    `analysis/data/hli_gene_calls.csv` with the KG now, on the five X6 papers it
+    reads (Steglich, Aharonovich HOT1A3, Martiny, Lindell, Thompson), 33 calls
+    differ, all in Steglich 2006: the red-light hli "up" calls (PMM0690,
+    PMM0817, PMM0818, PMM1396, PMM1397) and the DCMU "down" calls are now
+    not significant; PMM1384 / PMM1385 are now in the table and up in blue,
+    high-white and white light. Red vs blue light is part of hli's
+    light-quality story, so its findings need a re-run and a re-read. Listed
+    under Analyses; not template work.
+  - **aa_utilization** names the Aharonovich HOT1A3 tables in two files;
+    recheck on re-run. ntcA reads none of these papers.
+  - **Skill (R10):** two rules from this round.
+    - A fold change of exactly ±10 with `computed_by_kg` (Al-Hosani) is the
+      paper's convention for an infinite ratio, not a measurement. It sorts
+      first by size and gets no warning line, so the skill's extreme-value
+      check (§3.3) names it: check `fold_change_provenance` before ranking
+      or quoting the largest changes.
+    - `significant_any_timepoint` (Lindell now): a gene missing from the
+      table was not significant at any time point; already in the skill's
+      table-scope rules, no change.
+  - **Re-runs after alpha.10.** X1 and X6 both move results without an error.
+    That is R11's case: an analysis that records the KG build it ran on
+    shows which of its numbers predate the corrections.
 
 ## This repo (template)
 
@@ -966,6 +1020,11 @@ only the research rule and points there. Short additions, in this release:
 - **Update (2026-12-02):** the explorer's docs now explain all of this (E8,
   and the prose parts of E9 and E10, in `docs://analysis/expression` and
   `guide/concepts.md`). R10 can be one line per rule, pointing there.
+- **Update (2026-12-02, after X6):** add to §3.3 (extreme values): a fold
+  change of exactly ±10 with `computed_by_kg` is a paper's convention for an
+  infinite ratio; check provenance before ranking or quoting the largest
+  changes. Write R10 once explorer branch `feat/de-marks-provenance` is on
+  `main`, against its docs.
 
 ### R7. `proposal-critic` tool list
 
@@ -1008,6 +1067,14 @@ only the research rule and points there. Short additions, in this release:
   explorer's X2 reply: this release; the fields exist now.)
 
 ## Analyses (passed on; not template work)
+
+- **hli, Steglich 2006 (X6, 2026-12-02):** the KG rebuilt this table from the
+  paper's PDF (the old one marked every ≥ 2-fold ratio). 33 of hli's committed
+  calls now differ: red-light "up" for PMM0690 / PMM0817 / PMM0818 / PMM1396 /
+  PMM1397 and DCMU "down" for PMM0818 / PMM1396 / PMM1397 become not
+  significant; PMM1384 / PMM1385 now appear, up in blue, high-white and white
+  light. Re-run against alpha.10 and re-check the light-quality findings and
+  `paper.md` before anything is shared.
 
 - **hli** `22_explore_diel_figs.py`: the regex no longer matches the reworded
   (and now corrected, clock-hour) diel text; peaks silently NaN. Fix the parse
