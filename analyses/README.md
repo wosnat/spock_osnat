@@ -19,6 +19,7 @@ analyses/YYYY-MM-DD-short_slug/
   proposal.md              # the plan, written after the five Plan steps
   methods/
     notebook.md            # lab notebook + decide-gate checklist (main-thread owned)
+    versions.json          # KG build, explorer, template this milestone ran on (scripts/versions.py)
     <module_name>.py       # ad-hoc methods module
     scripts/ data/ figures/ reports/    # (qc_* prefix for QC artifacts)
   analysis/  evaluation/

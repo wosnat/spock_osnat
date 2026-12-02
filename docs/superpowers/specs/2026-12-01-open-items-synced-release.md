@@ -38,7 +38,7 @@ As of explorer `main` @ `b1aa862d` (alpha.7 items on branch
 | R1–R4, R7, R8 | template | done |
 | R6 | template | E3 part done; E2 part waits |
 | R10 | template | waits for the explorer branch to merge |
-| R11 | template | **decide:** this release? |
+| R11 | template | done (`scripts/versions.py`, Methods sentence) |
 | R5 | template | waits for E1 |
 | R9 | template | release day |
 
@@ -1065,6 +1065,15 @@ only the research rule and points there. Short additions, in this release:
   stamp. Once X2 makes the stamp trustworthy.
 - **Decide.** In this release, or with X2's change? (Template view after the
   explorer's X2 reply: this release; the fields exist now.)
+- **Decision (2026-12-02): done, in this release, with the versions in
+  Methods.** `scripts/versions.py` collects the KG build (`version`,
+  `built_at`, `git_sha_short`, role), the explorer (version + installed
+  commit) and the template (`VERSION` + commit), marks each as a release or
+  not, and gives the Methods sentence (commits named for anything that isn't a
+  release). `kg-coder` writes `<milestone>/versions.json` on every run and says
+  when the KG build changed since the previous milestone;
+  `research-notebook.md` Methods takes the sentence from it. Preflight prints
+  the build stamp and warns on `-dirty`. 10 new tests (78 in all).
 
 ## Analyses (passed on; not template work)
 

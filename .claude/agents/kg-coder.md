@@ -54,3 +54,8 @@ what you returned.
    column and number ("12 of 40 rows have log2fc = 0 exactly"), no explanation.
    Include every caveat `warnings` line a KG call returned, verbatim.
 5. Anything you could not do, and why.
+6. Versions — run `uv run python scripts/versions.py --out
+   analyses/<slug>/<milestone>/versions.json` once per milestone run (KG build,
+   explorer and template, each with its commit when it isn't a release) and
+   quote its last line. If the KG build changed since the previous
+   milestone's `versions.json`, say so: earlier numbers may not reproduce.

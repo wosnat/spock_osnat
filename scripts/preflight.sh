@@ -10,7 +10,8 @@
 #                    the load-bearing schema shape is present, and the KG's
 #                    deployment_role is 'production' (warns if alpha/staging/other);
 #                    and the reverse: the KG is at least [tool.spock] kg_min_version
-#                    from pyproject.toml (RED if older; a local dev KG only warns).
+#                    from pyproject.toml (RED if older; a local dev KG only warns);
+#                    and the build stamp (warns on a '-dirty' build).
 #   3. API smoke   — GraphConnection() + gene_overview([...]): import + Neo4j auth
 #                    + a real round-trip.
 #
@@ -196,6 +197,7 @@ verdict = report.get("verdict", "unknown")
 # build's self-declared role; the lab runs prod/alpha/staging side by side on the
 # same schema, so the version triple alone can't tell them apart (see TEMPLATE_GAPS G1).
 kg_role = kg.get("deployment_role") or "unknown"
+kg_sha = kg.get("git_sha_short") or "?"
 expected_role = os.environ.get("EXPECTED_KG_ROLE", "production")
 
 # --- print the version triple ---
@@ -205,6 +207,7 @@ print(f"  explorer  {explorer_version}   (pinned: {explorer_pin})")
 print(f"  KG        {kg_version}   (mcp_min_version: {kg.get('mcp_min_version', '?')})")
 print(f"  KG URI    {uri}")
 print(f"  KG role   {kg_role}   (expected: {expected_role})")
+print(f"  KG build  {kg.get('built_at') or '?'}   commit {kg_sha}")
 print()
 
 # record the full triple into usage/ (completes §9's per-run triple record)
@@ -220,6 +223,8 @@ try:
             "kg_version": kg_version,
             "kg_uri": uri,
             "kg_role": kg_role,
+            "kg_built_at": kg.get("built_at"),
+            "kg_git_sha_short": kg_sha,
             "verdict": verdict,
         }) + "\n")
 except Exception:
@@ -274,6 +279,13 @@ if kg_role != expected_role:
     yellow(f"   The URI {uri} may point at a non-production KG (alpha/staging/legacy).")
     yellow("   Confirm NEO4J_URI targets the intended release before running an analysis.")
     yellow("   (Override the expectation with EXPECTED_KG_ROLE=<role> if intentional.)")
+
+# --- build stamp: a '-dirty' KG was built from uncommitted files, so its
+# commit doesn't identify its data. Fine for development; never for results
+# that will be shared (record it with scripts/versions.py either way).
+if kg_sha.endswith("-dirty"):
+    yellow(f"⚠ KG build {kg_sha} was made from uncommitted files; its commit doesn't identify its data.")
+    yellow("   Fine for development; re-run anything you will share on a KG release.")
 
 # --- API smoke: a real round-trip ---
 try:

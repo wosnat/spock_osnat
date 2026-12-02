@@ -107,6 +107,8 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
 - **A local KG without credentials passes.** Empty `NEO4J_USERNAME` /
   `NEO4J_PASSWORD` are an error only when the connection then fails.
 - **The explorer pin line shows a branch** when the explorer is pulled from one.
+- **The KG build stamp is shown** (`built_at` and commit), with a warning when
+  the build was made from uncommitted files (`-dirty`).
 
 ### Fixed — from the release QA cold read
 
@@ -168,6 +170,15 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
 - **Display decisions** (`figures-and-reports.md`): the `display_overrides.py`
   pattern — display only, keyed by id, cited to `decisions_log.md`, drop vs
   mark, toy-tested.
+- **`scripts/versions.py`**: the KG build, explorer and Spock template an
+  analysis ran on, each with its commit when it isn't a release. `kg-coder`
+  writes `<milestone>/versions.json` on every run and says when the KG build
+  changed since the previous milestone; paper.md Methods takes its sentence
+  ("Data were retrieved from the multiomics knowledge graph release … with
+  multiomics-explorer …, using the Spock research template …"). KG rebuilds
+  change results without an error (alpha.10 nulls `padj` on 23 experiments and
+  corrects several paper tables), so an analysis now says which build its
+  numbers came from.
 - **`tests/`** for the template's scripts; a bare `uv run pytest` runs them
   (`testpaths`), and each analysis's tests run by path.
 

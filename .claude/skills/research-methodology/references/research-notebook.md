@@ -143,7 +143,11 @@ where the prediction came from and how independent the test data is
 
 Background and Discussion cite what frames the question and the findings;
 Methods cite every publication whose data is used, where its data is described,
-and state once the KG release and explorer version. With more than a handful of
+and state once the versions the results came from: the KG release, the explorer
+and the Spock template. Take the sentence from `scripts/versions.py` (the last
+milestone's `versions.json`); it names a commit for anything that isn't a
+release (a KG dev build, an explorer on a branch). Results meant to be shared
+are re-run on released versions first. With more than a handful of
 experiments, add Table S1 (experiment, publication, organism, platform, table
 type, use). Two sources only:
 - **KG publications** — resolved through `list_publications`, cited by DOI.
