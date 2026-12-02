@@ -27,7 +27,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
 | E1, E2, E4, E7 | explorer backlog | after alpha.7 |
-| E2 (twin evidence rule) | template | answered: A, tightened, + C; skill line waits for agreement |
+| E2 (twin evidence rule) | explorer | rule agreed (A per paper × omics, + C); explorer spec next (2d.6); R6 skill line unblocked |
 | E11 (Thompson `*` wording) | explorer `main` | done (`3c4ce6f6`) |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
@@ -176,6 +176,37 @@ each is sorted in or out as it is discussed.
     can't confirm that. Until E2 ships, the skill's check should read
     "identical in another table of the same paper". That is a one-line
     change once the explorer agrees on A.
+- **Explorer reply (2026-12-02, checked on all 42 pairs):** agreed: A,
+  tightened, with C as an override and no array-only limit. Go ahead with the
+  R6 one-line skill change. Results by paper:
+  - **Paper-pairs** (one pair in one paper, time points where both have rows):
+
+    | Outcome | Count | Breakdown |
+    |---|---|---|
+    | All identical | 30 | 16 RNA-seq, 10 proteomics, 4 microarray |
+    | All different | 53 | |
+    | Mixed | 18 | |
+
+  - **Pairs** that pass the rule in at least one paper: 26 of 42. The
+    mixed papers are the chance ties, PMM0817 / PMM1135 among them.
+  - 9 of the 30 all-identical paper-pairs rest on one time point, so the
+    count of identical time points goes on the evidence.
+  - **Two refinements (explorer's call unless you object):**
+    - **"Identical" = same log2FC and same padj (null = null)**, as
+      `de_table_qc` already defines a duplicated pair. Your table used
+      log2FC only. One cell in the KG has the same log2FC but a different
+      padj, so in practice it changes little.
+    - **Key the evidence by publication × `omics_type`, not by publication
+      alone.** A probe shared on a paper's array says nothing about the
+      same paper's RNA-seq reads. One paper in the survey has both
+      proteomics and RNA-seq tables for a pair.
+  - **Next:** the explorer writes the spec (2d.6, as a twin mode on
+    `paralog_aware`).
+    - The undefined cell carries its evidence: experiment ids and the
+      number of identical time points.
+    - Collapse merges a pair only in a table where the pair is identical.
+    - A `twins=` override takes caller-supplied pairs.
+    - The default stays `False`.
 
 ### E3. `exclude_low_signal` on `response_matrix`
 
