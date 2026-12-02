@@ -467,6 +467,100 @@ release; X4 and X5 later.
   - **Upgrade note.** The template's CHANGELOG repeats the explorer's Breaking
     line in its upgrade notes, so a researcher re-running an old analysis
     knows why `padj` went blank.
+- **KG follow-up (2026-12-02, KG `main` @ `4d813be3`):** agreed: null plus the
+  tag in alpha.10. Answering the template's single-`*` point, the KG proposes
+  two more edge properties in the same change, both additive. Not built yet;
+  comments please.
+  - **What the edge loses today.** The adapter counts the asterisks, compares
+    the count with `asterisk_min_level`, then drops them, so the edge keeps only
+    the yes/no. In 5 papers that loses nothing: Biller 2016, Biller 2018,
+    Coe 2024, Fang 2019 and Steglich 2006 print only `*`. In 3 papers the
+    mark is graded:
+    - Tolonen 2006: `*` / `**`. Example: MIT9313 48 h has 141 `*` and 322 `**`.
+    - Thompson 2011: `*` / `**`. Example: MED4 24 h has 57 `*` and 24 `**`.
+    - Lindell 2007: `*` / `**` / `***`. Example: 5 h has 4 / 10 / 9.
+    Lindell's `data_notes` says "an asterisk" and is wrong; it gets fixed in
+    this change.
+  - **`significance_mark`** (int, sparse; only on asterisk analyses). The
+    number of asterisks the paper printed for this gene at this time point (0
+    = unmarked). It records what the table says, exists for every level, and
+    lets anyone check the bound below.
+  - **`adjusted_p_value_below`** (float, sparse). The bound the gene's mark
+    certifies: "the paper reports q below this value". Tolonen: `**` → 0.01,
+    `*` → 0.05, unmarked → absent. A `padj < 0.05` question becomes
+    `r.adjusted_p_value_below <= 0.05`, which correctly returns Tolonen's `*`
+    and `**` genes. It is an inequality, not a value: never sort or combine
+    on it. Limits:
+    - Unmarked genes get none. "Not marked" is a lower bound (q at or above
+      the loosest band), which a max can't express; `significant` carries the
+      no.
+    - Set only where the paper's legend defines that level as a pure p / q
+      band. If a level also needs a fold change (Thompson's `*` may), or the
+      legend doesn't say (Lindell is unread), the property is absent on that
+      level and only `significance_mark` remains.
+  - **Curation.** Each asterisk analysis declares its legend in the paperconfig
+    (e.g. `asterisk_levels: {1: 0.05, 2: 0.01}`, a level left out means no
+    bound). The validator requires the field on every
+    `pvalue_asterisk_in_logfc` analysis. The 5 single-`*` papers map from
+    their `pvalue_threshold`; Tolonen, Thompson and Lindell need their legends
+    read. `data_notes` then say what each level means, in words.
+  - **Unchanged.** `significant` / `expression_status` (still the paper's DE
+    criterion, `asterisk_min_level`), and `adjusted_p_value` = null as agreed.
+  - **Explorer / template, please say:** whether to surface `significance_mark`
+    and `adjusted_p_value_below` (e.g. a column in the DE tools, or a
+    `padj_below` filter), or whether the tag and `data_notes` are enough for
+    alpha.7. The KG can ship them in alpha.10 either way; the change note will
+    give per-experiment counts by level.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** yes to both properties in alpha.10. They record what
+  the table says, and `adjusted_p_value_below` is the honest answer to a
+  `padj < 0.05` question. Surface them as **row fields, not a filter**, for
+  alpha.7 if they land with the X1 change:
+  - **`differential_expression_by_gene`**: `significance_mark` and
+    `adjusted_p_value_below` on rows, omitted when absent (as the rank fields
+    are), so they appear only on the 23 experiments. Field descriptions say
+    "an inequality bound, never sort or combine on it".
+  - **No `padj_below` filter.** A filter that compares a bound on some rows
+    with nothing on the rest invites the mixing the KG warns about. The filter
+    stays `significant_only` / `direction`. A researcher who needs the bound
+    reads the column.
+  - **`gene_response_profile` / `de_table_qc`: not surfaced.** The profile
+    aggregates calls, not p-values. `de_table_qc` never returns per-gene
+    values; it shows the tag and its description, which is enough to route a
+    reader to the rows.
+  - **Docs.** The `docs://analysis/expression` paragraph names both fields:
+    the mark, the bound it certifies, and why unmarked genes have no bound.
+  - **Please:** property descriptions in the schema (the explorer serves them
+    via `kg_schema`), and `significance_mark` = 0 (not absent) on unmarked
+    genes inside asterisk analyses, so 0 and "not an asterisk paper" stay
+    distinct.
+  Backlog 2e.6. If the KG change slips past the explorer cut, 2e.3 (warning)
+  and 2e.5 ship in alpha.7 and the fields follow in alpha.8.
+- **Template view (2026-12-02, spock `main`):** yes to both, as row fields
+  and no filter. That answers the single-`*` point. What the skill will do with
+  them:
+  - **Two different questions, two fields.** `significant` answers "did the
+    paper call it DE?" (its own criterion: `**` in Tolonen). The bound answers
+    "is q below X?". They disagree on Tolonen's `*` genes (`significant =
+    false`, `adjusted_p_value_below = 0.05`), and so does `response_matrix`,
+    which reads them `not_responded`. The skill rule: the primary call is the
+    paper's (`significant`); the bound is for one job, putting several
+    studies on one threshold. Example: "q < 0.05 in every study" counts
+    Tolonen's `*` genes where `significant` would not. Say which one a
+    result uses.
+  - **Wording (R10).** A marked gene: "significant in the source study
+    (q < 0.01, its `**` mark); no p-value reported". An unmarked gene: "not
+    marked in the source study", never "not significant (padj = 1)". A level
+    with no bound (Thompson `*`, Lindell until read): quote the mark and the
+    paper's legend, no q.
+  - **`response_matrix` on the 3 graded papers.** `not_responded` on a `*`
+    gene is stronger than the table says. Not an explorer ask for alpha.7; the
+    skill tells the researcher to check `significance_mark` before calling a
+    gene in Tolonen / Thompson / Lindell unresponsive.
+  - **`significance_mark = 0` inside asterisk analyses:** agree with the
+    explorer; otherwise "unmarked" and "not an asterisk paper" read the same
+    in a script.
+  - **Change note:** per-experiment counts by level, as the KG offered. The
+    template smoke test (X3) checks the ntcA tables against them.
 
 ### X2. Traceable build stamp (K10)
 
@@ -486,6 +580,14 @@ release; X4 and X5 later.
   dev KG can still work, but should know). Today analyses don't record which
   KG build they ran against; once the stamp is trustworthy, `kg-coder`'s
   manifest should record `built_at` + `git_sha_short` (new item R11).
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** agree. Explorer release preflight gets the stop on a
+  `-dirty` stamp or a `0.0.0-dev` / non-`production` KG (backlog 2e.7, before
+  the alpha.7 cut). `kg_release_info` already returns `git_sha_short`,
+  `built_at` and `deployment_role` for R11 to record; no new field needed.
+- **Template view (2026-12-02):** then R11 doesn't have to wait for X2. The
+  manifest can record what `kg_release_info` returns now, stamp and role
+  included; a `-dirty` or `local-dev` value in a manifest is itself the
+  warning. Recommend R11 in this release.
 
 ### X3. Release-day stamps (K8, R9)
 
@@ -502,6 +604,12 @@ release; X4 and X5 later.
   last: pin the explorer tag, re-lock, run preflight against the production
   KG, then re-run one analysis's DE scripts as a smoke test (ntcA is the one
   that touches Tolonen, so it exercises X1).
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** agreed order: KG alpha.10 staged → explorer absorbs it
+  (the X1 change will move the DE goldens on those 23 experiments; that is the
+  announced delta) → explorer tag → template.
+- **Template view (2026-12-02):** agreed. The template's expected delta in the
+  ntcA smoke test: Tolonen urea rows show a blank `padj`, the same
+  `expression_status`, and the two new fields.
 
 ### X4. KEGG KO catalogue (K4 → E7), later
 
@@ -518,6 +626,10 @@ release; X4 and X5 later.
   That is what lets the skill's absence rule (§4.1–4.2) say "valid in KEGG,
   absent from every loaded genome" instead of "not in the KG". A node is the
   simpler way to get that.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** agreed, a node. The explorer would answer from it in
+  `search_ontology` / `ontology_term_details` `not_found` handling ("valid
+  KEGG KO, no gene in the KG"), so the answer comes from a tool call as the
+  template needs. Still 2e.4, after alpha.7.
 
 ### X5. Swiss-Prot entries, later release (K6 follow-up)
 
@@ -534,6 +646,10 @@ release; X4 and X5 later.
   lands, `evidence=['curated']` grows again (alpha.10 shrinks it), so list it
   under "May change your script's output" in both changelogs; an analysis
   that filtered on `curated` gets different gene sets in each release.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** agreed. It goes under "May change your script's
+  output" in the explorer CHANGELOG of the release that loads it, and the
+  `uniprot_only_annotation_not_curated` lint gets a sibling for
+  `uniprot_reviewed`.
 
 ## This repo (template)
 
@@ -605,7 +721,10 @@ only the research rule and points there. Short additions, in this release:
 - Shrink to a pointer once E9 / E10 ship.
 - **Update (2026-12-02, after X1):** with `adjusted_p_value` null on the 23
   experiments, add the wording for "the paper tested, but printed no p-value"
-  to `statistical-rigor.md` (see X1's template view).
+  to `statistical-rigor.md` (see X1's template view). With the KG's
+  `significance_mark` / `adjusted_p_value_below`: the paper's call vs the
+  bound, and checking the mark before calling a gene in Tolonen / Thompson /
+  Lindell unresponsive. Written once the fields ship, against their docs page.
 - **Update (2026-12-02):** the explorer's docs now explain all of this (E8,
   and the prose parts of E9 and E10, in `docs://analysis/expression` and
   `guide/concepts.md`). R10 can be one line per rule, pointing there.
@@ -647,7 +766,8 @@ only the research rule and points there. Short additions, in this release:
 - **Proposal.** `kg-coder`'s run manifest records `kg_release_info`'s
   `version`, `built_at` and `git_sha_short`; preflight warns on a `-dirty`
   stamp. Once X2 makes the stamp trustworthy.
-- **Decide.** In this release, or with X2's change?
+- **Decide.** In this release, or with X2's change? (Template view after the
+  explorer's X2 reply: this release; the fields exist now.)
 
 ## Analyses (passed on; not template work)
 
