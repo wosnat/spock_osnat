@@ -20,7 +20,7 @@ KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 
 ## Status (2026-12-02)
 
 As of explorer `main` @ `8058b26a` (alpha.7 items merged), KG `main` @ `2aef5f4f` (dev build
-2026-12-02T11:28Z), template `main` (explorer locked at `8058b26a`).
+2026-12-02T11:28Z), template `main` (explorer locked at `3c4ce6f6`).
 
 | Item | Where | State |
 |---|---|---|
@@ -1126,8 +1126,10 @@ only the research rule and points there. Short additions, in this release:
     X6 corrections.
   - Live: a MED4 DE call returns the provenance line next to the caveat
     line; `de_table_qc` returns `provenance_descriptions`; 17 edges at ±10.
-  - When X7 lands, the ±10 rule shrinks to "`exclude_low_signal=True`
-    drops them".
+  - After X7's reply (already flagged): the ±10 rule now says the edges
+    carry `low_signal_reason`, `exclude_low_signal=True` drops them, and
+    table statistics include flagged edges (checked live: 17 edges,
+    `condition_at_column_minimum`).
 
 ### R7. `proposal-critic` tool list
 

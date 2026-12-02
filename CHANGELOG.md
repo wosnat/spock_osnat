@@ -101,8 +101,8 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   reported" (`statistical-rigor.md`), compare marks within one experiment,
   use `adjusted_p_value_below` only to put studies on one q threshold, and
   check the mark before calling a Tolonen / Thompson / Lindell gene
-  unresponsive. A log2FC of exactly ±10 with `computed_by_kg` is a paper's
-  cap for an infinite ratio, not a measurement.
+  unresponsive. A log2FC of exactly ±10 (Al-Hosani) is a paper's cap for an
+  infinite ratio, not a measurement; `exclude_low_signal=True` drops it.
 - **Check 4.2:** a missing `transmembrane_regions` or `protein_id` is "not
   annotated", and `is_reviewed = 'not reviewed'` says nothing while no
   Swiss-Prot entry is loaded.

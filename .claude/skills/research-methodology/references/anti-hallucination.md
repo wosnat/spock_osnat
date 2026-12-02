@@ -163,11 +163,13 @@ and `docs://analysis/expression` (Caveats vs provenance). The rules:
     Thompson `*` (q < 0.01, missing only the fold-change cutoff — not weaker
     statistics). Check `significance_mark` before calling a gene in Tolonen,
     Thompson or Lindell unresponsive.
-- `computed_by_kg` with a log2FC of exactly ±10 (Al-Hosani 2015) → the
-  paper's cap for an infinite ratio (no reads in one arm), not a
-  measurement. It sorts first and gets no warning (`extreme_fc_count` counts
-  only above 10), so check provenance before ranking or quoting the largest
-  changes.
+- A log2FC of exactly ±10 (Al-Hosani 2015, `computed_by_kg`) → the paper's
+  cap for an infinite ratio (no reads in one arm), not a measurement. It
+  sorts first and stays out of `extreme_fc_count` (above 10 only), but the
+  edges carry `low_signal_reason`, so `exclude_low_signal=True` drops them.
+  Before ranking or quoting the largest changes, check `low_signal_reason`
+  and `fold_change_provenance`; table statistics such as `max_abs_log2fc`
+  include flagged edges.
 
 ## Category 4: Knowledge boundary violations
 
