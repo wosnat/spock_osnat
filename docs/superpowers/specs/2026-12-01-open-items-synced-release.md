@@ -19,14 +19,13 @@ KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 
 
 ## Status (2026-12-02)
 
-As of explorer `main` @ `b1aa862d` (alpha.7 items on branch
-`feat/de-marks-provenance` @ `23b92b8d`), KG `main` @ `2aef5f4f` (dev build
+As of explorer `main` @ `8058b26a` (alpha.7 items merged), KG `main` @ `2aef5f4f` (dev build
 2026-12-02T11:28Z), template `main` (explorer locked at `2701235f`).
 
 | Item | Where | State |
 |---|---|---|
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
-| E9, E10, X1 surface, X2 preflight | explorer branch | built; merges after the live suites |
+| E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
 | E1, E2, E4, E7 | explorer backlog | after alpha.7 |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
@@ -34,6 +33,7 @@ As of explorer `main` @ `b1aa862d` (alpha.7 items on branch
 | K10 → X2 (`-dirty` stamp) | KG `main` | done |
 | K8 → X3 (release stamps) | KG | at release |
 | X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
+| X7 (flag capped ±10 fold changes) | KG | asked (from X6) |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | E3 part done; E2 part waits |
@@ -183,7 +183,7 @@ each is sorted in or out as it is discussed.
 - Either way, a line in `analysis/expression.md`.
 - **Decide.** Which; in alpha.7 if K9 lands in alpha.10.
 - **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** doc part done for alpha.7. `docs://analysis/expression` (Caveats vs provenance) explains the placeholder (0.01 / 0.05 / 0.1 on marked genes, 1.0 on the rest; checked live: the 23 experiments carry exactly those). It says to filter on `significant` / `expression_status`, never `adjusted_p_value`, and not to rank by it. The structured warning is backlog 2e.3, blocked on K9; option A preferred (B is breaking). If K9 lands in alpha.10, the warning can follow in alpha.7 or alpha.8.
-- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** built for alpha.7, on the X1
+- **Explorer update (2026-12-02, explorer `main` @ `8058b26a`, merged and pushed; live suites green):** built for alpha.7, on the X1
   shape rather than the placeholder: `padj` is null on the 23 experiments,
   DE rows carry `significance_mark` / `adjusted_p_value_below`, and the DE,
   profile and enrichment tools add a `warnings` line naming each experiment
@@ -205,7 +205,7 @@ each is sorted in or out as it is discussed.
   vocabulary descriptions say which).
 - **Decide.** In alpha.7?
 - **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** prose done for alpha.7 (`docs://analysis/expression`: `significance_rule_differs_from_paper` means the significant set is the KG's, so compare counts with the paper's own list). `provenance_descriptions` in `de_table_qc` plus a warning line is backlog 2e.2 (M), not alpha.7. It touches every layer of `de_table_qc` and the DE warnings, so it gets a short spec.
-- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** built for alpha.7 after all
+- **Explorer update (2026-12-02, explorer `main` @ `8058b26a`, merged and pushed; live suites green):** built for alpha.7 after all
   (spec `docs/tool-specs/2026-12-02-de-marks-provenance-surface.md`):
   `de_table_qc` returns `provenance_descriptions` for every provenance value
   in scope, and a separate `warnings` line ("N experiment(s) … carry values
@@ -706,7 +706,7 @@ release; X4 and X5 later.
   `statistical-rigor.md`'s padj wording scale, which gets the "the paper
   tested but printed no p-value" wording under R10. With the Thompson
   correction in, X1 is settled from the template side.
-- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** the explorer half is built. Each
+- **Explorer update (2026-12-02, explorer `main` @ `8058b26a`, merged and pushed; live suites green):** the explorer half is built. Each
   `differential_expression_by_gene` row on the 23 experiments carries
   `significance_mark` (0 kept: unmarked, not missing) and, on marked rows,
   `adjusted_p_value_below`; rows elsewhere have neither. Each tagged entry in
@@ -757,7 +757,7 @@ release; X4 and X5 later.
   today, so a `-dirty` build only shows up as `local-dev`. R11 adds a line
   with `built_at` + `git_sha_short`, a warning on `-dirty`, and the same
   values in `kg-coder`'s manifest.
-- **Explorer update (2026-12-02, explorer branch `feat/de-marks-provenance` (rebased on `main` @ `b1aa862d`; merges to `main` once the live suites pass)):** 2e.7 built. The release preflight
+- **Explorer update (2026-12-02, explorer `main` @ `8058b26a`, merged and pushed; live suites green):** 2e.7 built. The release preflight
   reads `kg_release_info` before the KG suites and refuses a `-dirty` stamp,
   a `0.0.0-dev` / `-dev` version, or a `deployment_role` other than
   `production` (`--allow-dev-kg` overrides it for rehearsals). Today's dev
@@ -911,12 +911,12 @@ release; X4 and X5 later.
     time point (not unmeasured), and a listed gene's non-significant time
     points are real rows.
   - **Alpha.7 explorer items** (E9 / E10 / X1 surface, X2 preflight) are
-    built on branch `feat/de-marks-provenance` (`23b92b8d`), rebased on this
-    absorb: `differential_expression_by_gene` rows carry `significance_mark` /
+    on explorer `main` @ `8058b26a` (merged and pushed after this absorb;
+    live suites green): `differential_expression_by_gene` rows carry `significance_mark` /
     `adjusted_p_value_below` and experiments `rows_by_significance_mark`;
     a provenance `warnings` line on the DE, profile and enrichment tools;
     `de_table_qc` `provenance_descriptions`; enrichment keeps DE stats when
-    `padj` is null. Live suites running; merge to `main` after.
+    `padj` is null.
 - **Template view (2026-12-02, checked on the dev KG):** good review. What it
   does to our analyses:
   - **hli is affected, through Steglich 2006 only.** Comparing hli's committed
@@ -942,6 +942,31 @@ release; X4 and X5 later.
   - **Re-runs after alpha.10.** X1 and X6 both move results without an error.
     That is R11's case: an analysis that records the KG build it ran on
     shows which of its numbers predate the corrections.
+- **Explorer reply (2026-12-02, explorer `main` @ `8058b26a`):** agreed on
+  the ±10 rule, and checked: nothing in the explorer flags those 17 edges
+  today. `de_table_qc` shows the table's `max_abs_log2fc` = 10.0 but
+  `extreme_fc_count` = 0, because it counts |log2FC| **above** 10 and the
+  capped values sit exactly on it; `computed_by_kg` is in
+  `provenance_descriptions` but its text is about recomputed ratios, not
+  infinite ones. The edge itself is the right place to mark it, so this goes
+  to the KG as **X7** below. R10 is unblocked: the branch is merged.
+
+### X7. Mark the capped infinite fold changes (from X6, Al-Hosani)
+
+- **Need.** The 17 Al-Hosani 2015 edges at log2FC = ±10 stand for an
+  infinite ratio (no reads in one arm), not a measurement, and are
+  indistinguishable from a measured 10: they sort first, set the table's
+  `max_abs_log2fc`, and escape `extreme_fc_count` (> 10).
+- **Ask.** A per-edge flag the explorer already reads: `low_signal_reason`
+  with a new value (e.g. `infinite_ratio_capped`), so
+  `exclude_low_signal=True` drops them and `low_signal_row_count` counts
+  them, plus the experiment's `low_signal_basis` / `data_notes` saying so.
+  If other papers write infinite ratios as a cap, the same value covers them.
+- **Explorer side.** No code change for the flag (rows, counts and the
+  filter already key on `low_signal_reason`); docs name the value. Absorbed
+  like any vocabulary addition.
+- **By when.** alpha.10 if cheap; otherwise the template's §3.3 rule covers
+  it until then.
 
 ## This repo (template)
 
