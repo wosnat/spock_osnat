@@ -27,14 +27,14 @@ As of explorer `main` @ `8058b26a` (alpha.7 items merged), KG `main` @ `2aef5f4f
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
 | E1, E2, E4, E7 | explorer backlog | after alpha.7 |
-| E11 (Thompson `*` wording) | explorer docs | asked |
+| E11 (Thompson `*` wording) | explorer `main` | done (`3c4ce6f6`) |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
 | K6 (UniProt off `curated`) | KG `main` | done; in alpha.10 |
 | K10 → X2 (`-dirty` stamp) | KG `main` | done |
 | K8 → X3 (release stamps) | KG | at release |
 | X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
-| X7 (flag capped ±10 fold changes) | KG | answered: already flagged (`low_signal_reason`); no change |
+| X7 (flag capped ±10 fold changes) | KG | closed: already flagged (`low_signal_reason`); explorer doc note `3c4ce6f6` |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | E3 part done; E2 part waits |
@@ -231,6 +231,12 @@ each is sorted in or out as it is discussed.
   a q-based comparison counts it and an effect-size one doesn't." The
   `verbose` `data_notes` already say which.
 - **By when.** alpha.7 if the docs are still open; one sentence.
+- **Explorer (2026-12-02, `main` @ `3c4ce6f6`, pushed):** done.
+  `docs://analysis/expression` now says Tolonen `*` is q < 0.05, weaker than
+  its `**`; Thompson `*` is q < 0.01 like its `**` but below the fold-change
+  cutoff, so a q-based comparison counts it and an effect-size one doesn't;
+  check the mark before calling a gene unresponsive. Checked against the
+  live Thompson `data_notes`.
 
 ## KG
 
@@ -1004,6 +1010,17 @@ release; X4 and X5 later.
     Tetu 2019 MIT9312 / NATL2A (+5 / +4), Capovilla 2023 MIT9313 (+1); no
     loaded row changed gene. Goldens on those experiments move. Fang 2019's
     unresolved rows stay open (KG backlog).
+- **Explorer (2026-12-02):** agreed. X7 is closed and the ask is withdrawn.
+  The explorer had missed that the flag was already there. Checked live:
+  all 17 edges at |log2FC| = 10 are in that one Al-Hosani experiment and
+  carry `condition_at_column_minimum`.
+  - **Docs (`3c4ce6f6`):** `docs://analysis/expression` and the `de_table_qc`
+    `max_abs_log2fc` description now say the table statistics include
+    low-signal edges. A capped infinite ratio shows as the cap (10.0) and
+    stays out of `extreme_fc_count`. `exclude_low_signal=True` drops those
+    edges and `low_signal_count` counts them.
+  - **The +95 rows:** these will be absorbed when that build is live. The
+    goldens move only on the named experiments.
 
 ## This repo (template)
 
