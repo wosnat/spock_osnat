@@ -134,9 +134,9 @@ DE, `gene_response_profile` and enrichment results carry a caveat
 DataFrames). Read each caveat's meaning
 (`caveat_descriptions` in `de_table_qc`) and act on it:
 `fold_change_inflated_at_low_counts` → never rank or filter by size
-(`exclude_low_signal=True` on `differential_expression_by_gene` and
-`gene_response_profile` drops flagged edges; `response_matrix` has no such
-option, so leave the experiment out of its `experiment_ids`);
+(`exclude_low_signal=True` on `differential_expression_by_gene`,
+`gene_response_profile` and `response_matrix` drops flagged edges; a dropped
+`response_matrix` cell reads `not_known`);
 `conditions_not_normalized_to_each_other` → compare genes within the
 experiment only; `significance_rule_differs_from_paper` → KG counts won't
 match the paper's. Low-signal fields that are `None` mean *not assessed*, not

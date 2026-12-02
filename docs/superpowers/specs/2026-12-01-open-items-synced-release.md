@@ -12,7 +12,8 @@ code into the explorer. Report, paper and figure helpers, and research protocol,
 stay in this repo. Code is promoted only after it was rewritten in two or more
 analyses, with its tests.
 
-Versions at the time of writing: explorer `main` @ `3b79e91` (→ v0.1.0-alpha.7),
+Versions at the time of writing: explorer `main` @ `3b79e91`, replies at
+`2701235f` (→ v0.1.0-alpha.7),
 KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 0.2.0-alpha.2 +
 `[Unreleased]` (→ 0.2.0-alpha.3).
 
@@ -51,6 +52,7 @@ each is sorted in or out as it is discussed.
     direction, background, timepoint_filter, …)`** on the same background code.
     A short signature; the new behaviour doesn't touch `pathway_enrichment`.
 - **Decide.** In alpha.7 or later. The API shape is the explorer's call.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** backlog 2e.1 (L), not alpha.7. Option B: a sibling `gene_set_enrichment` on `pathway_enrichment`'s table-scope background code, with per experiment × time point results, one BH family per set stated in the output, and the untestable / approximate flags. Most of `pathway_enrichment`'s ontology parameters don't apply to a custom set, so a mode on it would read differently per mode. Until then, `de_enrichment_inputs` + `fisher_ora` with a custom `term2gene` remains the route.
 
 ### E2. Twin mode in the call matrix
 
@@ -67,6 +69,7 @@ each is sorted in or out as it is discussed.
   only in significant-only or filtered array tables; an option to collapse each
   pair to one row. Then the skill's recode instruction goes away.
 - **Decide.** In alpha.7? Default behaviour?
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** backlog, folded into 2d.6 (identical-value pairs from `de_table_qc`'s `duplicated` hint). Not alpha.7: the mode has to define what "identical" means across time points and how a collapsed pair reads in `gene_set_compare` counts, which needs a short spec. Default stays `paralog_aware=False`; whether `'identical'` becomes the default is decided with the spec. Keep the skill's recode until it ships (R6).
 
 ### E3. `exclude_low_signal` on `response_matrix`
 
@@ -75,6 +78,7 @@ each is sorted in or out as it is discussed.
   to drop whole experiments with `fold_change_inflated_at_low_counts`.
 - **Proposal.** Pass it through.
 - **Decide.** In alpha.7? (Small.)
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** done for alpha.7. `response_matrix(..., exclude_low_signal=True)` and `gene_set_compare(..., exclude_low_signal=True)` forward it to `gene_response_profile`, with or without `group_map`. A dropped low-signal cell reads `not_known` (the gene is in the table, its fold change isn't trusted), not `down`. Documented in `docs://analysis/expression`; CHANGELOG under Added. R6 can drop the "leave the experiment out" advice.
 
 ### E4. Which field a text match hit
 
@@ -83,12 +87,14 @@ each is sorted in or out as it is discussed.
 - **Evidence.** hli gaps log (plan).
 - **Proposal.** A `matched_fields` list on each row.
 - **Decide.** Priority.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** already on the backlog as 2d.3 (M; `matched_fields` per row + `by_matched_field` rollup, attributed post-hoc because the full-text index scores fields together). Not alpha.7.
 
 ### E5. `gene_ontology_terms(mode='rollup')` needs `level`
 
 - **Problem.** It raises `ValueError` without `level`. Logged as friction in hli.
 - **Proposal.** Default a level, or keep the error and have it suggest one.
 - **Decide.** Which.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** done (commit `caf87afe`, alpha.7): no default level, because a sensible level differs per ontology and a silent default would hide the choice. The `ValueError` now names the ontology's level range (e.g. `kegg` 0–3, flat ontologies 0), or for several ontologies points at `ontology_landscape()` / `docs://ontologies/{key}`, and suggests `mode='leaf'`.
 
 ### E6. Script-breaking changes under Breaking
 
@@ -99,6 +105,7 @@ each is sorted in or out as it is discussed.
   asked for the same.
 - **Proposal.** Add a line each under Breaking, or a short "may change your
   output" list.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** done for alpha.7. Breaking now ends with a "May change your script's output" list: `gene_response_profile` breadth row order, exact strain matching, MCP profile rows omitting non-applicable rank / log2FC fields, and `evidence=['curated']` returning fewer annotations (UniProt no longer curated). The Upgrading line points at it.
 
 ### E7. Is this KO valid in KEGG? (from K4)
 
@@ -113,6 +120,7 @@ each is sorted in or out as it is discussed.
   - **B. In the graph:** the KG publishes the list as a small `Schema_info`
     artifact and the explorer reads it.
 - **Decide.** Which; the KG publishes it for B on request.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** backlog 2e.4 (M), not alpha.7. Leaning B (a small `Schema_info` artifact), so the list is versioned with the KG's own KEGG release rather than with the package. Not requested yet; we'll ask the KG side when 2e.4 is scheduled.
 
 ### E8. Docs pages behind the alpha.10 annotation changes (from K5, K6)
 
@@ -127,6 +135,7 @@ each is sorted in or out as it is discussed.
   on what absence of `transmembrane_regions` / `protein_id` means; point at
   TCDB (`Gene_has_tcdb_family`) for transport substrates over GO MF.
 - **Decide.** In alpha.7 (docs only; must match the KG it ships with).
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** done for alpha.7, against the rebuilt KG (built 2026-12-01T21:41Z, absorbed in `7fa1a6d3`). `annotation_evidence.md` (ladder table and "Live state") and the GO BP / MF / CC, EC and Pfam ontology pages say `curated` = NCBI or Cyanorak, with UniProt-only edges reading `family_inferred` (Pfam: `signature`). A new `kg_claims` lint entry fails if a UniProt-only edge ever reads `curated` again. `guide/concepts.md` (Protein) adds: no Swiss-Prot loaded (every Protein `is_reviewed = 'not reviewed'`); a null `protein_id` = Cyanorak-only gene; a null `transmembrane_regions` (most genes: only ~10k of 330k carry one) = not annotated, not "no helix"; TCDB over GO MF for transport substrates. CHANGELOG KG-data list carries the UniProt change.
 
 ### E9. `adjusted_p_value` that is a placeholder (from K2)
 
@@ -148,6 +157,7 @@ each is sorted in or out as it is discussed.
     stays in `significant` / `expression_status`). Safer, but breaking.
 - Either way, a line in `analysis/expression.md`.
 - **Decide.** Which; in alpha.7 if K9 lands in alpha.10.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** doc part done for alpha.7. `docs://analysis/expression` (Caveats vs provenance) explains the placeholder (0.01 / 0.05 / 0.1 on marked genes, 1.0 on the rest; checked live: the 23 experiments carry exactly those). It says to filter on `significant` / `expression_status`, never `adjusted_p_value`, and not to rank by it. The structured warning is backlog 2e.3, blocked on K9; option A preferred (B is breaking). If K9 lands in alpha.10, the warning can follow in alpha.7 or alpha.8.
 
 ### E10. `fold_change_provenance` surfaced like the caveats (from K3)
 
@@ -162,6 +172,7 @@ each is sorted in or out as it is discussed.
   (`significance_rule_differs_from_paper`, `sign_reversed_by_kg`, …; the KG's
   vocabulary descriptions say which).
 - **Decide.** In alpha.7?
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** prose done for alpha.7 (`docs://analysis/expression`: `significance_rule_differs_from_paper` means the significant set is the KG's, so compare counts with the paper's own list). `provenance_descriptions` in `de_table_qc` plus a warning line is backlog 2e.2 (M), not alpha.7. It touches every layer of `de_table_qc` and the DE warnings, so it gets a short spec.
 
 ## KG
 
@@ -390,6 +401,9 @@ data: all 60 KG publications, and the 12 hli cite keys reproduced.
 
 - Drop the `paralog_reported` recode and the "leave the experiment out" advice
   once the explorer handles them.
+- **Done for E3 (2026-12-02, explorer `2701235f`):** the skill and changelog now
+  pass `exclude_low_signal=True` to `response_matrix`. The `paralog_reported`
+  recode stays until E2 ships.
 
 ### R10. Research rules from the KG replies (K2, K3, K5, K6)
 
@@ -407,6 +421,9 @@ only the research rule and points there. Short additions, in this release:
 - **`kg-coder` manifest:** record `data_notes` lines about `adjusted_p_value`
   next to the caveat warnings.
 - Shrink to a pointer once E9 / E10 ship.
+- **Update (2026-12-02):** the explorer's docs now explain all of this (E8,
+  and the prose parts of E9 and E10, in `docs://analysis/expression` and
+  `guide/concepts.md`). R10 can be one line per rule, pointing there.
 
 ### R7. `proposal-critic` tool list
 

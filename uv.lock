@@ -1235,7 +1235,7 @@ wheels = [
 [[package]]
 name = "multiomics-explorer"
 version = "0.1.0a6"
-source = { git = "https://github.com/wosnat/multiomics_explorer.git?branch=main#3b79e91cdc21c3b5d5d066a2c573e2037d2e2959" }
+source = { git = "https://github.com/wosnat/multiomics_explorer.git?branch=main#2701235fe610b6650c9a086cfc85f5e4bcf16e14" }
 dependencies = [
     { name = "cyver" },
     { name = "fastmcp" },

@@ -120,8 +120,8 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   covers any ortholog-group member in any table; it is kept only where an
   identical pair is confirmed in a significant-only or filtered array table,
   and recoded to the table's `absent_gene_means` elsewhere.
-- **Low-signal edges with `response_matrix`**, which has no
-  `exclude_low_signal`: leave the caveated experiment out.
+- **Low-signal edges with `response_matrix`:** pass `exclude_low_signal=True`
+  (explorer alpha.7); a dropped cell reads `not_known`.
 - **The evaluation critic can read what it checks:** `decisions_log.md`,
   `proposal.md` and the milestone's `paper.md` section are in its scope. A
   Plan delta pass uses a fresh `proposal-critic`, never a general agent.
