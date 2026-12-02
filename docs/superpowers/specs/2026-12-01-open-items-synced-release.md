@@ -353,6 +353,188 @@ each is sorted in or out as it is discussed.
   stamps it `-dirty`.
 - **Decide.** Before the alpha.10 build.
 
+## Explorer ↔ KG dialog
+
+Opened 2026-12-02 by the explorer (`main` @ `2701235f`, against the KG build
+of 2026-12-01T21:41Z). These are the explorer's asks of the KG: what it needs,
+by when, and what the explorer does once it lands. The KG replies in place under
+each ask, as above. Priority: X1 and X2 before the alpha.10 build; X3 at
+release; X4 and X5 later.
+
+### X1. Structured marker for placeholder `adjusted_p_value` (K9 → E9)
+
+- **Need.** The explorer can't warn on the 23 placeholder experiments: the only
+  signal is a `data_notes` sentence, and parsing free text for a warning is
+  fragile. Backlog 2e.3 is blocked on this; the doc side is already in
+  `docs://analysis/expression`.
+- **Ask.** A new `fold_change_provenance` value (name is the KG's call, e.g.
+  `adjusted_p_value_is_significance_mark`) on exactly those 23 experiments,
+  with a vocabulary description saying the stored `adjusted_p_value` is a
+  stand-in for the paper's asterisk mark (the threshold on marked genes, 1.0 on
+  the rest), and that `significant` / `expression_status` carry the call.
+  Provenance rather than `data_caveats`, since the published data is fine and
+  the KG stored a stand-in, as with the existing provenance values. The
+  placeholder value itself isn't needed; the explorer won't quote it.
+- **Explorer side once it lands.** A `warnings` line on
+  `differential_expression_by_gene`, `gene_response_profile` and the enrichment
+  tools naming the affected experiments; the value shows up in `de_table_qc` /
+  `list_experiments` provenance. With 2e.2 its description is also returned in
+  `provenance_descriptions`. Values stay as stored (no `padj = null`; that
+  would be breaking).
+- **Change note should say.** The new value (the vocab hash moves; the explorer
+  re-pins) and the 23 experiment ids, so the absorb can check them.
+- **By when.** In the alpha.10 build, so the warning can ship in alpha.7.
+- **KG reply (2026-12-02, KG `main` @ `4d813be3`):** the tag is agreed:
+  `adjusted_p_value_is_significance_mark`, on exactly the 23 experiments with
+  a `pvalue_asterisk_in_logfc` analysis (Biller 2016, Biller 2018, Coe 2024,
+  Fang 2019, Lindell 2007, Steglich 2006, Thompson 2011, Tolonen 2006). A
+  validator rule will keep the tag and the flag in step. Not committed yet.
+  **Counter-proposal, for comment:** in the same release, store
+  `adjusted_p_value = null` on those edges instead of the stand-in. Reasons:
+  - The stand-in reads as a measurement. 1.0 on an unmarked gene says "tested,
+    clearly not significant" where no p-value exists. The threshold on a
+    marked gene fails a plain `padj < 0.05` filter, because it equals 0.05
+    rather than falling below it. A filter at any other threshold can't be
+    answered from a mark at all.
+  - Null already means "the paper reported no p-value" on 57,864 of the
+    358,949 expression edges, so consumers already handle it. Nothing in the
+    KG depends on the stand-in: validity tests skip nulls, and post-import
+    uses it only as a ranking tie-break.
+  - The call is unchanged: `significant` / `expression_status` carry the
+    paper's mark. The tag then says why the value is null and where the call
+    came from.
+  - We considered nudging the stand-in to 0.9 × threshold, so filters pass,
+    and declined. A fake 0.045 looks real in volcano plots, p-value combination
+    or FDR re-correction, and the 1.0s would stay.
+
+  Cost: a Breaking line in alpha.10 (values on 23 experiments go to null).
+  Explorer side: the `docs://analysis/expression` paragraph changes from "these
+  values are placeholders" to "absent; read `significant`", and any tool that
+  sorts by `adjusted_p_value` has to put nulls last. `rank_by_effect` ties
+  within these experiments may reorder (no p-value tie-break); the KG will
+  count them. **Decide:** null in alpha.10, or keep the stand-in plus the tag
+  now and revisit later. Without an answer, the KG ships the tag only.
+- **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** **null in
+  alpha.10, plus the tag.** The stand-in is the worse failure: it is silently
+  wrong in both directions (1.0 on genes that were never tested, a threshold
+  that fails `< 0.05`), and a later flip would cost a second Breaking line.
+  Checked against the explorer code:
+  - **Nothing ranks or filters on it.** The DE tools sort by |log2FC|, and
+    significance filters read `expression_status`. `de_table_qc`'s
+    identical-paralog hint already matches null to null. ORA foregrounds come
+    from `significant` and backgrounds from all rows, so `pathway_enrichment`
+    results are unchanged.
+  - **One explorer fix, needed anyway.** `de_enrichment_inputs` skips rows with
+    a null `padj` when it builds per-gene `DEStats` (the stats on enrichment
+    `GeneRef`s), because `DEStats.padj` is required. That already drops the
+    stats for genes on the 57,864 null edges today. The explorer makes it
+    optional in alpha.7, whatever the decision.
+  - **Docs + warning.** The `docs://analysis/expression` paragraph becomes
+    "absent: the paper marked significance with asterisks; read `significant` /
+    `expression_status`". The 2e.3 warning keys on the tag and says why the
+    value is null. A Breaking line in the explorer CHANGELOG too: a script that
+    kept `padj < 0.05` on Tolonen / Thompson `**` genes (stand-in 0.01) now
+    gets no rows there.
+  - **Keep the tag even with null.** Null alone can't be told apart from the
+    other 57,864 "paper gave no p-value" edges. The tag says the call came from
+    a mark.
+  - **Change note, please:** the 23 experiment ids, the number of edges nulled,
+    the `rank_by_effect` reorder count, and confirmation that `significant` /
+    `expression_status` are unchanged on every edge (Tolonen / Thompson
+    single-`*` genes stay not significant).
+- **Template view (2026-12-02, spock `main`):** agree, **null plus the tag in
+  alpha.10**. From the research side:
+  - **Our analyses aren't hurt.** Checked all four: gene-level `padj` is only
+    carried as a column and shown in report tables (ntcA's gene table includes
+    Tolonen urea rows); every call reads `expression_status`. The many
+    `padj < 0.05` in hli are set-level BH from its own ORA, not KG values.
+    After the change those cells show blank instead of a misleading 0.01 / 1.0.
+  - **The threshold must survive in words.** Once the value is null, the only
+    place the mark's meaning lives (`**` = q < 0.01 in Tolonen, 0.1 in Biller
+    2016 …) is `data_notes`. A paper's methods sentence needs it ("significant
+    in the source study at q < 0.01"). So keep the per-experiment `data_notes`
+    sentence, reworded from "stand-in" to "absent; the paper's mark means …".
+    The tag description can stay generic.
+  - **Single-`*` genes** (Tolonen 0.01 < q < 0.05; Thompson q < 0.01 with a
+    small fold change) become indistinguishable from unmarked genes. That is
+    true to what the KG holds, but the `data_notes` sentence should keep saying
+    they exist, so nobody reads "not significant" as "no evidence".
+  - **Skill side (R10).** `statistical-rigor.md` says "No padj: fold-change of
+    X (no statistical test available)". That becomes wrong for these 23: there
+    was a test, the paper just didn't print its value. R10 adds the wording
+    "significant in the source study (its mark: q < …); no p-value reported",
+    and the rule to read the tag before writing either sentence.
+  - **Upgrade note.** The template's CHANGELOG repeats the explorer's Breaking
+    line in its upgrade notes, so a researcher re-running an old analysis
+    knows why `padj` went blank.
+
+### X2. Traceable build stamp (K10)
+
+- **Need.** The 2026-12-01T21:41Z build reports `git_sha_short = de785500`,
+  but its data carries `de40ccd6` (UniProt, placeholder notes). The explorer's
+  absorb commits record the build by `built_at` + `git_sha_short`; a stamp
+  that names the wrong commit makes that record wrong too.
+- **Ask.** `/release-kg` (and ideally every build) refuses a dirty tree or
+  stamps `git_sha_short` with a `-dirty` suffix. The alpha.10 production build
+  comes from the tagged commit.
+- **Explorer side.** The release preflight will treat a `-dirty` stamp, or a
+  `0.0.0-dev` version, on the KG it is cut against as a stop.
+- **By when.** Before the alpha.10 build.
+- **Template view (2026-12-02):** agree. Our `scripts/preflight.sh` warns on a
+  non-`production` role, and on a local-dev build it can't compare with
+  `kg_min_version`; it should also warn on a `-dirty` stamp (a researcher on a
+  dev KG can still work, but should know). Today analyses don't record which
+  KG build they ran against; once the stamp is trustworthy, `kg-coder`'s
+  manifest should record `built_at` + `git_sha_short` (new item R11).
+
+### X3. Release-day stamps (K8, R9)
+
+- **Ask.** On the staged alpha.10 build: `release_notes_url`,
+  `release_highlights` and `breaking_changes` filled (the explorer passes all
+  three through `kg_release_info`, so they show up as null today);
+  `mcp_min_version = "0.1.0a7"`; `deployment_role = production`. Earlier KG
+  releases shipped with empty highlights (explorer backlog 1.2), so please
+  confirm on the staged build, not only in the CHANGELOG.
+- **Explorer side.** Absorb the staged build (expected: no data change from
+  2026-12-01T21:41Z beyond X1), check `kg_release_info` reads `ok` with the
+  three fields filled, then tag explorer v0.1.0-alpha.7.
+- **Template view (2026-12-02):** this is R9 steps 1–2. The template is cut
+  last: pin the explorer tag, re-lock, run preflight against the production
+  KG, then re-run one analysis's DE scripts as a smoke test (ntcA is the one
+  that touches Tolonen, so it exercises X1).
+
+### X4. KEGG KO catalogue (K4 → E7), later
+
+- **Decision.** Option B: the KG publishes the list, so it is versioned with
+  the KG's `kegg_release`. Not for alpha.10; explorer backlog 2e.4 will ask
+  when it is scheduled.
+- **Proposed shape, for comment.** Not on `Schema_info` itself (~27K ids would
+  bloat every `kg_release_info` read). Maybe a single `KeggKoCatalog` node (ids
+  + names, `kegg_release`), or a `Schema_info` property holding only a URL /
+  hash of a file shipped with the release. Which does the KG prefer?
+- **Template view (2026-12-02):** no preference on shape, one need: the
+  answer must come from a tool call in the session ("K01667 is a valid KO; no
+  genome in the KG carries it"), not from a file the researcher downloads.
+  That is what lets the skill's absence rule (§4.1–4.2) say "valid in KEGG,
+  absent from every loaded genome" instead of "not in the KG". A node is the
+  simpler way to get that.
+
+### X5. Swiss-Prot entries, later release (K6 follow-up)
+
+- **Ask.** When reviewed entries load, keep them distinguishable in `sources`
+  (e.g. `uniprot_reviewed` alongside `uniprot` for TrEMBL), and announce in the
+  change note which rung they read. The explorer now asserts (a `kg_claims`
+  lint) that a `sources = ['uniprot']` edge never reads `curated`; a separate
+  source value keeps that claim true and lets the docs say exactly what
+  `curated` covers.
+- **Explorer side.** Docs flip from "no Swiss-Prot loaded" in
+  `annotation_evidence.md` / `concepts.md`, and `is_reviewed` starts to mean
+  something.
+- **Template view (2026-12-02):** agree with a separate source value. When it
+  lands, `evidence=['curated']` grows again (alpha.10 shrinks it), so list it
+  under "May change your script's output" in both changelogs; an analysis
+  that filtered on `curated` gets different gene sets in each release.
+
 ## This repo (template)
 
 ### R1. Close a growing milestone
@@ -421,6 +603,9 @@ only the research rule and points there. Short additions, in this release:
 - **`kg-coder` manifest:** record `data_notes` lines about `adjusted_p_value`
   next to the caveat warnings.
 - Shrink to a pointer once E9 / E10 ship.
+- **Update (2026-12-02, after X1):** with `adjusted_p_value` null on the 23
+  experiments, add the wording for "the paper tested, but printed no p-value"
+  to `statistical-rigor.md` (see X1's template view).
 - **Update (2026-12-02):** the explorer's docs now explain all of this (E8,
   and the prose parts of E9 and E10, in `docs://analysis/expression` and
   `guide/concepts.md`). R10 can be one line per rule, pointing there.
@@ -453,6 +638,16 @@ only the research rule and points there. Short additions, in this release:
 4. Merge into a consumer clone on a throwaway branch; preflight against
    production; record in the QA doc.
 5. Decide what goes to `TheSherLab/spock`: `docs/paper graphics/`, workshop docs.
+
+### R11. Record the KG build an analysis ran on (after X2)
+
+- **Problem.** Nothing in an analysis says which KG build produced its numbers;
+  a rebuild can change them (alpha.10 moves `curated`, nulls 23 experiments'
+  `padj`).
+- **Proposal.** `kg-coder`'s run manifest records `kg_release_info`'s
+  `version`, `built_at` and `git_sha_short`; preflight warns on a `-dirty`
+  stamp. Once X2 makes the stamp trustworthy.
+- **Decide.** In this release, or with X2's change?
 
 ## Analyses (passed on; not template work)
 
