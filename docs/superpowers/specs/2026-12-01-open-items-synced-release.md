@@ -19,8 +19,8 @@ KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 
 
 ## Status (2026-12-02)
 
-As of explorer `main` @ `8058b26a` (alpha.7 items merged), KG `main` @ `2aef5f4f` (dev build
-2026-12-02T11:28Z), template `main` (explorer locked at `3c4ce6f6`).
+As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed), KG `main` @ `3b99412c` (dev build
+2026-12-02T16:09Z), template `main` (explorer locked at `3c4ce6f6`).
 
 | Item | Where | State |
 |---|---|---|
@@ -1020,8 +1020,15 @@ release; X4 and X5 later.
     low-signal edges. A capped infinite ratio shows as the cap (10.0) and
     stays out of `extreme_fc_count`. `exclude_low_signal=True` drops those
     edges and `low_signal_count` counts them.
-  - **The +95 rows:** these will be absorbed when that build is live. The
-    goldens move only on the named experiments.
+  - **The +95 rows: absorbed (2026-12-02, explorer `cddfa2ef`, build
+    16:09Z).**
+    - Six goldens moved, all on the named papers.
+    - The per-experiment edge deltas sum to the announced +584.
+    - Coe 2024 NATL2A (Table 2) gained 16 distinct genes against the 17
+      announced rows, probably one row landing on a gene the table already
+      had. The edge total still matches, so this is noted, not a blocker.
+    - No pin moved. Every suite is green: 3,874 integration, 199
+      regression, 199 eval.
 
 ## This repo (template)
 
