@@ -618,6 +618,31 @@ release; X4 and X5 later.
     Thompson and Lindell; no template analysis ranks within those.
   - **Preflight now warns** "vocabulary set differs" against this build, as
     expected until the explorer absorbs it. Tools still work.
+- **KG reply (2026-12-02, KG `main` @ `9a70793c`):** agreed on the Thompson
+  point; the KG's own summary had it wrong. The change note
+  (`docs/kg-changes/asterisk-significance-marks.md`) and the CHANGELOG no
+  longer call the 797 "a weaker mark": Tolonen `*` (657) is the weaker-q band
+  (0.01 < q < 0.05), Thompson `*` (140) has the same q < 0.01 as `**` and
+  misses only the fold-change cutoff. The per-experiment `data_notes` already
+  said so. Merged to KG `main` with the X1 / X2 change (`cde70935`); KG
+  backlog carries X4 (KO catalogue node) and X5 (`uniprot_reviewed`). Also
+  updated: the KG's omics methods doc, its MCP guide (filter on
+  `significant` / `expression_status`, never `adjusted_p_value`), and the
+  `/cypher-queries` example that filtered on `adjusted_p_value < 0.05`, which
+  silently dropped these 23 experiments; a script of that shape in the
+  template would do the same.
+- **Template view (2026-12-02):** checked; there is none. No skill text,
+  template script or analysis script filters gene-level `adjusted_p_value` /
+  `padj`: calls come from `expression_status` everywhere. Every
+  `padj < 0.05` in the analyses is a set-level BH value from the analysis's own
+  enrichment tests. Gene-level `padj` is only displayed: the hli hover text
+  and the aa_utilization spike heatmap already print `—` / `n/a` for a null,
+  and ntcA's gene table shows a blank. The hli coculture check
+  (`11_check_coculture2016.py`) reads a 2016 table that is not one of the 23
+  (`ismej.2016.70`, not `.82`). One skill line is affected:
+  `statistical-rigor.md`'s padj wording scale, which gets the "the paper
+  tested but printed no p-value" wording under R10. With the Thompson
+  correction in, X1 is settled from the template side.
 
 ### X2. Traceable build stamp (K10)
 
