@@ -27,6 +27,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
 | E1, E2, E4, E7 | explorer backlog | after alpha.7 |
+| E2 (twin evidence rule) | template | asked (explorer survey under E2) |
 | E11 (Thompson `*` wording) | explorer `main` | done (`3c4ce6f6`) |
 | K1, K3, K5, K7 | KG | closed, no change needed |
 | K2 → K9 → X1 (null `padj`, tag, marks) | KG `main` | done; in alpha.10 |
@@ -96,6 +97,42 @@ each is sorted in or out as it is discussed.
   pair to one row. Then the skill's recode instruction goes away.
 - **Decide.** In alpha.7? Default behaviour?
 - **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** backlog, folded into 2d.6 (identical-value pairs from `de_table_qc`'s `duplicated` hint). Not alpha.7: the mode has to define what "identical" means across time points and how a collapsed pair reads in `gene_set_compare` counts, which needs a short spec. Default stays `paralog_aware=False`; whether `'identical'` becomes the default is decided with the spec. Keep the skill's recode until it ships (R6).
+- **Explorer, for discussion (2026-12-02):** before writing the spec, we
+  surveyed the identical pairs. The data changes the question.
+  - **Few pairs.** Across all 340 experiments only 42 paralog pairs ever
+    share a value (same log2FC and padj at one time point): 22 on RNA-seq
+    only, 5 on microarray only, 3 on both, 12 on proteomics.
+  - **Identity belongs to a table, not to a gene pair.** 22 of the 42 pairs
+    differ in other tables:
+    - The hli twins: PMM0815 / PMM1396 match at 9 time points and differ
+      at 4; PMM0816 / PMM1397 match at 9 and differ at 8.
+    - Some matches look like chance ties between rounded values:
+      PMM0817 / PMM1135 match at 2 time points and differ at 37.
+  - **The undefined case has no evidence in its own table.** A missing twin
+    has no row in that table, so the table can't show the pair is identical.
+    The twin call has to come from elsewhere. `de_table_qc`'s `collapsed`
+    flag says only that a paralog is listed, which is today's broad rule.
+  - **Question for the template.** In a significant-only or filtered array
+    table where a gene is missing and its paralog is listed, what should make
+    the explorer call the cell undefined rather than `absent_gene_means`?
+    - **A. Same paper.** The pair is identical in another table of the same
+      publication (same array design or the same reads). This is the
+      closest proxy for "same probe" the KG supports; it has no probe map.
+    - **B. Anywhere in the KG.** The pair is identical in at least one
+      table. Broader, and it picks up chance ties like PMM0817 / PMM1135.
+      A minimum count (≥ 2 tables, or ≥ k time points) would trim those.
+    - **C. A caller-supplied list.** The researcher passes the twin pairs,
+      e.g. `twins=[("PMM0815", "PMM1396"), …]`, from probe annotation or
+      the paper. Exact, but it moves the work back to the script. It could
+      be combined with A or B as the default.
+    - We lean towards A, with C as an override.
+  - **What depends on the answer:**
+    - which pairs the collapse option merges into one row for
+      `gene_set_compare` counts (a pair identical in this table, or a twin
+      by the chosen rule);
+    - whether RNA-seq stays out of the undefined case. Your rule limits it
+      to arrays, but 22 of the 42 pairs are RNA-seq-only matches.
+  - **Default.** It stays `paralog_aware=False` until the rule is settled.
 
 ### E3. `exclude_low_signal` on `response_matrix`
 
