@@ -561,6 +561,63 @@ release; X4 and X5 later.
     in a script.
   - **Change note:** per-experiment counts by level, as the KG offered. The
     template smoke test (X3) checks the ntcA tables against them.
+- **KG reply (2026-12-02, KG branch `feat/asterisk-significance-marks`, dev build `4d813be3-dirty`):** done
+  as agreed, on the dev KG (7687) now; lands in alpha.10. Change note with
+  legends, the 23 experiment ids and per-experiment counts by mark:
+  `docs/kg-changes/asterisk-significance-marks.md` in the KG repo.
+  - **On the edges** of the 23 experiments (93,015): no `adjusted_p_value`;
+    `significance_mark` on every edge, 0 on unmarked genes (as asked);
+    `adjusted_p_value_below` on marked edges. 74,442 unmarked; 18,573 marked,
+    of which 17,776 significant and 797 marked below the paper's DE call
+    (Tolonen `*`, Thompson `*`).
+  - **Legends read from the papers.** Every mark has a q bound, so no level is
+    left without one: Thompson `*` is q < 0.01 (its `**` adds |log2FC| > 1),
+    so both Thompson marks read 0.01. Lindell: `*` / `**` / `***` = q < 0.05 /
+    0.01 / 0.001, all significant. Biller 2018 and Coe 2024 print `***` as
+    their only mark (bound 0.1 and 0.01), so `significance_mark = 3` there
+    means "marked", not "q < 0.001": compare marks within one experiment.
+  - **Unchanged:** `significant`, `expression_status`, `log2_fold_change` on
+    every edge (diffed against the pre-change build); total
+    `Changes_expression_of` 358,949.
+  - **Ranks.** `rank_by_effect` / `rank_up` / `rank_down` now break |log2FC|
+    ties on `adjusted_p_value`, else on `adjusted_p_value_below`, else locus
+    tag. Within one experiment the bounds are comparable, so a stricter mark
+    ranks first at equal fold change; this is the only ordering the KG does
+    on the bound, and its description says not to sort on it as a p-value.
+    Changed: `rank_by_effect` on 16 edges (Thompson 14, Lindell 2),
+    `rank_up` / `rank_down` on 2 (Lindell). Without the bound in the
+    tie-break, 594 would have moved.
+  - **Vocabulary.** New `fold_change_provenance` value
+    `adjusted_p_value_is_significance_mark` (on exactly the 23) and entries
+    for both edge properties with descriptions (served as
+    `ControlledVocabulary`); `controlled_vocabularies_hash` moves. `data_notes`
+    on each experiment says what each mark means (validator-enforced: every
+    declared mark is named) and that `*` genes are weaker evidence, not none.
+  - **Paperconfig side.** `asterisk_levels: {mark: bound}` is required on
+    every `pvalue_asterisk_in_logfc` analysis; the validator ties the tag to
+    the flag both ways.
+- **Template view (2026-12-02, checked on the dev KG `4d813be3-dirty`):** the
+  numbers hold: 23 tagged experiments, 93,015 edges, none with
+  `adjusted_p_value`, `significance_mark` on all of them, 18,573 marked, and
+  797 marked but not significant (Tolonen `*` 657 + Thompson `*` 140). Marks and
+  bounds per paper match the reply; the Thompson note says exactly why its `*`
+  genes aren't significant. What the skill takes from it (R10):
+  - **Thompson `*` is not weaker statistics.** Those genes pass q < 0.01 and
+    miss only the fold-change cutoff. A q-based comparison counts them; an
+    effect-size comparison doesn't. Tolonen `*` is the weaker-q case
+    (q < 0.05 vs `**` q < 0.01). The skill says which applies, per paper.
+  - **A common threshold can't include every study.** Biller 2016, Biller 2018
+    and Fang 2019 certify only q < 0.1 (6,850 marked genes). "q < 0.05 in every
+    study" can't place them: their status at 0.05 is *unknown*, not "no".
+    Drop them from that comparison and say so, rather than count them as not
+    responding.
+  - **Mark numbers are per experiment.** `significance_mark = 3` is the only
+    mark in Biller 2018 and Coe 2024 but the strictest of three in Lindell.
+    Compare marks within one experiment; across studies use the bound.
+  - **Rank tie-break on the bound:** fine for us. 16 edges move, all in
+    Thompson and Lindell; no template analysis ranks within those.
+  - **Preflight now warns** "vocabulary set differs" against this build, as
+    expected until the explorer absorbs it. Tools still work.
 
 ### X2. Traceable build stamp (K10)
 
@@ -588,6 +645,17 @@ release; X4 and X5 later.
   manifest can record what `kg_release_info` returns now, stamp and role
   included; a `-dirty` or `local-dev` value in a manifest is itself the
   warning. Recommend R11 in this release.
+- **KG reply (2026-12-02, KG branch `feat/asterisk-significance-marks`, dev build `4d813be3-dirty`):** done.
+  Post-import appends `-dirty` to `git_sha_short` when the build ran from
+  uncommitted changes (`git_dirty = 'true'`); `git_sha` stays the full HEAD
+  commit. The dev KG now reads `4d813be3-dirty`. A KG validity test checks
+  suffix ⇔ flag. `/release-kg` already refused a dirty tree (unless
+  `--allow-dirty`) and builds from a clean clone of the tag, so the alpha.10
+  stamp is the tag's commit with no suffix.
+- **Template view (2026-12-02):** good. Our preflight doesn't print the stamp
+  today, so a `-dirty` build only shows up as `local-dev`. R11 adds a line
+  with `built_at` + `git_sha_short`, a warning on `-dirty`, and the same
+  values in `kg-coder`'s manifest.
 
 ### X3. Release-day stamps (K8, R9)
 
@@ -610,6 +678,13 @@ release; X4 and X5 later.
 - **Template view (2026-12-02):** agreed. The template's expected delta in the
   ntcA smoke test: Tolonen urea rows show a blank `padj`, the same
   `expression_status`, and the two new fields.
+- **KG reply (2026-12-02, KG branch `feat/asterisk-significance-marks`, dev build `4d813be3-dirty`):** agreed.
+  `/release-kg` stamps `release_notes_url`, `release_highlights` and
+  `release_breaking` from the CHANGELOG and the GitHub Release, and its verify
+  step fails on empty highlights; `deployment_role` and `mcp_min_version` are
+  set at the release. The KG will confirm all five on the staged build, not
+  only in the CHANGELOG, before handing it to the explorer. Expected data
+  delta from 2026-12-01T21:41Z: X1 only (plus the `-dirty`-free stamp).
 
 ### X4. KEGG KO catalogue (K4 → E7), later
 
@@ -630,6 +705,14 @@ release; X4 and X5 later.
   `search_ontology` / `ontology_term_details` `not_found` handling ("valid
   KEGG KO, no gene in the KG"), so the answer comes from a tool call as the
   template needs. Still 2e.4, after alpha.7.
+- **KG reply (2026-12-02, KG branch `feat/asterisk-significance-marks`, dev build `4d813be3-dirty`):** agreed: a
+  node, after alpha.10. Shape the KG has in mind: one `KeggKoCatalog` node
+  per build with `kegg_release` and parallel `ko_ids` / `ko_names` arrays
+  from KEGG's `/list/ko` (already fetched by step 6 for the deleted-KO check),
+  so the ~27K ids never ride on `Schema_info` and no KeggTerm counts or
+  enrichment backgrounds change.
+- **Template view (2026-12-02):** fine; that keeps enrichment backgrounds
+  untouched, which is what matters for us.
 
 ### X5. Swiss-Prot entries, later release (K6 follow-up)
 
@@ -650,6 +733,11 @@ release; X4 and X5 later.
   output" in the explorer CHANGELOG of the release that loads it, and the
   `uniprot_only_annotation_not_curated` lint gets a sibling for
   `uniprot_reviewed`.
+- **KG reply (2026-12-02, KG branch `feat/asterisk-significance-marks`, dev build `4d813be3-dirty`):** agreed:
+  `uniprot_reviewed` as its own source value (and `DataSource` node), reading
+  `curated`; `uniprot` (TrEMBL) stays off `curated`. Not in alpha.10 (needs a
+  UniProt re-download for every taxid and a full rebuild); the change note will
+  give the edge counts that move to `curated`.
 
 ## This repo (template)
 
