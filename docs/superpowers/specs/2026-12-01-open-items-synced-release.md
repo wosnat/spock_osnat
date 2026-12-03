@@ -38,6 +38,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
 | X7 (flag capped ±10 fold changes) | KG | closed: already flagged (`low_signal_reason`); explorer doc note `3c4ce6f6` |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
+| X8 (eggNOG on Cyanorak-sequence genes), X9 (PCC 7942 complete genome) | KG | asked 2026-12-03; X8 alpha.10 if cheap, X9 later |
 | Explorer rename (`fa0cbe34`) | template, on next explorer bump | `discussed_by_publication` rows say `organism_name` (was `organism`); hli `evaluation/scripts/01_source_comparison.py` lines 128 and 133 read `r.organism` |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | done (E3 flag; twin rule by hand, `paralog_aware` off) |
@@ -617,7 +618,8 @@ Opened 2026-12-02 by the explorer (`main` @ `2701235f`, against the KG build
 of 2026-12-01T21:41Z). These are the explorer's asks of the KG: what it needs,
 by when, and what the explorer does once it lands. The KG replies in place under
 each ask, as above. Priority: X1 and X2 before the alpha.10 build; X3 at
-release; X4 and X5 later.
+release; X4 and X5 later. X8 and X9 (added 2026-12-03): X8 for alpha.10 if
+cheap, X9 later.
 
 ### X1. Structured marker for placeholder `adjusted_p_value` (K9 → E9)
 
@@ -1219,6 +1221,66 @@ release; X4 and X5 later.
       had. The edge total still matches, so this is noted, not a blocker.
     - No pin moved. Every suite is green: 3,874 integration, 199
       regression, 199 eval.
+
+### X8. Run eggNOG on the Cyanorak-sequence genes (K5 follow-up)
+
+Opened 2026-12-03 from the explorer backlog triage (explorer `fcb027fd`,
+`docs/kg-specs/2026-12-03-backlog-triage-kg-asks.md` T1), against the dev
+build of 2026-12-02T16:09Z.
+
+- **Need.** Every gene whose protein sequence comes from Cyanorak
+  (`sequence_source = 'cyanorak'`, no RefSeq `protein_id`) has no
+  `seed_ortholog` and no KO: 23,723 genes in 95 genomes, 0 with a seed,
+  0 with a KO (RefSeq-protein genes: 55% have a KO in a 50,000-gene sample).
+  They do carry a sequence and Cyanorak ortholog groups, so the gap is the
+  eggNOG pass. In MED4 it is 96 genes, among them hli19 (PMM0815) and hli9
+  (PMM1396), whose identical-protein twins PMM0816 / PMM1397 have a seed and
+  4 ortholog groups each. These genes are invisible to every KO-based answer:
+  KEGG pathways and modules, `kegg_module_completeness` (a step can read
+  missing when the strain's only copy is Cyanorak-called), KO-routed
+  metabolism, KEGG enrichment, and eggNOG groups in `gene_homologs` /
+  `differential_expression_by_ortholog`.
+- **Ask.** Run eggNOG-mapper on the Cyanorak-only protein sequences the KG
+  already holds, keyed by locus tag, and check whether InterProScan / TCDB /
+  CAZy skip them too. If that can't happen soon, mark the gap on the Gene node
+  (e.g. in `annotation_state`) so the explorer can warn. Also: K5 says 3,837
+  Cyanorak-only genes; which definition is that? 21,434 of the 23,723 list
+  `contributing_sources = ['cyanorak', 'ncbi']`.
+- **Check.**
+  ```cypher
+  MATCH (g:Gene) WHERE g.coordinate_source = 'cyanorak' AND g.protein_id IS NULL
+  RETURN count(g) AS n,
+         sum(CASE WHEN g.seed_ortholog IS NULL THEN 1 ELSE 0 END) AS no_seed,
+         sum(CASE WHEN EXISTS {(g)-[:Gene_has_kegg_ko]->()} THEN 1 ELSE 0 END) AS with_ko
+  ```
+  After the fix `no_seed` near the RefSeq rate, `with_ko` well above 0.
+- **Explorer side.** No code change; absorbed as a rebuild (KO / module /
+  ortholog counts move). If the KG marks the gap instead, the explorer
+  surfaces it in `gene_overview` and the KEGG tools' warnings.
+- **By when.** alpha.10 if cheap; otherwise say when, and the explorer
+  documents the gap in `docs://analysis/annotation_evidence` meanwhile.
+
+### X9. Complete genome for Synechococcus elongatus PCC 7942
+
+Opened 2026-12-03 (same triage, T2).
+
+- **Need.** PCC 7942 is loaded from the draft `ASM1469890v1` (assembly level
+  `contig`, 9 contigs, `H6G84_` locus tags, 2,717 genes). It has no psbD gene
+  and one psbA, where the strain has psbD1 / psbD2 and psbA1–3 (near-identical
+  copies a short-read draft collapses). So the strain has no photosystem II
+  (M00161) edge, and presence / absence calls on multi-copy genes are
+  unreliable. (Reported first as "psbD has no KO"; the gene itself is
+  missing.)
+- **Ask.** Load the complete reference assembly (RefSeq GCF_000012525,
+  `Synpcc7942_` locus tags), or say why the draft was chosen (e.g. the papers'
+  locus tags). The strain carries 3 experiments from 2 publications, so their
+  DE mapping has to follow.
+- **Check.** `list_organisms` reads `assembly_level = 'complete_genome'` for
+  the strain; a psbD gene with K02706 exists;
+  `kegg_module_completeness(module_ids=['M00161'])` has a row for it.
+- **Explorer side.** Absorbed as a rebuild (locus tags change; goldens on
+  the strain move).
+- **By when.** Not blocking alpha.10; a later build is fine.
 
 ## This repo (template)
 
