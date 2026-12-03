@@ -38,6 +38,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
 | X7 (flag capped ±10 fold changes) | KG | closed: already flagged (`low_signal_reason`); explorer doc note `3c4ce6f6` |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
+| Explorer rename (`fa0cbe34`) | template, on next explorer bump | `discussed_by_publication` rows say `organism_name` (was `organism`); hli `evaluation/scripts/01_source_comparison.py` lines 128 and 133 read `r.organism` |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | done (E3 flag; twin rule by hand, `paralog_aware` off) |
 | R10 | template | done (against explorer `8058b26a`) |
