@@ -26,7 +26,8 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 |---|---|---|
 | E3, E5, E6, E8 | explorer `main` | done for alpha.7 |
 | E9, E10, X1 surface, X2 preflight | explorer `main` | done for alpha.7 (`8058b26a`) |
-| E1, E4, E7 | explorer backlog | after alpha.7 |
+| E1 (`gene_set_enrichment`) | explorer `main` | done (`0cc568a3`), after alpha.7 |
+| E4, E7 | explorer backlog | after alpha.7 |
 | E2 (twin mode) | closed | withdrawn; rule is a manual check in the skill (R6) and in `docs://analysis/expression`; explorer twin mode parked |
 | E11 (Thompson `*` wording) | explorer `main` | done (`3c4ce6f6`) |
 | K1, K3, K5, K7 | KG | closed, no change needed |
@@ -80,6 +81,30 @@ each is sorted in or out as it is discussed.
     A short signature; the new behaviour doesn't touch `pathway_enrichment`.
 - **Decide.** In alpha.7 or later. The API shape is the explorer's call.
 - **Explorer reply (2026-12-02, explorer `main` @ `2701235f`):** backlog 2e.1 (L), not alpha.7. Option B: a sibling `gene_set_enrichment` on `pathway_enrichment`'s table-scope background code, with per experiment × time point results, one BH family per set stated in the output, and the untestable / approximate flags. Most of `pathway_enrichment`'s ontology parameters don't apply to a custom set, so a mode on it would read differently per mode. Until then, `de_enrichment_inputs` + `fisher_ora` with a custom `term2gene` remains the route.
+- **Explorer (2026-12-03, `main` @ `0cc568a3`, pushed):** done, option B.
+  `gene_set_enrichment(organism, experiment_ids, gene_sets={name: [locus
+  tags]}, direction, background, p_adjust_across, timepoint_filter, …)`,
+  MCP and Python, same rows / envelope / warnings / `EnrichmentResult` as
+  `pathway_enrichment` (`kind="gene_set"`). Spec:
+  `docs/tool-specs/gene-set-enrichment.md`.
+  - **Background:** new `background='auto'`, the default here and now on
+    `pathway_enrichment`: a full table (`all_detected_genes`) tests against
+    its listed genes; `significant_only` / `significant_any_timepoint` /
+    `filtered_subset` / `top_n` tables test against the genome (the old
+    `table_scope` made "up" test against up + down there, p = 1). It
+    matched hli's `main_background` on all 1,284 tests; p-values equal
+    hli's `control_tests.csv` except 38 Steglich 2006 tests (the X6
+    corrections, after hli ran). Every row carries `background_mode`; the
+    envelope has `by_background_mode`.
+  - **BH family:** `p_adjust_across='tables'` (default here: one family per
+    set across the call's tables × time points × directions) or `'terms'`;
+    echoed in the params. Adding experiments changes `p_adjust`.
+  - **Flags:** `not_found_genes` per set, `empty_gene_sets` (not tested, with
+    a warning), `clusters_skipped`, caveat / provenance warnings. Too few set
+    genes measured → `min_gene_set_size`.
+  - Out of scope, left to the analysis: random size-matched sets, the
+    per-experiment Bonferroni aggregate, `too_few` /
+    `genome_wide_response` thresholds. R5 can start.
 
 ### E2. Twin mode in the call matrix
 
