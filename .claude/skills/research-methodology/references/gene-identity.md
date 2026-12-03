@@ -44,9 +44,11 @@ paper. The rule:
   set-level result both ways.
 - A twin missing from a significant-only or filtered table while its paralog
   is listed (`missing_targets_with_reported_paralog`) is *undefined*, not
-  "not significant", only if another table **of the same paper and omics
-  type** lists both and they are identical at every time point where both
-  have rows. Name that table when you call the cell undefined. A single
+  "not significant", only if the same paper and omics type lists both
+  elsewhere — **another time point of the same experiment, or another of its
+  tables** — and they are identical at every time point where both have
+  rows. Name that experiment and time points when you call the cell
+  undefined. A single
   identical time point is thin evidence; say so.
 - Otherwise, including when no other table of that paper lists both, the
   missing twin keeps the table's own `absent_gene_means`. A pair that matches

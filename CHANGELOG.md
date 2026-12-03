@@ -139,6 +139,12 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
   paper and omics type shows the pair identical. `paralog_aware=True` marks
   far more than that, so scripts leave it off instead of recoding its
   `paralog_reported` cells; the few twin cells are set by hand.
+- **ORA of your own gene set** (`statistical-rigor.md`): a protocol for the
+  explorer's new `gene_set_enrichment` — tables chosen with `de_table_qc`,
+  `background='auto'` (significant-only tables against the genome, labelled
+  approximate), a fixed correction family, controls and size-matched random
+  sets outside it, flags set in advance, ortholog-group counts next to
+  paralog-heavy sets, and one call per experiment rather than per time point.
 - **Low-signal edges with `response_matrix`:** pass `exclude_low_signal=True`
   (explorer alpha.7); a dropped cell reads `not_known`.
 - **The evaluation critic can read what it checks:** `decisions_log.md`,
@@ -208,6 +214,12 @@ explorer API change broke a script. Things that change without an error:
   them; log `result["warnings"]` / `df.attrs["warnings"]`. A second line
   names experiments whose values the KG changed from the paper
   (`fold_change_provenance`).
+- **`pathway_enrichment` defaults to `background='auto'`** (explorer): a
+  significant-only or filtered table now tests against the genome instead
+  of its own rows, where "up" was tested against up + down (p = 1). Scripts
+  that left `background` unset get different p-values on those tables; each
+  row now carries `background_mode`. Pass `background='table_scope'` to
+  reproduce an old run.
 - **`padj` is null on 23 experiments** (8 papers that marked significance
   with asterisks; earlier builds stored a stand-in 0.01 / 0.05 / 0.1 / 1.0).
   A `padj < 0.05` filter now returns nothing from them; filter on
