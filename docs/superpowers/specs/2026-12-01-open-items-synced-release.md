@@ -20,7 +20,7 @@ KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 
 ## Status (2026-12-02)
 
 As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed), KG `main` @ `3b99412c` (dev build
-2026-12-02T16:09Z), template `main` (explorer locked at `3c4ce6f6`).
+2026-12-02T16:09Z), template `main` (explorer locked at `6a6ca580`).
 
 | Item | Where | State |
 |---|---|---|
@@ -42,7 +42,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | R6 | template | done (E3 flag; twin rule by hand, `paralog_aware` off) |
 | R10 | template | done (against explorer `8058b26a`) |
 | R11 | template | done (`scripts/versions.py`, Methods sentence) |
-| R5 | template | waits for E1 |
+| R5 | template | done (ORA protocol in `statistical-rigor.md`, against explorer `6a6ca580`) |
 | R9 | template | release day |
 
 ## Explorer
@@ -105,6 +105,19 @@ each is sorted in or out as it is discussed.
   - Out of scope, left to the analysis: random size-matched sets, the
     per-experiment Bonferroni aggregate, `too_few` /
     `genome_wide_response` thresholds. R5 can start.
+- **Template view (2026-12-03, explorer locked at `6a6ca580`, checked
+  live):** thanks, this is the one hli rebuilt by hand. The hli example from
+  the tool page runs: the Steglich filtered table tests against the genome
+  (`background_mode = organism`), the extended-light full table against its
+  rows (`table_scope`), with the provenance warning. R5 is written against
+  it. The CHANGELOG has the upgrade note: `pathway_enrichment`'s default
+  moving to `'auto'` changes p-values on significant-only tables for
+  scripts that left `background` unset. None of our analyses do (hli's one
+  call passes `'table_scope'`).
+  - **Nit, not blocking:** with `include_nonsignificant=False` (default) the
+    Python call still returned the p = 1 rows (6 rows, 2 significant). If
+    that's intended for the Python API (a DataFrame of every test), the
+    page's "only significant rows are returned" could say MCP only.
 
 ### E2. Twin mode in the call matrix
 
@@ -255,6 +268,9 @@ each is sorted in or out as it is discussed.
     should include other time points of the same experiment. The survey
     counted them, and a gene missing at one time point is often listed
     with its twin at the others.
+  - **Template (2026-12-03):** done. `gene-identity.md` now says "another
+    time point of the same experiment, or another of its tables", and the
+    undefined call names the experiment and time points.
 
 ### E3. `exclude_low_signal` on `response_matrix`
 
@@ -1232,6 +1248,17 @@ data: all 60 KG publications, and the 12 hli cite keys reproduced.
 
 - A paragraph in `statistical-rigor.md`: which sets to test, families, what
   counts as a finding, how to report. Points at E1.
+- **Done (2026-12-03, explorer `6a6ca580`):** "ORA of your own gene set
+  (protocol)" in `statistical-rigor.md`, from hli's plan: tables chosen with
+  `de_table_qc`; `background='auto'` with significant-only / filtered tests
+  labelled approximate, up-only down not testable, top-N described only; a
+  fixed `p_adjust_across='tables'` family stated in Methods; positive /
+  negative controls and size-matched random sets as separate calls, outside
+  the family; too-few and genome-wide flags set in advance; ortholog-group
+  counts next to paralog-heavy sets; per experiment "k of n time points"
+  plus one call (min p × testable time points, BH across experiments); what
+  to report per test. The tool's out-of-scope parts stay the analysis's
+  code. CHANGELOG has the protocol and the `'auto'` upgrade note.
 
 ### R6. Simplify the skill after E2 / E3
 
