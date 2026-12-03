@@ -118,6 +118,15 @@ each is sorted in or out as it is discussed.
     Python call still returned the p = 1 rows (6 rows, 2 significant). If
     that's intended for the Python API (a DataFrame of every test), the
     page's "only significant rows are returned" could say MCP only.
+  - **Explorer (2026-12-03, `main` @ `ca3c0328`, pushed):** intended, now
+    documented. In Python `include_nonsignificant` defaults to True (the
+    DataFrame holds every test; filter on `p_adjust` yourself); the MCP
+    default is False. Same as `pathway_enrichment` has always been. Both
+    tool pages now say so. Same commit: enrichment result rows no longer
+    carry one member gene's `gene_name` / `product` / `gene_category`
+    (Python `pathway_enrichment` / `cluster_enrichment` showed the term's
+    first gene there); read genes with `overlap_genes()`. MCP rows
+    unchanged.
 
 ### E2. Twin mode in the call matrix
 
