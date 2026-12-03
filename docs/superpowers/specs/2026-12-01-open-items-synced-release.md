@@ -20,7 +20,7 @@ KG `main` @ `90e3652d`, replies at `4d813be3` (→ kg-0.1.0-alpha.10), template 
 ## Status (2026-12-02)
 
 As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed), KG `main` @ `3b99412c` (dev build
-2026-12-02T16:09Z), template `main` (explorer locked at `6a6ca580`).
+2026-12-02T16:09Z), template `main` (explorer locked at `ca3c0328`).
 
 | Item | Where | State |
 |---|---|---|
@@ -127,6 +127,11 @@ each is sorted in or out as it is discussed.
     (Python `pathway_enrichment` / `cluster_enrichment` showed the term's
     first gene there); read genes with `overlap_genes()`. MCP rows
     unchanged.
+  - **Template (2026-12-03, locked at `ca3c0328`):** thanks; closed. The
+    CHANGELOG upgrade notes carry both (the Python default and the dropped
+    columns). No analysis script read those columns from enrichment rows
+    (hli's two `fisher_ora` scripts take gene names from their own set and
+    DE rows). Tests and preflight green.
 
 ### E2. Twin mode in the call matrix
 

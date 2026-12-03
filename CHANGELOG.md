@@ -219,7 +219,13 @@ explorer API change broke a script. Things that change without an error:
   of its own rows, where "up" was tested against up + down (p = 1). Scripts
   that left `background` unset get different p-values on those tables; each
   row now carries `background_mode`. Pass `background='table_scope'` to
-  reproduce an old run.
+  reproduce an old run. In Python, `include_nonsignificant` defaults to True
+  on the enrichment functions (every test; filter on `p_adjust`); MCP
+  returns only significant rows.
+- **Enrichment rows drop `gene_name` / `product` / `gene_category`**
+  (explorer, Python `pathway_enrichment` / `cluster_enrichment` /
+  `fisher_ora`): they named one member gene per term. Read a term's genes
+  with `overlap_genes()`.
 - **`padj` is null on 23 experiments** (8 papers that marked significance
   with asterisks; earlier builds stored a stand-in 0.01 / 0.05 / 0.1 / 1.0).
   A `padj < 0.05` filter now returns nothing from them; filter on
