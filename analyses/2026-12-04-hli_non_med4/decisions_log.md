@@ -37,4 +37,5 @@ The Plan dialog, step by step. Facts tagged [KG] come from knowledge-graph queri
 | # | Decision | Decided by | Reason |
 |---|---|---|---|
 | 2.1 | hli genes are found by both routes: the curated ortholog groups and the name/product search | researcher | Strains outside Cyanorak have no group members |
-| 2.2 | Not counted as hli: ferrochelatase, Pcb light-harvesting proteins, CP43, IsiA, Psb34. Bare "chlorophyll a/b-binding protein" genes outside the groups are checked in step 4 | Claude proposed, awaiting OK | They are relatives in the same protein family with other roles |
+| 2.2 | Not counted as hli: ferrochelatase, Pcb light-harvesting proteins, CP43, IsiA, Psb34. Bare "chlorophyll a/b-binding protein" genes outside the groups are checked in step 4 | Claude proposed, researcher agreed | They are relatives in the same protein family with other roles |
+| 2.3 | hli set = Cyanorak hli groups, plus name/product hits, plus Cyanobacteria-level eggNOG hli groups, minus the relatives in 2.2. Genes only eggNOG or a bare "chlorophyll a/b-binding" annotation points to are held as candidates, checked in step 4, and added only with the researcher's OK | Claude proposed, researcher agreed | Three routes agree closely; the extras need a look before they count |
