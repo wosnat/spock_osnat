@@ -39,3 +39,15 @@ The Plan dialog, step by step. Facts tagged [KG] come from knowledge-graph queri
 | 2.1 | hli genes are found by both routes: the curated ortholog groups and the name/product search | researcher | Strains outside Cyanorak have no group members |
 | 2.2 | Not counted as hli: ferrochelatase, Pcb light-harvesting proteins, CP43, IsiA, Psb34. Bare "chlorophyll a/b-binding protein" genes outside the groups are checked in step 4 | Claude proposed, researcher agreed | They are relatives in the same protein family with other roles |
 | 2.3 | hli set = Cyanorak hli groups, plus name/product hits, plus Cyanobacteria-level eggNOG hli groups, minus the relatives in 2.2. Genes only eggNOG or a bare "chlorophyll a/b-binding" annotation points to are held as candidates, checked in step 4, and added only with the researcher's OK | Claude proposed, researcher agreed | Three routes agree closely; the extras need a look before they count |
+
+## Step 3 — the general approach
+
+**Facts the step relies on**
+- [KG] The explorer ships a gene-set enrichment test (Fisher exact test with Benjamini–Hochberg correction) per strain × experiment × time point × direction, for our own gene sets; it picks the background per table (the listed genes for a full table, otherwise the genome) and a twin test for ontology/pathway categories.
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 3.1 | Main test: is hli over-represented among the genes each study called up (and, separately, down), per experiment and time point — run with the explorer's enrichment tools, not hand-written statistics | researcher (Claude proposed) | Uses each study's own calls, so platforms are not compared on fold-change size; handles genome-wide responses |
+| 3.2 | Beside it: each hli gene's and each hli ortholog group's call (up / down / unchanged / not measured) in every experiment | researcher (Claude proposed) | Shows which hli genes respond |
+| 3.3 | Fold-change ranking only as a sensitivity check, on tables that list every gene | Claude proposed, researcher agreed | Most tables list only significant genes |
+| 3.4 | Checks: MED4 light onset must read hli up; random gene sets of the same size; known stress-specific responders in each stress experiment; a general-stress comparison set such as chaperones | Claude proposed, researcher agreed | Details fixed at the framing step |
