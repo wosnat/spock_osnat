@@ -1,0 +1,214 @@
+locus_tag,gene_name,product,organism_name,gene_category,group_id
+A9601_01091,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00000050
+EW14_0116,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00000050
+P9301_01081,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00000050
+P9303_02401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00000050
+PMT9312_0097,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00000050
+PMT_1640,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00000050
+NATL1_01611,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00000050
+PMN2A_1459,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00000050
+sync_1238,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00000050
+sync_2075,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00000050
+sync_2227,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00000050
+sync_2304,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00000050
+sync_2528,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00000050
+SynWH7803_2191,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00000050
+SYNW2180,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00000050
+Syncc8109_2409,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00000050
+sync_1851,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00000067
+SynWH7803_0797,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00000067
+TX72_RS12145,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00000067
+Syncc8109_2642,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00000067
+sync_1223,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00000969
+SynWH7803_1441,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00000969
+SYNW0817,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00000969
+Syncc8109_0852,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00000969
+A9601_16861,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00001058
+EW14_1823,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00001058
+P9301_16731,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00001058
+P9303_04401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00001058
+PMT9312_1575,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00001058
+PMT1504,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00001058
+NATL1_18831,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00001058
+PMN2A_1013,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00001058
+sync_2355,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00001058
+SynWH7803_2059,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00001058
+SYNW0616,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00001058
+Syncc8109_2154,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00001058
+A9601_00761,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00001313
+EW14_0083,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00001313
+P9301_00751,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00001313
+P9303_03161,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00001313
+PMT9312_0066,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00001313
+AKG35_RS13550,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00001313
+NATL1_01281,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00001313
+PMN2A_1427,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00001313
+sync_2465,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00001313
+SynWH7803_2134,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00001313
+SYNW0330,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00001313
+Syncc8109_2353,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00001313
+A9601_05261,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00001414
+EW14_0514,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00001414
+P9301_04961,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00001414
+P9303_06721,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00001414
+PMT9312_0471,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00001414
+PMT1314,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00001414
+NATL1_05261,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00001414
+PMN2A_1803,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00001414
+sync_2157,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00001414
+SynWH7803_1842,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00001414
+SYNW1833,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00001414
+Syncc8109_0695,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00001414
+sync_1818,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00001609
+SynWH7803_0823,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00001609
+SYNW1331,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00001609
+Syncc8109_1185,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00001609
+A9601_12511,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002025
+A9601_15961,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002025
+EW14_1698,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00002025
+P9301_15801,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002025
+P9303_08751,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00002025
+PMT9312_0687,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002025
+PMT9312_1143,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002025
+PMT9312_1239,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002025
+PMT9312_1480,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002025
+PMT9312_1509,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002025
+PMT_1154,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00002025
+NATL1_04341,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002025
+NATL1_11161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002025
+NATL1_12361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002025
+NATL1_13171,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002025
+NATL1_13561,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002025
+PMN2A_0419,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002025
+PMN2A_0508,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002025
+PMN2A_0552,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002025
+PMN2A_0577,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002025
+PMN2A_1716,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002025
+A9601_04211,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002026
+A9601_13041,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002026
+A9601_15981,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002026
+EW14_1361,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00002026
+EW14_1700,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00002026
+P9301_13181,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002026
+P9301_15821,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002026
+P9303_08761,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00002026
+PMT9312_1228,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002026
+PMT9312_1481,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002026
+PMT9312_1510,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002026
+PMT1153,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00002026
+NATL1_18061,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002026
+PMN2A_0946,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002026
+A9601_11131,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002103
+EW14_1146,hli,possible high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00002103
+P9301_11121,hli,possible high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002103
+PMT9312_1887,hli,possible high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002103
+A9601_12241,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002168
+A9601_15951,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002168
+EW14_1697,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00002168
+P9301_12251,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002168
+P9301_15791,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002168
+PMT9312_1129,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002168
+PMT9312_RS07805,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002168
+NATL1_11181,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002168
+NATL1_13541,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002168
+NATL1_14121,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002168
+NATL1_18001,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002168
+NATL1_RS05380,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002168
+PMN2A_0434,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002168
+PMN2A_0604,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002168
+A9601_13061,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002332
+EW14_1363,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00002332
+P9301_13201,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002332
+PMT9312_0686,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002332
+PMT9312_1230,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002332
+PMT9312_RS10090,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002332
+NATL1_04361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002332
+NATL1_11141,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002332
+NATL1_12351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002332
+NATL1_13161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002332
+NATL1_13551,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002332
+NATL1_14091,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002332
+PMN2A_0417,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002332
+PMN2A_0507,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002332
+PMN2A_0551,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002332
+PMN2A_0602,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002332
+PMN2A_1718,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002332
+A9601_15161,hli6,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00002661
+EW14_1619,hli6,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00002661
+P9301_15031,hli6,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00002661
+PMT9312_1414,hli6,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00002661
+NATL1_17411,hli6,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00002661
+PMN2A_0886,hli6,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00002661
+A9601_07501,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00003421
+EW14_0777,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00003421
+P9301_07481,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00003421
+PMT9312_0700,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00003421
+A9601_12601,hli15,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00003510
+EW14_1319,hli15,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00003510
+P9301_12661,hli15,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00003510
+PMT9312_1173,hli15,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00003510
+A9601_13031,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00003573
+EW14_1360,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00003573
+P9301_13101,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00003573
+P9303_11191,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00003573
+PMT9312_0688,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00003573
+PMT9312_1491,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00003573
+PMT0992,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00003573
+NATL1_13111,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00003573
+PMN2A_0548,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00003573
+P9303_11221,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00003763
+PMT_0990,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00003763
+P9303_08771,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,cyanorak:CK_00003799
+PMT1152,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,cyanorak:CK_00003799
+A9601_12411,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00004195
+NATL1_04331,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00004195
+NATL1_11171,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00004195
+NATL1_12371,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00004195
+NATL1_13181,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00004195
+NATL1_13571,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00004195
+NATL1_14111,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00004195
+NATL1_17991,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00004195
+PMN2A_1925,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00004195
+PMN2A_1983,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00004195
+PMN2A_2022,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00004195
+PMN2A_2061,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00004195
+PMN2A_2077,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00004195
+PMN2A_2108,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00004195
+PMN2A_2155,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00004195
+sync_2184,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00008051
+sync_2439,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00008051
+SynWH7803_0937,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00008051
+SYNW1449,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,cyanorak:CK_00008051
+Syncc8109_0931,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,cyanorak:CK_00008051
+sync_2074,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00008659
+sync_2839,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,cyanorak:CK_00009165
+SynWH7803_0931,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,cyanorak:CK_00009165
+A9601_04201,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00043616
+A9601_13051,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00043616
+EW14_1362,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,cyanorak:CK_00043616
+P9301_13191,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,cyanorak:CK_00043616
+PMT9312_1229,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,cyanorak:CK_00043616
+NATL1_04321,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00045762
+NATL1_12381,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00045762
+NATL1_13191,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00045762
+NATL1_13581,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00045762
+PMN2A_0509,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00045762
+PMN2A_0553,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00045762
+PMN2A_0578,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00045762
+PMN2A_1715,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00045762
+NATL1_01031,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00048556
+PMN2A_1404,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00048556
+sync_1086,,possible high light inducible protein,Synechococcus CC9311,Unknown,cyanorak:CK_00048783
+NATL1_18051,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00050791
+PMN2A_0945,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00050791
+A9601_12401,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,cyanorak:CK_00051839
+NATL1_04351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00051839
+NATL1_11151,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00051839
+NATL1_14101,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00051839
+NATL1_17981,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00051839
+PMN2A_0418,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00051839
+PMN2A_0603,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00051839
+PMN2A_0940,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00051839
+PMN2A_1717,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00051839
+NATL1_RS10715,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,cyanorak:CK_00057173
+PMN2A_RS10545,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,cyanorak:CK_00057173

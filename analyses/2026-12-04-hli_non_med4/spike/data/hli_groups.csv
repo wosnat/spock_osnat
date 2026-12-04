@@ -1,0 +1,37 @@
+group_id,group_name,consensus_gene_name,consensus_product,source,taxonomic_level,specificity_rank,member_count,organism_count,score
+cyanorak:CK_00000050,CK_00000050,hli,high light inducible protein,cyanorak,curated,0,138,96,7.605152130126953
+cyanorak:CK_00000067,CK_00000067,hli,high light inducible protein,cyanorak,curated,0,55,53,7.605152130126953
+cyanorak:CK_00000969,CK_00000969,hli,high light inducible protein,cyanorak,curated,0,54,53,7.605152130126953
+cyanorak:CK_00001058,CK_00001058,hli,high light inducible protein,cyanorak,curated,0,96,96,7.605152130126953
+cyanorak:CK_00001313,CK_00001313,hli,high light inducible protein,cyanorak,curated,0,95,95,7.605152130126953
+cyanorak:CK_00001414,CK_00001414,hli,high light inducible protein,cyanorak,curated,0,96,96,7.605152130126953
+cyanorak:CK_00001609,CK_00001609,hli,high light inducible protein,cyanorak,curated,0,53,53,7.605152130126953
+cyanorak:CK_00002025,CK_00002025,hli,high light inducible protein,cyanorak,curated,0,78,43,7.605152130126953
+cyanorak:CK_00002026,CK_00002026,hli,high light inducible protein,cyanorak,curated,0,79,42,7.605152130126953
+cyanorak:CK_00002168,CK_00002168,hli,high light inducible protein,cyanorak,curated,0,54,29,7.605152130126953
+cyanorak:CK_00002332,CK_00002332,hli,high light inducible protein,cyanorak,curated,0,52,30,7.605152130126953
+cyanorak:CK_00002661,CK_00002661,hli6,high light inducible protein,cyanorak,curated,0,36,36,7.605152130126953
+cyanorak:CK_00003421,CK_00003421,hli,high light inducible protein,cyanorak,curated,0,21,21,7.605152130126953
+cyanorak:CK_00003510,CK_00003510,hli15,high light inducible protein,cyanorak,curated,0,21,21,7.605152130126953
+cyanorak:CK_00003573,CK_00003573,hli,high light inducible protein,cyanorak,curated,0,26,23,7.605152130126953
+cyanorak:CK_00003763,CK_00003763,hli,high light inducible protein,cyanorak,curated,0,2,2,7.605152130126953
+cyanorak:CK_00003799,CK_00003799,hli,high light inducible protein,cyanorak,curated,0,2,2,7.605152130126953
+cyanorak:CK_00006937,CK_00006937,hli,high light inducible protein,cyanorak,curated,0,3,3,7.605152130126953
+cyanorak:CK_00008051,CK_00008051,hli,high light inducible protein,cyanorak,curated,0,45,44,7.605152130126953
+cyanorak:CK_00008659,CK_00008659,hli,high light inducible protein,cyanorak,curated,0,8,6,7.605152130126953
+cyanorak:CK_00009165,CK_00009165,hli,high light inducible protein,cyanorak,curated,0,11,10,7.605152130126953
+cyanorak:CK_00034613,CK_00034613,hli,high light inducible protein,cyanorak,curated,0,3,3,7.605152130126953
+cyanorak:CK_00035106,CK_00035106,hli,high light inducible protein,cyanorak,curated,0,1,1,7.605152130126953
+cyanorak:CK_00036717,CK_00036717,hli3,high light inducible protein,cyanorak,curated,0,9,9,7.605152130126953
+cyanorak:CK_00043616,CK_00043616,hli,high light inducible protein,cyanorak,curated,0,29,22,7.605152130126953
+cyanorak:CK_00045762,CK_00045762,hli,high light inducible protein,cyanorak,curated,0,12,3,7.605152130126953
+cyanorak:CK_00048556,CK_00048556,hli,high light inducible protein,cyanorak,curated,0,4,4,7.605152130126953
+cyanorak:CK_00050791,CK_00050791,hli,high light inducible protein,cyanorak,curated,0,4,4,7.605152130126953
+cyanorak:CK_00051839,CK_00051839,hli,high light inducible protein,cyanorak,curated,0,25,18,7.605152130126953
+cyanorak:CK_00055177,CK_00055177,hli,high light inducible protein,cyanorak,curated,0,4,4,7.605152130126953
+cyanorak:CK_00057172,CK_00057172,hli,high light inducible protein,cyanorak,curated,0,1,1,7.605152130126953
+cyanorak:CK_00057173,CK_00057173,hli,high light inducible protein,cyanorak,curated,0,4,4,7.605152130126953
+cyanorak:CK_00002103,CK_00002103,hli,possible high light inducible protein,cyanorak,curated,0,23,23,6.859077453613281
+cyanorak:CK_00004195,CK_00004195,hli,possible high light inducible protein,cyanorak,curated,0,47,26,6.859077453613281
+cyanorak:CK_00046323,CK_00046323,hli6,putative high light inducible protein,cyanorak,curated,0,1,1,6.859077453613281
+cyanorak:CK_00048783,CK_00048783,,possible high light inducible protein,cyanorak,curated,0,1,1,6.859077453613281

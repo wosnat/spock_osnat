@@ -20,3 +20,19 @@ The Plan dialog, step by step. Facts tagged [KG] come from knowledge-graph queri
 
 **Open questions**
 - None.
+
+## Step 2 — what the KG holds
+
+**Facts the step relies on**
+- [KG] 36 curated Cyanorak ortholog groups are named "high light inducible protein" (4 of them "possible" or "putative").
+- [KG] 15 cyanobacterial strains other than MED4 have transcriptome experiments (46 experiments). Twelve are in Cyanorak; three freshwater/coastal Synechococcus (PCC 7002, PCC 7942, UTEX 2973) are not, so the ortholog groups give them no hli genes.
+- [KG] Searching gene names and products agrees exactly with the ortholog groups in the twelve Cyanorak strains, adds one gene in MIT0604, and finds 4 / 2 / 6 hli genes in PCC 7002 / PCC 7942 / UTEX 2973.
+- [KG] The text search also finds genes that are not counted as hli: ferrochelatase, the Prochlorococcus light-harvesting proteins (Pcb), CP43, iron-stress protein IsiA, and Psb34 (annotated "high ligh-induced protein family", a photosystem II assembly protein). It also finds 13 bare "chlorophyll a/b-binding protein" genes outside the groups, mostly newer annotations without old locus tags; whether they are hli is checked in step 4.
+- [KG] hli genes per strain (groups + name/product): AS9601 21, MIT0604 16, MIT9301 16, MIT9303 9, MIT9312 24, MIT9313 9, NATL1A 41, NATL2A 37, CC9311 16, WH7803 9, WH8102 8, WH8109 8, PCC 7002 4, PCC 7942 2, UTEX 2973 6.
+- [KG] Stresses by strain: salt (AS9601, NATL1A); extended darkness (NATL2A, alone and with Alteromonas); phosphorus (NATL2A, MIT9313, WH8102); nitrogen deprivation and iron starvation (MIT9313); CO2 (MIT9312, CC9311, WH8102); UV and mitomycin C DNA damage (MIT0604); phage infection (WH7803, WH8102, WH8109); plastic leachate (MIT9312, NATL2A). Other comparisons: coculture with a heterotroph (MIT9313, NATL2A, WH8102, PCC 7002, PCC 7942, UTEX 2973), alternative nitrogen sources, iron re-added, added organic matter (chitosan, viral DOM), free-living vs biofilm, phosphate-regulator mutants, an evolved dark-tolerant line.
+- [KG] Structural points: in the three Syn9 phage infection microarrays nearly every host gene goes down over the time course; several tables list only significant genes (CO2 tables hold 12–102 genes; NATL2A phosphorus holds 34); MIT9301's temperature experiment has no differential-expression table; the three non-Cyanorak Synechococcus have coculture experiments only.
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 2.1 | hli genes are found by both routes: the curated ortholog groups and the name/product search | researcher | Strains outside Cyanorak have no group members |
+| 2.2 | Not counted as hli: ferrochelatase, Pcb light-harvesting proteins, CP43, IsiA, Psb34. Bare "chlorophyll a/b-binding protein" genes outside the groups are checked in step 4 | Claude proposed, awaiting OK | They are relatives in the same protein family with other roles |

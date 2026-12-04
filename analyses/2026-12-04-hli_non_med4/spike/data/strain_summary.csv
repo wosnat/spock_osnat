@@ -1,0 +1,16 @@
+organism,experiments,treatments,hli_genes
+Prochlorococcus AS9601,1,salt,21.0
+Prochlorococcus MIT0604,3,"chemical, light",15.0
+Prochlorococcus MIT9301,2,"lifestyle, temperature",16.0
+Prochlorococcus MIT9303,1,carbon,9.0
+Prochlorococcus MIT9312,4,"carbon, plastic",24.0
+Prochlorococcus MIT9313,11,"carbon, coculture, iron, nitrogen, phosphorus, tss_mapping",9.0
+Prochlorococcus NATL1A,1,salt,41.0
+Prochlorococcus NATL2A,8,"coculture, darkness, phosphorus, plastic",37.0
+Synechococcus CC9311,1,carbon,16.0
+Synechococcus PCC 7002,3,"coculture, coculture+carbon",0.0
+Synechococcus WH7803,2,viral,9.0
+Synechococcus WH8102,7,"carbon, coculture, mutant, phosphorus, viral",8.0
+Synechococcus WH8109,1,viral,8.0
+Synechococcus elongatus PCC 7942,1,coculture,0.0
+Synechococcus elongatus UTEX 2973,1,coculture,0.0
