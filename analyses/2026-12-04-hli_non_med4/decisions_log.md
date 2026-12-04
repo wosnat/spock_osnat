@@ -14,7 +14,9 @@ The Plan dialog, step by step. Facts tagged [KG] come from knowledge-graph queri
 | 1.1 | Question: in strains other than MED4, are hli genes tied to light, or do they respond to other stresses too? | researcher | — |
 | 1.2 | Mode: a test — the method is checked first on cases with a known answer, then applied to the question | researcher | — |
 | 1.3 | Purpose: a fresh end-to-end run to check the new release; nothing from the earlier MED4 hli analysis's methods is reused | researcher | — |
+| 1.5 | Question reworded: are hli genes part of a general stress response, and in which strains and which stresses? Light is one stress among the others | researcher | Light experiments are too few outside MED4 for a light-vs-stress contrast |
+| 1.6 | Targets: every strain except MED4 with hli genes and a usable transcriptome experiment. MED4 light-onset experiments serve only as the known-answer check of the method | Claude proposed, researcher agreed | Hli induction at light onset in MED4 is the clearest known answer in the KG |
 | 1.4 | Folder name 2026-12-04-hli_non_med4 | Claude proposed, researcher agreed | — |
 
 **Open questions**
-- The light side outside MED4 rests on one strain (NATL2A). How to size the question around that — awaiting the researcher.
+- None.
