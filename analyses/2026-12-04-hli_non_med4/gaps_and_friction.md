@@ -7,3 +7,5 @@ Tagged entries: [KG] [explorer] [template] [process]. Release test run (template
 - [KG] 13 bare "chlorophyll a/b-binding protein" genes, mostly RS-only locus tags with annotation_quality 0, sit outside the Cyanorak hli groups in Prochlorococcus; possibly unassigned hli.
 - [KG] MIT9301 thermal acclimation experiment has no DE table (table_scope null, gene_count 0).
 - [explorer] list_experiments(organism="Prochlorococcus", limit=80) overflowed the MCP output limit (111k chars); summary + jq worked. A compact non-verbose row would help.
+- [KG] 8 Cyanorak-annotated hli genes (AS9601, MIT0604, MIT9301, MIT9303, MIT9312, MIT9313) have no eggNOG group at all — same pattern as explorer ask X8 (eggNOG on Cyanorak-sequence genes).
+- [KG] Ferrochelatase sits in an eggNOG group whose consensus product is 'high light inducible protein' (PCC 7942, Cyanobacteria level): eggNOG consensus names alone would over-call hli.

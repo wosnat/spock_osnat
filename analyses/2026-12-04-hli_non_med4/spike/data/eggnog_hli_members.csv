@@ -1,0 +1,686 @@
+locus_tag,gene_name,product,organism_name,gene_category,group_id,taxonomic_level,consensus_product,status
+P9303_11191,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_1238,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2227,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2304,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2528,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNPCC7002_RS02630,hliC,high light inducible protein,Synechococcus PCC 7002,Unknown,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_2191,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNW2180,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_2409,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+H6G84_06585,H6G84_RS06585,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,cab_candidate
+H6G84_09425,H6G84_RS09425,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+M744_01810,hli6,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+M744_11065,hliC,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1G907@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2355,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1G90H@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNPCC7002_A0858,hli3,hypothetical protein,Synechococcus PCC 7002,Unknown,eggnog:1G90H@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_2059,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1G90H@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNW0616,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1G90H@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_2154,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1G90H@1117,Cyanobacteria,high light inducible protein,known_hli
+H6G84_04195,H6G84_RS04195,ferrochelatase,Synechococcus elongatus PCC 7942,Unknown,eggnog:1G90H@1117,Cyanobacteria,high light inducible protein,other
+M744_07685,hli3,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1G90H@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_00761,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1G918@1117,Cyanobacteria,high light inducible protein,known_hli
+AKG35_RS13550,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_01281,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1427,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2465,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_2134,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNW0330,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_2353,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+H6G84_08325,H6G84_RS08325,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,cab_candidate
+M744_RS09485,hli2,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1G91P@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_1223,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNPCC7002_A0602,hliA,high light inducible protein,Synechococcus PCC 7002,Unknown,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNPCC7002_A1476,hliA,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Unknown,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_1441,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNW0817,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_0852,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+H6G84_02990,H6G84_RS02990,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+M744_06430,hliA,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1G93B@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_1851,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GEPK@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_0797,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1GEPK@1117,Cyanobacteria,high light inducible protein,known_hli
+TX72_RS12145,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1GEPK@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_2642,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1GEPK@1117,Cyanobacteria,high light inducible protein,known_hli
+P9303_06721,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT1314,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_05261,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1803,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2157,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_1842,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNW1833,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_0695,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+H6G84_08630,H6G84_RS08630,hypothetical protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,other
+M744_10280,hli8,hypothetical protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1GFTA@1117,Cyanobacteria,high light inducible protein,known_hli
+P9303_02401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1GGKH@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT_1640,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1GGKH@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_01611,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GGKH@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1459,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GGKH@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2075,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GGKH@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_04331,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+NATL1_11171,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+NATL1_17991,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMN2A_1925,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMN2A_1983,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMN2A_2022,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMN2A_2061,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMN2A_2077,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMN2A_2155,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GHMK@1117,Cyanobacteria,possible high light inducible protein,known_hli
+A9601_12241,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_15951,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1697,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_RS05945,,high light inducible protein,Prochlorococcus MIT0604,Unknown,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_12251,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_15791,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_0688,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1129,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1479,,hypothetical protein,Prochlorococcus MIT9312,Unknown,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,other
+PMT9312_RS07805,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_11181,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13111,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13541,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_14121,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_18001,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_RS05380,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0420,PMN2A_RS05105,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,other
+PMN2A_0434,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0548,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0576,PMN2A_RS05975,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,other
+PMN2A_0604,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0941,PMN2A_RS07920,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:1GI5X@1117,Cyanobacteria,high light inducible protein,other
+A9601_12511,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GI80@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1143,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GI80@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1239,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GI80@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_12361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GIFQ@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0508,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GIFQ@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1716,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GIFQ@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1230,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GIR7@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_RS10090,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GIR7@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_04361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GIR7@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GIR7@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13551,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GIR7@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0602,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GIR7@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1718,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GIR7@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_17411,hli6,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GJM7@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0886,hli6,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GJM7@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_07501,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GK0W@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_0777,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GK0W@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_07481,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GK0W@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_0700,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GK0W@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_11141,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GK0W@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0417,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GK0W@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_12601,hli15,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GKVI@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1319,hli15,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GKVI@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_12661,hli15,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GKVI@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1173,hli15,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GKVI@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_04321,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_12381,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13191,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13581,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0509,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0553,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0578,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1715,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GM2Y@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_13031,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GMBI@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1360,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GMBI@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_13101,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GMBI@1117,Cyanobacteria,high light inducible protein,known_hli
+P9303_11221,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1GMBI@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1491,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GMBI@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT_0990,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1GMBI@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_13041,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GMR4@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1361,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GMR4@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_13181,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GMR4@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1228,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GMR4@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_RS10715,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GMR4@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_RS10545,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GMR4@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_05261,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GMRZ@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_0514,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GMRZ@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_04961,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GMRZ@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_0471,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GMRZ@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_15961,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GMTV@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1698,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GMTV@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_15801,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GMTV@1117,Cyanobacteria,high light inducible protein,known_hli
+P9303_08751,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1GMTV@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_0687,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GMTV@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1480,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GMTV@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT_1154,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1GMTV@1117,Cyanobacteria,high light inducible protein,known_hli
+P9303_04401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1GMUF@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT1504,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1GMUF@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_18831,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GMUF@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1013,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GMUF@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_04201,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GN1D@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_13051,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GN1D@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1362,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GN1D@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_13191,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GN1D@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1229,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GN1D@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_12401,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_04351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_11151,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13561,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_14101,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0418,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0603,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1717,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GN69@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_15161,hli6,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GN7P@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1619,hli6,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GN7P@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_15031,hli6,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GN7P@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1414,hli6,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GN7P@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_17981,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GN8X@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0940,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GN8X@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_12411,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GNB7@1117,Cyanobacteria,possible high light inducible protein,known_hli
+NATL1_12371,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GNB7@1117,Cyanobacteria,possible high light inducible protein,known_hli
+NATL1_13181,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GNB7@1117,Cyanobacteria,possible high light inducible protein,known_hli
+NATL1_13571,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GNB7@1117,Cyanobacteria,possible high light inducible protein,known_hli
+NATL1_14111,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GNB7@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMN2A_2108,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GNB7@1117,Cyanobacteria,possible high light inducible protein,known_hli
+NATL1_12351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GNFQ@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_14091,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GNFQ@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0507,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GNFQ@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0551,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GNFQ@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_RS05980,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,eggnog:1GNFQ@1117,Cyanobacteria,high light inducible protein,cab_candidate
+NATL1_01031,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GNGH@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_1404,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GNGH@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1509,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GNIY@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2074,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GNSB@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2184,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GNSB@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2439,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GNSB@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_0937,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1GNSB@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNW1449,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1GNSB@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_0931,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1GNSB@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_1818,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GNTT@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_0823,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1GNTT@1117,Cyanobacteria,high light inducible protein,known_hli
+SYNW1331,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1GNTT@1117,Cyanobacteria,high light inducible protein,known_hli
+Syncc8109_1185,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1GNTT@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1700,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GPAR@1117,Cyanobacteria,high light inducible protein,known_hli
+P9303_08761,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1GPAR@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1481,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GPAR@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1510,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GPAR@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT1153,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1GPAR@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_18061,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GPAR@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0946,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GPAR@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_01091,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GPE3@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_0116,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GPE3@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_01081,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GPE3@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_0097,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GPE3@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_16861,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GPGP@1117,Cyanobacteria,high light inducible protein,known_hli
+EW14_1823,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GPGP@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_16731,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GPGP@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_1575,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GPGP@1117,Cyanobacteria,high light inducible protein,known_hli
+A9601_11131,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1GPUN@1117,Cyanobacteria,possible high light inducible protein,known_hli
+EW14_1146,hli,possible high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GPUN@1117,Cyanobacteria,possible high light inducible protein,known_hli
+P9301_11121,hli,possible high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GPUN@1117,Cyanobacteria,possible high light inducible protein,known_hli
+PMT9312_1887,hli,possible high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GPUN@1117,Cyanobacteria,possible high light inducible protein,known_hli
+EW14_0083,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1GRBB@1117,Cyanobacteria,high light inducible protein,known_hli
+P9301_00751,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1GRBB@1117,Cyanobacteria,high light inducible protein,known_hli
+PMT9312_0066,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1GRBB@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_18051,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GRD6@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0945,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GRD6@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_04341,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GRER@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_11161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GRER@1117,Cyanobacteria,high light inducible protein,known_hli
+NATL1_13171,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1GRER@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0419,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GRER@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0552,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GRER@1117,Cyanobacteria,high light inducible protein,known_hli
+PMN2A_0577,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1GRER@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_1086,,possible high light inducible protein,Synechococcus CC9311,Unknown,eggnog:1GRHJ@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_2839,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1GRHJ@1117,Cyanobacteria,high light inducible protein,known_hli
+SynWH7803_0931,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1GRHJ@1117,Cyanobacteria,high light inducible protein,known_hli
+sync_1223,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H11T@1129,Synechococcus,high light inducible protein,known_hli
+SYNPCC7002_A1476,hliA,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Unknown,eggnog:1H11T@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_1441,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H11T@1129,Synechococcus,high light inducible protein,known_hli
+SYNW0817,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H11T@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_0852,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H11T@1129,Synechococcus,high light inducible protein,known_hli
+H6G84_02990,H6G84_RS02990,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1H11T@1129,Synechococcus,high light inducible protein,known_hli
+M744_06430,hliA,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1H11T@1129,Synechococcus,high light inducible protein,known_hli
+sync_1851,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H13E@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_0797,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H13E@1129,Synechococcus,high light inducible protein,known_hli
+TX72_RS12145,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H13E@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_2642,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H13E@1129,Synechococcus,high light inducible protein,known_hli
+sync_1086,,possible high light inducible protein,Synechococcus CC9311,Unknown,eggnog:1H1CG@1129,Synechococcus,high light inducible protein,known_hli
+sync_2839,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1CG@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_0931,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H1CG@1129,Synechococcus,high light inducible protein,known_hli
+sync_1238,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+sync_2227,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+sync_2304,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+sync_2528,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+SYNPCC7002_RS02630,hliC,high light inducible protein,Synechococcus PCC 7002,Unknown,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_2191,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+SYNW2180,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_2409,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+H6G84_06585,H6G84_RS06585,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,cab_candidate
+M744_01810,hli6,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1H1H0@1129,Synechococcus,high light inducible protein,known_hli
+sync_2074,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1HA@1129,Synechococcus,high light inducible protein,known_hli
+sync_2184,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1HA@1129,Synechococcus,high light inducible protein,known_hli
+sync_2439,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1HA@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_0937,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H1HA@1129,Synechococcus,high light inducible protein,known_hli
+SYNW1449,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H1HA@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_0931,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H1HA@1129,Synechococcus,high light inducible protein,known_hli
+sync_1818,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1K6@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_0823,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H1K6@1129,Synechococcus,high light inducible protein,known_hli
+SYNW1331,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H1K6@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_1185,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H1K6@1129,Synechococcus,high light inducible protein,known_hli
+sync_2355,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1KU@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_2059,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H1KU@1129,Synechococcus,high light inducible protein,known_hli
+SYNW0616,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H1KU@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_2154,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H1KU@1129,Synechococcus,high light inducible protein,known_hli
+H6G84_04195,H6G84_RS04195,ferrochelatase,Synechococcus elongatus PCC 7942,Unknown,eggnog:1H1KU@1129,Synechococcus,high light inducible protein,other
+M744_07685,hli3,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1H1KU@1129,Synechococcus,high light inducible protein,known_hli
+sync_2157,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1M0@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_1842,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H1M0@1129,Synechococcus,high light inducible protein,known_hli
+SYNW1833,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H1M0@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_0695,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H1M0@1129,Synechococcus,high light inducible protein,known_hli
+H6G84_08630,H6G84_RS08630,hypothetical protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1H1M0@1129,Synechococcus,high light inducible protein,other
+M744_10280,hli8,hypothetical protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1H1M0@1129,Synechococcus,high light inducible protein,known_hli
+sync_2465,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:1H1QH@1129,Synechococcus,high light inducible protein,known_hli
+SynWH7803_2134,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:1H1QH@1129,Synechococcus,high light inducible protein,known_hli
+SYNW0330,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:1H1QH@1129,Synechococcus,high light inducible protein,known_hli
+Syncc8109_2353,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:1H1QH@1129,Synechococcus,high light inducible protein,known_hli
+H6G84_08325,H6G84_RS08325,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:1H1QH@1129,Synechococcus,high light inducible protein,cab_candidate
+M744_RS09485,hli2,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:1H1QH@1129,Synechococcus,high light inducible protein,known_hli
+A9601_13041,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MMMY@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1361,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MMMY@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_13181,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MMMY@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1228,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMMY@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_RS10715,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MMMY@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_RS10545,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MMMY@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_12601,hli15,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MMPM@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1319,hli15,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MMPM@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_12661,hli15,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MMPM@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1173,hli15,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMPM@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_15161,hli6,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MMS8@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1619,hli6,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MMS8@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_15031,hli6,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MMS8@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1414,hli6,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMS8@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_04201,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MMVK@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_13051,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MMVK@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1362,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MMVK@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_13191,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MMVK@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1229,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMVK@1212,Prochloraceae,high light inducible protein,known_hli
+AKG35_RS13550,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1MMVY@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_01281,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MMVY@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1427,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MMVY@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_0083,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MMWW@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_00751,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MMWW@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_0066,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMWW@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1700,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MMYF@1212,Prochloraceae,high light inducible protein,known_hli
+P9303_08761,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1MMYF@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1481,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMYF@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1510,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMYF@1212,Prochloraceae,high light inducible protein,known_hli
+PMT1153,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1MMYF@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_18061,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MMYF@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0946,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MMYF@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_16861,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MMZ0@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1823,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MMZ0@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_16731,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MMZ0@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1575,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMZ0@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1230,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMZP@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_RS10090,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MMZP@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_04361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MMZP@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MMZP@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13551,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MMZP@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0602,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MMZP@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1718,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MMZP@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_17411,hli6,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MMZV@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0886,hli6,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MMZV@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_11131,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MN0K@1212,Prochloraceae,possible high light inducible protein,known_hli
+EW14_1146,hli,possible high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MN0K@1212,Prochloraceae,possible high light inducible protein,known_hli
+P9301_11121,hli,possible high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MN0K@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMT9312_1887,hli,possible high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN0K@1212,Prochloraceae,possible high light inducible protein,known_hli
+A9601_05261,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MN20@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_0514,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MN20@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_04961,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MN20@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_0471,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN20@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_01091,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MN4V@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_0116,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MN4V@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_01081,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MN4V@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_0097,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN4V@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_12241,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_15951,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1697,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_RS05945,,high light inducible protein,Prochlorococcus MIT0604,Unknown,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_12251,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_15791,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_0688,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1129,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1479,,hypothetical protein,Prochlorococcus MIT9312,Unknown,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,other
+PMT9312_RS07805,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_11181,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13111,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13541,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_14121,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_18001,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_RS05380,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0420,PMN2A_RS05105,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,other
+PMN2A_0434,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0548,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0576,PMN2A_RS05975,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,other
+PMN2A_0604,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0941,PMN2A_RS07920,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:1MN54@1212,Prochloraceae,high light inducible protein,other
+A9601_15961,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MN56@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1698,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MN56@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_15801,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MN56@1212,Prochloraceae,high light inducible protein,known_hli
+P9303_08751,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1MN56@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_0687,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN56@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1480,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN56@1212,Prochloraceae,high light inducible protein,known_hli
+PMT_1154,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1MN56@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_07501,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MN5J@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_0777,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MN5J@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_07481,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MN5J@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_0700,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MN5J@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_11141,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN5J@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0417,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MN5J@1212,Prochloraceae,high light inducible protein,known_hli
+P9303_04401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1MN60@1212,Prochloraceae,high light inducible protein,known_hli
+PMT1504,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1MN60@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_18831,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN60@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1013,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MN60@1212,Prochloraceae,high light inducible protein,known_hli
+P9303_02401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1MN70@1212,Prochloraceae,high light inducible protein,known_hli
+PMT_1640,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1MN70@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_01611,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN70@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1459,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MN70@1212,Prochloraceae,high light inducible protein,known_hli
+P9303_06721,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1MN7S@1212,Prochloraceae,high light inducible protein,known_hli
+PMT1314,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1MN7S@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_05261,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MN7S@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1803,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MN7S@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_12401,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_04351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_11151,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13561,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_14101,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0418,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0603,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1717,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MNXM@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_04321,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_12381,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13191,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13581,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0509,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0553,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0578,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1715,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MNZ1@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_17981,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MP1M@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0940,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MP1M@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_18051,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MP3S@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0945,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MP3S@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_12511,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MP4G@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1143,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MP4G@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1239,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MP4G@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_13031,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MP4V@1212,Prochloraceae,high light inducible protein,known_hli
+EW14_1360,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:1MP4V@1212,Prochloraceae,high light inducible protein,known_hli
+P9301_13101,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:1MP4V@1212,Prochloraceae,high light inducible protein,known_hli
+P9303_11221,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:1MP4V@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1491,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MP4V@1212,Prochloraceae,high light inducible protein,known_hli
+PMT_0990,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:1MP4V@1212,Prochloraceae,high light inducible protein,known_hli
+A9601_12411,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MP59@1212,Prochloraceae,possible high light inducible protein,known_hli
+NATL1_12371,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MP59@1212,Prochloraceae,possible high light inducible protein,known_hli
+NATL1_13181,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MP59@1212,Prochloraceae,possible high light inducible protein,known_hli
+NATL1_13571,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MP59@1212,Prochloraceae,possible high light inducible protein,known_hli
+NATL1_14111,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MP59@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMN2A_2108,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MP59@1212,Prochloraceae,possible high light inducible protein,known_hli
+NATL1_12361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MP9E@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0508,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MP9E@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1716,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MP9E@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_04341,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPA3@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_11161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPA3@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_13171,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPA3@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0419,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPA3@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0552,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPA3@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0577,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPA3@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_12351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPBZ@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_14091,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPBZ@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0507,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPBZ@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_0551,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPBZ@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_RS05980,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,eggnog:1MPBZ@1212,Prochloraceae,high light inducible protein,cab_candidate
+NATL1_01031,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPDB@1212,Prochloraceae,high light inducible protein,known_hli
+PMN2A_1404,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPDB@1212,Prochloraceae,high light inducible protein,known_hli
+PMT9312_1509,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:1MPGT@1212,Prochloraceae,high light inducible protein,known_hli
+NATL1_04331,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+NATL1_11171,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+NATL1_17991,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMN2A_1925,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMN2A_1983,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMN2A_2022,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMN2A_2061,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMN2A_2077,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+PMN2A_2155,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:1MPHU@1212,Prochloraceae,possible high light inducible protein,known_hli
+A9601_00761,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:1MPPV@1212,Prochloraceae,high light inducible protein,known_hli
+P9303_06721,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+PMT1314,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+NATL1_05261,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1803,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+sync_2157,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_1842,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+SYNW1833,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_0695,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+H6G84_08630,H6G84_RS08630,hypothetical protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:2ZIMD@2,Bacteria,high light inducible protein,other
+M744_10280,hli8,hypothetical protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:2ZIMD@2,Bacteria,high light inducible protein,known_hli
+P9303_02401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:2ZJMC@2,Bacteria,high light inducible protein,known_hli
+PMT_1640,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:2ZJMC@2,Bacteria,high light inducible protein,known_hli
+NATL1_01611,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:2ZJMC@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1459,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:2ZJMC@2,Bacteria,high light inducible protein,known_hli
+sync_2075,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:2ZJMC@2,Bacteria,high light inducible protein,known_hli
+NATL1_04321,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+NATL1_12381,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+NATL1_13191,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+NATL1_13581,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0509,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0553,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0578,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1715,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:3036T@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1230,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:3095S@2,Bacteria,high light inducible protein,known_hli
+PMT9312_RS10090,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:3095S@2,Bacteria,high light inducible protein,known_hli
+NATL1_04361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:3095S@2,Bacteria,high light inducible protein,known_hli
+NATL1_13161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:3095S@2,Bacteria,high light inducible protein,known_hli
+NATL1_13551,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:3095S@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0602,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:3095S@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1718,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:3095S@2,Bacteria,high light inducible protein,known_hli
+A9601_12511,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:30HG8@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1143,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:30HG8@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1239,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:30HG8@2,Bacteria,high light inducible protein,known_hli
+A9601_12411,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:30PA5@2,Bacteria,possible high light inducible protein,known_hli
+NATL1_12371,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:30PA5@2,Bacteria,possible high light inducible protein,known_hli
+NATL1_13181,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:30PA5@2,Bacteria,possible high light inducible protein,known_hli
+NATL1_13571,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:30PA5@2,Bacteria,possible high light inducible protein,known_hli
+NATL1_14111,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:30PA5@2,Bacteria,possible high light inducible protein,known_hli
+PMN2A_2108,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:30PA5@2,Bacteria,possible high light inducible protein,known_hli
+NATL1_17981,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:30S3X@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0940,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:30S3X@2,Bacteria,high light inducible protein,known_hli
+NATL1_12361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:30UD6@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0508,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:30UD6@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1716,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:30UD6@2,Bacteria,high light inducible protein,known_hli
+A9601_11131,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:30VM9@2,Bacteria,possible high light inducible protein,known_hli
+EW14_1146,hli,possible high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:30VM9@2,Bacteria,possible high light inducible protein,known_hli
+P9301_11121,hli,possible high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:30VM9@2,Bacteria,possible high light inducible protein,known_hli
+PMT9312_1887,hli,possible high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:30VM9@2,Bacteria,possible high light inducible protein,known_hli
+A9601_12241,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+A9601_15951,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+EW14_1697,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+EW14_RS05945,,high light inducible protein,Prochlorococcus MIT0604,Unknown,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+P9301_12251,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+P9301_15791,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+PMT9312_0688,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1129,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1479,,hypothetical protein,Prochlorococcus MIT9312,Unknown,eggnog:31U0X@2,Bacteria,high light inducible protein,other
+PMT9312_RS07805,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+NATL1_11181,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+NATL1_13111,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+NATL1_13541,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+NATL1_14121,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+NATL1_18001,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+NATL1_RS05380,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0420,PMN2A_RS05105,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:31U0X@2,Bacteria,high light inducible protein,other
+PMN2A_0434,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0548,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0576,PMN2A_RS05975,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:31U0X@2,Bacteria,high light inducible protein,other
+PMN2A_0604,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:31U0X@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0941,PMN2A_RS07920,hypothetical protein,Prochlorococcus NATL2A,Unknown,eggnog:31U0X@2,Bacteria,high light inducible protein,other
+A9601_13041,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:321GY@2,Bacteria,high light inducible protein,known_hli
+EW14_1361,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:321GY@2,Bacteria,high light inducible protein,known_hli
+P9301_13181,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:321GY@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1228,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:321GY@2,Bacteria,high light inducible protein,known_hli
+NATL1_RS10715,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:321GY@2,Bacteria,high light inducible protein,known_hli
+PMN2A_RS10545,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:321GY@2,Bacteria,high light inducible protein,known_hli
+A9601_15161,hli6,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:321KN@2,Bacteria,high light inducible protein,known_hli
+EW14_1619,hli6,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:321KN@2,Bacteria,high light inducible protein,known_hli
+P9301_15031,hli6,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:321KN@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1414,hli6,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:321KN@2,Bacteria,high light inducible protein,known_hli
+A9601_01091,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:321W7@2,Bacteria,high light inducible protein,known_hli
+EW14_0116,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:321W7@2,Bacteria,high light inducible protein,known_hli
+P9301_01081,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:321W7@2,Bacteria,high light inducible protein,known_hli
+PMT9312_0097,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:321W7@2,Bacteria,high light inducible protein,known_hli
+A9601_04201,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32273@2,Bacteria,high light inducible protein,known_hli
+A9601_13051,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32273@2,Bacteria,high light inducible protein,known_hli
+EW14_1362,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32273@2,Bacteria,high light inducible protein,known_hli
+P9301_13191,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32273@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1229,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32273@2,Bacteria,high light inducible protein,known_hli
+A9601_12401,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+NATL1_04351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+NATL1_11151,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+NATL1_13561,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+NATL1_14101,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0418,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0603,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1717,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322DZ@2,Bacteria,high light inducible protein,known_hli
+NATL1_04341,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322RR@2,Bacteria,high light inducible protein,known_hli
+NATL1_11161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322RR@2,Bacteria,high light inducible protein,known_hli
+NATL1_13171,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322RR@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0419,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322RR@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0552,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322RR@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0577,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322RR@2,Bacteria,high light inducible protein,known_hli
+NATL1_12351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322T6@2,Bacteria,high light inducible protein,known_hli
+NATL1_14091,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:322T6@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0507,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322T6@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0551,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:322T6@2,Bacteria,high light inducible protein,known_hli
+PMN2A_RS05980,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,eggnog:322T6@2,Bacteria,high light inducible protein,cab_candidate
+sync_1086,,possible high light inducible protein,Synechococcus CC9311,Unknown,eggnog:32355@2,Bacteria,high light inducible protein,known_hli
+sync_2839,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:32355@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_0931,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:32355@2,Bacteria,high light inducible protein,known_hli
+sync_2074,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:32385@2,Bacteria,high light inducible protein,known_hli
+sync_2184,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:32385@2,Bacteria,high light inducible protein,known_hli
+sync_2439,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:32385@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_0937,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:32385@2,Bacteria,high light inducible protein,known_hli
+SYNW1449,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:32385@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_0931,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:32385@2,Bacteria,high light inducible protein,known_hli
+sync_1818,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:323AY@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_0823,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:323AY@2,Bacteria,high light inducible protein,known_hli
+SYNW1331,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:323AY@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_1185,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:323AY@2,Bacteria,high light inducible protein,known_hli
+A9601_16861,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:324D0@2,Bacteria,high light inducible protein,known_hli
+EW14_1823,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:324D0@2,Bacteria,high light inducible protein,known_hli
+P9301_16731,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:324D0@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1575,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:324D0@2,Bacteria,high light inducible protein,known_hli
+NATL1_17411,hli6,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32EIP@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0886,hli6,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32EIP@2,Bacteria,high light inducible protein,known_hli
+A9601_12601,hli15,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32GBW@2,Bacteria,high light inducible protein,known_hli
+EW14_1319,hli15,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32GBW@2,Bacteria,high light inducible protein,known_hli
+P9301_12661,hli15,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32GBW@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1173,hli15,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32GBW@2,Bacteria,high light inducible protein,known_hli
+A9601_05261,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32HWS@2,Bacteria,high light inducible protein,known_hli
+EW14_0514,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32HWS@2,Bacteria,high light inducible protein,known_hli
+P9301_04961,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32HWS@2,Bacteria,high light inducible protein,known_hli
+PMT9312_0471,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32HWS@2,Bacteria,high light inducible protein,known_hli
+A9601_15961,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32HYC@2,Bacteria,high light inducible protein,known_hli
+EW14_1698,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32HYC@2,Bacteria,high light inducible protein,known_hli
+P9301_15801,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32HYC@2,Bacteria,high light inducible protein,known_hli
+P9303_08751,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:32HYC@2,Bacteria,high light inducible protein,known_hli
+PMT9312_0687,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32HYC@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1480,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32HYC@2,Bacteria,high light inducible protein,known_hli
+PMT_1154,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:32HYC@2,Bacteria,high light inducible protein,known_hli
+A9601_13031,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32IEQ@2,Bacteria,high light inducible protein,known_hli
+EW14_1360,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32IEQ@2,Bacteria,high light inducible protein,known_hli
+P9301_13101,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32IEQ@2,Bacteria,high light inducible protein,known_hli
+P9303_11221,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:32IEQ@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1491,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32IEQ@2,Bacteria,high light inducible protein,known_hli
+PMT_0990,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:32IEQ@2,Bacteria,high light inducible protein,known_hli
+NATL1_18051,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32IF8@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0945,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32IF8@2,Bacteria,high light inducible protein,known_hli
+NATL1_01031,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32IPK@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1404,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32IPK@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1509,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32IU2@2,Bacteria,high light inducible protein,known_hli
+A9601_07501,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32MCI@2,Bacteria,high light inducible protein,known_hli
+EW14_0777,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32MCI@2,Bacteria,high light inducible protein,known_hli
+P9301_07481,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32MCI@2,Bacteria,high light inducible protein,known_hli
+PMT9312_0700,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32MCI@2,Bacteria,high light inducible protein,known_hli
+NATL1_11141,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32MCI@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0417,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32MCI@2,Bacteria,high light inducible protein,known_hli
+NATL1_04331,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+NATL1_11171,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+NATL1_17991,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+PMN2A_1925,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+PMN2A_1983,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+PMN2A_2022,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+PMN2A_2061,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+PMN2A_2077,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+PMN2A_2155,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32PDB@2,Bacteria,possible high light inducible protein,known_hli
+A9601_04211,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+A9601_15981,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+EW14_1700,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+P9301_15821,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+P9303_08761,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1481,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+PMT9312_1510,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+PMT1153,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+NATL1_18061,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+PMN2A_0946,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+sync_1223,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+SYNPCC7002_A0602,hliA,high light inducible protein,Synechococcus PCC 7002,Unknown,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+SYNPCC7002_A1476,hliA,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Unknown,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_1441,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+SYNW0817,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_0852,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+H6G84_02990,H6G84_RS02990,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+M744_06430,hliA,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:32YD8@2,Bacteria,high light inducible protein,known_hli
+AKG35_RS13550,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+NATL1_01281,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1427,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+sync_2465,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_2134,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+SYNW0330,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_2353,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+H6G84_08325,H6G84_RS08325,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:32YPA@2,Bacteria,high light inducible protein,cab_candidate
+M744_RS09485,hli2,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:32YPA@2,Bacteria,high light inducible protein,known_hli
+P9303_04401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+PMT1504,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+NATL1_18831,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+PMN2A_1013,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+sync_2355,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+SYNPCC7002_A0858,hli3,hypothetical protein,Synechococcus PCC 7002,Unknown,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_2059,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+SYNW0616,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_2154,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+H6G84_04195,H6G84_RS04195,ferrochelatase,Synechococcus elongatus PCC 7942,Unknown,eggnog:32Z0N@2,Bacteria,high light inducible protein,other
+M744_07685,hli3,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:32Z0N@2,Bacteria,high light inducible protein,known_hli
+EW14_0083,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,eggnog:32ZS0@2,Bacteria,high light inducible protein,known_hli
+P9301_00751,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,eggnog:32ZS0@2,Bacteria,high light inducible protein,known_hli
+PMT9312_0066,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,eggnog:32ZS0@2,Bacteria,high light inducible protein,known_hli
+P9303_11191,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+sync_1238,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+sync_2227,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+sync_2304,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+sync_2528,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+SYNPCC7002_RS02630,hliC,high light inducible protein,Synechococcus PCC 7002,Unknown,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_2191,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+SYNW2180,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_2409,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+H6G84_06585,H6G84_RS06585,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:334GG@2,Bacteria,high light inducible protein,cab_candidate
+H6G84_09425,H6G84_RS09425,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+M744_01810,hli6,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+M744_11065,hliC,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,eggnog:334GG@2,Bacteria,high light inducible protein,known_hli
+sync_1851,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,eggnog:3412Q@2,Bacteria,high light inducible protein,known_hli
+SynWH7803_0797,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,eggnog:3412Q@2,Bacteria,high light inducible protein,known_hli
+TX72_RS12145,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,eggnog:3412Q@2,Bacteria,high light inducible protein,known_hli
+Syncc8109_2642,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,eggnog:3412Q@2,Bacteria,high light inducible protein,known_hli
+A9601_00761,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,eggnog:COG0276@2,Bacteria,ferrochelatase,known_hli
+A9601_05811,hemH,ferrochelatase,Prochlorococcus AS9601,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+EW14_0571,hemH,ferrochelatase,Prochlorococcus MIT0604,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+P9301_05511,hemH,ferrochelatase,Prochlorococcus MIT9301,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+P9303_07661,hemH,ferrochelatase,Prochlorococcus MIT9303,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+PMT9312_0525,hemH,ferrochelatase,Prochlorococcus MIT9312,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+PMT1240,hemH,ferrochelatase,Prochlorococcus MIT9313,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+NATL1_05821,hemH,ferrochelatase,Prochlorococcus NATL1A,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+PMN2A_1857,hemH,ferrochelatase,Prochlorococcus NATL2A,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+sync_2000,hemH,ferrochelatase,Synechococcus CC9311,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+SYNPCC7002_A0186,,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,cab_candidate
+SYNPCC7002_A2589,hemH,ferrochelatase,Synechococcus PCC 7002,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+SynWH7803_0644,hemH,ferrochelatase,Synechococcus WH7803,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+SYNW1747,hemH,ferrochelatase,Synechococcus WH8102,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+Syncc8109_1986,hemH,ferrochelatase,Synechococcus WH8109,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+H6G84_07125,hemH,ferrochelatase,Synechococcus elongatus PCC 7942,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
+M744_02380,hemH,ferrochelatase,Synechococcus elongatus UTEX 2973,Coenzyme metabolism,eggnog:COG0276@2,Bacteria,ferrochelatase,other
