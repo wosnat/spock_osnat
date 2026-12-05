@@ -38,7 +38,8 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
 | X7 (flag capped ±10 fold changes) | KG | closed: already flagged (`low_signal_reason`); explorer doc note `3c4ce6f6` |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
-| X8 (no protein-tool annotation on Cyanorak-sequence genes), X9 (PCC 7942 complete genome) | KG | confirmed 2026-12-04; both in alpha.11; explorer documented X8's interim rule (`dccec88d`); X9 breaking for the strain's gene ids |
+| X8 (no protein-tool annotation on Cyanorak-sequence genes), X9 (PCC 7942 complete genome) | KG | confirmed 2026-12-04; both in alpha.11; explorer documented X8's interim rule (`dccec88d`, corrected `7b77eb02`); X8's `contributing_sources` part fixed in the 2026-12-05 build, absorbed (`33becc33`); X9 breaking for the strain's gene ids |
+| Explorer `list_experiments` compact rows (`cca100dc`, `91ffd3b9`) | template, on next explorer bump | from hli_non_med4 gaps: MCP rows carry `first_author` (full `authors` verbose-only) and omit zero / empty rollups; page 50 rows at a time (80 still exceed the MCP limit) |
 | Explorer rename (`fa0cbe34`) | template, on next explorer bump | `discussed_by_publication` rows say `organism_name` (was `organism`); hli `evaluation/scripts/01_source_comparison.py` lines 128 and 133 read `r.organism` |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | done (E3 flag; twin rule by hand, `paralog_aware` off) |
@@ -1281,6 +1282,14 @@ build of 2026-12-02T16:09Z.
 - **For the template:** the same rule belongs in the research skill (a
   missing KO, module step or eggNOG group on a Cyanorak-sequence gene is not
   a negative; check `sequence_source` in `gene_details`).
+- **Explorer (2026-12-05): the `contributing_sources` part is fixed and
+  absorbed.** KG `a44993e8` (build 2026-12-05T16:30Z) lists `ncbi` only for
+  genes with an NCBI record and `eggnog` only for an eggNOG-mapper hit.
+  Checked live: Cyanorak-sequence genes listing `ncbi` 23,723 → 273,
+  `eggnog` without a seed 2,410 → 0; PMM0815 reads `['cyanorak']`. Absorbed
+  as explorer `33becc33` (one golden, Lucene scores only; all suites green).
+  So `contributing_sources` now tells these genes apart; the annotation
+  itself still waits for alpha.11.
 
 ### X9. Complete genome for Synechococcus elongatus PCC 7942
 
@@ -1492,6 +1501,23 @@ only the research rule and points there. Short additions, in this release:
   the build stamp and warns on `-dirty`. 10 new tests (78 in all).
 
 ## Analyses (passed on; not template work)
+
+- **hli_non_med4 gaps (2026-12-04), explorer side:**
+  - `list_experiments` overflow (`organism="Prochlorococcus", limit=80` was
+    111k chars): fixed in explorer `cca100dc` / `91ffd3b9`. MCP rows now carry
+    `first_author` (full `authors` with `verbose=True`) and leave out
+    not-applicable fields (zero clustering / DM / metabolomics counts, empty
+    partner / background lists, `timepoints` on single-time-point
+    experiments). 80 rows are 78.7k chars, still just over the ~25k-token MCP
+    limit, so page 50 at a time (59.6k chars) after a `summary=True` call;
+    140 Prochlorococcus experiments = 3 pages. Python `list_experiments` is
+    unchanged. Breaking for MCP readers of `authors` or zero counts.
+  - The 8 Cyanorak-annotated hli genes without eggNOG groups are X8; the
+    PCC 7942 `H6G84_` tags are X9 (remap after alpha.11).
+  - The KG-data notes (Psb34 "high ligh-induced" spelling, 13 bare
+    "chlorophyll a/b-binding protein" genes, MIT9301 thermal experiment with
+    no DE table, ferrochelatase in an "hli" eggNOG group) are not filed with
+    the KG yet; the analysis decides whether any needs a KG ask.
 
 - **hli, Steglich 2006 (X6, 2026-12-02):** the KG rebuilt this table from the
   paper's PDF (the old one marked every ≥ 2-fold ratio). 33 of hli's committed
