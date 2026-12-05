@@ -67,6 +67,13 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max
 <text x="20" y="510" class="small">Replaces the earlier rule, whose "general" and "moves in nearly everything" readings could both apply at once,</text>
 <text x="20" y="528" class="small">while some results (e.g. 42% vs 44%) fitted none.</text>
 </svg>
+<h3>What gets counted at each level</h3>
+<table><tr><th>Level</th><th>What it is</th><th>How it becomes one call</th><th>Example</th></tr>
+<tr><td>Time point</td><td>one sampling time in one experiment</td><td>testable if at least 10 genes changed in that direction; gives one p-value</td><td>MIT9313 nitrogen at 3, 6, 12 and 48 h</td></tr>
+<tr><td>Experiment</td><td>one treatment vs its control</td><td>smallest time-point p × number of testable time points; then corrected across all experiments</td><td>MIT9313 nitrogen: 4 time points → 1 call</td></tr>
+<tr><td>Unit</td><td>experiments that share one control count together</td><td>smallest experiment p × number of experiments in the unit</td><td>MIT9312 HDPE + PVC leachate (one control) → 1 unit</td></tr>
+<tr><td>Stress kind</td><td>salt, darkness, nitrogen, iron, phosphorus, DNA damage, plastic</td><td>smallest unit p × number of units in the kind; "up" if that passes</td><td>plastic: MIT9312 unit + NATL2A unit → 1 kind call</td></tr></table>
+<p>Step 1 and step 2 count <b>kinds</b>. Step 3 counts <b>units</b>, because it compares stress with not-stress and there are only seven kinds. Time points never count on their own: they are folded into their experiment first, so a long time course gets no extra chances.</p>
 <h2>Can it work? (checks done)</h2>
 <ul><li><b>hli set:</b> 236 genes in 15 strains, from three routes, plus 10 extra genes found in the checks (a misnamed PCC 7942 gene, domain-carrying candidates, 4 short copies inside hli gene blocks). Six uncertain short genes are held out and tried as a sensitivity check.</li>
 <li><b>Second prediction:</b> every Prochlorococcus strain has exactly 4 hli genes shared with Synechococcus, all single-copy; it must be read pooled across strains, and "shared" cannot be separated from "single-copy".</li>
