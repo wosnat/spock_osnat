@@ -24,3 +24,25 @@ Dispositions are *awaiting the researcher* unless marked otherwise; the suggesti
 | R14 | Note | BH family membership and raw-p start not stated; axenic darkness in shares unstated | Family = every kept target experiment incl. unclear and axenic darkness; raw p → Bonferroni → BH; axenic darkness out of the shares | applied in proposal.md (clarification) |
 | R15 | Note | Ribosomal "questioned" has no action; "down" handling unstated | Flag "possibly growth-linked"; state that down counts as "not up" | applied in proposal.md (clarification) |
 | R16 | Note | P2 alternative explanations: conserved groups may be functionally specialised; Pro-only mixes core and accessory groups | Add caveats; report core-Pro-only and accessory groups separately | applied in proposal.md (caveat + extra breakdown) |
+
+# Proposal critical review — pass 2 (delta)
+
+Reviewer: fresh `proposal-critic` agent, interpretation lens, 2026-12-05, over the changes for decisions 5.26–5.36 and R11–R16. Read: proposal.md, decisions_log.md, proposal_critical_review.md, spike/data/og_sizes.csv; explorer docs for gene_set_enrichment. No expression data opened; no files written (git status: only usage/ logs modified, as before the pass).
+
+Verdict (reviewer): three Blockers, each a small text fix — random-set/block calibration read after correction cannot fail (D1); MED4 light conditions collapse into one unit (D2); "not measured" defined two ways (D3). Most important Concern: the gene-level shuffle in prediction 2 ignores the group structure (D4).
+
+| # | Severity | Finding (reviewer, condensed verbatim) | Suggestion to researcher | Disposition |
+|---|---|---|---|---|
+| D1 | Blocker | Random sets/blocks compared to 5% after BH over ~20 units: per-unit rate ≈ 0.25% under the null, so a too-loose test still stays under 10%; "far above" has no number | Calibrate on unit p before BH (share of random-set units with p < 0.05: expect ≤ 5%, fail > 10%); blocks flagged if > 2× the random-set rate or > 10% | awaiting researcher |
+| D2 | Blocker | MED4 light conditions share one dark control → one unit under 5.29; "3 of 4 conditions" cannot be read | Known-answer check read per experiment (Simes over time points), BH over the 4 conditions, outside the unit rule | awaiting researcher |
+| D3 | Blocker | Described part: "not measured = absent from its tables" vs step 4: absence in significant-only tables = not significant | Use the step-4 definition in the described part | to apply (clarification) |
+| D4 | Concern | P2 gene-level within-strain shuffle breaks tandem-copy clusters and repeated shared groups → anti-conservative p | Group-level shuffle (22 groups, 4 labelled shared; C(22,4) = 7,315 arrangements) as the reading's p, gene-level as nominal | awaiting researcher |
+| D5 | Concern | "Testable kind/unit" undefined; power floor has no action; uninterpretable / below-floor / no testable time point could count as "not up" | Unit testable = ≥1 testable time point, marker pass (or no marker), above power floor; kind testable if ≥1 unit is; untestable units out of both Fisher sides | awaiting researcher |
+| D6 | Concern | Without MIT9313: ~6 stress vs 2 not-stress units (min p 1/28); not-stress side may shrink under the 10-gene rule; 5 of ~7 not-stress units are MIT9313 (9 hli genes, low power); no tie-break | Fewer than 3 testable not-stress units → "stress selectivity not testable"; with-MIT9313 is the headline, without is a robustness label; power floor on both sides | awaiting researcher |
+| D7 | Concern | P2 gene score per experiment conflicts with units (plastic, UV + mitomycin C double-counted); axenic darkness and uninterpretable experiments unstated | Score per unit, each unit weighing the same; axenic darkness and uninterpretable experiments left out | awaiting researcher |
+| D8 | Concern | Described part: 11 ungrouped genes in og_sizes.csv include 5 kind-B genes (proposal says 6); smaller groups are 9, not 10 | 6 ungrouped hli genes (+5 kind B in the sensitivity view only); 9 smaller groups | to apply (correction; 9 verified in og_sizes.csv) |
+| D9 | Concern | Agreement summary undefined (metric, pairs, not-measured, unit cell value, mixed calls); "stress-only" in MIT9313 depends on small not-stress tables | Pairs within one strain; cells where both measured; agreement = same call among cells where ≥1 gene called up/down; unit cell up if up at any kept time point, down if only down, "mixed" shown; limit stated | awaiting researcher |
+| D10 | Note | NATL2A has 2 stress kinds after 5.28, not 3 | "strains with more than one stress kind (MIT9313 3, NATL2A 2)" | to apply |
+| D11 | Note | Unit and kind families can disagree; MED4 family unstated | State which call each reading uses; MED4 corrected in its own family | to apply |
+| D12 | Note | Simes needs every time point's raw p: include_nonsignificant=True; tool's p_adjust ignored | State it | to apply |
+| D13 | Note | Deliverables miss power-floor table, control results, with/without-MIT9313 Fisher, kind-call table | Add them | to apply |
