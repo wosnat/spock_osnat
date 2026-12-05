@@ -55,3 +55,30 @@ The Plan dialog, step by step. Facts tagged [KG] come from knowledge-graph queri
 | 3.5 | Comparisons sorted into stress (salt, extended darkness, phosphorus, nitrogen deprivation, iron starvation, UV, mitomycin C, phage, plastic leachate), not stress (coculture, nitrite or urea as N source, added chitosan or viral organic matter, free-living vs biofilm, dark-tolerant line) and unclear, reported apart (elevated CO2, iron re-added, phosphate-regulator mutants). Mitomycin C vs UV (treatment vs treatment) left out | Claude proposed, researcher agreed | "General" is judged against the stress group; the unclear group cannot tip the answer |
 | 3.6 | Second prediction, stated before any target data are seen: in Prochlorococcus strains other than MED4, hli genes in Prochlorococcus-only ortholog groups go up under stress more often than hli genes in groups shared with Synechococcus/Cyanobium | researcher (Claude proposed) | Tests the MED4 responder / quiet split on strains that analysis never looked at |
 | 3.7 | The two groups are defined from annotation alone (ortholog-group breadth; copy number in the genome as a second label). Membership by MED4 cluster is a cross-check only. Synechococcus is described, not tested, because all its hli groups are shared by definition | Claude proposed, researcher agreed | Keeps the run fresh; nothing taken from the earlier analysis's labels |
+
+## Step 4 — can the approach work?
+
+Throwaway checks in spike/ (scripts 04–06). Only annotation and control genes were looked at; no hli result in a target strain was opened.
+
+**Facts the step relies on**
+- [KG] hli set (core): 226 genes in 15 strains. In every Prochlorococcus strain exactly 4 hli genes sit in groups shared with Synechococcus/Cyanobium; the rest (5 in MIT9303 and MIT9313, up to 37 in NATL1A; 140 in all) are in Prochlorococcus-only groups. All 32 shared genes are single-copy; 88 of the 140 Prochlorococcus-only genes have another copy in the same group. Group breadth and copy number therefore cannot be separated, as in MED4.
+- [KG] Candidates outside the core: 16 genes. Five carry the chlorophyll a/b-binding domain and sit in an eggNOG hli group or carry the hli-type domain (PCC 7942: 3; NATL2A: 1; PCC 7002: 1). Eleven are 33–37 amino acids with no domain call (four "hypothetical protein" in an eggNOG hli group, seven bare "chlorophyll a/b-binding protein" with newer locus tags). A PCC 7942 "ferrochelatase" of 54 amino acids in an eggNOG hli group stays excluded.
+- [KG] Control genes found by name in every strain: chaperones (8–14 per strain; Cyanorak chaperone category in Cyanorak strains), DNA-repair genes (recA, lexA, umuC/D, recN), phosphate (pst/pho), nitrogen (glnA, glnB, amt, ntcA, glsF, pipX, urtA) and iron (isiB / idiA / isiA) markers. The stress-specific markers are listed in their own stress tables: DNA damage 4 of 5 (MIT0604), nitrogen 7 of 7 (MIT9313), iron 2 of 2 (MIT9313), phosphate 6 of 10 (MIT9313), 11 of 12 early / 1 of 12 late (WH8102).
+- [KG] Table checks on the control genes and genome-wide counts:
+  - Syn9 phage microarrays (WH7803, WH8102, WH8109): at most 14 genes called up at any time point and up to 85–92% of the genome down. Up tests are mostly impossible; down tests sit in a genome-wide collapse.
+  - NATL2A phosphorus (both): the table holds 34 genes picked by the authors as phosphorus-related, so hli is absent by design — cannot be tested.
+  - MIT9313 phosphate: the table lists genes significant at 24 h (176), reported at every time point; only 24 h can be read fairly.
+  - Plastic leachate (MIT9312, NATL2A): the tables list genes significant for either leachate.
+  - NATL2A axenic extended darkness: the dark libraries lose most transcripts (889–1834 of 2198 genes detected at 40–48 h); the KG flags fold changes inflated at low counts. The coculture version has no such caveat.
+  - Several small tables: MIT9313 iron starvation (97 genes; 3–9 up at some time points), CO2 tables (12–102 genes), MIT9303 chitosan (25), NATL2A coculture (0 up at some time points).
+  - MED4 light onset (the known-answer check): 13 of MED4's 23 hli genes are in the table, which lists genes significant in any of the six light conditions.
+
+**Proposed (awaiting OK)**
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 4.1 | Add the 5 candidates that carry the chlorophyll a/b-binding domain to the hli set; leave the 11 short domain-less candidates out, and re-run with them in as a sensitivity check | Claude proposed, awaiting OK | Domain + group evidence vs a bare annotation |
+| 4.2 | Drop NATL2A phosphorus (both) and the WH8102 ptrA mutant table | Claude proposed, awaiting OK | hli absent by design (author-picked subsets) |
+| 4.3 | MIT9313 phosphate: read only the 24 h time point | Claude proposed, awaiting OK | The table was chosen by 24 h significance |
+| 4.4 | Phage: keep, but expect mostly "too few genes up to test"; read down calls only beside the genome-wide share | Claude proposed, awaiting OK | 85–92% of the genome goes down |
+| 4.5 | NATL2A extended darkness: the coculture experiment is the main reading; the axenic one is reported with its caveat | Claude proposed, awaiting OK | Axenic dark libraries lost most transcripts |

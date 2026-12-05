@@ -1,0 +1,600 @@
+organism,kind,query,locus_tag,gene_name,product
+Prochlorococcus AS9601,phosphorus,pstS,A9601_07741,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus AS9601,phosphorus,pstC,A9601_07751,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus AS9601,phosphorus,pstA,A9601_00341,PSTA,3-phosphoserine transaminase
+Prochlorococcus AS9601,phosphorus,pstA,A9601_07761,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus AS9601,phosphorus,pstB,A9601_07771,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus AS9601,nitrogen,glnA,A9601_09401,glnA,"glutamine synthetase, type I"
+Prochlorococcus AS9601,nitrogen,glnB,A9601_16651,glnB,nitrogen regulatory protein P-II
+Prochlorococcus AS9601,nitrogen,amt1,A9601_02851,amt1,ammonium transporter
+Prochlorococcus AS9601,nitrogen,ntcA,A9601_02681,ntcA,global nitrogen regulatory protein
+Prochlorococcus AS9601,nitrogen,glsF,A9601_17161,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus AS9601,nitrogen,pipX,A9601_04441,pipX,PII interaction protein X
+Prochlorococcus AS9601,nitrogen,urtA,A9601_08881,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus AS9601,iron,isiB,A9601_13641,isiB,flavodoxin
+Prochlorococcus AS9601,DNA damage,recA,A9601_17691,recA,recombinase A
+Prochlorococcus AS9601,DNA damage,lexA,A9601_14611,lexA,SOS-response transcriptional repressor
+Prochlorococcus AS9601,DNA damage,umuC,A9601_09231,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus AS9601,DNA damage,umuD,A9601_09241,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus AS9601,DNA damage,recN,A9601_19221,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus AS9601,chaperones_by_name,dnaK,A9601_09641,dnaK2,chaperone protein DnaK
+Prochlorococcus AS9601,chaperones_by_name,dnaK,A9601_19141,dnaK3,chaperone protein DnaK
+Prochlorococcus AS9601,chaperones_by_name,dnaJ,A9601_00161,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus AS9601,chaperones_by_name,groES,A9601_16391,groES,co-chaperonin GroES
+Prochlorococcus AS9601,chaperones_by_name,groL,A9601_05071,groL2,chaperonin GroEL
+Prochlorococcus AS9601,chaperones_by_name,groL,A9601_16381,groL1,chaperonin GroEL
+Prochlorococcus AS9601,chaperones_by_name,clpB,A9601_06361,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus AS9601,chaperones_by_name,htpG,A9601_09601,htpG,molecular chaperone HtpG
+Prochlorococcus AS9601,chaperones_by_name,grpE,A9601_00151,grpE,chaperone protein GrpE
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_00151,grpE,chaperone protein GrpE
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_02291,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_05021,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_06121,raf,alpha-carboxysome RuBisCO assembly factor
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_06361,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_08891,ureG,urease accessory protein UreG
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_08901,ureF,urease accessory protein UreF
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_08911,ureE,urease accessory protein UreE
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_08921,ureD,urease accessory protein UreD
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_09601,htpG,molecular chaperone HtpG
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_16381,groL1,chaperonin GroEL
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_16391,groES,co-chaperonin GroES
+Prochlorococcus AS9601,chaperones_cyanorak_D4,D.4,A9601_18661,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus MIT0604,phosphorus,pstS,EW14_0802,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT0604,phosphorus,pstS,EW14_1294,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT0604,phosphorus,pstC,EW14_0803,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus MIT0604,phosphorus,pstA,EW14_0035,PSTA,3-phosphoserine transaminase
+Prochlorococcus MIT0604,phosphorus,pstA,EW14_0804,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus MIT0604,phosphorus,pstB,EW14_0805,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus MIT0604,nitrogen,glnA,EW14_0971,glnA,"glutamine synthetase, type I"
+Prochlorococcus MIT0604,nitrogen,glnB,EW14_1803,glnB,nitrogen regulatory protein P-II
+Prochlorococcus MIT0604,nitrogen,amt1,EW14_0307,amt1,ammonium transporter
+Prochlorococcus MIT0604,nitrogen,ntcA,EW14_0291,ntcA,global nitrogen regulatory protein
+Prochlorococcus MIT0604,nitrogen,glsF,EW14_1851,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus MIT0604,nitrogen,pipX,EW14_0431,pipX,PII interaction protein X
+Prochlorococcus MIT0604,nitrogen,urtA,EW14_0917,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus MIT0604,iron,isiB,EW14_1420,isiB,flavodoxin
+Prochlorococcus MIT0604,DNA damage,recA,EW14_1920,recA,recombinase A
+Prochlorococcus MIT0604,DNA damage,lexA,EW14_1561,lexA,SOS-response transcriptional repressor
+Prochlorococcus MIT0604,DNA damage,umuC,EW14_0953,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus MIT0604,DNA damage,umuD,EW14_0954,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus MIT0604,DNA damage,recN,EW14_2082,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus MIT0604,chaperones_by_name,dnaK,EW14_0995,dnaK2,chaperone protein DnaK
+Prochlorococcus MIT0604,chaperones_by_name,dnaK,EW14_2074,dnaK3,chaperone protein DnaK
+Prochlorococcus MIT0604,chaperones_by_name,dnaJ,EW14_0017,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus MIT0604,chaperones_by_name,groES,EW14_1777,groES,co-chaperonin GroES
+Prochlorococcus MIT0604,chaperones_by_name,groL,EW14_0494,groL2,chaperonin GroEL
+Prochlorococcus MIT0604,chaperones_by_name,groL,EW14_1776,groL1,chaperonin GroEL
+Prochlorococcus MIT0604,chaperones_by_name,htpG,EW14_0991,htpG,molecular chaperone HtpG
+Prochlorococcus MIT0604,chaperones_by_name,grpE,EW14_0016,grpE,chaperone protein GrpE
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0016,grpE,chaperone protein GrpE
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0254,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0489,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0602,raf,alpha-carboxysome RuBisCO assembly factor
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0918,ureG,urease accessory protein UreG
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0919,ureF,urease accessory protein UreF
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0920,ureE,urease accessory protein UreE
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0921,ureD,urease accessory protein UreD
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_0991,htpG,molecular chaperone HtpG
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_1776,groL1,chaperonin GroEL
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_1777,groES,co-chaperonin GroES
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_2025,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus MIT0604,chaperones_cyanorak_D4,D.4,EW14_50003,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9301,phosphorus,pstS,P9301_07741,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT9301,phosphorus,pstS,P9301_12391,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT9301,phosphorus,pstC,P9301_07751,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9301,phosphorus,pstA,P9301_00341,PSTA,3-phosphoserine transaminase
+Prochlorococcus MIT9301,phosphorus,pstA,P9301_07761,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9301,phosphorus,pstB,P9301_07771,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus MIT9301,phosphorus,phoB,P9301_12431,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Prochlorococcus MIT9301,phosphorus,phoR,P9301_12411,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Prochlorococcus MIT9301,nitrogen,glnA,P9301_09391,glnA,"glutamine synthetase, type I"
+Prochlorococcus MIT9301,nitrogen,glnB,P9301_16531,glnB,nitrogen regulatory protein P-II
+Prochlorococcus MIT9301,nitrogen,amt1,P9301_02861,amt1,ammonium transporter
+Prochlorococcus MIT9301,nitrogen,ntcA,P9301_02691,ntcA,global nitrogen regulatory protein
+Prochlorococcus MIT9301,nitrogen,glsF,P9301_17041,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus MIT9301,nitrogen,pipX,P9301_04131,pipX,PII interaction protein X
+Prochlorococcus MIT9301,nitrogen,urtA,P9301_08861,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus MIT9301,iron,isiB,P9301_13731,isiB,flavodoxin
+Prochlorococcus MIT9301,DNA damage,recA,P9301_17531,recA,recombinase A
+Prochlorococcus MIT9301,DNA damage,lexA,P9301_14471,lexA,SOS-response transcriptional repressor
+Prochlorococcus MIT9301,DNA damage,umuC,P9301_09211,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus MIT9301,DNA damage,umuD,P9301_09221,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus MIT9301,DNA damage,recN,P9301_19031,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus MIT9301,chaperones_by_name,dnaK,P9301_09621,dnaK2,chaperone protein DnaK
+Prochlorococcus MIT9301,chaperones_by_name,dnaK,P9301_18951,dnaK3,chaperone protein DnaK
+Prochlorococcus MIT9301,chaperones_by_name,dnaJ,P9301_00161,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus MIT9301,chaperones_by_name,groES,P9301_16271,groES,co-chaperonin GroES
+Prochlorococcus MIT9301,chaperones_by_name,groL,P9301_04761,groL2,chaperonin GroEL
+Prochlorococcus MIT9301,chaperones_by_name,groL,P9301_16261,groL1,chaperonin GroEL
+Prochlorococcus MIT9301,chaperones_by_name,clpB,P9301_06061,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9301,chaperones_by_name,htpG,P9301_09581,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9301,chaperones_by_name,grpE,P9301_00151,grpE,chaperone protein GrpE
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_00151,grpE,chaperone protein GrpE
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_02311,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_04711,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_05821,raf,alpha-carboxysome RuBisCO assembly factor
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_06061,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_08871,ureG,urease accessory protein UreG
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_08881,ureF,urease accessory protein UreF
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_08891,ureE,urease accessory protein UreE
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_08901,ureD,urease accessory protein UreD
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_09581,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_16261,groL1,chaperonin GroEL
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_16271,groES,co-chaperonin GroES
+Prochlorococcus MIT9301,chaperones_cyanorak_D4,D.4,P9301_18471,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus MIT9303,phosphorus,pstS,P9303_11081,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT9303,phosphorus,pstS,P9303_17591,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT9303,phosphorus,pstC,P9303_15191,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9303,phosphorus,pstA,P9303_00431,PSTA,3-phosphoserine transaminase
+Prochlorococcus MIT9303,phosphorus,pstA,P9303_15201,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9303,phosphorus,pstB,P9303_15211,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus MIT9303,phosphorus,phoR,P9303_11101,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Prochlorococcus MIT9303,phosphorus,ptrA,P9303_11071,ptrA,"transcriptional phosphate regulator, Crp family"
+Prochlorococcus MIT9303,nitrogen,glnA,P9303_16421,glnA,"glutamine synthetase, type I"
+Prochlorococcus MIT9303,nitrogen,glnB,P9303_04671,glnB,nitrogen regulatory protein P-II
+Prochlorococcus MIT9303,nitrogen,amt1,P9303_24801,amt1,ammonium transporter
+Prochlorococcus MIT9303,nitrogen,ntcA,P9303_24561,ntcA,global nitrogen regulatory protein
+Prochlorococcus MIT9303,nitrogen,glsF,P9303_23581,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus MIT9303,nitrogen,pipX,P9303_21491,pipX,PII interaction protein X
+Prochlorococcus MIT9303,nitrogen,urtA,P9303_29741,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus MIT9303,iron,isiB,P9303_14081,isiB,flavodoxin
+Prochlorococcus MIT9303,DNA damage,recA,P9303_22971,recA,recombinase A
+Prochlorococcus MIT9303,DNA damage,lexA,P9303_19141,lexA,SOS-response transcriptional repressor
+Prochlorococcus MIT9303,DNA damage,umuC,P9303_15961,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus MIT9303,DNA damage,umuD,P9303_16001,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus MIT9303,DNA damage,recN,P9303_30201,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus MIT9303,chaperones_by_name,dnaK,P9303_15181,dnaK2,chaperone protein DnaK
+Prochlorococcus MIT9303,chaperones_by_name,dnaK,P9303_30041,dnaK3,chaperone protein DnaK
+Prochlorococcus MIT9303,chaperones_by_name,dnaJ,P9303_00211,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus MIT9303,chaperones_by_name,groES,P9303_RS02295,groES,co-chaperonin GroES
+Prochlorococcus MIT9303,chaperones_by_name,groL,P9303_05041,groL1,chaperonin GroEL
+Prochlorococcus MIT9303,chaperones_by_name,groL,P9303_06501,groL2,chaperonin GroEL
+Prochlorococcus MIT9303,chaperones_by_name,clpB,P9303_18321,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9303,chaperones_by_name,htpG,P9303_15251,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9303,chaperones_by_name,grpE,P9303_00201,grpE,chaperone protein GrpE
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_00201,grpE,chaperone protein GrpE
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_00681,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_03841,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_05041,groL1,chaperonin GroEL
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_06441,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_08161,raf,alpha-carboxysome RuBisCO assembly factor
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_15251,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_18321,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_29751,ureG,urease accessory protein UreG
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_29761,ureF,urease accessory protein UreF
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_29771,ureE,urease accessory protein UreE
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_29781,ureD,urease accessory protein UreD
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_50006,,putative gram-negative pili assembly chaperone
+Prochlorococcus MIT9303,chaperones_cyanorak_D4,D.4,P9303_RS02295,groES,co-chaperonin GroES
+Prochlorococcus MIT9312,phosphorus,pstS,PMT9312_0722,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT9312,phosphorus,pstC,PMT9312_0727,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9312,phosphorus,pstA,PMT9312_0035,PSTA,3-phosphoserine transaminase
+Prochlorococcus MIT9312,phosphorus,pstA,PMT9312_0728,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9312,phosphorus,pstB,PMT9312_0729,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus MIT9312,phosphorus,phoB,PMT9312_0717,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Prochlorococcus MIT9312,phosphorus,phoR,PMT9312_0718,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Prochlorococcus MIT9312,nitrogen,glnA,PMT9312_0880,glnA,"glutamine synthetase, type I"
+Prochlorococcus MIT9312,nitrogen,glnB,PMT9312_1556,glnB,nitrogen regulatory protein P-II
+Prochlorococcus MIT9312,nitrogen,amt1,PMT9312_0265,amt1,ammonium transporter
+Prochlorococcus MIT9312,nitrogen,ntcA,PMT9312_0248,ntcA,global nitrogen regulatory protein
+Prochlorococcus MIT9312,nitrogen,glsF,PMT9312_1604,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus MIT9312,nitrogen,pipX,PMT9312_0389,pipX,PII interaction protein X
+Prochlorococcus MIT9312,nitrogen,urtA,PMT9312_0829,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus MIT9312,iron,isiB,PMT9312_1272,isiB,flavodoxin
+Prochlorococcus MIT9312,DNA damage,recA,PMT9312_1654,recA,recombinase A
+Prochlorococcus MIT9312,DNA damage,lexA,PMT9312_1356,lexA,SOS-response transcriptional repressor
+Prochlorococcus MIT9312,DNA damage,umuC,PMT9312_0862,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus MIT9312,DNA damage,umuD,PMT9312_0863,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus MIT9312,DNA damage,recN,PMT9312_1805,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus MIT9312,chaperones_by_name,dnaK,PMT9312_0903,dnaK2,chaperone protein DnaK
+Prochlorococcus MIT9312,chaperones_by_name,dnaK,PMT9312_1797,dnaK3,chaperone protein DnaK
+Prochlorococcus MIT9312,chaperones_by_name,dnaJ,PMT9312_0017,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus MIT9312,chaperones_by_name,groES,PMT9312_1530,groES,co-chaperonin GroES
+Prochlorococcus MIT9312,chaperones_by_name,groL,PMT9312_0451,groL2,chaperonin GroEL
+Prochlorococcus MIT9312,chaperones_by_name,groL,PMT9312_1529,groL1,chaperonin GroEL
+Prochlorococcus MIT9312,chaperones_by_name,htpG,PMT9312_0899,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9312,chaperones_by_name,grpE,PMT9312_0016,grpE,chaperone protein GrpE
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0016,grpE,chaperone protein GrpE
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0213,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0446,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0556,raf,alpha-carboxysome RuBisCO assembly factor
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0580,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0830,ureG,urease accessory protein UreG
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0831,ureF,urease accessory protein UreF
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0832,ureE,urease accessory protein UreE
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0833,ureD,urease accessory protein UreD
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_0899,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_1529,groL1,chaperonin GroEL
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_1530,groES,co-chaperonin GroES
+Prochlorococcus MIT9312,chaperones_cyanorak_D4,D.4,PMT9312_1749,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus MIT9313,phosphorus,pstS,PMT0508,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT9313,phosphorus,pstS,PMT0993,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus MIT9313,phosphorus,pstC,PMT0702,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9313,phosphorus,pstA,PMT0043,PSTA,3-phosphoserine transaminase
+Prochlorococcus MIT9313,phosphorus,pstA,PMT0701,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus MIT9313,phosphorus,pstB,PMT0700,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus MIT9313,phosphorus,phoB,PMT0994,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Prochlorococcus MIT9313,phosphorus,phoR,PMT_0995,phoR,"two component sensor histidine kinase fragment, likely pseudogene"
+Prochlorococcus MIT9313,phosphorus,phoR,PMT_0996,phoR,"two component sensor histidine kinase fragment, likely pseudogene"
+Prochlorococcus MIT9313,phosphorus,phoR,PMT_0997,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Prochlorococcus MIT9313,nitrogen,glnA,PMT0601,glnA,"glutamine synthetase, type I"
+Prochlorococcus MIT9313,nitrogen,glnB,PMT1481,glnB,nitrogen regulatory protein P-II
+Prochlorococcus MIT9313,nitrogen,amt1,PMT1853,amt1,ammonium transporter
+Prochlorococcus MIT9313,nitrogen,ntcA,PMT1831,ntcA,global nitrogen regulatory protein
+Prochlorococcus MIT9313,nitrogen,glsF,PMT1777,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus MIT9313,nitrogen,pipX,PMT0205,pipX,PII interaction protein X
+Prochlorococcus MIT9313,nitrogen,urtA,PMT2229,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus MIT9313,iron,isiB,PMT0801,isiB,flavodoxin
+Prochlorococcus MIT9313,iron,idiA,PMT0287,idiA2,iron deficiency-induced protein A
+Prochlorococcus MIT9313,DNA damage,recA,PMT1727,recA,recombinase A
+Prochlorococcus MIT9313,DNA damage,lexA,PMT0380,lexA,SOS-response transcriptional repressor
+Prochlorococcus MIT9313,DNA damage,umuC,PMT0638,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus MIT9313,DNA damage,umuD,PMT0635,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus MIT9313,DNA damage,recN,PMT2271,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus MIT9313,chaperones_by_name,dnaK,PMT0703,dnaK2,chaperone protein DnaK
+Prochlorococcus MIT9313,chaperones_by_name,dnaK,PMT2255,dnaK3,chaperone protein DnaK
+Prochlorococcus MIT9313,chaperones_by_name,dnaJ,PMT0022,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus MIT9313,chaperones_by_name,groES,PMT1450,groES,co-chaperonin GroES
+Prochlorococcus MIT9313,chaperones_by_name,groL,PMT1334,groL2,chaperonin GroEL
+Prochlorococcus MIT9313,chaperones_by_name,groL,PMT1449,groL1,chaperonin GroEL
+Prochlorococcus MIT9313,chaperones_by_name,clpB,PMT0449,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9313,chaperones_by_name,htpG,PMT0696,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9313,chaperones_by_name,grpE,PMT0021,grpE,chaperone protein GrpE
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT0021,grpE,chaperone protein GrpE
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT0061,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT0449,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT0498,,putative gram-negative pili assembly chaperone
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT0696,htpG,molecular chaperone HtpG
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT1198,raf,alpha-carboxysome RuBisCO assembly factor
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT1340,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT1449,groL1,chaperonin GroEL
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT1450,groES,co-chaperonin GroES
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT1551,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT2230,ureG,urease accessory protein UreG
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT2231,ureF,urease accessory protein UreF
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT2232,ureE,urease accessory protein UreE
+Prochlorococcus MIT9313,chaperones_cyanorak_D4,D.4,PMT2233,ureD,urease accessory protein UreD
+Prochlorococcus NATL1A,phosphorus,pstS,NATL1_11521,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus NATL1A,phosphorus,pstC,NATL1_09841,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus NATL1A,phosphorus,pstA,NATL1_00331,PSTA,3-phosphoserine transaminase
+Prochlorococcus NATL1A,phosphorus,pstA,NATL1_09831,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus NATL1A,phosphorus,pstB,NATL1_09821,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus NATL1A,phosphorus,phoB,NATL1_11471,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Prochlorococcus NATL1A,phosphorus,phoR,NATL1_11481,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Prochlorococcus NATL1A,phosphorus,ptrA,NATL1_11461,ptrA,"transcriptional phosphate regulator, Crp family"
+Prochlorococcus NATL1A,nitrogen,glnA,NATL1_07731,glnA,"glutamine synthetase, type I"
+Prochlorococcus NATL1A,nitrogen,glnB,NATL1_18621,glnB,nitrogen regulatory protein P-II
+Prochlorococcus NATL1A,nitrogen,amt1,NATL1_03411,amt1,ammonium transporter
+Prochlorococcus NATL1A,nitrogen,ntcA,NATL1_03241,ntcA,global nitrogen regulatory protein
+Prochlorococcus NATL1A,nitrogen,glsF,NATL1_19531,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus NATL1A,nitrogen,pipX,NATL1_04451,pipX,PII interaction protein X
+Prochlorococcus NATL1A,nitrogen,urtA,NATL1_19191,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus NATL1A,iron,isiB,NATL1_16491,isiB,flavodoxin
+Prochlorococcus NATL1A,DNA damage,recA,NATL1_20071,recA,recombinase A
+Prochlorococcus NATL1A,DNA damage,lexA,NATL1_16801,lexA,SOS-response transcriptional repressor
+Prochlorococcus NATL1A,DNA damage,umuC,NATL1_09431,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus NATL1A,DNA damage,umuD,NATL1_09441,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus NATL1A,DNA damage,recN,NATL1_21971,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus NATL1A,chaperones_by_name,dnaK,NATL1_09851,dnaK2,chaperone protein DnaK
+Prochlorococcus NATL1A,chaperones_by_name,dnaK,NATL1_21861,dnaK3,chaperone protein DnaK
+Prochlorococcus NATL1A,chaperones_by_name,dnaJ,NATL1_00161,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus NATL1A,chaperones_by_name,groES,NATL1_18371,groES,co-chaperonin GroES
+Prochlorococcus NATL1A,chaperones_by_name,groL,NATL1_05061,groL2,chaperonin GroEL
+Prochlorococcus NATL1A,chaperones_by_name,groL,NATL1_18361,groL1,chaperonin GroEL
+Prochlorococcus NATL1A,chaperones_by_name,clpB,NATL1_06361,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus NATL1A,chaperones_by_name,htpG,NATL1_09791,htpG,molecular chaperone HtpG
+Prochlorococcus NATL1A,chaperones_by_name,grpE,NATL1_00151,grpE,chaperone protein GrpE
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_00151,grpE,chaperone protein GrpE
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_02881,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_05011,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_06111,raf,alpha-carboxysome RuBisCO assembly factor
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_06361,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_08451,,putative gram-negative pili assembly chaperone
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_09791,htpG,molecular chaperone HtpG
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_18361,groL1,chaperonin GroEL
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_18371,groES,co-chaperonin GroES
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_19201,ureG,urease accessory protein UreG
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_19211,ureF,urease accessory protein UreF
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_19221,ureE,urease accessory protein UreE
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_19231,ureD,urease accessory protein UreD
+Prochlorococcus NATL1A,chaperones_cyanorak_D4,D.4,NATL1_21261,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus NATL2A,phosphorus,pstS,PMN2A_0441,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Prochlorococcus NATL2A,phosphorus,pstC,PMN2A_0311,pstC,ABC-type phosphate transport system permease component
+Prochlorococcus NATL2A,phosphorus,pstA,PMN2A_0310,pstA,ABC-type phosphate transport system permease component
+Prochlorococcus NATL2A,phosphorus,pstA,PMN2A_1361,PSTA,3-phosphoserine transaminase
+Prochlorococcus NATL2A,phosphorus,pstB,PMN2A_0309,pstB,ABC-type phosphate transport system ATPase component
+Prochlorococcus NATL2A,phosphorus,phoB,PMN2A_0436,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Prochlorococcus NATL2A,phosphorus,phoR,PMN2A_0437,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Prochlorococcus NATL2A,phosphorus,ptrA,PMN2A_0435,ptrA,"transcriptional phosphate regulator, Crp family"
+Prochlorococcus NATL2A,nitrogen,glnA,PMN2A_0141,glnA,"glutamine synthetase, type I"
+Prochlorococcus NATL2A,nitrogen,glnB,PMN2A_0993,glnB,nitrogen regulatory protein P-II
+Prochlorococcus NATL2A,nitrogen,amt1,PMN2A_1629,amt1,ammonium transporter
+Prochlorococcus NATL2A,nitrogen,ntcA,PMN2A_1612,ntcA,global nitrogen regulatory protein
+Prochlorococcus NATL2A,nitrogen,glsF,PMN2A_1078,glsF,ferredoxin-dependent glutamate synthase
+Prochlorococcus NATL2A,nitrogen,pipX,PMN2A_1728,pipX,PII interaction protein X
+Prochlorococcus NATL2A,nitrogen,urtA,PMN2A_1048,urtA,"ABC-type urea transporter, substrate binding component"
+Prochlorococcus NATL2A,iron,isiB,PMN2A_0794,isiB,flavodoxin
+Prochlorococcus NATL2A,DNA damage,recA,PMN2A_1133,recA,recombinase A
+Prochlorococcus NATL2A,DNA damage,lexA,PMN2A_0828,lexA,SOS-response transcriptional repressor
+Prochlorococcus NATL2A,DNA damage,umuC,PMN2A_0274,umuC,"DNA polymerase V, subunit C"
+Prochlorococcus NATL2A,DNA damage,umuD,PMN2A_0275,umuD,"DNA polymerase V, subunit D"
+Prochlorococcus NATL2A,DNA damage,recN,PMN2A_1324,recN,ATP-dependent DNA repair protein RecN
+Prochlorococcus NATL2A,chaperones_by_name,dnaK,PMN2A_0312,dnaK2,chaperone protein DnaK
+Prochlorococcus NATL2A,chaperones_by_name,dnaK,PMN2A_1313,dnaK3,chaperone protein DnaK
+Prochlorococcus NATL2A,chaperones_by_name,dnaJ,PMN2A_1344,dnaJ1,DnaJ type I chaperone protein
+Prochlorococcus NATL2A,chaperones_by_name,groES,PMN2A_0969,groES,co-chaperonin GroES
+Prochlorococcus NATL2A,chaperones_by_name,groL,PMN2A_0968,groL1,chaperonin GroEL
+Prochlorococcus NATL2A,chaperones_by_name,groL,PMN2A_1783,groL2,chaperonin GroEL
+Prochlorococcus NATL2A,chaperones_by_name,clpB,PMN2A_0016,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus NATL2A,chaperones_by_name,htpG,PMN2A_0306,htpG,molecular chaperone HtpG
+Prochlorococcus NATL2A,chaperones_by_name,grpE,PMN2A_1343,grpE,chaperone protein GrpE
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_0016,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_0213,,putative gram-negative pili assembly chaperone
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_0306,htpG,molecular chaperone HtpG
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_0968,groL1,chaperonin GroEL
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_0969,groES,co-chaperonin GroES
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1049,ureG,urease accessory protein UreG
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1050,ureF,urease accessory protein UreF
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1051,ureE,urease accessory protein UreE
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1052,ureD,urease accessory protein UreD
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1255,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1343,grpE,chaperone protein GrpE
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1578,trxB,thioredoxin-disulfide reductase (NTR system)
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1778,ctaA,cytochrome oxidase biogenesis protein
+Prochlorococcus NATL2A,chaperones_cyanorak_D4,D.4,PMN2A_1886,raf,alpha-carboxysome RuBisCO assembly factor
+Synechococcus CC9311,phosphorus,pstS,sync_2920,pstS2,"ABC transporter, substrate binding protein, phosphate"
+Synechococcus CC9311,phosphorus,pstC,sync_1390,pstC,ABC-type phosphate transport system permease component
+Synechococcus CC9311,phosphorus,pstA,sync_0045,PSTA,3-phosphoserine transaminase
+Synechococcus CC9311,phosphorus,pstA,sync_1391,pstA,ABC-type phosphate transport system permease component
+Synechococcus CC9311,phosphorus,pstB,sync_1392,pstB,ABC-type phosphate transport system ATPase component
+Synechococcus CC9311,nitrogen,glnA,sync_1569,glnA,"glutamine synthetase, type I"
+Synechococcus CC9311,nitrogen,glnB,sync_2331,glnB,nitrogen regulatory protein P-II
+Synechococcus CC9311,nitrogen,amt1,sync_0293,amt1,ammonium transporter
+Synechococcus CC9311,nitrogen,ntcA,sync_0316,ntcA,global nitrogen regulatory protein
+Synechococcus CC9311,nitrogen,glsF,sync_0387,glsF,ferredoxin-dependent glutamate synthase
+Synechococcus CC9311,nitrogen,pipX,sync_0598,pipX,PII interaction protein X
+Synechococcus CC9311,nitrogen,urtA,sync_2872,urtA,"ABC-type urea transporter, substrate binding component"
+Synechococcus CC9311,iron,isiB,sync_1950,isiB,flavodoxin
+Synechococcus CC9311,iron,isiA,sync_2306,isiA,iron stress-induced chlorophyll-binding protein
+Synechococcus CC9311,iron,feoB,sync_0681,feoB,ferrous iron transporter
+Synechococcus CC9311,DNA damage,recA,sync_0443,recA,recombinase A
+Synechococcus CC9311,DNA damage,lexA,sync_0831,lexA,SOS-response transcriptional repressor
+Synechococcus CC9311,DNA damage,umuC,sync_1607,umuC,"DNA polymerase V, subunit C"
+Synechococcus CC9311,DNA damage,umuD,sync_1606,umuD,"DNA polymerase V, subunit D"
+Synechococcus CC9311,DNA damage,recN,sync_2940,recN,ATP-dependent DNA repair protein RecN
+Synechococcus CC9311,chaperones_by_name,dnaK,sync_1293,dnaK4,chaperone protein DnaK
+Synechococcus CC9311,chaperones_by_name,dnaK,sync_1389,dnaK2,chaperone protein DnaK
+Synechococcus CC9311,chaperones_by_name,dnaK,sync_2923,dnaK3,chaperone protein DnaK
+Synechococcus CC9311,chaperones_by_name,dnaJ,sync_0023,dnaJ1,DnaJ type I chaperone protein
+Synechococcus CC9311,chaperones_by_name,groES,sync_2283,groES,co-chaperonin GroES
+Synechococcus CC9311,chaperones_by_name,groL,sync_2135,groL2,chaperonin GroEL
+Synechococcus CC9311,chaperones_by_name,groL,sync_2282,groL1,chaperonin GroEL
+Synechococcus CC9311,chaperones_by_name,clpB,sync_1897,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus CC9311,chaperones_by_name,htpG,sync_1398,htpG,molecular chaperone HtpG
+Synechococcus CC9311,chaperones_by_name,grpE,sync_0022,grpE,chaperone protein GrpE
+Synechococcus CC9311,chaperones_by_name,hspA,sync_2775,hspA,small heat shock protein (HSP20) family protein
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_0022,grpE,chaperone protein GrpE
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_0064,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_1398,htpG,molecular chaperone HtpG
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_1897,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_1946,raf,alpha-carboxysome RuBisCO assembly factor
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_1951,trxB,thioredoxin-disulfide reductase (NTR system)
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2128,ctaA,cytochrome oxidase biogenesis protein
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2282,groL1,chaperonin GroEL
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2283,groES,co-chaperonin GroES
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2775,hspA,small heat shock protein (HSP20) family protein
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2873,ureG,urease accessory protein UreG
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2874,ureF,urease accessory protein UreF
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2875,ureE,urease accessory protein UreE
+Synechococcus CC9311,chaperones_cyanorak_D4,D.4,sync_2876,ureD,urease accessory protein UreD
+Synechococcus PCC 7002,phosphorus,pstS,SYNPCC7002_A2284,pstS,PstS family phosphate ABC transporter substrate-binding protein
+Synechococcus PCC 7002,phosphorus,pstC,SYNPCC7002_A2285,pstC,phosphate ABC transporter permease subunit PstC
+Synechococcus PCC 7002,phosphorus,pstA,SYNPCC7002_A2286,pstA,phosphate ABC transporter permease PstA
+Synechococcus PCC 7002,phosphorus,pstB,SYNPCC7002_A1895,pstB,phosphate ABC transporter ATP-binding protein PstB
+Synechococcus PCC 7002,phosphorus,phoB,SYNPCC7002_A0851,phoB,response regulator transcription factor
+Synechococcus PCC 7002,nitrogen,glnA,SYNPCC7002_A1630,glnA,type I glutamate--ammonia ligase
+Synechococcus PCC 7002,nitrogen,glnB,SYNPCC7002_A1285,glnB,P-II family nitrogen regulator
+Synechococcus PCC 7002,nitrogen,amt1,SYNPCC7002_A2208,amt1,ammonium transporter
+Synechococcus PCC 7002,nitrogen,amt1,SYNPCC7002_A2754,amt1,ammonium transporter
+Synechococcus PCC 7002,nitrogen,ntcA,SYNPCC7002_A1675,ntcA,global nitrogen regulator NtcA
+Synechococcus PCC 7002,nitrogen,pipX,SYNPCC7002_A1916,pipX,transcriptional coactivator PipX
+Synechococcus PCC 7002,nitrogen,urtA,SYNPCC7002_A0398,urtA,urea ABC transporter substrate-binding protein
+Synechococcus PCC 7002,iron,isiA,SYNPCC7002_A1292,isiA,chlorophyll a/b binding light-harvesting protein
+Synechococcus PCC 7002,DNA damage,recA,SYNPCC7002_A0426,recA,recombinase RecA
+Synechococcus PCC 7002,DNA damage,lexA,SYNPCC7002_A1849,lexA,transcriptional repressor LexA
+Synechococcus PCC 7002,DNA damage,recN,SYNPCC7002_A0451,recN,DNA repair protein RecN
+Synechococcus PCC 7002,chaperones_by_name,dnaK,SYNPCC7002_A0694,dnaK,molecular chaperone DnaK
+Synechococcus PCC 7002,chaperones_by_name,dnaK,SYNPCC7002_A2160,dnaK,molecular chaperone DnaK
+Synechococcus PCC 7002,chaperones_by_name,dnaK,SYNPCC7002_A2418,dnaK,molecular chaperone DnaK
+Synechococcus PCC 7002,chaperones_by_name,dnaJ,SYNPCC7002_A0693,dnaJ,molecular chaperone DnaJ
+Synechococcus PCC 7002,chaperones_by_name,groES,SYNPCC7002_A2457,groES,co-chaperone GroES
+Synechococcus PCC 7002,chaperones_by_name,groL,SYNPCC7002_A0147,groL,chaperonin GroEL
+Synechococcus PCC 7002,chaperones_by_name,groL,SYNPCC7002_A2458,groL,chaperonin GroEL
+Synechococcus PCC 7002,chaperones_by_name,clpB,SYNPCC7002_A0431,clpB,ATP-dependent chaperone ClpB
+Synechococcus PCC 7002,chaperones_by_name,clpB,SYNPCC7002_A2353,clpB,ATP-dependent chaperone ClpB
+Synechococcus PCC 7002,chaperones_by_name,htpG,SYNPCC7002_A1902,htpG,molecular chaperone HtpG
+Synechococcus PCC 7002,chaperones_by_name,grpE,SYNPCC7002_A0695,grpE,nucleotide exchange factor GrpE
+Synechococcus PCC 7002,chaperones_by_name,grpE,SYNPCC7002_A2635,grpE,nucleotide exchange factor GrpE
+Synechococcus PCC 7002,chaperones_by_name,hspA,SYNPCC7002_A0654,hspA,Hsp20/alpha crystallin family protein
+Synechococcus WH7803,phosphorus,pstS,SynWH7803_1024,pstS,"Possible ABC-type phosphate transport system, periplasmic component"
+Synechococcus WH7803,phosphorus,pstS,SynWH7803_1045,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Synechococcus WH7803,phosphorus,phoX,SynWH7803_1810,phoX,alkaline phosphatase
+Synechococcus WH7803,phosphorus,sphX,SynWH7803_1228,sphX,"ABC-type phosphate transporter, substrate binding component, cyanobacterial-specific"
+Synechococcus WH7803,phosphorus,pstC,SynWH7803_1245,pstC,ABC-type phosphate transport system permease component
+Synechococcus WH7803,phosphorus,pstA,SynWH7803_0046,PSTA,3-phosphoserine transaminase
+Synechococcus WH7803,phosphorus,pstA,SynWH7803_1244,pstA,ABC-type phosphate transport system permease component
+Synechococcus WH7803,phosphorus,pstB,SynWH7803_1243,pstB,ABC-type phosphate transport system ATPase component
+Synechococcus WH7803,phosphorus,phoB,SynWH7803_1545,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Synechococcus WH7803,phosphorus,phoR,SynWH7803_1546,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Synechococcus WH7803,phosphorus,ptrA,SynWH7803_1046,ptrA,"transcriptional phosphate regulator, Crp family"
+Synechococcus WH7803,nitrogen,glnA,SynWH7803_1347,glnA,"glutamine synthetase, type I"
+Synechococcus WH7803,nitrogen,glnB,SynWH7803_2035,glnB,nitrogen regulatory protein P-II
+Synechococcus WH7803,nitrogen,amt1,SynWH7803_0297,amt1,ammonium transporter
+Synechococcus WH7803,nitrogen,ntcA,SynWH7803_0319,ntcA,global nitrogen regulatory protein
+Synechococcus WH7803,nitrogen,glsF,SynWH7803_0385,glsF,ferredoxin-dependent glutamate synthase
+Synechococcus WH7803,nitrogen,pipX,SynWH7803_0570,pipX,PII interaction protein X
+Synechococcus WH7803,nitrogen,urtA,SynWH7803_0599,urtA,"ABC-type urea transporter, substrate binding component"
+Synechococcus WH7803,DNA damage,recA,SynWH7803_0439,recA,recombinase A
+Synechococcus WH7803,DNA damage,lexA,SynWH7803_1680,lexA,SOS-response transcriptional repressor
+Synechococcus WH7803,DNA damage,umuC,SynWH7803_1080,umuC,"DNA polymerase V, subunit C"
+Synechococcus WH7803,DNA damage,umuD,SynWH7803_1081,umuD,"DNA polymerase V, subunit D"
+Synechococcus WH7803,DNA damage,recN,SynWH7803_2530,recN,ATP-dependent DNA repair protein RecN
+Synechococcus WH7803,chaperones_by_name,groES,SynWH7803_1999,groES,co-chaperonin GroES
+Synechococcus WH7803,chaperones_by_name,htpG,SynWH7803_1238,htpG,molecular chaperone HtpG
+Synechococcus WH7803,chaperones_by_name,grpE,SynWH7803_0022,grpE,chaperone protein GrpE
+Synechococcus WH7803,chaperones_by_name,hspA,SynWH7803_2403,hspA,small heat shock protein (HSP20) family protein
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_0022,grpE,chaperone protein GrpE
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_0064,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_0688,raf,alpha-carboxysome RuBisCO assembly factor
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_0748,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_0749,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_1238,htpG,molecular chaperone HtpG
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_1870,ctaA,cytochrome oxidase biogenesis protein
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_1998,groL1,chaperonin GroEL
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_1999,groES,co-chaperonin GroES
+Synechococcus WH7803,chaperones_cyanorak_D4,D.4,SynWH7803_2403,hspA,small heat shock protein (HSP20) family protein
+Synechococcus WH8102,phosphorus,pstS,SYNW1018,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Synechococcus WH8102,phosphorus,pstS,SYNW1815,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Synechococcus WH8102,phosphorus,pstS,SYNW2507,pstS2,"ABC transporter, substrate binding protein, phosphate"
+Synechococcus WH8102,phosphorus,phoX,SYNW1799,phoX,alkaline phosphatase
+Synechococcus WH8102,phosphorus,sphX,SYNW1286,sphX,"ABC-type phosphate transporter, substrate binding component, cyanobacterial-specific"
+Synechococcus WH8102,phosphorus,pstC,SYNW1270,pstC,ABC-type phosphate transport system permease component
+Synechococcus WH8102,phosphorus,pstA,SYNW0045,PSTA,3-phosphoserine transaminase
+Synechococcus WH8102,phosphorus,pstA,SYNW1271,pstA,ABC-type phosphate transport system permease component
+Synechococcus WH8102,phosphorus,pstB,SYNW1272,pstB,ABC-type phosphate transport system ATPase component
+Synechococcus WH8102,phosphorus,phoB,SYNW0947,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Synechococcus WH8102,phosphorus,phoR,SYNW0948,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Synechococcus WH8102,phosphorus,ptrA,SYNW1019,ptrA,"transcriptional phosphate regulator, Crp family"
+Synechococcus WH8102,nitrogen,glnA,SYNW1073,glnA,"glutamine synthetase, type I"
+Synechococcus WH8102,nitrogen,glnB,SYNW0462,glnB,nitrogen regulatory protein P-II
+Synechococcus WH8102,nitrogen,amt1,SYNW0253,amt1,ammonium transporter
+Synechococcus WH8102,nitrogen,ntcA,SYNW0275,ntcA,global nitrogen regulatory protein
+Synechococcus WH8102,nitrogen,glsF,SYNW2132,glsF,ferredoxin-dependent glutamate synthase
+Synechococcus WH8102,nitrogen,pipX,SYNW0659,pipX,PII interaction protein X
+Synechococcus WH8102,nitrogen,urtA,SYNW0374,urtA,"ABC-type urea transporter, substrate binding component"
+Synechococcus WH8102,nitrogen,urtA,SYNW2442,urtA,"ABC-type urea transporter, substrate binding component"
+Synechococcus WH8102,DNA damage,recA,SYNW2062,recA,recombinase A
+Synechococcus WH8102,DNA damage,lexA,SYNW1582,lexA,SOS-response transcriptional repressor
+Synechococcus WH8102,DNA damage,umuC,SYNW1043,umuC,"DNA polymerase V, subunit C"
+Synechococcus WH8102,DNA damage,umuD,SYNW1044,umuD,"DNA polymerase V, subunit D"
+Synechococcus WH8102,DNA damage,recN,SYNW2523,recN,ATP-dependent DNA repair protein RecN
+Synechococcus WH8102,chaperones_by_name,dnaK,SYNW1269,dnaK2,chaperone protein DnaK
+Synechococcus WH8102,chaperones_by_name,dnaK,SYNW2508,dnaK3,chaperone protein DnaK
+Synechococcus WH8102,chaperones_by_name,dnaJ,SYNW0024,dnaJ1,DnaJ type I chaperone protein
+Synechococcus WH8102,chaperones_by_name,groES,SYNW0513,groES,co-chaperonin GroES
+Synechococcus WH8102,chaperones_by_name,groL,SYNW0514,groL1,chaperonin GroEL
+Synechococcus WH8102,chaperones_by_name,groL,SYNW1854,groL2,chaperonin GroEL
+Synechococcus WH8102,chaperones_by_name,clpB,SYNW1503,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus WH8102,chaperones_by_name,htpG,SYNW1278,htpG,molecular chaperone HtpG
+Synechococcus WH8102,chaperones_by_name,grpE,SYNW0023,grpE,chaperone protein GrpE
+Synechococcus WH8102,chaperones_by_name,hspA,SYNW2365,hspA,small heat shock protein (HSP20) family protein
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW0023,grpE,chaperone protein GrpE
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW0063,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW0513,groES,co-chaperonin GroES
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW0514,groL1,chaperonin GroEL
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW1278,htpG,molecular chaperone HtpG
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW1503,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW1708,raf,alpha-carboxysome RuBisCO assembly factor
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW1860,ctaA,cytochrome oxidase biogenesis protein
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW2365,hspA,small heat shock protein (HSP20) family protein
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW2443,ureG,urease accessory protein UreG
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW2444,ureF,urease accessory protein UreF
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW2445,ureE,urease accessory protein UreE
+Synechococcus WH8102,chaperones_cyanorak_D4,D.4,SYNW2446,ureD,urease accessory protein UreD
+Synechococcus WH8109,phosphorus,pstS,Syncc8109_1378,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Synechococcus WH8109,phosphorus,pstS,Syncc8109_1542,pstS,"phosphate ABC transporter, phosphate-binding protein PstS"
+Synechococcus WH8109,phosphorus,pstC,Syncc8109_1267,pstC,ABC-type phosphate transport system permease component
+Synechococcus WH8109,phosphorus,pstA,Syncc8109_0050,PSTA,3-phosphoserine transaminase
+Synechococcus WH8109,phosphorus,pstA,Syncc8109_1266,pstA,ABC-type phosphate transport system permease component
+Synechococcus WH8109,phosphorus,pstB,Syncc8109_1265,pstB,ABC-type phosphate transport system ATPase component
+Synechococcus WH8109,phosphorus,phoB,Syncc8109_1009,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR
+Synechococcus WH8109,phosphorus,phoR,Syncc8109_1010,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR"
+Synechococcus WH8109,phosphorus,ptrA,Syncc8109_1379,ptrA,"transcriptional phosphate regulator, Crp family"
+Synechococcus WH8109,nitrogen,glnA,Syncc8109_1475,glnA,"glutamine synthetase, type I"
+Synechococcus WH8109,nitrogen,glnB,Syncc8109_2288,glnB,nitrogen regulatory protein P-II
+Synechococcus WH8109,nitrogen,amt1,Syncc8109_0244,amt1,ammonium transporter
+Synechococcus WH8109,nitrogen,ntcA,Syncc8109_0268,ntcA,global nitrogen regulatory protein
+Synechococcus WH8109,nitrogen,glsF,Syncc8109_0331,glsF,ferredoxin-dependent glutamate synthase
+Synechococcus WH8109,nitrogen,pipX,Syncc8109_2118,pipX,PII interaction protein X
+Synechococcus WH8109,nitrogen,urtA,Syncc8109_2679,urtA,"ABC-type urea transporter, substrate binding component"
+Synechococcus WH8109,iron,isiB,Syncc8109_1051,isiB,flavodoxin
+Synechococcus WH8109,iron,isiA,Syncc8109_1040,isiA,iron stress-induced chlorophyll-binding protein
+Synechococcus WH8109,DNA damage,recA,Syncc8109_0389,recA,recombinase A
+Synechococcus WH8109,DNA damage,lexA,Syncc8109_1812,lexA,SOS-response transcriptional repressor
+Synechococcus WH8109,DNA damage,umuC,Syncc8109_1517,umuC,"DNA polymerase V, subunit C"
+Synechococcus WH8109,DNA damage,umuD,Syncc8109_1516,umuD,"DNA polymerase V, subunit D"
+Synechococcus WH8109,DNA damage,recN,Syncc8109_2761,recN,ATP-dependent DNA repair protein RecN
+Synechococcus WH8109,chaperones_by_name,dnaK,Syncc8109_1268,dnaK2,chaperone protein DnaK
+Synechococcus WH8109,chaperones_by_name,dnaK,Syncc8109_2744,dnaK3,chaperone protein DnaK
+Synechococcus WH8109,chaperones_by_name,dnaJ,Syncc8109_0023,dnaJ1,DnaJ type I chaperone protein
+Synechococcus WH8109,chaperones_by_name,dnaJ,Syncc8109_1316,dnaJ,DnaJ type IV chaperone protein
+Synechococcus WH8109,chaperones_by_name,dnaJ,Syncc8109_1591,dnaJ,DnaJ type IV chaperone protein
+Synechococcus WH8109,chaperones_by_name,groES,Syncc8109_2251,groES,co-chaperonin GroES
+Synechococcus WH8109,chaperones_by_name,groL,Syncc8109_0673,groL2,chaperonin GroEL
+Synechococcus WH8109,chaperones_by_name,groL,Syncc8109_2250,groL1,chaperonin GroEL
+Synechococcus WH8109,chaperones_by_name,clpB,Syncc8109_1681,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus WH8109,chaperones_by_name,htpG,Syncc8109_1259,htpG,molecular chaperone HtpG
+Synechococcus WH8109,chaperones_by_name,grpE,Syncc8109_0022,grpE,chaperone protein GrpE
+Synechococcus WH8109,chaperones_by_name,hspA,Syncc8109_2605,hspA,small heat shock protein (HSP20) family protein
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_0022,grpE,chaperone protein GrpE
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_0068,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX"
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_0667,ctaA,cytochrome oxidase biogenesis protein
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_1259,htpG,molecular chaperone HtpG
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_1681,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_1944,raf,alpha-carboxysome RuBisCO assembly factor
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_2250,groL1,chaperonin GroEL
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_2251,groES,co-chaperonin GroES
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_2605,hspA,small heat shock protein (HSP20) family protein
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_2680,ureG,urease accessory protein UreG
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_2681,ureF,urease accessory protein UreF
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_2682,ureE,urease accessory protein UreE
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_2684,ureD,urease accessory protein UreD
+Synechococcus WH8109,chaperones_cyanorak_D4,D.4,Syncc8109_RS11640,trxB,thioredoxin-disulfide reductase (NTR system)
+Synechococcus elongatus PCC 7942,phosphorus,pstC,H6G84_00680,pstC,phosphate ABC transporter permease subunit PstC
+Synechococcus elongatus PCC 7942,phosphorus,pstA,H6G84_00685,pstA,phosphate ABC transporter permease PstA
+Synechococcus elongatus PCC 7942,phosphorus,pstB,H6G84_00690,pstB,phosphate ABC transporter ATP-binding protein PstB
+Synechococcus elongatus PCC 7942,nitrogen,glnA,H6G84_02155,glnA,type I glutamate--ammonia ligase
+Synechococcus elongatus PCC 7942,nitrogen,ntcA,H6G84_07175,ntcA,global nitrogen regulator NtcA
+Synechococcus elongatus PCC 7942,nitrogen,pipX,H6G84_02660,pipX,transcriptional coactivator PipX
+Synechococcus elongatus PCC 7942,DNA damage,recA,H6G84_06045,recA,recombinase RecA
+Synechococcus elongatus PCC 7942,DNA damage,recN,H6G84_04095,recN,DNA repair protein RecN
+Synechococcus elongatus PCC 7942,chaperones_by_name,dnaK,H6G84_00550,dnaK,molecular chaperone DnaK
+Synechococcus elongatus PCC 7942,chaperones_by_name,dnaK,H6G84_02600,dnaK,molecular chaperone DnaK
+Synechococcus elongatus PCC 7942,chaperones_by_name,dnaK,H6G84_08005,dnaK,molecular chaperone DnaK
+Synechococcus elongatus PCC 7942,chaperones_by_name,dnaJ,H6G84_02595,dnaJ,molecular chaperone DnaJ
+Synechococcus elongatus PCC 7942,chaperones_by_name,groEL,H6G84_12995,groEL,chaperonin GroEL
+Synechococcus elongatus PCC 7942,chaperones_by_name,groES,H6G84_01340,groES,co-chaperone GroES
+Synechococcus elongatus PCC 7942,chaperones_by_name,groL,H6G84_01345,groL,chaperonin GroEL
+Synechococcus elongatus PCC 7942,chaperones_by_name,clpB,H6G84_09580,clpB,ATP-dependent chaperone ClpB
+Synechococcus elongatus PCC 7942,chaperones_by_name,clpB,H6G84_13410,clpB,ATP-dependent chaperone ClpB
+Synechococcus elongatus PCC 7942,chaperones_by_name,htpG,H6G84_03925,htpG,molecular chaperone HtpG
+Synechococcus elongatus PCC 7942,chaperones_by_name,grpE,H6G84_02605,grpE,nucleotide exchange factor GrpE
+Synechococcus elongatus UTEX 2973,phosphorus,phoA,M744_12815,phoA,metallophosphoesterase family protein
+Synechococcus elongatus UTEX 2973,phosphorus,sphX,M744_04015,sphX,PstS family phosphate ABC transporter substrate-binding protein
+Synechococcus elongatus UTEX 2973,phosphorus,sphX,M744_04020,sphX,PstS family phosphate ABC transporter substrate-binding protein
+Synechococcus elongatus UTEX 2973,phosphorus,pstC,M744_04025,pstC,phosphate ABC transporter permease subunit PstC
+Synechococcus elongatus UTEX 2973,phosphorus,pstA,M744_04030,pstA,phosphate ABC transporter permease PstA
+Synechococcus elongatus UTEX 2973,phosphorus,pstB,M744_04035,pstB,phosphate ABC transporter ATP-binding protein PstB
+Synechococcus elongatus UTEX 2973,phosphorus,phoB,M744_11635,phoB,response regulator transcription factor
+Synechococcus elongatus UTEX 2973,nitrogen,glnA,M744_05575,glnA,type I glutamate--ammonia ligase
+Synechococcus elongatus UTEX 2973,nitrogen,glnB,M744_01410,glnB,P-II family nitrogen regulator
+Synechococcus elongatus UTEX 2973,nitrogen,amt1,M744_00755,amt1,ammonium transporter
+Synechococcus elongatus UTEX 2973,nitrogen,ntcA,M744_02430,ntcA,global nitrogen regulator NtcA
+Synechococcus elongatus UTEX 2973,nitrogen,pipX,M744_06085,pipX,transcriptional coactivator PipX
+Synechococcus elongatus UTEX 2973,iron,isiA,M744_08705,isiA,chlorophyll a/b binding light-harvesting protein
+Synechococcus elongatus UTEX 2973,DNA damage,recA,M744_01270,recA,recombinase RecA
+Synechococcus elongatus UTEX 2973,DNA damage,umuC,M744_08745,umuC,Y-family DNA polymerase
+Synechococcus elongatus UTEX 2973,DNA damage,umuD,M744_08740,umuD,LexA family protein
+Synechococcus elongatus UTEX 2973,DNA damage,recN,M744_07585,recN,DNA repair protein RecN
+Synechococcus elongatus UTEX 2973,chaperones_by_name,dnaK,M744_03280,dnaK,molecular chaperone DnaK
+Synechococcus elongatus UTEX 2973,chaperones_by_name,dnaK,M744_03880,dnaK,molecular chaperone DnaK
+Synechococcus elongatus UTEX 2973,chaperones_by_name,dnaK,M744_06025,dnaK,molecular chaperone DnaK
+Synechococcus elongatus UTEX 2973,chaperones_by_name,dnaJ,M744_06020,dnaJ,molecular chaperone DnaJ
+Synechococcus elongatus UTEX 2973,chaperones_by_name,groES,M744_04720,groES,co-chaperone GroES
+Synechococcus elongatus UTEX 2973,chaperones_by_name,groL,M744_04725,groL,chaperonin GroEL
+Synechococcus elongatus UTEX 2973,chaperones_by_name,groL,M744_13370,groL,chaperonin GroEL
+Synechococcus elongatus UTEX 2973,chaperones_by_name,clpB,M744_11220,clpB,ATP-dependent chaperone ClpB
+Synechococcus elongatus UTEX 2973,chaperones_by_name,clpB,M744_13640,clpB,ATP-dependent chaperone ClpB
+Synechococcus elongatus UTEX 2973,chaperones_by_name,htpG,M744_07405,htpG,molecular chaperone HtpG
+Synechococcus elongatus UTEX 2973,chaperones_by_name,grpE,M744_06030,grpE,nucleotide exchange factor GrpE
+Synechococcus elongatus UTEX 2973,chaperones_by_name,hspA,M744_04255,hspA,Hsp20/alpha crystallin family protein
