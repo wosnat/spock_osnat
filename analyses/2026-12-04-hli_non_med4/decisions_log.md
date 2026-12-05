@@ -43,6 +43,7 @@ The Plan dialog, step by step. Facts tagged [KG] come from knowledge-graph queri
 ## Step 3 — the general approach
 
 **Facts the step relies on**
+- [KG] The earlier MED4 analysis (2026-11-16, exploratory) split MED4's 23 hli genes into 15 responders (multi-copy, Prochlorococcus-only ortholog groups) and 8 quiet genes (single-copy; includes the four whose groups extend to Synechococcus/Cyanobium); it listed "does the split hold in other strains?" as a follow-up. That split was found after its results were seen, so it is a hypothesis here, not a result.
 - [KG] The explorer ships a gene-set enrichment test (Fisher exact test with Benjamini–Hochberg correction) per strain × experiment × time point × direction, for our own gene sets; it picks the background per table (the listed genes for a full table, otherwise the genome) and a twin test for ontology/pathway categories.
 
 | # | Decision | Decided by | Reason |
@@ -52,3 +53,5 @@ The Plan dialog, step by step. Facts tagged [KG] come from knowledge-graph queri
 | 3.3 | Fold-change ranking only as a sensitivity check, on tables that list every gene | Claude proposed, researcher agreed | Most tables list only significant genes |
 | 3.4 | Checks: MED4 light onset must read hli up; random gene sets of the same size; known stress-specific responders in each stress experiment; a general-stress comparison set such as chaperones | Claude proposed, researcher agreed | Details fixed at the framing step |
 | 3.5 | Comparisons sorted into stress (salt, extended darkness, phosphorus, nitrogen deprivation, iron starvation, UV, mitomycin C, phage, plastic leachate), not stress (coculture, nitrite or urea as N source, added chitosan or viral organic matter, free-living vs biofilm, dark-tolerant line) and unclear, reported apart (elevated CO2, iron re-added, phosphate-regulator mutants). Mitomycin C vs UV (treatment vs treatment) left out | Claude proposed, researcher agreed | "General" is judged against the stress group; the unclear group cannot tip the answer |
+| 3.6 | Second prediction, stated before any target data are seen: in Prochlorococcus strains other than MED4, hli genes in Prochlorococcus-only ortholog groups go up under stress more often than hli genes in groups shared with Synechococcus/Cyanobium | researcher (Claude proposed) | Tests the MED4 responder / quiet split on strains that analysis never looked at |
+| 3.7 | The two groups are defined from annotation alone (ortholog-group breadth; copy number in the genome as a second label). Membership by MED4 cluster is a cross-check only. Synechococcus is described, not tested, because all its hli groups are shared by definition | Claude proposed, researcher agreed | Keeps the run fresh; nothing taken from the earlier analysis's labels |
