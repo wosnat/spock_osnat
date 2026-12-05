@@ -13,7 +13,7 @@ import pandas as pd
 from multiomics_explorer import run_cypher
 
 D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
-STRAINS = ["AS9601", "NATL1A", "NATL2A", "MIT9313", "MIT0604", "MIT9312"]
+STRAINS = ["AS9601", "NATL1A", "NATL2A", "MIT9313", "MIT0604", "MIT9312", "MED4"]  # MED4 = reference
 
 q = """
 MATCH (g:Gene) WHERE g.organism_name IN $orgs
