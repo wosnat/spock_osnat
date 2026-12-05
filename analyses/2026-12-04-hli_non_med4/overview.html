@@ -121,7 +121,7 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max
 <text x="525" y="590" class="small">We show each of the 4 groups on its own,</text>
 <text x="525" y="608" class="small">so one odd group cannot hide in an average.</text>
 </svg>
-<p><b>Unchanged:</b> the p-value still comes from shuffling the "Prochlorococcus-only" and "shared" labels within each strain. That keeps every strain's mix of genes intact, so it already matches the per-strain comparison.</p>
+<p><b>p-value (second review):</b> the "shared" label is shuffled over whole ortholog groups (22 groups, 4 of them shared), so copies of one group always move together. <b>References:</b> the same comparison over all genes in each strain, and over multi-copy genes only; hli is called "hli-specific" only if its difference is larger than the genome's.</p>
 <h2>Can it work? (checks done)</h2>
 <ul><li><b>hli set:</b> 236 genes in 15 strains, from three routes, plus 10 extra genes found in the checks (a misnamed PCC 7942 gene, domain-carrying candidates, 4 short copies inside hli gene blocks). Six uncertain short genes are held out and tried as a sensitivity check.</li>
 <li><b>Second prediction:</b> every Prochlorococcus strain has exactly 4 hli genes shared with Synechococcus, all single-copy; it must be read pooled across strains, and "shared" cannot be separated from "single-copy".</li>
