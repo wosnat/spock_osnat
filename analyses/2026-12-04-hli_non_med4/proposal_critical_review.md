@@ -46,3 +46,23 @@ Verdict (reviewer): three Blockers, each a small text fix — random-set/block c
 | D11 | Note | Unit and kind families can disagree; MED4 family unstated | State which call each reading uses; MED4 corrected in its own family | applied in proposal.md |
 | D12 | Note | Simes needs every time point's raw p: include_nonsignificant=True; tool's p_adjust ignored | State it | applied in proposal.md |
 | D13 | Note | Deliverables miss power-floor table, control results, with/without-MIT9313 Fisher, kind-call table | Add them | applied in proposal.md |
+
+# Proposal critical review — pass 3 (delta)
+
+Reviewer: fresh `proposal-critic` agent, interpretation lens, 2026-12-05, over the text implementing decisions 5.37–5.45 and D3, D8, D10–D13. Read: proposal.md, decisions_log.md, proposal_critical_review.md, og_sizes.csv, hli_group_breadth.csv, hli_breadth_by_strain.csv, genome_breadth_by_strain.csv. No expression data opened; no files written (git status: only usage/ logs modified).
+
+Verdict (reviewer): one Blocker (E1: the multi-copy reference cannot be drawn — without hli the pool is smaller than the draw, with hli the draws are mostly hli); next most important E2 ("in line with the genome" over-claims), E3 (no rule for reversed), E5 (untestable units in the correction families).
+
+| # | Severity | Finding (reviewer, condensed verbatim) | Suggestion to researcher | Disposition |
+|---|---|---|---|---|
+| E1 | Blocker | Multi-copy Pro-only pools 23/27/52/59 (AS9601, MIT9312, NATL1A, NATL2A) already hold 9/15/31/27 hli genes; without hli they are smaller than the needed draw; with hli the draws are mostly hli | Drop the random draws for this reference; report, per strain, the mean score of the genome's non-hli multi-copy Pro-only genes vs its shared genes as a described number | awaiting researcher |
+| E2 | Concern | "In line with the genome" claimed whenever hli misses the 95th percentile, though the random spread is wide | Three outcomes: hli-specific / in line with the genome (genome difference > 0 and ≥ half of hli's) / not distinguishable from random genes; genome difference always reported | awaiting researcher |
+| E3 | Concern | No rule for "reversed" | Reversed: below the 5th percentile → hli-specific (reversed) | to apply (clarification) |
+| E4 | Concern | Random genes drawn singly → null too narrow vs hli's tandem copies (bias toward hli-specific); pool, units and counts unstated | Draw whole ortholog groups for the Pro-only side (matching hli's number of Pro-only groups per strain); pool = Cyanorak-group genes, hli excluded; same testable units; hli's scored-gene counts | awaiting researcher |
+| E5 | Concern | Do untestable units stay in Simes/BH? Power-floor comparison undefined | Untestable units removed before Simes and both BH; kind BH over testable kinds; time point above floor if floor ≤ hli genes in its background; unit testable if ≥ 1 time point passes the 10-gene rule and the floor | to apply (clarification) |
+| E6 | Concern | Calibration pooled or per strain unstated; block flag too sensitive if random rate ≈ 1% | Per strain and direction, testable units only, fail if any strain > 10%; blocks flagged above max(2× random rate, 5%) or above 10% | to apply (clarification) |
+| E7 | Concern | Without-MIT9313 label has three states, two named; BH re-run unstated | "holds" / "does not hold" / "not testable without MIT9313"; uses the headline's corrected unit calls with MIT9313 removed afterwards | to apply (clarification) |
+| E8 | Concern | Agreement pooling, units, MED4 line, "mixed" in categories, "not measured" scope unstated | Per strain then averaged over strains; all heatmap columns; MED4 its own line; mixed counts as up for "active"; not measured = not measured in all testable stress units | to apply (clarification) |
+| E9 | Note | Unit-cell rules overlap | Order: mixed, up, down, not changed, not measured; partly measured units use measured time points | to apply |
+| E10 | Note | 1,545 is MED4; targets' minimum shared is 1,554 | Fix | to apply (verified in genome_breadth_by_strain.csv) |
+| E11 | Note | 6th kind-B gene is MIT9303's (P9303_RS14740); p-value bullet fused; kept-time-point wording; strain-drop rule for the observed statistic; MED4 missing from references text | Fix wording; MED4 named in references and deliverable 4 | to apply |
