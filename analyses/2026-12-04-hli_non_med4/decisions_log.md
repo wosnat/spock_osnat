@@ -132,12 +132,22 @@ Throwaway checks in spike/ (scripts 04–06). Only annotation and control genes 
 - [KG] MED4 low-N starvation series (2025) compare each culture with itself in exponential growth; "days 60+89" pools two time points that are also present separately.
 - [KG] Ambient CO2 without O2 vs air: 4 genes in the table.
 
-**Proposed MED4 sort (awaiting OK)**
+**MED4 sort**
 
 | # | Decision | Decided by | Reason |
 |---|---|---|---|
-| 5.18 | Known answer: blue, red, white 13, white 55 light onset. Green light and DCMU + light reported beside it, not part of the check | Claude proposed, awaiting OK | Green is a weak-light control; DCMU is not a light onset |
-| 5.19 | Stress: nitrogen deprivation (microarray, same time-point rule as MIT9313), low-N starvation axenic and coculture (pooled "days 60+89" dropped as a duplicate); iron starvation; CO2 limitation (with and without O2) as its own kind; low salinity; extended darkness; constant dark vs light (uninfected); extended light as a "more light" kind | Claude proposed, awaiting OK | Same rules as the other strains |
-| 5.20 | Not stress: urea, cyanate, coculture vs axenic day 11 only | Claude proposed, awaiting OK | Day 18 compares a living with a dying culture |
-| 5.21 | Unclear: iron re-added; air vs time 0 | Claude proposed, awaiting OK | Relief / handling |
-| 5.22 | Dropped: N-depleted top-50% table, coculture vs Pro99 (2016), ambient CO2 without O2 (4 genes), phosphate (34 genes), phage (3), and coculture day 18 | Claude proposed, awaiting OK | Table cannot be tested fairly, or direction unclear |
+| 5.18 | Known answer: blue, red, white 13, white 55 light onset. Green light and DCMU + light reported beside it, not part of the check | Claude proposed, researcher agreed | Green is a weak-light control; DCMU is not a light onset |
+| 5.19 | Stress: nitrogen deprivation (microarray, same time-point rule as MIT9313), low-N starvation axenic and coculture (pooled "days 60+89" dropped as a duplicate); iron starvation; CO2 limitation (with and without O2) as its own kind; low salinity; extended darkness; constant dark vs light (uninfected); extended light as a "more light" kind | Claude proposed, researcher agreed | Same rules as the other strains |
+| 5.20 | Not stress: urea, cyanate, coculture vs axenic day 11 only | Claude proposed, researcher agreed | Day 18 compares a living with a dying culture |
+| 5.21 | Unclear: iron re-added; air vs time 0 | Claude proposed, researcher agreed | Relief / handling |
+| 5.22 | Dropped: N-depleted top-50% table, coculture vs Pro99 (2016), ambient CO2 without O2 (4 genes), phosphate (34 genes), phage (3), and coculture day 18 | Claude proposed, researcher agreed | Table cannot be tested fairly, or direction unclear |
+
+**Synechococcus**
+- [KG] Seen from Synechococcus, the hli genes split: in WH8102, WH8109 and WH7803, 4 genes sit in groups shared with Prochlorococcus (single-copy; the same conserved groups as the Prochlorococcus "shared" genes) and 4–5 in Synechococcus/Cyanobium-only groups; CC9311 has 8 and 8 (one shared group with 5 copies). PCC 7002, PCC 7942 and UTEX 2973 are not in Cyanorak.
+- [KG] Synechococcus stress experiments after the drops: WH8102 phosphorus only (2 time points). 16 Synechococcus proteomics experiments exist, mostly carbon and cell-compartment comparisons.
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 5.23 | Synechococcus is a described column in both predictions, run through the same rules and shown in the same figures, including the mirror split for prediction 2 (Synechococcus/Cyanobium-only vs shared with Prochlorococcus). Labelled "described, not tested"; it does not count toward either prediction. WH8102 phosphorus is therefore removed from the stress kinds of prediction 1 | researcher (Claude proposed) | One stress experiment in one strain cannot show "general"; 4 vs 4 genes has no power |
+| 5.24 | No gene-level phage view | researcher | Keep the phage drop as decided |
+| 5.25 | Sharpened while writing the proposal: in the "general stress response" reading, the not-stress comparison is per experiment on both sides — the share of testable not-stress experiments with hli up must be smaller than the share of testable stress experiments with hli up (5.10 said "comparisons" without fixing the unit) | Claude proposed, awaiting OK | The two shares must be counted in the same unit |
