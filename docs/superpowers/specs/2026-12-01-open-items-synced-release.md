@@ -38,7 +38,7 @@ As of explorer `main` @ `cddfa2ef` (alpha.7 items merged; 16:09Z build absorbed)
 | X6 (paper-table corrections) | KG `main` | done; in alpha.10; hli affected (Analyses) |
 | X7 (flag capped ±10 fold changes) | KG | closed: already flagged (`low_signal_reason`); explorer doc note `3c4ce6f6` |
 | K4 → X4, X5 | KG backlog | after alpha.10 |
-| X8 (eggNOG on Cyanorak-sequence genes), X9 (PCC 7942 complete genome) | KG | asked 2026-12-03; X8 alpha.10 if cheap, X9 later |
+| X8 (no protein-tool annotation on Cyanorak-sequence genes), X9 (PCC 7942 complete genome) | KG | confirmed 2026-12-04; both in alpha.11; explorer documented X8's interim rule (`dccec88d`); X9 breaking for the strain's gene ids |
 | Explorer rename (`fa0cbe34`) | template, on next explorer bump | `discussed_by_publication` rows say `organism_name` (was `organism`); hli `evaluation/scripts/01_source_comparison.py` lines 128 and 133 read `r.organism` |
 | R1–R4, R7, R8 | template | done |
 | R6 | template | done (E3 flag; twin rule by hand, `paralog_aware` off) |
@@ -520,7 +520,7 @@ each is sorted in or out as it is discussed.
 - **KG reply (2026-12-02, KG `main` @ `4d813be3`):**
   - **PMM0815 / PMM1396 `protein_id`:** expected. These are 42-amino-acid
     ORFs only Cyanorak calls; NCBI's annotation does not, so there is no RefSeq
-    protein to name. They are among the 3,837 Cyanorak-only genes. Both
+    protein to name. They are among the 3,837 Cyanorak-only genes (23,723 since the 74 Ford genomes; see X8). Both
     carry a sequence (`sequence_source = 'cyanorak'`), Cyanorak coordinates and
     `Gene_encodes_protein` → `uniprot:Q7TTK4` (one UniProt entry for the
     identical twins). Numbering: PMM0815 = hli19, PMM1396 = hli9 (in
@@ -1259,6 +1259,26 @@ build of 2026-12-02T16:09Z.
   surfaces it in `gene_overview` and the KEGG tools' warnings.
 - **By when.** alpha.10 if cheap; otherwise say when, and the explorer
   documents the gap in `docs://analysis/annotation_evidence` meanwhile.
+- **KG reply (2026-12-04, in the explorer's triage asks file):** confirmed,
+  and wider than eggNOG. Every protein-level tool runs on NCBI's
+  `protein.faa` and joins back on `protein_id`, so these genes also have no
+  InterPro, TCDB, PSORTb or SignalP (MEROPS / CAZy too). K5's 3,837 was the
+  2026-10-13 count over the 21 Cyanorak strains then loaded; the Ford
+  genomes make it 23,723. The `ncbi` in their `contributing_sources` is a
+  merge bug, fixed with this. 2,242 genes that list `eggnog` with no seed are
+  still to be explained. Fix: run all protein tools on the Cyanorak
+  translations keyed by locus tag; the check query is the acceptance test.
+  **Planned for alpha.11, not alpha.10.** Until then, a missing KO / module
+  step / tool annotation on a `sequence_source = 'cyanorak'` gene is not
+  evidence of absence.
+- **Explorer (2026-12-05, `dccec88d`):** documented that rule in
+  `docs://analysis/annotation_evidence` (new section), conventions, concepts,
+  and the `kegg_module_completeness` / `gene_ontology_terms` mistakes. Absorb
+  at alpha.11. The hli_non_med4 analysis found the same gap on 8
+  Cyanorak-annotated hli genes in six strains.
+- **For the template:** the same rule belongs in the research skill (a
+  missing KO, module step or eggNOG group on a Cyanorak-sequence gene is not
+  a negative; check `sequence_source` in `gene_details`).
 
 ### X9. Complete genome for Synechococcus elongatus PCC 7942
 
@@ -1281,6 +1301,16 @@ Opened 2026-12-03 (same triage, T2).
 - **Explorer side.** Absorbed as a rebuild (locus tags change; goldens on
   the strain move).
 - **By when.** Not blocking alpha.10; a later build is fine.
+- **KG reply (2026-12-04):** confirmed. The draft (`GCF_014698905.1`) was
+  chosen because Kratzl 2024 reports `H6G84_` ids. alpha.11 loads the
+  complete `GCF_000012525` (`Synpcc7942_`) and bridges Kratzl's ids by
+  protein match; Rubin 2015 already uses `Synpcc7942_`. **Breaking for this
+  strain:** its gene ids change. The check above is the acceptance test.
+- **Explorer (2026-12-05):** agreed; absorbed at alpha.11 (examples,
+  goldens, the PSII example in `kegg_module_completeness`, a CHANGELOG
+  Breaking line). The `kegg_module_completeness` example now says psbD is
+  missing from the draft genome (`dccec88d`). Analyses that use PCC 7942
+  locus tags (hli_non_med4) will need to remap them after alpha.11.
 
 ## This repo (template)
 
