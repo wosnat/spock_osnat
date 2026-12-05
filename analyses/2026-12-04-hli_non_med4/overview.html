@@ -3,7 +3,7 @@
 body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px}h1{font-size:1.5em;margin-bottom:.2em}h2{font-size:1.15em;margin-top:1.8em;border-bottom:1px solid var(--line)}
 .map{color:var(--mut)}.map b{color:var(--acc)}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}</style></head><body>
 <h1>hli genes outside MED4: a general stress response?</h1>
-<p class="map">Plan: ✓ question · ✓ what the KG holds · ✓ approach · <b>→ can it work?</b> · framing &nbsp;|&nbsp; Methods · Analysis · Evaluation</p>
+<p class="map">Plan: ✓ question · ✓ what the KG holds · ✓ approach · ✓ can it work? · <b>→ framing</b> &nbsp;|&nbsp; Methods · Analysis · Evaluation</p>
 <h2>The question</h2>
 <p>In <i>Prochlorococcus</i> and <i>Synechococcus</i> strains other than MED4, are the high-light-inducible (hli) genes part of a general stress response, and in which strains and which stresses? Light is treated as one stress among the others.</p>
 <p><b>Mode:</b> a test. The method is first checked on cases with a known answer, then applied to the question.</p>
@@ -14,6 +14,11 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max
 <li><b>Two predictions:</b> (1) hli as a set goes up across many stresses, not only light; (2) in Prochlorococcus, hli genes from Prochlorococcus-only ortholog groups respond more often than those shared with Synechococcus (the MED4 "responder / quiet" split, tested on new strains).</li>
 <li><b>Comparisons sorted:</b> stress (salt, darkness, P, N, Fe, UV, mitomycin C, phage, plastic) / not stress (coculture, N source, added organic matter, biofilm, evolved line) / unclear, reported apart (elevated CO2, iron re-added, regulator mutants).</li>
 <li><b>Checks:</b> MED4 light onset must read hli up; random gene sets; known stress responders in each experiment; chaperones as a general-stress comparison.</li></ul>
+<h2>Can it work? (checks done)</h2>
+<ul><li><b>hli set:</b> 236 genes in 15 strains, from three routes, plus 10 extra genes found in the checks (a misnamed PCC 7942 gene, domain-carrying candidates, 4 short copies inside hli gene blocks). Six uncertain short genes are held out and tried as a sensitivity check.</li>
+<li><b>Second prediction:</b> every Prochlorococcus strain has exactly 4 hli genes shared with Synechococcus, all single-copy; it must be read pooled across strains, and "shared" cannot be separated from "single-copy".</li>
+<li><b>Stress tests that remain:</b> salt (AS9601, NATL1A), extended darkness (NATL2A), nitrogen and iron (MIT9313), phosphorus (MIT9313 at 24 h, WH8102), UV and mitomycin C (MIT0604), plastic leachate (MIT9312, NATL2A).</li>
+<li><b>Dropped:</b> phage infection (nearly the whole genome goes down), NATL2A phosphorus and a WH8102 mutant table (author-picked gene lists that leave hli out by design).</li></ul>
 <h2>What the KG holds</h2>
 <p>15 strains other than MED4 have transcriptome experiments. hli genes are found three ways (curated Cyanorak groups, gene name/product, eggNOG groups), which agree closely.</p>
 <table><tr><th>Strain</th><th>hli genes</th><th>Stresses</th><th>Other comparisons</th></tr>
@@ -35,5 +40,6 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max
 <tr><td>1.3</td><td>Fresh run; no methods reused from the MED4 hli analysis</td><td>you</td></tr><tr><td>1.5</td><td>Question reworded to stress in general, by strain and stress</td><td>you</td></tr>
 <tr><td>1.6</td><td>Targets: every non-MED4 strain with data; MED4 light onset only checks the method</td><td>proposed, you agreed</td></tr>
 <tr><td>2.1–2.3</td><td>hli set from all three routes; protein-family relatives (ferrochelatase, light-harvesting proteins, CP43, IsiA, Psb34) left out; a few extra candidates checked later</td><td>proposed, you agreed</td></tr>
-<tr><td>3.1–3.7</td><td>Approach above, including the second prediction</td><td>you</td></tr></table>
+<tr><td>3.1–3.7</td><td>Approach above, including the second prediction</td><td>you</td></tr>
+<tr><td>4.1–4.5</td><td>Checks above: hli set completed; phage and two picked-list tables dropped; MIT9313 phosphate read at 24 h; NATL2A darkness led by the coculture experiment</td><td>you</td></tr></table>
 </body></html>

@@ -77,12 +77,10 @@ Throwaway checks in spike/ (scripts 04–06). Only annotation and control genes 
   - Several small tables: MIT9313 iron starvation (97 genes; 3–9 up at some time points), CO2 tables (12–102 genes), MIT9303 chitosan (25), NATL2A coculture (0 up at some time points).
   - MED4 light onset (the known-answer check): 13 of MED4's 23 hli genes are in the table, which lists genes significant in any of the six light conditions.
 
-**Proposed (awaiting OK)**
-
 | # | Decision | Decided by | Reason |
 |---|---|---|---|
-| 4.1 | Add the 5 candidates that carry the chlorophyll a/b-binding domain to the hli set; leave the 10 short domain-less candidates out, and re-run with them in as a sensitivity check | Claude proposed, awaiting OK | Domain + group evidence vs a bare annotation |
-| 4.2 | Drop NATL2A phosphorus (both) and the WH8102 ptrA mutant table | Claude proposed, awaiting OK | hli absent by design (author-picked subsets) |
-| 4.3 | MIT9313 phosphate: read only the 24 h time point | Claude proposed, awaiting OK | The table was chosen by 24 h significance |
-| 4.4 | Phage: keep, but expect mostly "too few genes up to test"; read down calls only beside the genome-wide share | Claude proposed, awaiting OK | 85–92% of the genome goes down |
-| 4.5 | NATL2A extended darkness: the coculture experiment is the main reading; the axenic one is reported with its caveat | Claude proposed, awaiting OK | Axenic dark libraries lost most transcripts |
+| 4.1 | Add to the hli set: the 5 candidates carrying the chlorophyll a/b-binding domain, the 54-amino-acid PCC 7942 "ferrochelatase", and the 4 kind-A short genes. Kind B (6 genes) stays out, with a sensitivity re-run that includes it | Claude proposed, researcher agreed | Domain, eggNOG group, motif and hli gene blocks support them; kind B is uncertain |
+| 4.2 | Drop NATL2A phosphorus (both) and the WH8102 ptrA mutant table | Claude proposed, researcher agreed | hli absent by design (author-picked subsets) |
+| 4.3 | MIT9313 phosphate: read only the 24 h time point | Claude proposed, researcher agreed | The table was chosen by 24 h significance |
+| 4.4 | Drop all phage experiments (Syn9 in WH7803, WH8102, WH8109; S-SBP1 in WH7803) | researcher | Almost no genes go up and 85–92% of the genome goes down: they cannot inform the question |
+| 4.5 | NATL2A extended darkness: the coculture experiment is the main reading; the axenic one is reported with its caveat | Claude proposed, researcher agreed | Axenic dark libraries lost most transcripts |
