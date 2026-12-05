@@ -1,0 +1,61 @@
+anchor_locus_tag,neighbor_locus_tag,rank_offset,bp_gap,strand,same_strand,product,gene_name,gene_category
+AKG35_RS13795,PMT1557,-3,2519,-,False,putative oxidoreductase,,Amino acid metabolism
+AKG35_RS13795,PMT1558,-2,1419,-,False,carotenoid isomerase,crtH,Coenzyme metabolism
+AKG35_RS13795,PMT_2737,-1,866,+,True,Hypothetical protein,,Unknown
+AKG35_RS13795,PMT_2739,1,186,+,True,Hypothetical protein,,Unknown
+AKG35_RS13795,PMT_2740,2,1043,-,False,Hypothetical protein,,Unknown
+AKG35_RS13795,PMT1559,3,1239,+,True,conserved hypothetical protein,,Unknown
+NATL1_RS10295,NATL1_19111,-3,2097,+,False,2-oxoglutarate/iron-dependent dioxygenase,,Post-translational modification
+NATL1_RS10295,NATL1_19121,-2,905,-,True,conserved hypothetical protein,,Unknown
+NATL1_RS10295,NATL1_19131,-1,41,+,False,RmlC-like cupin domain-containing protein,,Unknown
+NATL1_RS10295,NATL1_19141,1,193,+,False,conserved hypothetical protein,,Unknown
+NATL1_RS10295,NATL1_19151,2,339,-,True,"ABC-type urea transporter, ATPase component UrtE",urtE,Stress response and adaptation
+NATL1_RS10295,NATL1_19161,3,1046,-,True,"ABC-type urea transporter, ATP-binding component UrtD",urtD,Stress response and adaptation
+NATL1_RS11140,NATL1_11241,-3,932,+,True,conserved hypothetical protein,,Unknown
+NATL1_RS11140,NATL1_11251,-2,740,-,False,conserved hypothetical protein,,Unknown
+NATL1_RS11140,NATL1_11261,-1,121,+,True,thiamine-binding protein,,Regulatory functions
+NATL1_RS11140,NATL1_11271,1,2,+,True,conserved hypothetical protein,,Unknown
+NATL1_RS11140,NATL1_11281,2,176,-,False,Conserved hypothetical protein,,Unknown
+NATL1_RS11140,NATL1_11291,3,379,-,False,conserved hypothetical protein,,Unknown
+P9303_RS14740,P9303_03691,-3,1866,+,False,hypothetical protein,,Unknown
+P9303_RS14740,P9303_03701,-2,1534,+,False,putative membrane protein,,Cell wall and membrane
+P9303_RS14740,P9303_03711,-1,19,+,False,hypothetical protein,,Unknown
+P9303_RS14740,P9303_03721,1,721,-,True,uncharacterized conserved membrane protein,,Unknown
+P9303_RS14740,P9303_03731,2,1931,+,False,carotenoid isomerase,crtH,Coenzyme metabolism
+P9303_RS14740,P9303_03741,3,4876,+,False,Conserved hypothetical protein,,Unknown
+PMN2A_0420,PMN2A_0418,-3,299,-,True,high light inducible protein,hli,Stress response and adaptation
+PMN2A_0420,PMN2A_0419,-2,153,-,True,high light inducible protein,hli,Stress response and adaptation
+PMN2A_0420,PMN2A_1983,-1,34,-,True,possible high light inducible protein,hli,Stress response and adaptation
+PMN2A_0420,PMN2A_0421,1,255,-,True,conserved hypothetical protein,PMN2A_RS05110,Unknown
+PMN2A_0420,PMN2A_0422,2,615,-,True,conserved hypothetical protein,PMN2A_RS05115,Translation
+PMN2A_0420,PMN2A_0423,3,1235,-,True,"possible DNA gyrase/topoisomerase IV, subunit",PMN2A_RS05120,Unknown
+PMN2A_0576,PMN2A_2074,-3,638,-,False,conserved hypothetical protein,,Unknown
+PMN2A_0576,PMN2A_2075,-2,517,-,False,conserved hypothetical protein,PMN2A_RS11040,Unknown
+PMN2A_0576,PMN2A_2076,-1,347,-,False,conserved hypothetical protein,PMN2A_RS10720,Unknown
+PMN2A_0576,PMN2A_RS05980,1,297,-,False,chlorophyll a/b-binding protein,,Unknown
+PMN2A_0576,PMN2A_0577,2,422,-,False,high light inducible protein,hli,Stress response and adaptation
+PMN2A_0576,PMN2A_2077,3,568,-,False,possible high light inducible protein,hli,Stress response and adaptation
+PMN2A_0941,PMN2A_0939,-3,348,-,True,hypothetical protein,,Unknown
+PMN2A_0941,PMN2A_0940,-2,129,-,True,high light inducible protein,hli,Stress response and adaptation
+PMN2A_0941,PMN2A_2155,-1,10,-,True,possible high light inducible protein,hli,Stress response and adaptation
+PMN2A_0941,PMN2A_2156,1,6,+,False,conserved hypothetical protein,,Unknown
+PMN2A_0941,PMN2A_0942,2,196,+,False,conserved hypothetical protein,PMN2A_RS07925,Unknown
+PMN2A_0941,PMN2A_0943,3,805,+,False,conserved hypothetical protein (DUF3386),PMN2A_RS07930,Unknown
+PMN2A_RS11095,PMN2A_0425,-3,933,+,True,conserved hypothetical protein,PMN2A_RS05130,Unknown
+PMN2A_RS11095,PMN2A_1985,-2,741,-,False,conserved hypothetical protein,PMN2A_RS10520,Unknown
+PMN2A_RS11095,PMN2A_0426,-1,121,+,True,thiamine-binding protein,PMN2A_RS05135,Regulatory functions
+PMN2A_RS11095,PMN2A_1986,1,2,+,True,conserved hypothetical protein,PMN2A_RS10525,Unknown
+PMN2A_RS11095,PMN2A_1987,2,176,-,False,Conserved hypothetical protein,PMN2A_RS10530,Unknown
+PMN2A_RS11095,PMN2A_1988,3,380,-,False,conserved hypothetical protein,PMN2A_RS10535,Unknown
+PMN2A_RS11105,PMN2A_1040,-3,1326,+,False,conserved hypothetical protein,,Unknown
+PMN2A_RS11105,PMN2A_1041,-2,910,-,True,conserved hypothetical protein,PMN2A_RS08445,Unknown
+PMN2A_RS11105,PMN2A_1042,-1,46,+,False,RmlC-like cupin domain-containing protein,PMN2A_RS08450,Unknown
+PMN2A_RS11105,PMN2A_1043,1,194,+,False,conserved hypothetical protein,PMN2A_RS10890,Unknown
+PMN2A_RS11105,PMN2A_1044,2,340,-,True,"ABC-type urea transporter, ATPase component UrtE",urtE,Stress response and adaptation
+PMN2A_RS11105,PMN2A_1045,3,1047,-,True,"ABC-type urea transporter, ATP-binding component UrtD",urtD,Stress response and adaptation
+PMT9312_1479,PMT9312_1950,-3,1251,+,True,conserved hypothetical protein,,Unknown
+PMT9312_1479,PMT9312_1477,-2,580,-,False,conserved hypothetical protein,,Translation
+PMT9312_1479,PMT9312_1478,-1,287,-,False,Hypothetical protein,,Unknown
+PMT9312_1479,PMT9312_1480,1,0,+,True,high light inducible protein,hli,Stress response and adaptation
+PMT9312_1479,PMT9312_1951,2,614,+,True,Conserved hypothetical protein,,Unknown
+PMT9312_1479,PMT9312_1481,3,781,-,False,high light inducible protein,hli,Stress response and adaptation
