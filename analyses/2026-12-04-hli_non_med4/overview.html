@@ -70,10 +70,58 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max
 <h3>What gets counted at each level</h3>
 <table><tr><th>Level</th><th>What it is</th><th>How it becomes one call</th><th>Example</th></tr>
 <tr><td>Time point</td><td>one sampling time in one experiment</td><td>testable if at least 10 genes changed in that direction; gives one p-value</td><td>MIT9313 nitrogen at 3, 6, 12 and 48 h</td></tr>
-<tr><td>Experiment</td><td>one treatment vs its control</td><td>smallest time-point p × number of testable time points; then corrected across all experiments</td><td>MIT9313 nitrogen: 4 time points → 1 call</td></tr>
-<tr><td>Unit</td><td>experiments that share one control count together</td><td>smallest experiment p × number of experiments in the unit</td><td>MIT9312 HDPE + PVC leachate (one control) → 1 unit</td></tr>
-<tr><td>Stress kind</td><td>salt, darkness, nitrogen, iron, phosphorus, DNA damage, plastic</td><td>smallest unit p × number of units in the kind; "up" if that passes</td><td>plastic: MIT9312 unit + NATL2A unit → 1 kind call</td></tr></table>
+<tr><td>Experiment</td><td>one treatment vs its control</td><td>its time-point p-values combined into one (Simes)</td><td>MIT9313 nitrogen: 4 time points → 1 call</td></tr>
+<tr><td>Unit</td><td>experiments that share one control count together</td><td>its experiments' p-values combined into one (Simes); then corrected across all target units (BH)</td><td>MIT9312 HDPE + PVC leachate (one control) → 1 unit</td></tr>
+<tr><td>Stress kind</td><td>salt, darkness, nitrogen, iron, phosphorus, DNA damage, plastic</td><td>its units' p-values combined into one (Simes); then corrected across the 7 kinds (BH); "up" if that passes</td><td>plastic: MIT9312 unit + NATL2A unit → 1 kind call</td></tr></table>
 <p>Step 1 and step 2 count <b>kinds</b>. Step 3 counts <b>units</b>, because it compares stress with not-stress and there are only seven kinds. Time points never count on their own: they are folded into their experiment first, so a long time course gets no extra chances.</p>
+<h2>Prediction 2: how the two groups are compared (proposed, review item 7)</h2>
+<p>Prediction 2 asks whether hli genes found only in Prochlorococcus respond to stress more than the hli genes shared with Synechococcus. Each gene gets a score: how often it is up across its strain's stress experiments. The question is how to compare the scores of the two groups.</p>
+<svg class="flow" viewBox="0 0 760 640" role="img" aria-label="Why prediction 2 compares within each strain">
+<text x="20" y="24" style="font-weight:600">A. How many hli genes each strain brings (real counts)</text>
+<g>
+<text x="140" y="62" text-anchor="end">NATL1A</text><rect x="150" y="50" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="50" width="296" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="484" y="62" class="small">4 + 37</text>
+<text x="140" y="88" text-anchor="end">NATL2A</text><rect x="150" y="76" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="76" width="264" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="452" y="88" class="small">4 + 33</text>
+<text x="140" y="114" text-anchor="end">MIT9312</text><rect x="150" y="102" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="102" width="160" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="348" y="114" class="small">4 + 20</text>
+<text x="140" y="140" text-anchor="end">AS9601</text><rect x="150" y="128" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="128" width="136" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="324" y="140" class="small">4 + 17</text>
+<text x="140" y="166" text-anchor="end">MIT0604</text><rect x="150" y="154" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="154" width="88" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="276" y="166" class="small">4 + 11</text>
+<text x="140" y="192" text-anchor="end">MIT9313</text><rect x="150" y="180" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="180" width="40" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="228" y="192" class="small">4 + 5</text>
+<path d="M545,50 L555,50 L555,92 L545,92" style="marker-end:none"/>
+<text x="565" y="68" class="lbl">70 of the 123</text><text x="565" y="84" class="small">Prochlorococcus-only genes</text>
+<rect x="150" y="212" width="14" height="12" style="fill:var(--mut);fill-opacity:.55"/><text x="170" y="222" class="small">shared with Synechococcus (4 in every strain, 24 in all)</text>
+<rect x="470" y="212" width="14" height="12" style="fill:#8a63b8;fill-opacity:.7"/><text x="490" y="222" class="small">Prochlorococcus-only (123 in all)</text>
+</g>
+<text x="20" y="262" style="font-weight:600">B. Why that matters: an invented example (no real data)</text>
+<text x="20" y="284" class="small">Suppose the NATL strains simply respond more to everything: 60% of their hli genes are up, versus 20% in the other four strains,</text>
+<text x="20" y="300" class="small">and inside every strain Prochlorococcus-only and shared genes behave exactly the same. The right answer is "no difference".</text>
+<rect class="end" x="20" y="314" width="350" height="150" rx="8"/>
+<text x="195" y="338" text-anchor="middle" style="font-weight:600">Pool all genes (as written now)</text>
+<text x="36" y="364">Pro-only: (70 × 60% + 53 × 20%) / 123 = 43%</text>
+<text x="36" y="386">shared: (8 × 60% + 16 × 20%) / 24 = 33%</text>
+<text x="36" y="412" class="lbl">difference: +10 points (wrong)</text>
+<text x="36" y="434" class="small">looks like Pro-only genes respond more, but it is</text>
+<text x="36" y="450" class="small">only the NATL strains weighing more on that side</text>
+<rect class="good" x="390" y="314" width="350" height="150" rx="8"/>
+<text x="565" y="338" text-anchor="middle" style="font-weight:600">Compare inside each strain (proposed)</text>
+<text x="406" y="364">each strain: 60% − 60% = 0, or 20% − 20% = 0</text>
+<text x="406" y="386">average of the six strain differences = 0</text>
+<text x="406" y="412" class="lbl" style="fill:#2a9d5c">difference: 0 points (right)</text>
+<text x="406" y="434" class="small">each strain counts once, whatever its gene count;</text>
+<text x="406" y="450" class="small">strain-wide differences cancel out</text>
+<text x="20" y="502" style="font-weight:600">C. The shared side is really 4 genes, not 24</text>
+<g class="small">
+<text x="180" y="524" text-anchor="middle">NATL1A</text><text x="240" y="524" text-anchor="middle">NATL2A</text><text x="300" y="524" text-anchor="middle">MIT9312</text><text x="360" y="524" text-anchor="middle">AS9601</text><text x="420" y="524" text-anchor="middle">MIT0604</text><text x="480" y="524" text-anchor="middle">MIT9313</text>
+</g>
+<text x="140" y="545" text-anchor="end" class="small">shared group 1</text><text x="140" y="567" text-anchor="end" class="small">shared group 2</text><text x="140" y="589" text-anchor="end" class="small">shared group 3</text><text x="140" y="611" text-anchor="end" class="small">shared group 4</text>
+<g style="fill:#2a9d5c;fill-opacity:.4"><rect x="155" y="532" width="50" height="18"/><rect x="215" y="532" width="50" height="18"/><rect x="275" y="532" width="50" height="18"/><rect x="335" y="532" width="50" height="18"/><rect x="395" y="532" width="50" height="18"/><rect x="455" y="532" width="50" height="18"/></g>
+<g style="fill:#c79a12;fill-opacity:.4"><rect x="155" y="554" width="50" height="18"/><rect x="215" y="554" width="50" height="18"/><rect x="275" y="554" width="50" height="18"/><rect x="335" y="554" width="50" height="18"/><rect x="395" y="554" width="50" height="18"/><rect x="455" y="554" width="50" height="18"/></g>
+<g style="fill:#8a63b8;fill-opacity:.4"><rect x="155" y="576" width="50" height="18"/><rect x="215" y="576" width="50" height="18"/><rect x="275" y="576" width="50" height="18"/><rect x="335" y="576" width="50" height="18"/><rect x="395" y="576" width="50" height="18"/><rect x="455" y="576" width="50" height="18"/></g>
+<g style="fill:var(--mut);fill-opacity:.45"><rect x="155" y="598" width="50" height="18"/><rect x="215" y="598" width="50" height="18"/><rect x="275" y="598" width="50" height="18"/><rect x="335" y="598" width="50" height="18"/><rect x="395" y="598" width="50" height="18"/><rect x="455" y="598" width="50" height="18"/></g>
+<text x="525" y="548" class="small">Each row is the same gene in six strains,</text>
+<text x="525" y="566" class="small">so its six copies tend to behave alike.</text>
+<text x="525" y="590" class="small">We show each of the 4 groups on its own,</text>
+<text x="525" y="608" class="small">so one odd group cannot hide in an average.</text>
+</svg>
+<p><b>Unchanged:</b> the p-value still comes from shuffling the "Prochlorococcus-only" and "shared" labels within each strain. That keeps every strain's mix of genes intact, so it already matches the per-strain comparison.</p>
 <h2>Can it work? (checks done)</h2>
 <ul><li><b>hli set:</b> 236 genes in 15 strains, from three routes, plus 10 extra genes found in the checks (a misnamed PCC 7942 gene, domain-carrying candidates, 4 short copies inside hli gene blocks). Six uncertain short genes are held out and tried as a sensitivity check.</li>
 <li><b>Second prediction:</b> every Prochlorococcus strain has exactly 4 hli genes shared with Synechococcus, all single-copy; it must be read pooled across strains, and "shared" cannot be separated from "single-copy".</li>
