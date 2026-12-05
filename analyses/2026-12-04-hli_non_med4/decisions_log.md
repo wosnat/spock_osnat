@@ -122,3 +122,22 @@ Throwaway checks in spike/ (scripts 04–06). Only annotation and control genes 
 |---|---|---|---|
 | 5.16 | MED4 is run through exactly the same rules (hli set routes, stress sort, table rules, time-point rule, controls) as a reference column in both predictions. It does not count toward either prediction: its results were seen in the earlier analysis and the responder / quiet split was found in it. Labelled "reference, already seen" | researcher (Claude proposed the guardrails) | One framing for all strains; a check of the new stack against the earlier MED4 analysis |
 | 5.17 | MED4 follows the same exclusions: phage experiments dropped; its phosphate table (34 genes significant at 48 h) dropped. The light-onset experiments remain the known-answer check | Claude proposed, researcher agreed | Same rules, no exceptions |
+
+**MED4 reference — what the checks found (spike script 09)**
+- [KG] MED4 hli set by the same three routes: 23 genes (20 by all three routes; PMM0064, PMM0815, PMM1396 have no Cyanobacteria-level eggNOG hli group). 19 in Prochlorococcus-only groups (14 multi-copy), 4 shared (single-copy). No candidates.
+- [KG] MED4 CO2 experiments are CO2 *limitation* (0.004% vs air), unlike the elevated CO2 (800 ppm) of the other strains; gas-shocked and air bottles were split from one culture and sampled in parallel.
+- [KG] MED4 N-depleted RNA-seq table holds the top 50% of genes by expression (a gene's absence means low expression, not "not changed").
+- [KG] MED4 coculture vs Pro99 (2016) carries three KG caveats, including "comparison direction unclear"; 562 of 1714 genes have zero reads in one arm.
+- [KG] MED4 coculture vs axenic (2025): day 11 compares two exponential cultures; day 18 compares a living coculture with a dying axenic culture from a separate run.
+- [KG] MED4 low-N starvation series (2025) compare each culture with itself in exponential growth; "days 60+89" pools two time points that are also present separately.
+- [KG] Ambient CO2 without O2 vs air: 4 genes in the table.
+
+**Proposed MED4 sort (awaiting OK)**
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 5.18 | Known answer: blue, red, white 13, white 55 light onset. Green light and DCMU + light reported beside it, not part of the check | Claude proposed, awaiting OK | Green is a weak-light control; DCMU is not a light onset |
+| 5.19 | Stress: nitrogen deprivation (microarray, same time-point rule as MIT9313), low-N starvation axenic and coculture (pooled "days 60+89" dropped as a duplicate); iron starvation; CO2 limitation (with and without O2) as its own kind; low salinity; extended darkness; constant dark vs light (uninfected); extended light as a "more light" kind | Claude proposed, awaiting OK | Same rules as the other strains |
+| 5.20 | Not stress: urea, cyanate, coculture vs axenic day 11 only | Claude proposed, awaiting OK | Day 18 compares a living with a dying culture |
+| 5.21 | Unclear: iron re-added; air vs time 0 | Claude proposed, awaiting OK | Relief / handling |
+| 5.22 | Dropped: N-depleted top-50% table, coculture vs Pro99 (2016), ambient CO2 without O2 (4 genes), phosphate (34 genes), phage (3), and coculture day 18 | Claude proposed, awaiting OK | Table cannot be tested fairly, or direction unclear |
