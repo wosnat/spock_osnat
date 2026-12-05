@@ -105,3 +105,20 @@ Throwaway checks in spike/ (scripts 04–06). Only annotation and control genes 
 | 5.8 | Negative control: ribosomal proteins — expected not up under stress (down where growth slows, unchanged otherwise). If they come out up under stress as often as hli, the reading is questioned. Expectation from general knowledge, not a KG known answer | Claude proposed, researcher agreed | Separates stress from growth effects |
 | 5.9 | Comparison sets, run the same way: chaperones, oxidative stress, photosystem II (expected down in darkness and nutrient stress) | Claude proposed, researcher agreed | Puts hli beside classic stress sets and beside photosynthesis |
 | 5.10 | Readings: "general stress response" = hli up in at least half of the testable stress kinds and up in a smaller share of not-stress comparisons; "moves in nearly everything" = up in at least half of stress kinds and at least half of not-stress comparisons; "stress-specific" = up in fewer than half (named); "not induced" = up in none. Seven stress kinds: salt, darkness, nitrogen, iron, phosphorus, DNA damage (UV + mitomycin C), plastic; a kind is "up" if hli is up in at least one of its experiments. Per-strain results shown | Claude proposed, researcher agreed | — |
+
+**Prediction 2 — Prochlorococcus-only vs shared hli groups**
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 5.11 | Strains: the six Prochlorococcus strains with stress experiments (AS9601, NATL1A, NATL2A, MIT9313, MIT0604, MIT9312) | Claude proposed, researcher agreed | MIT9301 and MIT9303 have no stress experiment |
+| 5.12 | Gene score: per stress experiment, the share of kept time points at which the study called the gene up; averaged over the gene's stress experiments | Claude proposed, researcher agreed | Each experiment weighs the same |
+| 5.13 | Statistic: mean score of Prochlorococcus-only genes minus mean score of shared genes; p from 10,000 shuffles of the group labels within each strain, one-sided | Claude proposed, researcher agreed | Respects strain differences in overall response |
+| 5.14 | Readings: "supported" = difference > 0 and p < 0.05; "reversed" = shared genes higher with p < 0.05 the other way; otherwise "no evidence either way", reported with the size of the difference. Caveats: group and copy number cannot be separated; on MIT9313 microarrays identical copies may share a probe, so a sensitivity re-run counts identical copies once | Claude proposed, researcher agreed | — |
+| 5.15 | Design comparability as recorded in the facts above; plastic and DNA damage each count once as a stress kind | Claude proposed, researcher agreed | Shared control samples |
+
+**MED4 as a reference**
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 5.16 | MED4 is run through exactly the same rules (hli set routes, stress sort, table rules, time-point rule, controls) as a reference column in both predictions. It does not count toward either prediction: its results were seen in the earlier analysis and the responder / quiet split was found in it. Labelled "reference, already seen" | researcher (Claude proposed the guardrails) | One framing for all strains; a check of the new stack against the earlier MED4 analysis |
+| 5.17 | MED4 follows the same exclusions: phage experiments dropped; its phosphate table (34 genes significant at 48 h) dropped. The light-onset experiments remain the known-answer check | Claude proposed, researcher agreed | Same rules, no exceptions |
