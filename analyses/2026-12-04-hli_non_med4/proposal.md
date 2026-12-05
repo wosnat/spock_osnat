@@ -3,7 +3,7 @@
 **Mode:** control-validated (a test). The method must give the known answer on the controls before the target strains are read; the method is then frozen and the targets are scored once.
 **Purpose:** a standalone result for the researcher, and a fresh end-to-end run to check a new release of the template and tools. Nothing from the methods of the earlier MED4 hli analysis (2026-11-16) is reused.
 **Whose hypothesis:** prediction 1 is the general idea that hli genes take part in a broad stress response; prediction 2 is a pattern the earlier MED4 analysis found after seeing its results (exploratory there), tested here on strains it never looked at.
-**Status:** all five Plan steps agreed (see `decisions_log.md`); awaiting review.
+**Status:** all five Plan steps agreed (see `decisions_log.md`); review pass 1 (R1–R16) settled in decisions 5.26–5.35 and the clarifications below; a described part on gene categories and ortholog groups added (5.36); awaiting delta review.
 
 ## Question
 
@@ -57,12 +57,13 @@ Transcriptome experiments only (RNA-seq and microarray); each study's own signif
 | MIT0604 | mitomycin C (2 h) | stress: DNA damage | untreated parallel cultures; probably the same controls as UV | RNA-seq, all genes | counts with UV as one kind |
 | MIT9312, NATL2A | HDPE and PVC plastic leachate | stress: plastic | one shared no-leachate control per strain | RNA-seq, genes significant for either leachate | HDPE and PVC are not independent; one kind |
 | MIT9313 | nitrite or urea as sole N source | not stress | ammonium, both acclimated in exponential growth | microarray, all genes | — |
-| MIT9313 | coculture with Alteromonas (two inocula) | not stress | axenic | RNA-seq, all genes; KG caveat: fold changes inflated at low counts | — |
+| MIT9313 | coculture with Alteromonas, low-density inoculum | not stress | axenic | RNA-seq, all genes; KG caveat: fold changes inflated at low counts | — |
+| MIT9313 | coculture with Alteromonas, high-density (5×10^6) inoculum | unclear | axenic (shared with the low-density arm) | as above | its paper reports growth inhibition and stress genes up; reported apart |
 | MIT9313, MIT9303 | chitosan addition | not stress | untreated | RNA-seq, significant genes only; same caveat | small tables (25, 73 genes) |
 | MIT9313 | viral organic matter (cell-free lysate) | not stress | growth medium | RNA-seq, genes significant at any time (9 time points) | — |
 | MIT9301 | free-living vs biofilm | not stress | biofilm | RNA-seq, significant genes only; same caveat | — |
-| NATL2A | coculture with Alteromonas | not stress | axenic bottles from the same starter, sampled together; −12 h (before Alteromonas was added) dropped | RNA-seq, genes significant at any time | — |
-| NATL2A | dark-tolerant line vs parent, light–dark cycle | not stress | parental coculture | RNA-seq, genes significant at any time (7 time points) | an evolved line, not a treatment |
+| NATL2A | coculture with Alteromonas | unclear | axenic bottles from the same starter, sampled together; −12 h (before Alteromonas was added) dropped | RNA-seq, genes significant at any time | its paper reports reduced stress (hli down); reported apart |
+| NATL2A | dark-tolerant line vs parent, light–dark cycle | unclear | parental coculture | RNA-seq, genes significant at any time (7 time points) | a stress-selected, phase-shifted line; reported apart |
 | WH8102 | coculture with *Vibrio* | not stress | monoculture | microarray, significant genes only | — |
 | PCC 7002 | coculture (bicarbonate, lactate) vs axenic; bicarbonate vs lactate coculture | not stress | successive steady states of one chemostat | RNA-seq, significant genes only | — |
 | PCC 7942, UTEX 2973 | coculture with a sucrose-consuming heterotroph | not stress | axenic | RNA-seq (all genes / significant only) | — |
@@ -70,45 +71,63 @@ Transcriptome experiments only (RNA-seq and microarray); each study's own signif
 | MIT9313 | iron re-added | unclear | the same cultures before re-addition | microarray | relief from stress; reported apart |
 | WH8102 | phoB, phoR knockouts | unclear | wild type, P-replete | microarray, significant genes only | a genetic change; reported apart |
 
-Target strains with stress experiments: AS9601, NATL1A, NATL2A, MIT9313, MIT0604, MIT9312 (all Prochlorococcus). Seven stress kinds: salt, darkness, nitrogen, iron, phosphorus (MIT9313 only), DNA damage, plastic. Synechococcus is a described column (see below); its only stress experiment, WH8102 phosphorus, does not count toward the predictions.
+Target strains: the Prochlorococcus strains other than MED4. Six have stress experiments (AS9601, NATL1A, NATL2A, MIT9313, MIT0604, MIT9312); MIT9301 and MIT9303 add not-stress experiments only. **Units:** experiments that share one control count as one unit (plastic HDPE + PVC per strain; MIT0604 UV + mitomycin C; MIT9313 nitrite + urea if they share the ammonium control, checked in methods; the two MIT9313 coculture arms share their axenic control but now sit on different sides). Seven stress kinds: salt, darkness, nitrogen, iron, phosphorus (MIT9313 only), DNA damage, plastic. Synechococcus is a described column (see below); its only stress experiment, WH8102 phosphorus, does not count toward the predictions.
 
 ## Approach
 
 1. **Set-level test.** For each strain, experiment, kept time point and direction (up, down), the explorer's gene-set enrichment tool asks whether hli genes are over-represented among the genes the study called significant (Fisher exact test). Background: the genes listed, for a table that lists every gene; the whole genome, for a table that lists only significant genes (those tests are labelled approximate).
 2. **Too few changes.** If fewer than 10 genes genome-wide changed in a direction at a time point, that test is "not testable" and the hli genes' own calls are shown instead.
-3. **Time points.** One call per experiment and direction: the smallest time-point p-value times the number of testable time points (Bonferroni within the experiment). Benjamini–Hochberg is then applied over all experiments × directions of all target strains together, separately for each gene set. A call needs corrected p < 0.05. "Up at k of n time points" is shown beside each call.
-4. **Gene level.** Each hli gene's call (up / down / unchanged / not measured) in every experiment and time point, and per hli ortholog group across strains. A gene missing from a table is "not measured" or "not significant" according to what absence means in that table.
+3. **Combining and correcting** (per gene set and direction; decision 5.26). Start from the raw time-point p-values of the enrichment tool, not its own adjusted ones.
+   - Experiment p: Simes over the experiment's testable time points.
+   - Unit p: Simes over the experiments that share one control.
+   - **Unit calls:** Benjamini–Hochberg over every kept target unit — stress, not stress and unclear, including axenic darkness — separately for each gene set and direction. A unit is "up" at corrected p < 0.05.
+   - **Kind calls:** Simes over a kind's units (kind p), then Benjamini–Hochberg over the 7 kinds. A kind is "up" at corrected p < 0.05.
+   - "Up at k of n time points" is shown beside each call.
+   - **Power floor** (decision 5.31): before scoring, for each table, the smallest number of hli genes that could reach significance is computed from the table size and genome-wide counts only, so "not up" can be told from "could not be detected".
+4. **Gene level.** Each hli gene's call (up / down / unchanged / not measured) in every experiment and time point, and per hli ortholog group across strains. A gene missing from a table is "not measured" or "not significant" according to what absence means in that table. A set or gene called down counts as "not up" in every reading; down calls are shown.
 5. **Comparison sets**, tested exactly like hli: chaperones, oxidative-stress genes, photosystem II, ribosomal proteins (Cyanorak categories in the Cyanorak strains; chaperones by gene name where Cyanorak is absent).
-6. **Sensitivity checks** (do not change a call): hli set with the six kind-B genes added; identical hli copies counted once on the MIT9313 microarrays; NATL2A darkness read from the axenic experiment; fold-change ranking of hli within the tables that list every gene.
+6. **Sensitivity checks** (do not change a call): hli set with the six kind-B genes added; identical hli copies counted once, on the MIT9313 microarrays and in the RNA-seq strains (where reads shared between near-identical copies may be lost); NATL2A darkness read from the axenic experiment; fold-change ranking of hli within the tables that list every gene.
 
 ## Controls
 
 | Control | Kind | Expected result | If it fails |
 |---|---|---|---|
-| MED4 light onset: blue, red, white 13 and white 55 µmol photons m⁻² s⁻¹ vs dark (one study, shared dark control) | positive, known answer | hli up in at least 3 of the 4 testable conditions | the method is blind: nothing else is read |
-| Stress markers in their own experiments: nitrogen (glnA, glnB, amt, ntcA, glsF, pipX, urtA) in MIT9313 nitrogen; iron (isiB / idiA) in MIT9313 iron; phosphate (pst / pho) in MIT9313 and WH8102 phosphorus; DNA repair (recA, lexA, umuC/D, recN) in MIT0604 UV and mitomycin C | positive, per experiment | the marker set up | that experiment's hli reading is "uninterpretable", not "no" |
-| Salt, darkness and plastic experiments | — | no marker exists | flagged "no marker check" |
-| Random gene sets: 200 per strain, the size of that strain's hli set, drawn from the same background, outside every correction family | negative, calibration | up in about 5% of tests | above 10%: the test is too loose and the calls are not read until resolved |
-| Ribosomal proteins | negative | not up under stress (down where growth slows, unchanged otherwise) — an expectation from general knowledge, not a KG known answer | if up under stress as often as hli, the hli reading is questioned before it is reported |
+| MED4 light onset: blue, red, white 13 and white 55 µmol photons m⁻² s⁻¹ vs dark (one study, shared dark control) | positive, known answer; checks the pipeline, not sensitivity across studies | hli up in at least 3 of the 4 testable conditions; fewer than 3 testable → the method cannot be checked and nothing else is read | the method is blind: nothing else is read |
+| Stress markers in their own experiments: nitrogen (glnA, glnB, amt, ntcA, glsF, pipX, urtA) in MIT9313 nitrogen; iron (isiB / idiA) in MIT9313 iron; phosphate (pst / pho) in MIT9313 and WH8102 phosphorus; DNA repair (recA, lexA, umuC/D, recN) in MIT0604 UV and mitomycin C | positive, per experiment | at least half of the experiment's markers called up at one or more kept time points (iron: 1 of 2) | that experiment's hli reading is "uninterpretable", not "no" |
+| Salt, darkness and plastic experiments | — | no marker exists | need only the 10-gene rule; flagged "no marker check" |
+| Random gene sets: 200 per strain, the size of that strain's hli set, drawn from the same background, run through the same Simes/BH chain in their own family | negative, calibration | units up about 5% of the time | above 10%: the test is too loose and the calls are not read until resolved |
+| Random blocks of adjacent genes, sized like the strain's hli gene blocks, same chain | negative, clustering | units up about 5% of the time | far above 5%: hli calls flagged as possibly a block artefact (tandem copies moving together) |
+| Ribosomal proteins | negative | not up under stress (down where growth slows, unchanged otherwise) — an expectation from general knowledge, not a KG known answer | if up under stress as often as hli, the hli reading carries the flag "possibly growth-linked" |
 | Chaperones, oxidative stress | comparison | up under some stresses | — |
 | Photosystem II | comparison | down in darkness and under nutrient stress | — |
 
 ## Decision rules
 
-**Prediction 1** (target Prochlorococcus strains only; MED4 and Synechococcus do not count):
-- A **stress kind is "up"** if hli is called up in at least one testable experiment of that kind, in any strain. A kind with no testable experiment is "not testable" and leaves the denominator.
-- **"General stress response":** hli up in at least half of the testable stress kinds, *and* the share of testable not-stress experiments with hli up is smaller than the share of testable stress experiments with hli up.
-- **"Moves in nearly everything":** hli up in at least half of the testable stress kinds *and* in at least half of the testable not-stress experiments.
-- **"Stress-specific":** hli up in at least one but fewer than half of the testable stress kinds; the kinds are named.
-- **"Not induced":** hli up in no stress kind.
-- Unclear experiments are reported apart and do not enter any reading. Per-strain results are shown for every strain.
+**Prediction 1** (target Prochlorococcus strains only; MED4 and Synechococcus do not count). Readings in order (decision 5.27):
+1. Fewer than 4 of the 7 kinds testable → **"too little data"**.
+2. No kind up → **"not induced"**.
+3. Up in fewer than half of the testable kinds → **"stress-specific"**, the kinds named.
+4. Otherwise, a one-sided Fisher test on units with hli up, stress vs not stress (2×2 of independent units): p < 0.05 → **"general stress response"**; otherwise → **"broad response, stress selectivity not shown"**. With about 9 stress and 6–7 not-stress units this test is weak, and that is stated up front.
+- Every kind is named "kind (strain)": kind and strain cannot be separated. Step 4 is reported with and without MIT9313, which carries 3 of the 7 kinds and most not-stress units.
+- For DNA damage, the experiment that carried the call (UV, which is also light, or mitomycin C) is named.
+- Unclear units (and axenic darkness) are in the correction family but in no share or reading. Per-strain results are shown for every strain.
 
-**Prediction 2** (six Prochlorococcus strains with stress experiments: AS9601, NATL1A, NATL2A, MIT9313, MIT0604, MIT9312; about 24 shared vs about 100 Prochlorococcus-only genes):
-- **Gene score:** for each stress experiment, the share of its kept time points at which the study called the gene up; averaged over the gene's stress experiments (each experiment weighs the same).
-- **Statistic:** mean score of Prochlorococcus-only genes minus mean score of shared genes; p from 10,000 shuffles of the group labels within each strain, one-sided.
+**Prediction 2** (six Prochlorococcus strains with stress experiments: AS9601, NATL1A, NATL2A, MIT9313, MIT0604, MIT9312; 24 shared vs 123 Prochlorococcus-only genes):
+- **Gene score:** for each stress experiment, the share of its kept time points at which the study called the gene up; averaged over the gene's stress experiments (each experiment weighs the same). "Not measured" is left out of the score, not counted as not up.
+- **Statistic** (decision 5.32): within each strain, mean score of Prochlorococcus-only genes minus mean score of shared genes; the six strain differences averaged, each strain weighing the same (NATL1A and NATL2A hold 70 of the 123 Prochlorococcus-only genes). p from 10,000 shuffles of the group labels within each strain, one-sided.
+- The shared side is 4 ortholog groups seen in six strains — effectively 4 observations, stated with the result; each shared group is shown on its own.
 - **"Supported":** difference > 0 and p < 0.05. **"Reversed":** shared genes higher, p < 0.05 the other way. **Otherwise "no evidence either way"**, reported with the size of the difference.
 - Genes not in a Cyanorak group (6: NATL2A 4, MIT9312 1, MIT0604 1) are left out of this comparison.
-- Caveat stated with the result: group breadth and copy number cannot be separated.
+- Also shown: Prochlorococcus-only groups split into core (in all six strains: 3 groups, 37 genes) and accessory (15 groups, 86 genes).
+- Caveats stated with the result: group breadth and copy number cannot be separated; the conserved shared groups may be functionally specialised rather than less stress-linked.
+
+## Described part: gene categories and ortholog groups (not tested)
+
+Decided before any target data are seen (decision 5.36), shown with no p-values:
+- **Gene categories.** Each hli gene is "not measured" (absent from its tables), "silent" (measured, up in none of its strain's stress units) or "active" (up in at least one). Active genes are further split into several-stress vs one-stress (MIT9313 and NATL2A only, the strains with 3 stress kinds) and stress-only vs also up without stress (MIT9313 only).
+- **One heatmap per hli ortholog group** for the 13 groups with at least 5 target genes (9 Prochlorococcus-only, the 4 shared); the 10 smaller groups and the 11 genes without a Cyanorak group share one panel. Rows: the group's genes by strain, then MIT9301 and MIT9303 (not-stress rows), MED4, and Synechococcus for the shared groups. Columns: units in stress (by kind) / unclear / not-stress blocks. Cells: the study's call — up, down, not changed, not measured; blank where the strain has no such experiment.
+- Under each heatmap, how often the group's genes agree with each other compared with how often they agree with hli genes of other groups in the same strain.
+- Limits stated beside it: only salt, phosphorus and plastic were measured in more than one strain; copies of one group in one strain are often near-identical and adjacent (cross-hybridisation, shared reads, co-transcription can make them look alike); not-stress data come almost only from MIT9313, which has one gene in most groups.
 
 ## MED4 as a reference
 
@@ -129,13 +148,16 @@ Synechococcus runs through the same rules and appears in the same figures, label
 1. Heatmap: every hli gene × experiment and time point, per strain, grouped stress / not stress / unclear, with each gene's breadth and copy label; a band above with the set-level calls for hli and the comparison sets.
 2. Table of every test with its background, flags (approximate, not testable, uninterpretable, no marker check) and calls.
 3. Summary per stress kind × strain: the reading for prediction 1.
-4. Prediction 2: gene scores by group, per strain and pooled, with the shuffle result.
-5. MED4 reference vs the earlier MED4 analysis.
+4. Prediction 2: gene scores by group and per strain, the averaged per-strain difference with the shuffle result, each shared group, core vs accessory Prochlorococcus-only groups.
+5. Described part: gene categories and one heatmap per ortholog group.
+6. MED4 reference vs the earlier MED4 analysis.
 
 ## Known limits
 
 - Outside MED4 the only light change is darkness in one low-light strain; "light" cannot be weighed against the other stresses.
 - Synechococcus has one usable stress experiment (WH8102 phosphorus), so it is described, not tested; the three strains outside Cyanorak have only coculture experiments.
+- Stress kind and strain cannot be separated: most kinds were measured in one strain, and MIT9313 carries three.
 - Several tables list only significant genes; their tests treat the genome as background and are approximate.
 - All stresses were applied in the light; a stress-induced hli rise cannot be separated from a light-use imbalance the stress causes.
+- Pro-only groups may differ from the shared ones for reasons other than stress response (functional specialisation, copy number, platform effects on near-identical copies).
 - Almost all of these data are published; the result tests the predictions on data not looked at for this question, not new experiments.
