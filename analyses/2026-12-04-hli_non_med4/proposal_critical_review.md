@@ -66,3 +66,23 @@ Verdict (reviewer): one Blocker (E1: the multi-copy reference cannot be drawn �
 | E9 | Note | Unit-cell rules overlap | Order: mixed, up, down, not changed, not measured; partly measured units use measured time points | applied in proposal.md |
 | E10 | Note | 1,545 is MED4; targets' minimum shared is 1,554 | Fix | applied in proposal.md |
 | E11 | Note | 6th kind-B gene is MIT9303's (P9303_RS14740); p-value bullet fused; kept-time-point wording; strain-drop rule for the observed statistic; MED4 missing from references text | Fix wording; MED4 named in references and deliverable 4 | applied in proposal.md |
+
+# Proposal critical review — pass 4 (delta)
+
+Reviewer: fresh `proposal-critic` agent, interpretation lens, 2026-12-05, over the text implementing 5.46–5.48 and E3, E5–E11. Read: proposal.md, decisions_log.md 5.26–5.48, genome_breadth_by_strain.csv, hli_breadth_by_strain.csv, og_sizes.csv. No expression data opened; no files written (git status: only usage/ logs modified).
+
+Verdict (reviewer): no Blockers; changes faithful to 5.46–5.48; four Concerns to fix before freezing (F1 whole-group draws cannot match gene counts; F2 genome difference includes hli; F3 whose power floor sets testable units for other sets; F4 kept time points have no direction).
+
+| # | Severity | Finding (reviewer, condensed verbatim) | Suggestion to researcher | Disposition |
+|---|---|---|---|---|
+| F1 | Concern | hli's 37 NATL1A Pro-only genes sit in 12 groups; non-hli Pro-only groups are almost all single-copy, so 12 drawn groups give ~12–14 genes; gene counts cannot follow hli's | Match the group count, not the gene count; report drawn gene counts; gene-weighted mean in both; caveat that the null lacks copy correlation | applied in proposal.md (decision 5.49); awaiting researcher confirmation |
+| F2 | Concern | Genome difference includes hli genes while the random pool excludes them | Compute the genome difference with hli excluded | applied in proposal.md (decision 5.49) |
+| F3 | Concern | Power floor written for hli only; comparison and random sets' testable units unstated | hli's testable units used for every set | applied in proposal.md (decision 5.49) |
+| F4 | Concern | Kept time points have no direction; units with no kept time point become "not measured"; testable-for-down undefined; untestable units as heatmap columns unstated | Kept if either direction passes; "not testable" cell; down defined like up; untestable units keep their column | applied in proposal.md |
+| F5 | Note | Genome difference reporting when "no evidence either way" | Reported in every case | applied |
+| F6 | Note | Replicates per strain or averaged unstated | Each replicate draws in every strain and is averaged like hli's statistic | applied |
+| F7 | Note | "Single-copy" ambiguous | Single-copy in that strain | applied |
+| F8 | Note | Multi-copy number: small pools; shared side unstated | Counts beside it; shared side = all non-hli shared genes | applied |
+| F9 | Note | Without-MIT9313 is always "not testable" | "will read"; Deliverable 3 reworded | applied |
+| F10 | Note | Strain with no testable stress unit | Drops out of prediction 2; genes shown "no testable stress unit" | applied |
+| F11 | Note | Random-set rate 5–10% has no outcome | Pass with a flag | applied |
