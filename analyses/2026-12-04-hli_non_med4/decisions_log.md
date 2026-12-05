@@ -84,3 +84,24 @@ Throwaway checks in spike/ (scripts 04–06). Only annotation and control genes 
 | 4.3 | MIT9313 phosphate: read only the 24 h time point | Claude proposed, researcher agreed | The table was chosen by 24 h significance |
 | 4.4 | Drop all phage experiments (Syn9 in WH7803, WH8102, WH8109; S-SBP1 in WH7803) | researcher | Almost no genes go up and 85–92% of the genome goes down: they cannot inform the question |
 | 4.5 | NATL2A extended darkness: the coculture experiment is the main reading; the axenic one is reported with its caveat | Claude proposed, researcher agreed | Axenic dark libraries lost most transcripts |
+
+## Step 5 — framing
+
+**Facts the step relies on**
+- [KG] Design notes: MIT9312 and NATL2A plastic leachate — PVC and HDPE share one set of control libraries (not independent). MIT0604 UV and mitomycin C — untreated parallel controls, harvest time not stated. MIT9313 nitrogen deprivation — 24 h deprived is compared with a 12 h control (24 h control arrays failed); 0 h is just after resuspension. WH8102 phosphorus — both stress points compared with one mid-log reference; late stress is when growth has largely stopped. AS9601 salt — arms matched by growth state on different days. NATL2A extended darkness — dark and light arms split from the same bottles, sampled together. NATL2A coculture — the −12 h point is before Alteromonas was added. CO2 tables (unclear group) — their "adjusted" p-values are unadjusted.
+- [KG] Cyanorak categories available in the Cyanorak strains: ribosomal proteins (K.2), photosystem II (J.8), oxidative stress (D.1.4), chaperones (D.4).
+
+**Prediction 1 — hli as a set responds to stress in general**
+
+| # | Decision | Decided by | Reason |
+|---|---|---|---|
+| 5.1 | Test: the explorer's enrichment tool, per strain, all kept experiments and time points, up and down separately; whole genome as background where a table lists only significant genes (labelled approximate) | Claude proposed, researcher agreed | Decision 3.1 |
+| 5.2 | Fewer than 10 genes changed genome-wide in a direction at a time point → "not testable"; the hli genes' calls are shown instead | Claude proposed, researcher agreed | A handful of changed genes cannot show over-representation |
+| 5.3 | Time points: one call per experiment and direction — smallest time-point p-value × number of testable time points (within-experiment Bonferroni); then Benjamini–Hochberg over all experiments × directions of all strains, separately for each gene set; call at corrected p < 0.05. "Up at k of n time points" shown beside it | Claude proposed, researcher agreed | Experiments with many time points get no extra chances |
+| 5.4 | Time points dropped: NATL2A coculture −12 h (before Alteromonas was added); MIT9313 nitrogen 0 h (just after resuspension) and 24 h (compared with a 12 h control) | Claude proposed, researcher agreed | Not the treatment contrast |
+| 5.5 | Known-answer control: MED4 light onset (blue, red, white 13, white 55) — hli up in at least 3 of the 4 testable conditions, or the method is blind and nothing else is read | Claude proposed, researcher agreed | Decision 1.6 |
+| 5.6 | Stress-marker controls: nitrogen, iron, phosphate and DNA-repair markers must go up in their own experiments; otherwise that experiment's hli reading is "uninterpretable". Salt, darkness and plastic carry "no marker check" | Claude proposed, researcher agreed | An experiment that misses its own markers cannot say anything about hli |
+| 5.7 | Random gene sets: 200 per strain, hli-sized, same background; expected up in about 5% of tests; above 10% means the test is too loose | Claude proposed, researcher agreed | Calibration |
+| 5.8 | Negative control: ribosomal proteins — expected not up under stress (down where growth slows, unchanged otherwise). If they come out up under stress as often as hli, the reading is questioned. Expectation from general knowledge, not a KG known answer | Claude proposed, researcher agreed | Separates stress from growth effects |
+| 5.9 | Comparison sets, run the same way: chaperones, oxidative stress, photosystem II (expected down in darkness and nutrient stress) | Claude proposed, researcher agreed | Puts hli beside classic stress sets and beside photosynthesis |
+| 5.10 | Readings: "general stress response" = hli up in at least half of the testable stress kinds and up in a smaller share of not-stress comparisons; "moves in nearly everything" = up in at least half of stress kinds and at least half of not-stress comparisons; "stress-specific" = up in fewer than half (named); "not induced" = up in none. Seven stress kinds: salt, darkness, nitrogen, iron, phosphorus, DNA damage (UV + mitomycin C), plastic; a kind is "up" if hli is up in at least one of its experiments. Per-strain results shown | Claude proposed, researcher agreed | — |
