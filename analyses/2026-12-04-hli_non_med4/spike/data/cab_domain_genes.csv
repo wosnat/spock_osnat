@@ -1,0 +1,259 @@
+organism,pfam,locus_tag,product,gene_name,aa_length,status
+Prochlorococcus AS9601,pfam:PF00504,A9601_00761,high light inducible protein,hli,91,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_01091,high light inducible protein,hli,48,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_04211,high light inducible protein,hli,69,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_05811,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus AS9601,pfam:PF00504,A9601_07501,high light inducible protein,hli,84,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_12241,high light inducible protein,hli,35,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_13031,high light inducible protein,hli,35,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_13041,high light inducible protein,hli,68,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_13051,high light inducible protein,hli,86,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_13061,high light inducible protein,hli,42,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_15161,high light inducible protein,hli6,81,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_15951,high light inducible protein,hli,35,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_15981,high light inducible protein,hli,68,core
+Prochlorococcus AS9601,pfam:PF00504,A9601_16861,high light inducible protein,hli,50,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_0083,high light inducible protein,hli,91,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_0116,high light inducible protein,hli,48,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_0571,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus MIT0604,pfam:PF00504,EW14_0777,high light inducible protein,hli,84,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1360,high light inducible protein,hli,42,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1361,high light inducible protein,hli,68,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1362,high light inducible protein,hli,86,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1363,high light inducible protein,hli,42,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1619,high light inducible protein,hli6,81,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1697,high light inducible protein,hli,35,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1700,high light inducible protein,hli,68,core
+Prochlorococcus MIT0604,pfam:PF00504,EW14_1823,high light inducible protein,hli,50,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_00751,high light inducible protein,hli,91,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_01081,high light inducible protein,hli,48,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_05511,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus MIT9301,pfam:PF00504,P9301_07481,high light inducible protein,hli,84,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_12251,high light inducible protein,hli,35,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_13101,high light inducible protein,hli,42,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_13181,high light inducible protein,hli,68,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_13191,high light inducible protein,hli,86,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_13201,high light inducible protein,hli,42,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_15031,high light inducible protein,hli6,81,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_15791,high light inducible protein,hli,35,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_15821,high light inducible protein,hli,68,core
+Prochlorococcus MIT9301,pfam:PF00504,P9301_16731,high light inducible protein,hli,50,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_02401,high light inducible protein,hli,48,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_03161,high light inducible protein,hli,94,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_04401,high light inducible protein,hli,50,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_06721,high light inducible protein,hli,67,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_07661,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus MIT9303,pfam:PF00504,P9303_08761,high light inducible protein,hli,67,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_08771,high light inducible protein,hli,35,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_11191,high light inducible protein,hli,41,core
+Prochlorococcus MIT9303,pfam:PF00504,P9303_11221,high light inducible protein,hli,49,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_0066,high light inducible protein,hli,91,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_0097,high light inducible protein,hli,48,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_0525,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_0686,high light inducible protein,hli,42,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_0688,high light inducible protein,hli,35,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_0700,high light inducible protein,hli,84,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1129,high light inducible protein,hli,35,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1228,high light inducible protein,hli,68,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1229,high light inducible protein,hli,86,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1230,high light inducible protein,hli,42,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1414,high light inducible protein,hli6,81,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1480,high light inducible protein,hli,46,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1481,high light inducible protein,hli,68,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1491,high light inducible protein,hli,35,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1509,high light inducible protein,hli,50,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1510,high light inducible protein,hli,69,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_1575,high light inducible protein,hli,50,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_RS07805,high light inducible protein,hli,35,core
+Prochlorococcus MIT9312,pfam:PF00504,PMT9312_RS10090,high light inducible protein,hli,66,core
+Prochlorococcus MIT9313,pfam:PF00504,AKG35_RS13550,high light inducible protein,hli,52,core
+Prochlorococcus MIT9313,pfam:PF00504,PMT0992,high light inducible protein,hli,41,core
+Prochlorococcus MIT9313,pfam:PF00504,PMT1152,high light inducible protein,hli,35,core
+Prochlorococcus MIT9313,pfam:PF00504,PMT1153,high light inducible protein,hli,67,core
+Prochlorococcus MIT9313,pfam:PF00504,PMT1240,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus MIT9313,pfam:PF00504,PMT1314,high light inducible protein,hli,67,core
+Prochlorococcus MIT9313,pfam:PF00504,PMT1504,high light inducible protein,hli,50,core
+Prochlorococcus MIT9313,pfam:PF00504,PMT_0990,high light inducible protein,hli,49,core
+Prochlorococcus MIT9313,pfam:PF00504,PMT_1640,high light inducible protein,hli,48,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_01281,high light inducible protein,hli,79,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_01611,high light inducible protein,hli,48,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_04321,high light inducible protein,hli,68,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_04361,high light inducible protein,hli,41,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_05261,high light inducible protein,hli,60,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_05821,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_11141,high light inducible protein,hli,41,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_11181,high light inducible protein,hli,35,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_12351,high light inducible protein,hli,41,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_12381,high light inducible protein,hli,71,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_13111,high light inducible protein,hli,48,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_13161,high light inducible protein,hli,41,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_13191,high light inducible protein,hli,71,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_13541,high light inducible protein,hli,35,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_13551,high light inducible protein,hli,41,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_13581,high light inducible protein,hli,71,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_14091,high light inducible protein,hli,41,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_14121,high light inducible protein,hli,35,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_17411,high light inducible protein,hli6,97,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_18001,high light inducible protein,hli,35,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_18051,high light inducible protein,hli,54,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_18061,high light inducible protein,hli,66,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_18831,high light inducible protein,hli,50,core
+Prochlorococcus NATL1A,pfam:PF00504,NATL1_RS05380,high light inducible protein,hli,35,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0417,high light inducible protein,hli,39,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0434,high light inducible protein,hli,35,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0507,high light inducible protein,hli,41,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0509,high light inducible protein,hli,71,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0548,high light inducible protein,hli,48,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0551,high light inducible protein,hli,41,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0553,high light inducible protein,hli,71,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0578,high light inducible protein,hli,71,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0602,high light inducible protein,hli,41,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0604,high light inducible protein,hli,35,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0886,high light inducible protein,hli6,97,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0945,high light inducible protein,hli,59,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_0946,high light inducible protein,hli,66,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_1013,high light inducible protein,hli,50,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_1427,high light inducible protein,hli,79,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_1459,high light inducible protein,hli,48,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_1715,high light inducible protein,hli,71,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_1718,high light inducible protein,hli,41,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_1803,high light inducible protein,hli,60,core
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_1857,ferrochelatase,hemH,391,not_in_hli_set
+Prochlorococcus NATL2A,pfam:PF00504,PMN2A_RS05980,chlorophyll a/b-binding protein,,41,candidate
+Synechococcus CC9311,pfam:PF00504,sync_1086,possible high light inducible protein,,85,core
+Synechococcus CC9311,pfam:PF00504,sync_1223,high light inducible protein,hli,83,core
+Synechococcus CC9311,pfam:PF00504,sync_1238,high light inducible protein,hli,47,core
+Synechococcus CC9311,pfam:PF00504,sync_1818,high light inducible protein,hli,72,core
+Synechococcus CC9311,pfam:PF00504,sync_1851,high light inducible protein,hli,78,core
+Synechococcus CC9311,pfam:PF00504,sync_2000,ferrochelatase,hemH,391,not_in_hli_set
+Synechococcus CC9311,pfam:PF00504,sync_2074,high light inducible protein,hli,61,core
+Synechococcus CC9311,pfam:PF00504,sync_2075,high light inducible protein,hli,48,core
+Synechococcus CC9311,pfam:PF00504,sync_2157,high light inducible protein,hli,61,core
+Synechococcus CC9311,pfam:PF00504,sync_2184,high light inducible protein,hli,66,core
+Synechococcus CC9311,pfam:PF00504,sync_2227,high light inducible protein,hli,47,core
+Synechococcus CC9311,pfam:PF00504,sync_2304,high light inducible protein,hli,45,core
+Synechococcus CC9311,pfam:PF00504,sync_2355,high light inducible protein,hli,50,core
+Synechococcus CC9311,pfam:PF00504,sync_2439,high light inducible protein,hli,65,core
+Synechococcus CC9311,pfam:PF00504,sync_2465,high light inducible protein,hli,74,core
+Synechococcus CC9311,pfam:PF00504,sync_2528,high light inducible protein,hli,47,core
+Synechococcus CC9311,pfam:PF00504,sync_2839,high light inducible protein,hli,77,core
+Synechococcus PCC 7002,pfam:PF00504,SYNPCC7002_A0186,chlorophyll a/b-binding protein,,45,candidate
+Synechococcus PCC 7002,pfam:PF00504,SYNPCC7002_A0602,high light inducible protein,hliA,70,core
+Synechococcus PCC 7002,pfam:PF00504,SYNPCC7002_A0858,hypothetical protein,hli3,56,core
+Synechococcus PCC 7002,pfam:PF00504,SYNPCC7002_A1476,chlorophyll a/b-binding protein,hliA,69,core
+Synechococcus PCC 7002,pfam:PF00504,SYNPCC7002_A2589,ferrochelatase,hemH,386,not_in_hli_set
+Synechococcus PCC 7002,pfam:PF00504,SYNPCC7002_RS02630,high light inducible protein,hliC,47,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_0644,ferrochelatase,hemH,391,not_in_hli_set
+Synechococcus WH7803,pfam:PF00504,SynWH7803_0797,high light inducible protein,hli,78,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_0823,high light inducible protein,hli,71,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_0931,high light inducible protein,hli,77,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_0937,high light inducible protein,hli,66,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_1441,high light inducible protein,hli,83,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_1842,high light inducible protein,hli,65,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_2059,high light inducible protein,hli,50,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_2134,high light inducible protein,hli,67,core
+Synechococcus WH7803,pfam:PF00504,SynWH7803_2191,high light inducible protein,hli,48,core
+Synechococcus WH8102,pfam:PF00504,SYNW0330,high light inducible protein,hli,66,core
+Synechococcus WH8102,pfam:PF00504,SYNW0616,high light inducible protein,hli,50,core
+Synechococcus WH8102,pfam:PF00504,SYNW0817,high light inducible protein,hli,84,core
+Synechococcus WH8102,pfam:PF00504,SYNW1331,high light inducible protein,hli,73,core
+Synechococcus WH8102,pfam:PF00504,SYNW1449,high light inducible protein,hli,67,core
+Synechococcus WH8102,pfam:PF00504,SYNW1747,ferrochelatase,hemH,391,not_in_hli_set
+Synechococcus WH8102,pfam:PF00504,SYNW1833,high light inducible protein,hli,59,core
+Synechococcus WH8102,pfam:PF00504,SYNW2180,high light inducible protein,hli,46,core
+Synechococcus WH8102,pfam:PF00504,TX72_RS12145,high light inducible protein,hli,76,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_0695,high light inducible protein,hli,66,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_0852,high light inducible protein,hli,83,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_0931,high light inducible protein,hli,65,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_1185,high light inducible protein,hli,73,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_1986,ferrochelatase,hemH,391,not_in_hli_set
+Synechococcus WH8109,pfam:PF00504,Syncc8109_2154,high light inducible protein,hli,50,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_2353,high light inducible protein,hli,66,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_2409,high light inducible protein,hli,46,core
+Synechococcus WH8109,pfam:PF00504,Syncc8109_2642,high light inducible protein,hli,78,core
+Synechococcus elongatus PCC 7942,pfam:PF00504,H6G84_02990,high light inducible protein,H6G84_RS02990,72,core
+Synechococcus elongatus PCC 7942,pfam:PF00504,H6G84_04195,ferrochelatase,H6G84_RS04195,54,relative_excluded
+Synechococcus elongatus PCC 7942,pfam:PF00504,H6G84_06585,chlorophyll a/b-binding protein,H6G84_RS06585,47,candidate
+Synechococcus elongatus PCC 7942,pfam:PF00504,H6G84_07125,ferrochelatase,hemH,387,not_in_hli_set
+Synechococcus elongatus PCC 7942,pfam:PF00504,H6G84_08325,chlorophyll a/b-binding protein,H6G84_RS08325,58,candidate
+Synechococcus elongatus PCC 7942,pfam:PF00504,H6G84_08630,hypothetical protein,H6G84_RS08630,68,candidate
+Synechococcus elongatus PCC 7942,pfam:PF00504,H6G84_09425,high light inducible protein,H6G84_RS09425,51,core
+Synechococcus elongatus UTEX 2973,pfam:PF00504,M744_01810,chlorophyll a/b-binding protein,hli6,47,core
+Synechococcus elongatus UTEX 2973,pfam:PF00504,M744_02380,ferrochelatase,hemH,387,not_in_hli_set
+Synechococcus elongatus UTEX 2973,pfam:PF00504,M744_06430,high light inducible protein,hliA,72,core
+Synechococcus elongatus UTEX 2973,pfam:PF00504,M744_07685,chlorophyll a/b-binding protein,hli3,54,core
+Synechococcus elongatus UTEX 2973,pfam:PF00504,M744_10280,hypothetical protein,hli8,68,core
+Synechococcus elongatus UTEX 2973,pfam:PF00504,M744_11065,high light inducible protein,hliC,51,core
+Synechococcus elongatus UTEX 2973,pfam:PF00504,M744_RS09485,chlorophyll a/b-binding protein,hli2,58,core
+Prochlorococcus AS9601,pfam:PF31213,A9601_00761,high light inducible protein,hli,91,core
+Prochlorococcus AS9601,pfam:PF31213,A9601_04211,high light inducible protein,hli,69,core
+Prochlorococcus AS9601,pfam:PF31213,A9601_13041,high light inducible protein,hli,68,core
+Prochlorococcus AS9601,pfam:PF31213,A9601_15981,high light inducible protein,hli,68,core
+Prochlorococcus AS9601,pfam:PF31213,A9601_16861,high light inducible protein,hli,50,core
+Prochlorococcus MIT0604,pfam:PF31213,EW14_0083,high light inducible protein,hli,91,core
+Prochlorococcus MIT0604,pfam:PF31213,EW14_1361,high light inducible protein,hli,68,core
+Prochlorococcus MIT0604,pfam:PF31213,EW14_1700,high light inducible protein,hli,68,core
+Prochlorococcus MIT0604,pfam:PF31213,EW14_1823,high light inducible protein,hli,50,core
+Prochlorococcus MIT9301,pfam:PF31213,P9301_00751,high light inducible protein,hli,91,core
+Prochlorococcus MIT9301,pfam:PF31213,P9301_13181,high light inducible protein,hli,68,core
+Prochlorococcus MIT9301,pfam:PF31213,P9301_15821,high light inducible protein,hli,68,core
+Prochlorococcus MIT9301,pfam:PF31213,P9301_16731,high light inducible protein,hli,50,core
+Prochlorococcus MIT9303,pfam:PF31213,P9303_02401,high light inducible protein,hli,48,core
+Prochlorococcus MIT9303,pfam:PF31213,P9303_04401,high light inducible protein,hli,50,core
+Prochlorococcus MIT9303,pfam:PF31213,P9303_08761,high light inducible protein,hli,67,core
+Prochlorococcus MIT9312,pfam:PF31213,PMT9312_0066,high light inducible protein,hli,91,core
+Prochlorococcus MIT9312,pfam:PF31213,PMT9312_1228,high light inducible protein,hli,68,core
+Prochlorococcus MIT9312,pfam:PF31213,PMT9312_1481,high light inducible protein,hli,68,core
+Prochlorococcus MIT9312,pfam:PF31213,PMT9312_1510,high light inducible protein,hli,69,core
+Prochlorococcus MIT9312,pfam:PF31213,PMT9312_1575,high light inducible protein,hli,50,core
+Prochlorococcus MIT9313,pfam:PF31213,AKG35_RS13550,high light inducible protein,hli,52,core
+Prochlorococcus MIT9313,pfam:PF31213,PMT1153,high light inducible protein,hli,67,core
+Prochlorococcus MIT9313,pfam:PF31213,PMT1504,high light inducible protein,hli,50,core
+Prochlorococcus MIT9313,pfam:PF31213,PMT_1640,high light inducible protein,hli,48,core
+Prochlorococcus NATL1A,pfam:PF31213,NATL1_01281,high light inducible protein,hli,79,core
+Prochlorococcus NATL1A,pfam:PF31213,NATL1_01611,high light inducible protein,hli,48,core
+Prochlorococcus NATL1A,pfam:PF31213,NATL1_18061,high light inducible protein,hli,66,core
+Prochlorococcus NATL1A,pfam:PF31213,NATL1_18831,high light inducible protein,hli,50,core
+Prochlorococcus NATL2A,pfam:PF31213,PMN2A_0946,high light inducible protein,hli,66,core
+Prochlorococcus NATL2A,pfam:PF31213,PMN2A_1013,high light inducible protein,hli,50,core
+Prochlorococcus NATL2A,pfam:PF31213,PMN2A_1427,high light inducible protein,hli,79,core
+Prochlorococcus NATL2A,pfam:PF31213,PMN2A_1459,high light inducible protein,hli,48,core
+Synechococcus CC9311,pfam:PF31213,sync_1086,possible high light inducible protein,,85,core
+Synechococcus CC9311,pfam:PF31213,sync_1223,high light inducible protein,hli,83,core
+Synechococcus CC9311,pfam:PF31213,sync_1238,high light inducible protein,hli,47,core
+Synechococcus CC9311,pfam:PF31213,sync_2074,high light inducible protein,hli,61,core
+Synechococcus CC9311,pfam:PF31213,sync_2075,high light inducible protein,hli,48,core
+Synechococcus CC9311,pfam:PF31213,sync_2184,high light inducible protein,hli,66,core
+Synechococcus CC9311,pfam:PF31213,sync_2227,high light inducible protein,hli,47,core
+Synechococcus CC9311,pfam:PF31213,sync_2304,high light inducible protein,hli,45,core
+Synechococcus CC9311,pfam:PF31213,sync_2355,high light inducible protein,hli,50,core
+Synechococcus CC9311,pfam:PF31213,sync_2465,high light inducible protein,hli,74,core
+Synechococcus CC9311,pfam:PF31213,sync_2528,high light inducible protein,hli,47,core
+Synechococcus CC9311,pfam:PF31213,sync_2839,high light inducible protein,hli,77,core
+Synechococcus PCC 7002,pfam:PF31213,SYNPCC7002_A0186,chlorophyll a/b-binding protein,,45,candidate
+Synechococcus PCC 7002,pfam:PF31213,SYNPCC7002_A0602,high light inducible protein,hliA,70,core
+Synechococcus PCC 7002,pfam:PF31213,SYNPCC7002_A0858,hypothetical protein,hli3,56,core
+Synechococcus PCC 7002,pfam:PF31213,SYNPCC7002_A1476,chlorophyll a/b-binding protein,hliA,69,core
+Synechococcus PCC 7002,pfam:PF31213,SYNPCC7002_RS02630,high light inducible protein,hliC,47,core
+Synechococcus WH7803,pfam:PF31213,SynWH7803_0931,high light inducible protein,hli,77,core
+Synechococcus WH7803,pfam:PF31213,SynWH7803_1441,high light inducible protein,hli,83,core
+Synechococcus WH7803,pfam:PF31213,SynWH7803_2059,high light inducible protein,hli,50,core
+Synechococcus WH7803,pfam:PF31213,SynWH7803_2134,high light inducible protein,hli,67,core
+Synechococcus WH7803,pfam:PF31213,SynWH7803_2191,high light inducible protein,hli,48,core
+Synechococcus WH8102,pfam:PF31213,SYNW0330,high light inducible protein,hli,66,core
+Synechococcus WH8102,pfam:PF31213,SYNW0616,high light inducible protein,hli,50,core
+Synechococcus WH8102,pfam:PF31213,SYNW0817,high light inducible protein,hli,84,core
+Synechococcus WH8102,pfam:PF31213,SYNW2180,high light inducible protein,hli,46,core
+Synechococcus WH8109,pfam:PF31213,Syncc8109_0852,high light inducible protein,hli,83,core
+Synechococcus WH8109,pfam:PF31213,Syncc8109_0931,high light inducible protein,hli,65,core
+Synechococcus WH8109,pfam:PF31213,Syncc8109_2154,high light inducible protein,hli,50,core
+Synechococcus WH8109,pfam:PF31213,Syncc8109_2353,high light inducible protein,hli,66,core
+Synechococcus WH8109,pfam:PF31213,Syncc8109_2409,high light inducible protein,hli,46,core
+Synechococcus elongatus PCC 7942,pfam:PF31213,H6G84_02990,high light inducible protein,H6G84_RS02990,72,core
+Synechococcus elongatus PCC 7942,pfam:PF31213,H6G84_04195,ferrochelatase,H6G84_RS04195,54,relative_excluded
+Synechococcus elongatus PCC 7942,pfam:PF31213,H6G84_06585,chlorophyll a/b-binding protein,H6G84_RS06585,47,candidate
+Synechococcus elongatus PCC 7942,pfam:PF31213,H6G84_08325,chlorophyll a/b-binding protein,H6G84_RS08325,58,candidate
+Synechococcus elongatus UTEX 2973,pfam:PF31213,M744_01810,chlorophyll a/b-binding protein,hli6,47,core
+Synechococcus elongatus UTEX 2973,pfam:PF31213,M744_06430,high light inducible protein,hliA,72,core
+Synechococcus elongatus UTEX 2973,pfam:PF31213,M744_07685,chlorophyll a/b-binding protein,hli3,54,core
+Synechococcus elongatus UTEX 2973,pfam:PF31213,M744_RS09485,chlorophyll a/b-binding protein,hli2,58,core
