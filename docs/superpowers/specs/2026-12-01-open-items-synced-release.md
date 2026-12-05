@@ -1234,8 +1234,10 @@ build of 2026-12-02T16:09Z.
   0 with a KO (RefSeq-protein genes: 55% have a KO in a 50,000-gene sample).
   They do carry a sequence and Cyanorak ortholog groups, so the gap is the
   eggNOG pass. In MED4 it is 96 genes, among them hli19 (PMM0815) and hli9
-  (PMM1396), whose identical-protein twins PMM0816 / PMM1397 have a seed and
-  4 ortholog groups each. These genes are invisible to every KO-based answer:
+  (PMM1396), which share one 42-aa protein; their RefSeq-called neighbours
+  PMM0816 / PMM1397 (a different 86-aa protein) have a seed and 4 ortholog
+  groups each. (Corrected 2026-12-05: first written as identical-protein
+  twins.) These genes are invisible to every KO-based answer:
   KEGG pathways and modules, `kegg_module_completeness` (a step can read
   missing when the strain's only copy is Cyanorak-called), KO-routed
   metabolism, KEGG enrichment, and eggNOG groups in `gene_homologs` /
