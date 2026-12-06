@@ -1,45 +1,45 @@
-role,organism,class,stress_kind,unit_id,experiments,n_timepoints_kept,n_testable_up,n_testable_down,testable_up,testable_down,testable_either
-reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_blue,10.1128/JB.01097-06_light_stress_blue_light_13_umol_med4_microarray,1,1,1,True,True,True
-reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_red,10.1128/JB.01097-06_light_stress_red_light_13_umol_med4_microarray,1,0,0,False,False,False
-reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_white13,10.1128/JB.01097-06_light_stress_white_light_13_umol_med4_microarray,1,1,0,True,False,True
-reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_white55,10.1128/JB.01097-06_light_stress_high_white_light_55_med4_microarray,1,1,1,True,True,True
-reference_MED4,Prochlorococcus MED4,control,light_onset_report_beside,MED4_light_DCMU,10.1128/JB.01097-06_light_stress_dcmu_white_light_13_med4_microarray,1,0,0,False,False,False
-reference_MED4,Prochlorococcus MED4,control,light_onset_report_beside,MED4_light_green,10.1128/JB.01097-06_light_stress_green_light_13_umol_med4_microarray,1,0,0,False,False,False
-reference_MED4,Prochlorococcus MED4,not_stress,,MED4_N_source,10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray;10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray,2,2,0,True,False,True
-reference_MED4,Prochlorococcus MED4,not_stress,,MED4_coculture_2025,10.1101/2025.11.24.690089_coculture_alteromonas_hot1a3_med4_rnaseq,1,1,0,True,False,True
-reference_MED4,Prochlorococcus MED4,stress,CO2_limitation,MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray;10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray,2,2,2,True,True,True
-reference_MED4,Prochlorococcus MED4,stress,darkness,MED4_constant_dark,10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark,4,0,1,False,True,True
-reference_MED4,Prochlorococcus MED4,stress,darkness,MED4_extended_darkness,10.64898/2026.04.15.718746_extended_darkness_med4,2,2,2,True,True,True
-reference_MED4,Prochlorococcus MED4,stress,iron,MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,3,3,1,True,True,True
-reference_MED4,Prochlorococcus MED4,stress,more_light,MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,2,2,2,True,True,True
-reference_MED4,Prochlorococcus MED4,stress,nitrogen,MED4_lowN_axenic,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic,1,1,1,True,True,True
-reference_MED4,Prochlorococcus MED4,stress,nitrogen,MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,4,4,4,True,True,True
-reference_MED4,Prochlorococcus MED4,stress,nitrogen,MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,4,3,3,True,True,True
-reference_MED4,Prochlorococcus MED4,stress,salt,MED4_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_med4_rnaseq,1,1,1,True,True,True
-reference_MED4,Prochlorococcus MED4,unclear,,MED4_air_vs_time0,10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray,1,1,1,True,True,True
-reference_MED4,Prochlorococcus MED4,unclear,,MED4_iron_readded,10.1038/ismej.2011.49_iron_rescue_med4_microarray,1,1,1,True,True,True
-synechococcus,Synechococcus CC9311,unclear,elevated_CO2,CC9311_elevated_CO2,10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_cc9311_rnaseq,1,0,1,False,True,True
-synechococcus,Synechococcus WH8102,not_stress,,WH8102_vibrio_coculture,10.1111/j.1462-2920.2009.01997.x_vibrio_coculture_wh8102_microarray,1,1,1,True,True,True
-synechococcus,Synechococcus WH8102,stress,phosphorus,WH8102_phosphorus,10.1038/ismej.2009.31_p_stress_wh8102_microarray,2,2,2,True,True,True
-synechococcus,Synechococcus WH8102,unclear,,WH8102_phoB_phoR_knockouts,10.1038/ismej.2009.31_phob_synw0947_knockout_wh8102_microarray;10.1038/ismej.2009.31_phor_synw0948_knockout_wh8102_microarray,2,2,2,True,True,True
-synechococcus,Synechococcus WH8102,unclear,elevated_CO2,WH8102_elevated_CO2,10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_wh8102_rnaseq,1,0,0,False,False,False
-target,Prochlorococcus AS9601,stress,salt,AS9601_salt,10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq,1,1,1,True,True,True
-target,Prochlorococcus MIT0604,stress,DNA_damage,MIT0604_DNA_damage,10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604;10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604,2,2,2,True,True,True
-target,Prochlorococcus MIT9301,not_stress,,MIT9301_freeliving_vs_biofilm,10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq,1,1,1,True,True,True
-target,Prochlorococcus MIT9303,not_stress,,MIT9303_chitosan,10.1073/pnas.2213271120_chitosan_addition_mit9303_rnaseq,1,1,1,True,True,True
-target,Prochlorococcus MIT9312,stress,plastic,MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq;10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,2,2,2,True,True,True
-target,Prochlorococcus MIT9312,unclear,elevated_CO2,MIT9312_elevated_CO2,10.1038/ismej.2017.189_carbon_stress_elevated_co2_800_ppm_mit9312_rnaseq;10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_mit9312_rnaseq,2,2,2,True,True,True
-target,Prochlorococcus MIT9313,not_stress,,MIT9313_N_source,10.1038/msb4100087_growth_medium_growth_on_nitrite_as_mit9313_microarray;10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray,2,1,1,True,True,True
-target,Prochlorococcus MIT9313,not_stress,,MIT9313_chitosan,10.1073/pnas.2213271120_chitosan_addition_mit9313_rnaseq,1,1,1,True,True,True
-target,Prochlorococcus MIT9313,not_stress,,MIT9313_coculture_low_density,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_05e6,1,1,1,True,True,True
-target,Prochlorococcus MIT9313,not_stress,,MIT9313_vDOM,10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq,9,8,6,True,True,True
-target,Prochlorococcus MIT9313,stress,iron,MIT9313_iron,10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray,3,2,1,True,True,True
-target,Prochlorococcus MIT9313,stress,nitrogen,MIT9313_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,4,3,3,True,True,True
-target,Prochlorococcus MIT9313,stress,phosphorus,MIT9313_phosphorus,10.1073/pnas.0601301103_phosphorus_phosphate_starvation_mit9313_microarray,1,1,1,True,True,True
-target,Prochlorococcus MIT9313,unclear,,MIT9313_coculture_high_density,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_5e6,1,1,0,True,False,True
-target,Prochlorococcus MIT9313,unclear,,MIT9313_iron_readded,10.1038/ismej.2011.49_iron_rescue_mit9313_microarray,1,0,1,False,True,True
-target,Prochlorococcus NATL1A,stress,salt,NATL1A_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_natl1a_rnaseq,1,1,1,True,True,True
-target,Prochlorococcus NATL2A,stress,darkness,NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,3,3,3,True,True,True
-target,Prochlorococcus NATL2A,stress,plastic,NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_natl2a_rnaseq;10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq,2,2,2,True,True,True
-target,Prochlorococcus NATL2A,unclear,,NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,6,2,4,True,True,True
-target,Prochlorococcus NATL2A,unclear,,NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,7,7,7,True,True,True
+role,organism,class,stress_kind,unit_id,experiments,experiments_removed_by_markers,marker_status,n_timepoints_kept,n_testable_up,n_testable_down,n_testable_up_before_markers,n_testable_down_before_markers,testable_up,testable_down,testable_either
+reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_blue,10.1128/JB.01097-06_light_stress_blue_light_13_umol_med4_microarray,,not applicable,1,1,1,1,1,True,True,True
+reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_red,10.1128/JB.01097-06_light_stress_red_light_13_umol_med4_microarray,,not applicable,1,0,0,0,0,False,False,False
+reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_white13,10.1128/JB.01097-06_light_stress_white_light_13_umol_med4_microarray,,not applicable,1,1,0,1,0,True,False,True
+reference_MED4,Prochlorococcus MED4,control,light_onset,MED4_light_white55,10.1128/JB.01097-06_light_stress_high_white_light_55_med4_microarray,,not applicable,1,1,1,1,1,True,True,True
+reference_MED4,Prochlorococcus MED4,control,light_onset_report_beside,MED4_light_DCMU,10.1128/JB.01097-06_light_stress_dcmu_white_light_13_med4_microarray,,not applicable,1,0,0,0,0,False,False,False
+reference_MED4,Prochlorococcus MED4,control,light_onset_report_beside,MED4_light_green,10.1128/JB.01097-06_light_stress_green_light_13_umol_med4_microarray,,not applicable,1,0,0,0,0,False,False,False
+reference_MED4,Prochlorococcus MED4,not_stress,,MED4_N_source,10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray;10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray,,not applicable,2,2,0,2,0,True,False,True
+reference_MED4,Prochlorococcus MED4,not_stress,,MED4_coculture_2025,10.1101/2025.11.24.690089_coculture_alteromonas_hot1a3_med4_rnaseq,,not applicable,1,1,0,1,0,True,False,True
+reference_MED4,Prochlorococcus MED4,stress,CO2_limitation,MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray;10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray,,no marker check,2,2,2,2,2,True,True,True
+reference_MED4,Prochlorococcus MED4,stress,darkness,MED4_constant_dark,10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark,,no marker check,4,0,1,0,1,False,True,True
+reference_MED4,Prochlorococcus MED4,stress,darkness,MED4_extended_darkness,10.64898/2026.04.15.718746_extended_darkness_med4,,no marker check,2,2,2,2,2,True,True,True
+reference_MED4,Prochlorococcus MED4,stress,iron,MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,,no marker check,3,3,1,3,1,True,True,True
+reference_MED4,Prochlorococcus MED4,stress,more_light,MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,,no marker check,2,2,2,2,2,True,True,True
+reference_MED4,Prochlorococcus MED4,stress,nitrogen,MED4_lowN_axenic,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic,,no marker check,1,1,1,1,1,True,True,True
+reference_MED4,Prochlorococcus MED4,stress,nitrogen,MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,,no marker check,4,4,4,4,4,True,True,True
+reference_MED4,Prochlorococcus MED4,stress,nitrogen,MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,,no marker check,4,3,3,3,3,True,True,True
+reference_MED4,Prochlorococcus MED4,stress,salt,MED4_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_med4_rnaseq,,no marker check,1,1,1,1,1,True,True,True
+reference_MED4,Prochlorococcus MED4,unclear,,MED4_air_vs_time0,10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray,,not applicable,1,1,1,1,1,True,True,True
+reference_MED4,Prochlorococcus MED4,unclear,,MED4_iron_readded,10.1038/ismej.2011.49_iron_rescue_med4_microarray,,not applicable,1,1,1,1,1,True,True,True
+synechococcus,Synechococcus CC9311,unclear,elevated_CO2,CC9311_elevated_CO2,10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_cc9311_rnaseq,,not applicable,1,0,1,0,1,False,True,True
+synechococcus,Synechococcus WH8102,not_stress,,WH8102_vibrio_coculture,10.1111/j.1462-2920.2009.01997.x_vibrio_coculture_wh8102_microarray,,not applicable,1,1,1,1,1,True,True,True
+synechococcus,Synechococcus WH8102,stress,phosphorus,WH8102_phosphorus,10.1038/ismej.2009.31_p_stress_wh8102_microarray,,pass,2,2,2,2,2,True,True,True
+synechococcus,Synechococcus WH8102,unclear,,WH8102_phoB_phoR_knockouts,10.1038/ismej.2009.31_phob_synw0947_knockout_wh8102_microarray;10.1038/ismej.2009.31_phor_synw0948_knockout_wh8102_microarray,,not applicable,2,2,2,2,2,True,True,True
+synechococcus,Synechococcus WH8102,unclear,elevated_CO2,WH8102_elevated_CO2,10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_wh8102_rnaseq,,not applicable,1,0,0,0,0,False,False,False
+target,Prochlorococcus AS9601,stress,salt,AS9601_salt,10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq,,no marker check,1,1,1,1,1,True,True,True
+target,Prochlorococcus MIT0604,stress,DNA_damage,MIT0604_DNA_damage,10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604;10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604,10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604;10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604,fail_removed_from_unit,0,0,0,2,2,False,False,False
+target,Prochlorococcus MIT9301,not_stress,,MIT9301_freeliving_vs_biofilm,10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq,,not applicable,1,1,1,1,1,True,True,True
+target,Prochlorococcus MIT9303,not_stress,,MIT9303_chitosan,10.1073/pnas.2213271120_chitosan_addition_mit9303_rnaseq,,not applicable,1,1,1,1,1,True,True,True
+target,Prochlorococcus MIT9312,stress,plastic,MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq;10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,,no marker check,2,2,2,2,2,True,True,True
+target,Prochlorococcus MIT9312,unclear,elevated_CO2,MIT9312_elevated_CO2,10.1038/ismej.2017.189_carbon_stress_elevated_co2_800_ppm_mit9312_rnaseq;10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_mit9312_rnaseq,,not applicable,2,2,2,2,2,True,True,True
+target,Prochlorococcus MIT9313,not_stress,,MIT9313_N_source,10.1038/msb4100087_growth_medium_growth_on_nitrite_as_mit9313_microarray;10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray,,not applicable,2,1,1,1,1,True,True,True
+target,Prochlorococcus MIT9313,not_stress,,MIT9313_chitosan,10.1073/pnas.2213271120_chitosan_addition_mit9313_rnaseq,,not applicable,1,1,1,1,1,True,True,True
+target,Prochlorococcus MIT9313,not_stress,,MIT9313_coculture_low_density,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_05e6,,not applicable,1,1,1,1,1,True,True,True
+target,Prochlorococcus MIT9313,not_stress,,MIT9313_vDOM,10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq,,not applicable,9,8,6,8,6,True,True,True
+target,Prochlorococcus MIT9313,stress,iron,MIT9313_iron,10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray,,pass,3,2,1,2,1,True,True,True
+target,Prochlorococcus MIT9313,stress,nitrogen,MIT9313_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,,pass,4,3,3,3,3,True,True,True
+target,Prochlorococcus MIT9313,stress,phosphorus,MIT9313_phosphorus,10.1073/pnas.0601301103_phosphorus_phosphate_starvation_mit9313_microarray,,pass,1,1,1,1,1,True,True,True
+target,Prochlorococcus MIT9313,unclear,,MIT9313_coculture_high_density,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_5e6,,not applicable,1,1,0,1,0,True,False,True
+target,Prochlorococcus MIT9313,unclear,,MIT9313_iron_readded,10.1038/ismej.2011.49_iron_rescue_mit9313_microarray,,not applicable,1,0,1,0,1,False,True,True
+target,Prochlorococcus NATL1A,stress,salt,NATL1A_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_natl1a_rnaseq,,no marker check,1,1,1,1,1,True,True,True
+target,Prochlorococcus NATL2A,stress,darkness,NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,,no marker check,3,3,3,3,3,True,True,True
+target,Prochlorococcus NATL2A,stress,plastic,NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_natl2a_rnaseq;10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq,,no marker check,2,2,2,2,2,True,True,True
+target,Prochlorococcus NATL2A,unclear,,NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,,not applicable,6,2,4,2,4,True,True,True
+target,Prochlorococcus NATL2A,unclear,,NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,,not applicable,7,7,7,7,7,True,True,True

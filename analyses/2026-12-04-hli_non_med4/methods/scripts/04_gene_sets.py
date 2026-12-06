@@ -6,7 +6,8 @@ Comparison sets (proposal step 6), per strain:
   ribosomal_proteins  cyanorak.role:K.2  (Cyanorak strains)
   photosystem_II      cyanorak.role:J.8  (Cyanorak strains)
   chaperones          cyanorak.role:D.4  (Cyanorak strains); by gene name where Cyanorak is absent
-  oxidative stress    NOT chosen here: every candidate route is listed in qc_oxidative_stress_candidates.csv
+  oxidative_stress    cyanorak.role:D.1.4 (Cyanorak strains; researcher decision 2026-12-06). Every candidate
+                      route that was considered stays listed in qc_oxidative_stress_candidates.csv
 Marker sets (proposal Controls table), by gene name, exact name match (case-insensitive):
   Name match is case-sensitive and allows a numeric suffix (idiA2, pstS2); "PSTA" (3-phosphoserine
   transaminase) therefore does not match pstA.
@@ -110,7 +111,8 @@ comp, raw_hits = [], []
 with GraphConnection() as conn:
     for s in CYANORAK:
         for set_name, term in [("ribosomal_proteins", "cyanorak.role:K.2"), ("photosystem_II", "cyanorak.role:J.8"),
-                               ("chaperones", "cyanorak.role:D.4")]:
+                               ("chaperones", "cyanorak.role:D.4"),
+                               ("oxidative_stress", "cyanorak.role:D.1.4")]:
             df = by_terms("cyanorak_role", [term], s, conn)
             for x in df.drop_duplicates("locus_tag").itertuples():
                 comp.append({"set_name": set_name, "organism": s, "locus_tag": x.locus_tag,

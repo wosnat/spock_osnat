@@ -10,6 +10,7 @@ points, and marker set. The mapping below is written from proposal.md (design ta
 reference", Controls) and decisions 4.2-4.5, 5.17-5.22, 5.28-5.29, 5.40, 5.50.
 
 Units: experiments that share one control are one unit (plastic HDPE+PVC per strain, MIT0604 UV +
+(researcher decision 2026-12-06: MIT9313 nitrite+urea, MED4 urea+cyanate, WH8102 phoB+phoR stay one unit each)
 mitomycin C, MIT9313 nitrite + urea pending the control check below). The two MIT9313 coculture
 arms are separate units. NATL2A axenic darkness has no unit (sensitivity only).
 
@@ -51,8 +52,8 @@ F = {
     "10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_5e6": ("unclear", "", "MIT9313_coculture_high_density", "target", [], NA_, "shares its axenic control with the low-density arm; separate unit by proposal"),
     "10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray": ("stress", "iron", "MIT9313_iron", "target", [], "iron", ""),
     "10.1038/ismej.2011.49_iron_rescue_mit9313_microarray": ("unclear", "", "MIT9313_iron_readded", "target", [], NA_, ""),
-    "10.1038/msb4100087_growth_medium_growth_on_nitrite_as_mit9313_microarray": ("not_stress", "", "MIT9313_N_source", "target", [], NA_, "unit with urea pending the shared-control check (qc_shared_controls.csv)"),
-    "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray": ("not_stress", "", "MIT9313_N_source", "target", [], NA_, "unit with nitrite pending the shared-control check (qc_shared_controls.csv)"),
+    "10.1038/msb4100087_growth_medium_growth_on_nitrite_as_mit9313_microarray": ("not_stress", "", "MIT9313_N_source", "target", [], NA_, "one unit: shared control not confirmed in KG; merged to avoid double counting (researcher decision 2026-12-06)"),
+    "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray": ("not_stress", "", "MIT9313_N_source", "target", [], NA_, "one unit: shared control not confirmed in KG; merged to avoid double counting (researcher decision 2026-12-06)"),
     "10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray": ("stress", "nitrogen", "MIT9313_nitrogen", "target", ["0h", "24h"], "nitrogen", "0h just after resuspension; 24h compared with a 12h control"),
     "10.1073/pnas.0601301103_phosphorus_phosphate_starvation_mit9313_microarray": ("stress", "phosphorus", "MIT9313_phosphorus", "target", ["0h", "4h", "12h"], "phosphate", "table chosen by 24h significance: 24h only (decision 4.3)"),
     "10.1038/ismej.2014.57_tss_mapping_mit9313": ("dropped", "", "", "target", [], NA_, "TSS map, no expression table"),
@@ -82,8 +83,8 @@ F = {
     "10.64898/2026.04.15.718746_extended_darkness_med4": ("stress", "darkness", "MED4_extended_darkness", "reference_MED4", [], MED4_NM, ""),
     "10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark": ("stress", "darkness", "MED4_constant_dark", "reference_MED4", [], MED4_NM, "uninfected cultures"),
     "10.64898/2026.04.15.718746_extended_light_med4": ("stress", "more_light", "MED4_extended_light", "reference_MED4", [], MED4_NM, "MED4 only"),
-    "10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray": ("not_stress", "", "MED4_N_source", "reference_MED4", [], NA_, "unit with cyanate pending the shared-control check (qc_shared_controls.csv)"),
-    "10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray": ("not_stress", "", "MED4_N_source", "reference_MED4", [], NA_, "unit with urea pending the shared-control check (qc_shared_controls.csv)"),
+    "10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray": ("not_stress", "", "MED4_N_source", "reference_MED4", [], NA_, "one unit: shared control not confirmed in KG; merged to avoid double counting (researcher decision 2026-12-06)"),
+    "10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray": ("not_stress", "", "MED4_N_source", "reference_MED4", [], NA_, "one unit: shared control not confirmed in KG; merged to avoid double counting (researcher decision 2026-12-06)"),
     "10.1101/2025.11.24.690089_coculture_alteromonas_hot1a3_med4_rnaseq": ("not_stress", "", "MED4_coculture_2025", "reference_MED4", ["day 18"], NA_, "day 18 compares a living coculture with a dying axenic culture (decision 5.20)"),
     "10.1038/ismej.2011.49_iron_rescue_med4_microarray": ("unclear", "", "MED4_iron_readded", "reference_MED4", [], NA_, ""),
     "10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray": ("unclear", "", "MED4_air_vs_time0", "reference_MED4", [], NA_, ""),
@@ -101,8 +102,8 @@ F = {
     "10.1371/journal.pone.0005135_diel_cycling_med4_microarray": ("dropped", "", "", "reference_MED4", [], NA_, "no differential-expression table"),
     # ---------------- Synechococcus (described in the shared-group heatmaps only)
     "10.1038/ismej.2009.31_p_stress_wh8102_microarray": ("stress", "phosphorus", "WH8102_phosphorus", "synechococcus", [], "phosphate", "late point mixes P stress with growth arrest; described only"),
-    "10.1038/ismej.2009.31_phob_synw0947_knockout_wh8102_microarray": ("unclear", "", "WH8102_phoB_phoR_knockouts", "synechococcus", [], NA_, "phoB and phoR knockouts both vs P-replete wild type at mid-log; shared control not confirmed"),
-    "10.1038/ismej.2009.31_phor_synw0948_knockout_wh8102_microarray": ("unclear", "", "WH8102_phoB_phoR_knockouts", "synechococcus", [], NA_, "phoB and phoR knockouts both vs P-replete wild type at mid-log; shared control not confirmed"),
+    "10.1038/ismej.2009.31_phob_synw0947_knockout_wh8102_microarray": ("unclear", "", "WH8102_phoB_phoR_knockouts", "synechococcus", [], NA_, "one unit: shared control not confirmed in KG; merged to avoid double counting (researcher decision 2026-12-06)"),
+    "10.1038/ismej.2009.31_phor_synw0948_knockout_wh8102_microarray": ("unclear", "", "WH8102_phoB_phoR_knockouts", "synechococcus", [], NA_, "one unit: shared control not confirmed in KG; merged to avoid double counting (researcher decision 2026-12-06)"),
     "10.1038/ismej.2010.24_ptra_synw1019_knockout_p_stress_wh8102_microarray": ("dropped", "", "", "synechococcus", [], NA_, "author-picked table, hli absent by design (decision 4.2)"),
     "10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_wh8102_rnaseq": ("unclear", "elevated_CO2", "WH8102_elevated_CO2", "synechococcus", [], NA_, ""),
     "10.1111/j.1462-2920.2009.01997.x_vibrio_coculture_wh8102_microarray": ("not_stress", "", "WH8102_vibrio_coculture", "synechococcus", [], NA_, ""),

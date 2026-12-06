@@ -106,6 +106,31 @@ chaperones,Prochlorococcus AS9601,A9601_09601,htpG,molecular chaperone HtpG,cyan
 chaperones,Prochlorococcus AS9601,A9601_16381,groL1,chaperonin GroEL,cyanorak.role:D.4,False
 chaperones,Prochlorococcus AS9601,A9601_16391,groES,co-chaperonin GroES,cyanorak.role:D.4,False
 chaperones,Prochlorococcus AS9601,A9601_18661,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_00821,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_01271,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_01961,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_02291,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_02411,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_03061,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_06151,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_06231,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_07081,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_10131,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_10521,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_10531,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_10541,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_10881,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_11251,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_11571,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_11661,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_12171,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_13251,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_13651,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_14931,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_14941,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_15331,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus AS9601,A9601_16611,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus MIT0604,EW14_0128,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT0604,EW14_0237,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT0604,EW14_0244,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
@@ -211,6 +236,31 @@ chaperones,Prochlorococcus MIT0604,EW14_1776,groL1,chaperonin GroEL,cyanorak.rol
 chaperones,Prochlorococcus MIT0604,EW14_1777,groES,co-chaperonin GroES,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT0604,EW14_2025,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT0604,EW14_50003,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0089,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0099,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0136,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0221,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0254,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0264,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0327,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0605,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0613,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_0699,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1047,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1085,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1086,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1087,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1159,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1191,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1200,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1251,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1382,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1421,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1596,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1597,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1636,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_1799,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT0604,EW14_50007,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus MIT9301,P9301_01171,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9301,P9301_02141,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9301,P9301_02211,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
@@ -316,6 +366,31 @@ chaperones,Prochlorococcus MIT9301,P9301_09581,htpG,molecular chaperone HtpG,cya
 chaperones,Prochlorococcus MIT9301,P9301_16261,groL1,chaperonin GroEL,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9301,P9301_16271,groES,co-chaperonin GroES,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9301,P9301_18471,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_00811,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_00911,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_01261,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_01981,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_02311,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_02421,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_03071,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_05851,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_05931,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_06791,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_10121,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_10511,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_10531,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_10541,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_10881,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_11241,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_11581,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_11671,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_12181,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_13401,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_13741,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_14791,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_14801,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_15191,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9301,P9301_16491,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus MIT9303,P9303_00591,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9303,P9303_00601,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9303,P9303_02161,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
@@ -427,6 +502,35 @@ chaperones,Prochlorococcus MIT9303,P9303_29771,ureE,urease accessory protein Ure
 chaperones,Prochlorococcus MIT9303,P9303_29781,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9303,P9303_50006,,putative gram-negative pili assembly chaperone,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9303,P9303_RS02295,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_02611,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_03051,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_03241,msrB,peptide methionine sulfoxide reductase MsrB,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_03841,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_04011,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_04721,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_05541,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_05891,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_08221,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_08311,,type-II peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_08891,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_09121,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_09521,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_10251,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_10791,pcs,phytochelatin synthase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_14621,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_14701,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_17751,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_18091,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_19731,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_19741,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_25151,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_26121,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_27361,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_27731,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_29101,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_29111,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_29121,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9303,P9303_29571,mgrA,stress-inducible DNA-binding protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0106,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0196,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0203,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
@@ -533,6 +637,31 @@ chaperones,Prochlorococcus MIT9312,PMT9312_0899,htpG,molecular chaperone HtpG,cy
 chaperones,Prochlorococcus MIT9312,PMT9312_1529,groL1,chaperonin GroEL,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9312,PMT9312_1530,groES,co-chaperonin GroES,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9312,PMT9312_1749,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0072,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0082,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0113,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0180,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0213,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0223,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0285,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0559,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0567,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0652,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0944,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0981,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0982,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_0983,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1009,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1036,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1063,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1072,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1122,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1247,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1273,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1390,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1391,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1431,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9312,PMT9312_1552,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus MIT9313,PMT0055,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9313,PMT0056,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MIT9313,PMT0175,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
@@ -644,6 +773,35 @@ chaperones,Prochlorococcus MIT9313,PMT2230,ureG,urease accessory protein UreG,cy
 chaperones,Prochlorococcus MIT9313,PMT2231,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9313,PMT2232,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MIT9313,PMT2233,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT0339,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT0340,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT0470,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT0494,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT0747,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT0754,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1013,pcs,phytochelatin synthase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1038,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1095,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1127,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1142,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1186,,type-II peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1194,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1386,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1408,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1476,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1538,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1551,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1586,msrB,peptide methionine sulfoxide reductase MsrB,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1603,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1622,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1883,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT1961,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT2061,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT2084,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT2188,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT2189,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT2190,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MIT9313,PMT2218,mgrA,stress-inducible DNA-binding protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02701,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02771,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02781,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
@@ -750,6 +908,30 @@ chaperones,Prochlorococcus NATL1A,NATL1_19211,ureF,urease accessory protein UreF
 chaperones,Prochlorococcus NATL1A,NATL1_19221,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
 chaperones,Prochlorococcus NATL1A,NATL1_19231,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
 chaperones,Prochlorococcus NATL1A,NATL1_21261,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_01341,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_01441,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_01821,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_02531,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_02881,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_03001,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_03631,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_06141,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_06221,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_08481,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_09011,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_09021,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_09031,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_10331,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_10861,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_14711,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_15251,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_15351,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_15981,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_17141,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_17151,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_17601,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_17941,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL1A,NATL1_18581,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0157,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0267,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0305,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
@@ -855,6 +1037,30 @@ chaperones,Prochlorococcus NATL2A,PMN2A_1343,grpE,chaperone protein GrpE,cyanora
 chaperones,Prochlorococcus NATL2A,PMN2A_1578,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
 chaperones,Prochlorococcus NATL2A,PMN2A_1778,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
 chaperones,Prochlorococcus NATL2A,PMN2A_1886,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0003,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0216,PMN2A_RS04025,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0234,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0235,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0236,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0352,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0396,PMN2A_RS04965,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0639,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0691,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0701,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0758,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0861,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0862,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0904,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0937,PMN2A_RS07895,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_0989,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1433,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1443,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1478,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1546,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1578,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1590,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1649,PMN2A_RS01650,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus NATL2A,PMN2A_1889,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
 ribosomal_proteins,Prochlorococcus MED4,PMM0102,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MED4,PMM0194,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
 ribosomal_proteins,Prochlorococcus MED4,PMM0201,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
@@ -960,6 +1166,31 @@ chaperones,Prochlorococcus MED4,PMM0969,ureG,urease accessory protein UreG,cyano
 chaperones,Prochlorococcus MED4,PMM1436,groL1,chaperonin GroEL,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MED4,PMM1437,groES,co-chaperonin GroES,cyanorak.role:D.4,False
 chaperones,Prochlorococcus MED4,PMM1657,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0070,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0079,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0110,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0178,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0211,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0221,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0283,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0559,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0567,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0653,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0856,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0976,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0977,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM0978,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1001,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1025,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1052,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1061,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1111,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1150,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1172,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1294,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1295,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1333,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Prochlorococcus MED4,PMM1459,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Synechococcus CC9311,sync_0058,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus CC9311,sync_0059,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus CC9311,sync_0380,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
@@ -1077,6 +1308,47 @@ chaperones,Synechococcus CC9311,sync_2873,ureG,urease accessory protein UreG,cya
 chaperones,Synechococcus CC9311,sync_2874,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
 chaperones,Synechococcus CC9311,sync_2875,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
 chaperones,Synechococcus CC9311,sync_2876,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+oxidative_stress,Synechococcus CC9311,sync_0254,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0363,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0537,uspG,universal stress family protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0689,,type-II peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0754,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0755,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0890,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0910,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0942,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_0970,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1147,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1161,gst,glutathione S-transferase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1172,gst,glutathione S-transferase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1322,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1329,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1495,ccsC2,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1496,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1771,sodC,superoxide dismutase [Cu-Zn],cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1803,ocp,orange carotenoid protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1805,frp,fluorescence recovery protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1825,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1931,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1941,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_1951,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2107,trxA,thioredoxin 1 (x-type),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2210,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2327,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2390,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2409,srxA,sulfiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2434,,nickel-type superoxide dismutase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2456,msrB,peptide methionine sulfoxide reductase MsrB,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2480,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2508,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2560,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2657,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2673,,Dyp-type peroxidase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2731,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2813,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2814,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2815,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus CC9311,sync_2856,mgrA,stress-inducible DNA-binding protein,cyanorak.role:D.1.4,False
 ribosomal_proteins,Synechococcus WH7803,SynWH7803_0058,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus WH7803,SynWH7803_0059,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus WH7803,SynWH7803_0378,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
@@ -1189,6 +1461,40 @@ chaperones,Synechococcus WH7803,SynWH7803_1870,ctaA,cytochrome oxidase biogenesi
 chaperones,Synechococcus WH7803,SynWH7803_1998,groL1,chaperonin GroEL,cyanorak.role:D.4,False
 chaperones,Synechococcus WH7803,SynWH7803_1999,groES,co-chaperonin GroES,cyanorak.role:D.4,False
 chaperones,Synechococcus WH7803,SynWH7803_2403,hspA,small heat shock protein (HSP20) family protein,cyanorak.role:D.4,False
+oxidative_stress,Synechococcus WH7803,SYNWH7803_RS10025,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SYNWH7803_RS11760,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0264,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0521,uspG,universal stress family protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0694,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0706,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0792,katG,catalase/peroxidase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0816,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0866,ggt,gamma-glutamyltranspeptidase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0927,frp,fluorescence recovery protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0929,ocp,orange carotenoid protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0951,sodC,superoxide dismutase [Cu-Zn],cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_0998,,OsmC/Ohr family domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1118,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1124,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1375,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1592,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1605,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1634,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1663,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1742,sodB,superoxide dismutase [Fe],cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1890,trxA,thioredoxin 1 (x-type),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_1954,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2089,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2126,msrB,peptide methionine sulfoxide reductase MsrB,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2147,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2172,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2216,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2321,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2437,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2438,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2439,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2460,mgrA,stress-inducible DNA-binding protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH7803,SynWH7803_2510,srxA,sulfiredoxin,cyanorak.role:D.1.4,False
 ribosomal_proteins,Synechococcus WH8102,SYNW0057,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus WH8102,SYNW0058,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus WH8102,SYNW0510,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
@@ -1304,6 +1610,37 @@ chaperones,Synechococcus WH8102,SYNW2443,ureG,urease accessory protein UreG,cyan
 chaperones,Synechococcus WH8102,SYNW2444,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
 chaperones,Synechococcus WH8102,SYNW2445,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
 chaperones,Synechococcus WH8102,SYNW2446,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0221,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0322,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0338,msrB,peptide methionine sulfoxide reductase MsrB,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0472,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0560,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0687,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0712,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0724,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0758,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0857,gst,glutathione S-transferase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW0906,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1213,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1218,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1367,ocp,orange carotenoid protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1369,frp,fluorescence recovery protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1394,ggt,gamma-glutamyltranspeptidase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1533,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1543,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1626,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1627,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1878,trxA,thioredoxin 1 (x-type),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1923,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW1979,uspG,universal stress family protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2162,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2205,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2309,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2347,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2393,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2394,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2395,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8102,SYNW2402,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
 ribosomal_proteins,Synechococcus WH8109,Syncc8109_0062,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus WH8109,Syncc8109_0063,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
 ribosomal_proteins,Synechococcus WH8109,Syncc8109_0324,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
@@ -1421,6 +1758,38 @@ chaperones,Synechococcus WH8109,Syncc8109_2681,ureF,urease accessory protein Ure
 chaperones,Synechococcus WH8109,Syncc8109_2682,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
 chaperones,Synechococcus WH8109,Syncc8109_2684,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
 chaperones,Synechococcus WH8109,Syncc8109_RS11640,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_0207,,thioredoxin domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_0508,uspG,universal stress family protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_0568,yqjG,glutathionyl-hydroquinone reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_0648,trxA,thioredoxin 1 (x-type),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_0896,gst,glutathione S-transferase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_0966,grx3,monothiol glutaredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1074,ggt,gamma-glutamyltranspeptidase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1144,sodC,superoxide dismutase [Cu-Zn],cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1332,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1339,ahpC,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1707,gor,glutathione reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1719,glx2,hydroxyacylglutathione hydrolase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1784,mgrA,stress-inducible DNA-binding protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1856,sodN,superoxide dismutase [Ni],cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_1857,sodX,nickel-type superoxide dismutase maturation protease,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2000,,AhpC/TSA antioxidant enzyme domain-containing protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2040,trxA,m-type thioredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2051,sufE,sulfur acceptor for SufS cysteine desulfurase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2081,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2203,msrA2,peptide methionine sulfoxide reductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2285,ccsC1,cytochrome c-type biogenesis protein,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2343,msrB,peptide methionine sulfoxide reductase MsrB,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2363,sufS1,cysteine desulfurase / selenocysteine lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2389,prxQ,2-Cys peroxiredoxin,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2446,gst,"glutathione S-transferase, rho class",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2550,gshB,glutathione synthetase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2585,glx1,lactoylglutathione lyase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2632,evrC,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2633,evrB,"ATP-binding cassette-type viologen exporter, permease component",cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2634,evrA,ATP-binding cassette-type viologen exporter,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_2641,,metallo-hydrolase/oxidoreductase,cyanorak.role:D.1.4,False
+oxidative_stress,Synechococcus WH8109,Syncc8109_RS11640,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.1.4,False
 chaperones,Synechococcus PCC 7002,SYNPCC7002_A0694,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
 chaperones,Synechococcus PCC 7002,SYNPCC7002_A2160,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
 chaperones,Synechococcus PCC 7002,SYNPCC7002_A2418,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
