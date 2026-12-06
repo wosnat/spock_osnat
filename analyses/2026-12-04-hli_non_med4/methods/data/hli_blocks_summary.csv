@@ -1,0 +1,17 @@
+organism,hli_genes,blocks,singletons,multi_gene_blocks,genes_in_multi_gene_blocks,largest_block,size_distribution
+Prochlorococcus AS9601,21,14,10,4,11,4,1x10; 2x2; 3x1; 4x1
+Prochlorococcus MED4,23,15,11,4,12,4,1x11; 2x2; 4x2
+Prochlorococcus MIT0604,16,11,9,2,7,4,1x9; 3x1; 4x1
+Prochlorococcus MIT9301,16,12,10,2,6,3,1x10; 3x2
+Prochlorococcus MIT9303,9,6,4,2,5,3,1x4; 2x1; 3x1
+Prochlorococcus MIT9312,25,16,12,4,13,4,1x12; 3x3; 4x1
+Prochlorococcus MIT9313,9,6,4,2,5,3,1x4; 2x1; 3x1
+Prochlorococcus NATL1A,41,16,7,9,34,5,1x7; 2x2; 3x1; 4x3; 5x3
+Prochlorococcus NATL2A,41,15,6,9,35,5,1x6; 2x2; 3x1; 4x2; 5x4
+Synechococcus CC9311,16,15,14,1,2,2,1x14; 2x1
+Synechococcus PCC 7002,5,5,5,0,0,1,1x5
+Synechococcus WH7803,9,9,9,0,0,1,1x9
+Synechococcus WH8102,8,8,8,0,0,1,1x8
+Synechococcus WH8109,8,8,8,0,0,1,1x8
+Synechococcus elongatus PCC 7942,6,6,6,0,0,1,1x6
+Synechococcus elongatus UTEX 2973,6,6,6,0,0,1,1x6

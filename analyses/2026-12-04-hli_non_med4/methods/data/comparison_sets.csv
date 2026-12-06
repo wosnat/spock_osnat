@@ -1,0 +1,1459 @@
+set_name,organism,locus_tag,gene_name,product,source,is_hli
+ribosomal_proteins,Prochlorococcus AS9601,A9601_01181,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_02121,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_02191,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_02201,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_02211,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_02221,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_03361,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_04561,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_04601,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_05301,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_05861,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_08141,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_09171,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_09591,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_09921,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_09931,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_10161,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_10681,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_11951,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_13131,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_13761,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_13831,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_13861,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_14841,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_15451,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_15461,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_16421,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_16911,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_16951,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17101,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17131,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17141,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17381,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17391,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17401,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17421,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17441,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17451,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17481,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17491,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17501,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17511,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17521,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17531,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17541,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17551,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17561,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17571,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17581,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17591,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17601,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17611,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17621,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17631,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17641,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_17651,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_18701,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_18711,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_18821,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_19161,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus AS9601,A9601_RS18395,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus AS9601,A9601_00741,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_02441,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_02491,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_02731,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_02741,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_02751,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_02941,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03191,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03201,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03211,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03221,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03231,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03381,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03391,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_03411,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_05571,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_05641,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_08021,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_09161,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_09341,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_10291,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_12041,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_12231,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_12431,psbN,photosystem II reaction center assembly factor PsbN-like protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_12521,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_12551,psbF2,"cytochrome b559, beta subunit-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_13281,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_13341,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_13351,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_13791,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_15571,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_16941,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus AS9601,A9601_18531,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+chaperones,Prochlorococcus AS9601,A9601_00151,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_02291,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_05021,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_06121,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_06361,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_08891,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_08901,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_08911,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_08921,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_09601,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_16381,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_16391,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus AS9601,A9601_18661,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0128,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0237,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0244,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0245,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0246,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0247,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0357,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0443,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0447,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0518,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0576,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0842,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0947,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_0990,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1023,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1024,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1050,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1229,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1370,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1432,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1439,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1442,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1586,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1647,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1648,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1780,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1828,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1832,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1846,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1849,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1850,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1888,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1889,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1890,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1892,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1894,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1895,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1896,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1899,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1900,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1901,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1902,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1903,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1904,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1905,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1906,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1907,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1908,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1909,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1910,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1911,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1912,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1913,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1914,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1915,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_1916,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_2029,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_2030,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_2041,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_2076,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT0604,EW14_RS05210,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0081,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0267,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0272,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0296,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0297,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0298,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0316,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0340,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0341,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0342,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0343,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0359,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0361,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0545,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0552,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0830,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0946,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_0965,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1238,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1257,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1311,psbF2,"cytochrome b559, beta subunit-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1385,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1390,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1391,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1435,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1659,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1758,psbF2,"cytochrome b559, beta subunit-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_1831,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_2011,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_RS05025,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT0604,EW14_RS09795,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+chaperones,Prochlorococcus MIT0604,EW14_0016,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0254,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0489,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0602,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0918,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0919,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0920,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0921,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_0991,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_1776,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_1777,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_2025,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT0604,EW14_50003,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_01171,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_02141,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_02211,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_02221,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_02231,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_02241,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_03371,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_04251,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_04291,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_05001,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_05561,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_08131,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_09151,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_09571,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_09901,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_09911,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_10151,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_10681,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_11961,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_13271,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_13841,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_13911,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_13941,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_14701,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_15301,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_15311,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_16301,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_16781,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_16821,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_16981,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17011,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17021,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17221,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17231,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17241,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17261,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17281,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17291,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17321,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17331,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17341,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17351,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17361,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17371,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17381,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17391,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17401,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17411,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17421,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17431,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17441,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17451,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17461,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17471,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17481,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_17491,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_18511,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_18521,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_18631,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_18971,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9301,P9301_RS18355,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus MIT9301,P9301_00731,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_02451,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_02501,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_02741,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_02761,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_02771,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_02951,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03201,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03211,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03221,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03231,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03241,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03391,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03401,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_03421,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_05271,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_05341,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_08011,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_09141,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_09331,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_10281,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_12051,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_12241,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_13431,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_13491,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_13501,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_13871,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_15421,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_16811,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_18341,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9301,P9301_RS18980,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+chaperones,Prochlorococcus MIT9301,P9301_00151,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_02311,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_04711,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_05821,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_06061,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_08871,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_08881,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_08891,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_08901,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_09581,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_16261,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_16271,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9301,P9301_18471,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_00591,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_00601,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_02161,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_02571,hflX,GTPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_04161,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_04341,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_04991,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_05401,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_05411,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_06001,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_06031,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_06121,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_06821,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_07751,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_08711,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_09921,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_10611,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_14571,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_14781,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_14791,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_15261,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_15851,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_16641,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_19551,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_21161,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_21211,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_22161,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23021,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23031,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23041,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23051,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23061,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23071,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23081,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23091,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23101,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23111,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23121,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23131,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23151,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23161,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23171,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23181,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23191,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23201,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23231,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23241,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23251,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23271,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23291,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23301,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23311,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23611,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23621,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_23661,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_27771,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_27781,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_27791,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_27801,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_27991,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_28961,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9303,P9303_30071,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus MIT9303,P9303_00891,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_02191,psbU,photosystem II 12 kDa extrinsic PsbU protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_03201,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_04091,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_04311,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_05221,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_05311,psbV,cytochrome c-550,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_06091,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_07001,Pitt,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_07351,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_07431,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_08421,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_08431,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_08511,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_09721,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_10031,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_14701,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_15471,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_15841,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_16381,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_18681,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_22101,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_22121,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_22131,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_23851,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_24621,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_24631,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_24651,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_24911,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_25281,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_25291,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_25301,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_25311,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_25321,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9303,P9303_50005,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+chaperones,Prochlorococcus MIT9303,P9303_00201,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_00681,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_03841,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_05041,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_06441,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_08161,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_15251,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_18321,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_29751,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_29761,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_29771,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_29781,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_50006,,putative gram-negative pili assembly chaperone,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9303,P9303_RS02295,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0106,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0196,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0203,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0204,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0205,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0206,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0318,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0401,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0405,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0475,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0530,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0761,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0856,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0898,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0931,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0932,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0947,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_0993,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1100,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1234,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1284,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1291,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1294,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1381,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1442,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1443,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1533,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1580,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1584,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1599,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1602,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1603,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1623,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1624,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1625,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1627,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1629,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1630,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1633,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1634,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1635,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1636,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1637,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1638,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1639,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1640,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1641,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1642,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1643,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1644,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1645,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1646,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1647,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1648,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1649,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1650,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1753,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1754,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1765,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1799,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9312,PMT9312_1815,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0064,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0225,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0230,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0253,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0254,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0255,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0274,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0298,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0299,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0300,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0301,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0302,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0320,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0321,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0323,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0501,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0508,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0749,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0855,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0874,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_0960,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1109,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1128,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1144,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1176,psbF2,"cytochrome b559, beta subunit-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1250,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1256,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1257,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1287,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1454,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1583,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9312,PMT9312_1736,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0016,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0213,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0446,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0556,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0580,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0830,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0831,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0832,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0833,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_0899,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_1529,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_1530,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9312,PMT9312_1749,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0055,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0056,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0175,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0223,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0227,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0350,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0584,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0645,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0695,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT0740,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1060,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1155,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1233,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1306,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1376,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1379,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1420,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1421,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1454,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1509,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1525,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1626,hflX,GTPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1668,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1732,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1733,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1734,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1735,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1737,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1738,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1739,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1740,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1741,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1742,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1743,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1744,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1745,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1746,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1747,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1748,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1749,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1753,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1754,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1756,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1758,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1759,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1760,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1779,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1780,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT1783,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT2088,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT2089,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT2090,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT2091,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT2108,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT2175,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT2259,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT_0739,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT_0757,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT_1022,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT_1368,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT_1736,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MIT9313,PMT_1752,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus MIT9313,PMT0080,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT0178,psbU,photosystem II 12 kDa extrinsic PsbU protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT0419,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT0604,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT0646,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT0675,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT0747,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1048,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1078,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1173,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1179,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1180,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1260,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1267,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1293,Pitt,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1371,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1427,psbV,cytochrome c-550,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1433,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1512,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1532,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1590,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1665,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1666,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1800,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1837,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1838,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1863,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1895,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT1896,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT50019,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT_1663,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT_1840,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT_1897,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT_1898,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MIT9313,PMT_1899,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+chaperones,Prochlorococcus MIT9313,PMT0021,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT0061,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT0449,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT0498,,putative gram-negative pili assembly chaperone,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT0696,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT1198,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT1340,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT1449,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT1450,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT1551,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT2230,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT2231,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT2232,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MIT9313,PMT2233,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02701,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02771,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02781,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02791,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_02801,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_04021,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_04571,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_04611,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_05311,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_05861,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_07891,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_09361,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_09781,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_10121,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_10131,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_10351,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_14911,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_15861,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_16571,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_16641,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_16671,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_17051,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_17711,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_17721,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_18401,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_18881,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_18921,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19351,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19481,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19511,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19521,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19761,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19771,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19781,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19801,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19821,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19831,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19861,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19871,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19881,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19891,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19901,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19911,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19921,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19931,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19941,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19951,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19961,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19971,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19981,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_19991,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_20001,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_20011,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_20021,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_20031,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_21301,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_21311,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_21431,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_21891,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL1A,NATL1_RS10315,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_01261,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03031,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03081,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03301,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03311,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03511,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03761,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03771,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03781,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_03791,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_04041,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_04051,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_04071,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_04671,psbN,photosystem II reaction center assembly factor PsbN-like protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_05581,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_05651,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_07671,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_09351,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_09631,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_10391,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_10491,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_13251,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_14821,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_15721,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_16011,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_16071,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_16081,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_16461,psbF2,"cytochrome b559, beta subunit-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_16601,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_17841,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_18911,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL1A,NATL1_21121,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+chaperones,Prochlorococcus NATL1A,NATL1_00151,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_02881,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_05011,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_06111,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_06361,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_08451,,putative gram-negative pili assembly chaperone,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_09791,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_18361,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_18371,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_19201,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_19211,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_19221,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_19231,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL1A,NATL1_21261,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0157,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0267,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0305,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0339,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0340,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0354,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0659,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0746,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0802,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0809,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0812,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0852,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0915,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0916,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_0972,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1018,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1022,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1060,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1073,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1076,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1077,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1101,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1102,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1103,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1105,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1107,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1108,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1109,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1112,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1113,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1114,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1115,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1116,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1117,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1118,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1119,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1120,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1121,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1122,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1123,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1124,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1125,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1126,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1127,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1128,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1129,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1259,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1260,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1272,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1316,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1561,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1568,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1569,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1570,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1571,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1689,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1740,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1744,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1808,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus NATL2A,PMN2A_1861,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0135,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0266,PMN2A_RS04265,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0291,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0367,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0558,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0650,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0735,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0761,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0767,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0768,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0792,psbF2,"cytochrome b559, beta subunit-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0805,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_0928,PMN2A_RS07845,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1021,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1242,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1425,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1592,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1597,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1618,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1619,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1638,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1662,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1663,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1664,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1665,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1691,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1692,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1693,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1749,psbN,photosystem II reaction center assembly factor PsbN-like protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1833,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus NATL2A,PMN2A_1840,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+chaperones,Prochlorococcus NATL2A,PMN2A_0016,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_0213,,putative gram-negative pili assembly chaperone,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_0306,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_0968,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_0969,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1049,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1050,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1051,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1052,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1255,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1343,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1578,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1778,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus NATL2A,PMN2A_1886,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0102,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0194,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0201,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0202,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0203,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0204,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0312,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0406,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0410,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0475,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0530,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0753,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0853,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0869,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0870,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0902,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0943,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM0987,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1089,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1138,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1183,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1190,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1193,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1285,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1344,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1345,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1440,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1487,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1491,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1507,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1510,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1511,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1530,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1531,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1532,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1534,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1536,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1537,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1538,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1541,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1542,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1543,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1544,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1545,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1546,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1547,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1548,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1549,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1550,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1551,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1552,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1553,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1554,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1555,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1556,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1557,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1558,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1661,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1662,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1673,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Prochlorococcus MED4,PMM1706,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+photosystem_II,Prochlorococcus MED4,PMM0062,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0223,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0228,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0251,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0252,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0253,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0272,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0296,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0297,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0298,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0299,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0300,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0314,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0315,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0317,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0500,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0507,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0741,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0840,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0926,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM0944,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1098,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1117,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1152,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1157,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1158,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1186,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1356,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1490,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1644,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Prochlorococcus MED4,PMM1900,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+chaperones,Prochlorococcus MED4,PMM0016,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0211,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0447,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0556,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0580,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0901,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0966,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0967,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0968,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM0969,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM1436,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM1437,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Prochlorococcus MED4,PMM1657,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+ribosomal_proteins,Synechococcus CC9311,sync_0058,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0059,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0380,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0383,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0384,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0409,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0410,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0411,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0413,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0415,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0416,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0417,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0420,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0421,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0422,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0423,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0424,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0425,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0426,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0427,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0428,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0429,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0430,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0431,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0432,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0433,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0434,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0435,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0436,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0437,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0531,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0619,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0629,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0767,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_0930,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1028,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1275,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1319,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1337,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1338,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1399,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1628,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_1993,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2086,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2089,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2098,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2168,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2223,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2224,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2286,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2361,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2370,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2470,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2512,hflX,GTPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2548,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2707,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2724,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2725,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2726,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2727,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2794,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus CC9311,sync_2926,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+photosystem_II,Synechococcus CC9311,SYNC_RS06090,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0080,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0236,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0237,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0238,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0239,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0240,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0283,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0307,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0309,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0310,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0353,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0368,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0533,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0534,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0536,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0896,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0897,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_0904,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1039,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1137,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1295,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1329,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1419,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1583,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1629,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1856,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_1858,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2022,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2028,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2054,Pitt,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2095,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2250,psbV,cytochrome c-550,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2258,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2299,psbY2,photosystem II PsbY-like protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2364,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2384,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2461,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2545,psbU,photosystem II 12 kDa extrinsic PsbU protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2586,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus CC9311,sync_2918,cyanoQ,photosystem II protein CyanoQ,cyanorak.role:J.8,False
+chaperones,Synechococcus CC9311,sync_0022,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_0064,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_1398,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_1897,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_1946,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_1951,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2128,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2282,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2283,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2775,hspA,small heat shock protein (HSP20) family protein,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2873,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2874,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2875,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Synechococcus CC9311,sync_2876,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0058,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0059,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0378,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0381,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0382,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0406,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0407,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0408,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0410,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0412,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0413,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0414,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0417,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0418,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0419,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0420,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0421,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0422,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0423,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0424,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0425,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0426,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0427,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0428,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0429,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0430,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0431,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0432,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0433,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0434,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0515,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0584,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0591,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_0652,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1069,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1115,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1237,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1291,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1292,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1329,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1534,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1615,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1730,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1834,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1898,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1907,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1910,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1967,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_1968,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2002,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2064,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2076,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2138,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2176,hflX,GTPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2206,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2349,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2371,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2372,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2373,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2374,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2418,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH7803,SynWH7803_2517,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+photosystem_II,Synechococcus WH7803,SYNWH7803_RS05465,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0087,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0246,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0247,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0248,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0249,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0250,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0287,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0310,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0312,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0313,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0353,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0366,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0517,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0518,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0520,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0615,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0621,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0784,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_0790,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1068,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1094,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1124,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1213,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1355,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1383,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1524,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1640,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1647,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1648,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1817,Pitt,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1901,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1977,psbV,cytochrome c-550,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_1983,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_2067,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_2084,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_2130,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_2203,psbU,photosystem II 12 kDa extrinsic PsbU protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_2239,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH7803,SynWH7803_2511,cyanoQ,photosystem II protein CyanoQ,cyanorak.role:J.8,False
+chaperones,Synechococcus WH7803,SynWH7803_0022,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_0064,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_0688,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_0748,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_0749,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_1238,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_1870,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_1998,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_1999,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Synechococcus WH7803,SynWH7803_2403,hspA,small heat shock protein (HSP20) family protein,cyanorak.role:D.4,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0057,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0058,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0510,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0546,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0547,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0601,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0611,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0672,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0704,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW0937,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1034,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1090,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1210,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1225,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1226,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1279,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1442,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1617,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1694,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1740,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1824,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1887,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1896,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1899,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW1985,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2067,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2068,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2069,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2070,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2071,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2072,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2073,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2074,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2075,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2076,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2077,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2078,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2079,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2080,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2081,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2082,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2083,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2084,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2087,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2088,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2089,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2091,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2093,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2094,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2095,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2135,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2136,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2139,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2166,hflX,GTPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2194,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2327,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2340,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2341,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2342,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2343,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2378,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8102,SYNW2511,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+photosystem_II,Synechococcus WH8102,SYNW0081,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0201,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0202,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0203,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0204,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0205,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0243,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0266,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0268,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0269,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0303,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0334,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0531,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0537,psbV,cytochrome c-550,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0608,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0676,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0677,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0683,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0898,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0927,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW0983,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1033,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1065,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1191,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1218,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1302,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1470,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1772,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1779,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1805,Pitt,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1890,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1919,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1980,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1982,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW1983,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW2151,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW2191,psbU,photosystem II 12 kDa extrinsic PsbU protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW2232,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,SYNW2505,cyanoQ,photosystem II protein CyanoQ,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8102,TX72_RS06035,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+chaperones,Synechococcus WH8102,SYNW0023,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW0063,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW0513,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW0514,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW1278,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW1503,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW1708,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW1860,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW2365,hspA,small heat shock protein (HSP20) family protein,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW2443,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW2444,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW2445,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8102,SYNW2446,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0062,rplT,50S ribosomal protein L20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0063,rpmI,50S ribosomal protein L35,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0324,rpsJ,30S ribosomal protein S10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0327,rpsG,30S ribosomal protein S7,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0328,rpsL,30S ribosomal protein S12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0352,rpmE,50S ribosomal protein L31,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0353,rpsI,30S ribosomal protein S9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0354,rplM,50S ribosomal protein L13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0356,rplQ,50S ribosomal protein L17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0358,rpsK,30S ribosomal protein S11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0359,rpsM,30S ribosomal protein S13,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0360,rpmJ,50S ribosomal protein L36,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0363,rplO,50S ribosomal protein L15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0364,rpsE,30S ribosomal protein S5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0365,rplR,50S ribosomal protein L18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0366,rplF,50S ribosomal protein L6,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0367,rpsH,30S ribosomal protein S8,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0368,rplE,50S ribosomal protein L5,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0369,rplX,50S ribosomal protein L24,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0370,rplN,50S ribosomal protein L14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0371,rpsQ,30S ribosomal protein S17,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0372,rpmC,50S ribosomal protein L29,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0373,rplP,50S ribosomal protein L16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0374,rpsC,30S ribosomal protein S3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0375,rplV,50S ribosomal protein L22,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0376,rpsS,30S ribosomal protein S19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0377,rplB,50S ribosomal protein L2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0378,rplW,50S ribosomal protein L23,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0379,rplD,50S ribosomal protein L4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0380,rplC,50S ribosomal protein L3,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0501,rpsA1,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0627,rsmI,2-O-methyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0630,rpsN,30S ribosomal protein S14,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0709,rplS,50S ribosomal protein L19,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_0999,rimI,ribosomal-protein-alanine acetyltransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1133,,"proline-tRNA ligase, class II, C-terminal domain containing protein",cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1258,rpmB,50S ribosomal protein L28,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1324,rpmG,50S ribosomal protein L33,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1325,rpsR,30S ribosomal protein S18,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1343,rpmF,50S ribosomal protein L32,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1458,rpsB,30S ribosomal protein S2,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1524,rpsO,30S ribosomal protein S15,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1620,rpsU,30S ribosomal protein S21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1846,rpsP,30S ribosomal protein S16,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1936,rpsD,30S ribosomal protein S4,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_1978,rpsA2,30S ribosomal protein S1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2063,ychf,ribosome-binding ATPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2100,queA,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2159,rpsT,30S ribosomal protein S20,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2165,rimP,ribosome maturation factor RimP,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2217,rplU,50S ribosomal protein L21,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2218,rpmA,50S ribosomal protein L27,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2255,ycf65,ribosomal protein Ycf65,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2393,hflX,GTPase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2432,rimO,ribosomal protein S12 methylthiotransferase,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2567,rbgA,ribosome biogenesis GTPase A,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2577,rplL,50S ribosomal protein L7/L12,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2578,rplJ,50S ribosomal protein L10,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2580,rplA,50S ribosomal protein L1,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2581,rplK,50S ribosomal protein L11,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2619,rplI,50S ribosomal protein L9,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_2747,rpsF,30S ribosomal protein S6,cyanorak.role:K.2,False
+ribosomal_proteins,Synechococcus WH8109,Syncc8109_RS11560,rpmH,50S ribosomal protein L34,cyanorak.role:K.2,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0083,psbZ,photosystem II protein PsbZ (Ycf9),cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0190,psbJ,photosystem II reaction center protein PsbJ,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0191,psbL,photosystem II reaction center protein PsbL,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0192,psbF1,"cytochrome b559, beta subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0193,psbE,"cytochrome b559, alpha subunit",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0194,ycf48,photosystem II stability/assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0234,psbK,photosystem II reaction center protein PsbK,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0259,psbI,photosystem II reaction center protein PsbI,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0261,psbN,photosystem II reaction center assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0262,psbH,photosystem II reaction center protein PsbH,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0304,psbO,photosystem II manganese-stabilizing protein PsbO,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0312,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0503,psbT,photosystem II reaction center T protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0504,psbB,photosystem II chlorophyll-binding protein CP47,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0507,psbM,photosystem II reaction center protein PsbM,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0572,psbA,photosystem II protein D1.2,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0636,ALB3,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0728,Pitt,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0753,APE1,acclimation of photosynthesis to environment protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0760,psb27,photosystem II manganese cluster assembly protein Psb27,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_0987,cyanoP,photosystem II protein CyanoP,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_1236,psb29,photosystem II repair protein Psb29,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_1332,psb32,integral membrane protein involved in the photoprotection of photosystem II,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_1348,psb30,photosystem II biogenesis protein Psb30,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_1363,terC,putative photosystem II assembly factor TerC,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_1483,psb28,photosystem II reaction centre Psb28 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_1525,,"photosystem II assembly factor, PAM68-like protein",cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_1647,psbA,photosystem II protein D1.1,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2088,ycf39,photosystem II assembly factor Ycf39,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2095,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2096,psbC,photosystem II CP43 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2162,deg1,photosystem II assembly factor,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2227,psbV,cytochrome c-550,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2233,,photosystem II S4 domain protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2349,psbX,photosystem II PsbX protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2429,psbU,photosystem II 12 kDa extrinsic PsbU protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2480,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2482,psbD,photosystem II D2 protein,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_2742,cyanoQ,photosystem II protein CyanoQ,cyanorak.role:J.8,False
+photosystem_II,Synechococcus WH8109,Syncc8109_RS12520,psbY,photosystem II PsbY protein,cyanorak.role:J.8,False
+chaperones,Synechococcus WH8109,Syncc8109_0022,grpE,chaperone protein GrpE,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_0068,clpX,"ATP-dependent Clp protease ATP-binding subunit, ClpX",cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_0667,ctaA,cytochrome oxidase biogenesis protein,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_1259,htpG,molecular chaperone HtpG,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_1681,clpB1,ATP-dependent Clp protease ATP-binding subunit ClpB,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_1944,raf,alpha-carboxysome RuBisCO assembly factor,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_2250,groL1,chaperonin GroEL,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_2251,groES,co-chaperonin GroES,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_2605,hspA,small heat shock protein (HSP20) family protein,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_2680,ureG,urease accessory protein UreG,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_2681,ureF,urease accessory protein UreF,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_2682,ureE,urease accessory protein UreE,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_2684,ureD,urease accessory protein UreD,cyanorak.role:D.4,False
+chaperones,Synechococcus WH8109,Syncc8109_RS11640,trxB,thioredoxin-disulfide reductase (NTR system),cyanorak.role:D.4,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A0694,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A2160,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A2418,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A0693,dnaJ,molecular chaperone DnaJ,gene_name:dnaJ,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A0147,groL,chaperonin GroEL,gene_name:groL,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A2458,groL,chaperonin GroEL,gene_name:groL,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A2457,groES,co-chaperone GroES,gene_name:groES,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A0431,clpB,ATP-dependent chaperone ClpB,gene_name:clpB,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A2353,clpB,ATP-dependent chaperone ClpB,gene_name:clpB,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A1902,htpG,molecular chaperone HtpG,gene_name:htpG,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A0695,grpE,nucleotide exchange factor GrpE,gene_name:grpE,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A2635,grpE,nucleotide exchange factor GrpE,gene_name:grpE,False
+chaperones,Synechococcus PCC 7002,SYNPCC7002_A0654,hspA,Hsp20/alpha crystallin family protein,gene_name:hspA,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_00550,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_02600,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_08005,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_02595,dnaJ,molecular chaperone DnaJ,gene_name:dnaJ,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_12995,groEL,chaperonin GroEL,gene_name:groEL,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_01345,groL,chaperonin GroEL,gene_name:groL,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_01340,groES,co-chaperone GroES,gene_name:groES,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_09580,clpB,ATP-dependent chaperone ClpB,gene_name:clpB,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_13410,clpB,ATP-dependent chaperone ClpB,gene_name:clpB,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_03925,htpG,molecular chaperone HtpG,gene_name:htpG,False
+chaperones,Synechococcus elongatus PCC 7942,H6G84_02605,grpE,nucleotide exchange factor GrpE,gene_name:grpE,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_03280,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_03880,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_06025,dnaK,molecular chaperone DnaK,gene_name:dnaK,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_06020,dnaJ,molecular chaperone DnaJ,gene_name:dnaJ,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_04725,groL,chaperonin GroEL,gene_name:groL,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_13370,groL,chaperonin GroEL,gene_name:groL,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_04720,groES,co-chaperone GroES,gene_name:groES,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_11220,clpB,ATP-dependent chaperone ClpB,gene_name:clpB,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_13640,clpB,ATP-dependent chaperone ClpB,gene_name:clpB,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_07405,htpG,molecular chaperone HtpG,gene_name:htpG,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_06030,grpE,nucleotide exchange factor GrpE,gene_name:grpE,False
+chaperones,Synechococcus elongatus UTEX 2973,M744_04255,hspA,Hsp20/alpha crystallin family protein,gene_name:hspA,False

@@ -1,0 +1,17 @@
+locus_tag,organism,routes,gene_name,product,aa_length,pfam,status
+P9303_RS14740,Prochlorococcus MIT9303,bare_cab,,chlorophyll a/b-binding protein,37,,kind_B_sensitivity_only
+PMT9312_1479,Prochlorococcus MIT9312,eggnog,,hypothetical protein,35,,added_decision_4.1_kind_A
+AKG35_RS13795,Prochlorococcus MIT9313,bare_cab,,chlorophyll a/b-binding protein,37,,kind_B_sensitivity_only
+NATL1_RS10295,Prochlorococcus NATL1A,bare_cab,,chlorophyll a/b-binding protein,36,,kind_B_sensitivity_only
+NATL1_RS11140,Prochlorococcus NATL1A,bare_cab,,chlorophyll a/b-binding protein,33,,kind_B_sensitivity_only
+PMN2A_0420,Prochlorococcus NATL2A,eggnog,PMN2A_RS05105,hypothetical protein,35,,added_decision_4.1_kind_A
+PMN2A_0576,Prochlorococcus NATL2A,eggnog,PMN2A_RS05975,hypothetical protein,35,,added_decision_4.1_kind_A
+PMN2A_0941,Prochlorococcus NATL2A,eggnog,PMN2A_RS07920,hypothetical protein,35,,added_decision_4.1_kind_A
+PMN2A_RS05980,Prochlorococcus NATL2A,bare_cab+eggnog,,chlorophyll a/b-binding protein,41,pfam:PF00504,added_decision_4.1_domain
+PMN2A_RS11095,Prochlorococcus NATL2A,bare_cab,,chlorophyll a/b-binding protein,33,,kind_B_sensitivity_only
+PMN2A_RS11105,Prochlorococcus NATL2A,bare_cab,,chlorophyll a/b-binding protein,36,,kind_B_sensitivity_only
+SYNPCC7002_A0186,Synechococcus PCC 7002,bare_cab,,chlorophyll a/b-binding protein,45,pfam:PF00504;pfam:PF31213,added_decision_4.1_domain
+H6G84_04195,Synechococcus elongatus PCC 7942,eggnog,H6G84_RS04195,ferrochelatase,54,pfam:PF00504;pfam:PF31213,added_decision_4.1_ferrochelatase54
+H6G84_06585,Synechococcus elongatus PCC 7942,bare_cab+eggnog,H6G84_RS06585,chlorophyll a/b-binding protein,47,pfam:PF00504;pfam:PF31213,added_decision_4.1_domain
+H6G84_08325,Synechococcus elongatus PCC 7942,bare_cab+eggnog,H6G84_RS08325,chlorophyll a/b-binding protein,58,pfam:PF00504;pfam:PF31213,added_decision_4.1_domain
+H6G84_08630,Synechococcus elongatus PCC 7942,eggnog,H6G84_RS08630,hypothetical protein,68,pfam:PF00504,added_decision_4.1_domain

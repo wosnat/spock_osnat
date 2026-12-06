@@ -1,0 +1,76 @@
+candidate_id,organism,locus_tag,gene_name,product,is_hli
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_00821,sufS1,cysteine desulfurase / selenocysteine lyase,False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_01271,gst,"glutathione S-transferase, rho class",False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_01961,gshB,glutathione synthetase,False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_02291,trxB,thioredoxin-disulfide reductase (NTR system),False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_02411,yqjG,glutathionyl-hydroquinone reductase,False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_03061,,thioredoxin domain-containing protein,False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_06151,glx2,hydroxyacylglutathione hydrolase,False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_06231,gor,glutathione reductase,False
+cyanorak_D.1.4,Prochlorococcus AS9601,A9601_07081,glx1,lactoylglutathione lyase,False
+gene_names,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+gene_names,Prochlorococcus AS9601,A9601_10951,gpx,glutathione peroxidase,False
+gene_names,Prochlorococcus AS9601,A9601_14931,sodN,superoxide dismutase [Ni],False
+gene_names,Synechococcus WH7803,SynWH7803_0792,katG,catalase/peroxidase,False
+gene_names,Synechococcus WH7803,SynWH7803_1742,sodB,superoxide dismutase [Fe],False
+go_0000302,Prochlorococcus AS9601,A9601_13251,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),False
+go_0000302,Prochlorococcus AS9601,A9601_14931,sodN,superoxide dismutase [Ni],False
+go_0000302,Prochlorococcus AS9601,A9601_14941,sodX,nickel-type superoxide dismutase maturation protease,False
+go_0000302,Synechococcus WH7803,SynWH7803_0792,katG,catalase/peroxidase,False
+go_0004601,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+go_0004601,Prochlorococcus AS9601,A9601_10951,gpx,glutathione peroxidase,False
+go_0004601,Prochlorococcus AS9601,A9601_11251,,OsmC/Ohr family domain-containing protein,False
+go_0004601,Prochlorococcus MIT9301,P9301_12571,,conserved hypothetical protein,False
+go_0004601,Prochlorococcus MIT9303,P9303_08311,,type-II peroxiredoxin,False
+go_0004601,Prochlorococcus MIT9303,P9303_10551,,"membrane-associated, eicosanoid/glutathione metabolism (MAPEG) protein",False
+go_0004601,Synechococcus CC9311,sync_2673,,Dyp-type peroxidase,False
+go_0004601,Synechococcus CC9311,sync_2681,VBPO,vanadium-dependent bromoperoxidase,False
+go_0004601,Synechococcus WH7803,SynWH7803_0792,katG,catalase/peroxidase,False
+go_0006979,Prochlorococcus AS9601,A9601_00141,msrB,peptide methionine-R-sulfoxide reductase,False
+go_0006979,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+go_0006979,Prochlorococcus AS9601,A9601_01971,grxC,glutaredoxin 3,False
+go_0006979,Prochlorococcus AS9601,A9601_06231,gor,glutathione reductase,False
+go_0006979,Prochlorococcus AS9601,A9601_09051,msrA1,peptide methionine sulfoxide reductase,False
+go_0006979,Prochlorococcus AS9601,A9601_10951,gpx,glutathione peroxidase,False
+go_0006979,Prochlorococcus AS9601,A9601_11251,,OsmC/Ohr family domain-containing protein,False
+go_0006979,Prochlorococcus AS9601,A9601_11571,sufE,sulfur acceptor for SufS cysteine desulfurase,False
+go_0006979,Prochlorococcus AS9601,A9601_11661,trxA,m-type thioredoxin,False
+go_0006979,Prochlorococcus AS9601,A9601_13131,ychf,ribosome-binding ATPase,False
+go_0016209,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+go_0016209,Prochlorococcus AS9601,A9601_02291,trxB,thioredoxin-disulfide reductase (NTR system),False
+go_0016209,Prochlorococcus AS9601,A9601_02641,txlA,thioredoxin-like protein TxlA,False
+go_0016209,Prochlorococcus AS9601,A9601_03061,,thioredoxin domain-containing protein,False
+go_0016209,Prochlorococcus AS9601,A9601_06231,gor,glutathione reductase,False
+go_0016209,Prochlorococcus AS9601,A9601_10951,gpx,glutathione peroxidase,False
+go_0016209,Prochlorococcus AS9601,A9601_11251,,OsmC/Ohr family domain-containing protein,False
+go_0016209,Prochlorococcus AS9601,A9601_11661,trxA,m-type thioredoxin,False
+go_0016209,Prochlorococcus AS9601,A9601_13251,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),False
+go_0016209,Prochlorococcus AS9601,A9601_14931,sodN,superoxide dismutase [Ni],False
+go_0034599,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+go_0034599,Prochlorococcus AS9601,A9601_01971,grxC,glutaredoxin 3,False
+go_0034599,Prochlorococcus AS9601,A9601_06231,gor,glutathione reductase,False
+go_0034599,Prochlorococcus AS9601,A9601_09051,msrA1,peptide methionine sulfoxide reductase,False
+go_0034599,Prochlorococcus AS9601,A9601_10951,gpx,glutathione peroxidase,False
+go_0034599,Prochlorococcus AS9601,A9601_11661,trxA,m-type thioredoxin,False
+go_0034599,Prochlorococcus AS9601,A9601_13251,trxB,thioredoxin reductase fused with a thioredoxin domain (large NTR System or NTRC),False
+go_0034599,Prochlorococcus AS9601,A9601_14931,sodN,superoxide dismutase [Ni],False
+go_0034599,Prochlorococcus AS9601,A9601_14941,sodX,nickel-type superoxide dismutase maturation protease,False
+go_0034599,Prochlorococcus MIT9303,P9303_08311,,type-II peroxiredoxin,False
+kegg_antioxidant_KOs,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+kegg_antioxidant_KOs,Prochlorococcus AS9601,A9601_10951,gpx,glutathione peroxidase,False
+kegg_antioxidant_KOs,Prochlorococcus AS9601,A9601_14931,sodN,superoxide dismutase [Ni],False
+kegg_antioxidant_KOs,Synechococcus CC9311,sync_1771,sodC,superoxide dismutase [Cu-Zn],False
+kegg_antioxidant_KOs,Synechococcus CC9311,sync_2434,,nickel-type superoxide dismutase,False
+kegg_antioxidant_KOs,Synechococcus WH7803,SynWH7803_0792,katG,catalase/peroxidase,False
+kegg_antioxidant_KOs,Synechococcus WH7803,SynWH7803_1742,sodB,superoxide dismutase [Fe],False
+tigr_96,Prochlorococcus AS9601,A9601_00921,prxQ,2-Cys peroxiredoxin,False
+tigr_96,Prochlorococcus AS9601,A9601_01321,,polyketide cyclase / aromatase,False
+tigr_96,Prochlorococcus AS9601,A9601_01481,zntA,copper-translocating P-type ATPase,False
+tigr_96,Prochlorococcus AS9601,A9601_01691,cugP,mannose-1-phosphate guanylyltransferase,False
+tigr_96,Prochlorococcus AS9601,A9601_02641,txlA,thioredoxin-like protein TxlA,False
+tigr_96,Prochlorococcus AS9601,A9601_05611,cutA,periplasmic divalent cation tolerance protein,False
+tigr_96,Prochlorococcus AS9601,A9601_05691,arsC,putative arsenate reductase,False
+tigr_96,Prochlorococcus AS9601,A9601_06151,glx2,hydroxyacylglutathione hydrolase,False
+tigr_96,Prochlorococcus AS9601,A9601_13651,,AhpC/TSA antioxidant enzyme domain-containing protein,False
+tigr_96,Prochlorococcus AS9601,A9601_14931,sodN,superoxide dismutase [Ni],False
