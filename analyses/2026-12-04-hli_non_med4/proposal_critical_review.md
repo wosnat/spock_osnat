@@ -102,3 +102,19 @@ Verdict (reviewer): no Blockers; the simplified test is valid; counts match; no 
 | G5 | Note | Nothing rules out a verdict on prediction 2 | "No verdict on prediction 2; numbers reported, not judged against a threshold" | applied in proposal.md |
 | G6 | Note | Ribosomal "as often" undefined | "called up in at least as many testable stress units as hli" | applied in proposal.md |
 | G7 | Note | Synechococcus testability rules unstated | Synechococcus cells show gene calls with the same testability rules; no calls, no correction | applied in proposal.md |
+
+# Proposal critical review — pass 6 (delta, decision 5.51 and G2–G7)
+
+Reviewer: fresh `proposal-critic` agent, interpretation lens, 2026-12-06. Read: proposal.md, decisions_log.md, proposal_critical_review.md; one gene_neighbors call on MED4 PMM0001 (not hli). No expression data opened; no files written.
+
+Verdict (reviewer): no Blockers; 5.51 applied consistently, nothing left over from dropped parts; ribosomal proteins plus the block check suffice as negative controls ("validity does not need more"); H1, H2, H4 each need one sentence.
+
+| # | Severity | Finding (reviewer, condensed verbatim) | Suggestion | Disposition |
+|---|---|---|---|---|
+| H1 | Concern | Block check: "call lost" against what threshold; which time points the re-run uses | Re-run steps 1–3 on the same time points; lost if the new p, swapped in with other units unchanged, fails BH | applied in proposal.md |
+| H2 | Concern | How blocks collapse in counts and background; significant-only tables | Only hli blocks collapsed; block in background if any member is; up if any member up; genome background with blocks as one gene | applied in proposal.md |
+| H3 | Note | Direction and scope of the block check | Up only; mixed included; MED4 light control not checked | applied |
+| H4 | Concern | Per-direction unit testability not carried to gene-level use | Unit testable in either direction counts for gene-level use | applied |
+| H5 | Note | "Mixed" wording suggests time-point level | Both unit-level calls | applied |
+| H6 | Note | MIT9301/MIT9303 genes would default to "not measured" | No category for strains with no testable stress unit | applied |
+| H7 | Note | Block rule computable; RNA genes and contig/origin unstated | Gene order as the tool returns; no joining across contigs or origin; block file written before data | applied |
