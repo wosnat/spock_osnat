@@ -31,3 +31,27 @@ Neither changed a file; `git status` afterwards showed only the usage log.
 | 11 | code | Note | `build_reports.py:170, 174` hard-code two facts, both true today. `03:59` would overwrite duplicate cache keys silently (none seen). Check a also recomputes testability (0 changes). | **Fixed.** |
 
 **Fixes applied 2026-12-06** (researcher approved): calls and reading asserted unchanged; `hli_unit_calls.csv` byte-identical.
+
+## Phase B (the described part), 2026-12-06
+
+As in phase A, a fresh **code reviewer** checked scripts 06–09 and `build_description.py`, and a fresh **critic** checked the phase-B data, figures and `description.html` (data-integrity + interpretation). Neither changed a file.
+
+**Both independently recomputed, with 0 mismatches:**
+- all 721 gene × unit cells from `gene_calls.csv`;
+- every score and down-share (160 genes);
+- every strain's breadth difference and the averages (hli 0.310, genome −0.014);
+- the gene categories.
+
+The code reviewer also recomputed the MIT9312 genome comparison from the KG, and the Prochlorococcus-only / shared label of all 4,040 Cyanorak groups. Both match. There were no Blockers.
+
+| # | From | Severity | Finding (summary) | Disposition |
+|---|---|---|---|---|
+| 1 | critic | Concern | The 0.310 average rests mostly on AS9601 (0.647) and MIT9312 (0.600), each one unit with 1–2 time points; 17 of 20 shared-gene scores are 0. Not stated. | Fix: "Read with" line, computed |
+| 2 | critic | Concern | AS9601 and NATL1A categories (NATL1A 40 of 41 silent) rest on one time point of an acclimated low-salinity experiment. | Fix: caveat beside the categories |
+| 3 | critic | Concern | 19 of NATL2A's 32 "up" genes are up only via mixed darkness cells (down at 5 h, up at 13 h). | Fix: up-via-mixed count per strain |
+| 4 | critic | Note | hli and genome differences sit on different base rates; the genome figure is not a matched null. | Fix: one sentence |
+| 5 | code | Concern | The MIT0604 comparison-set band draws the removed unit as "blank" ("no unit") instead of "not testable". | Fix (08) |
+| 6 | both | Note | Smaller fixes: the "b" mark could take down-direction losses; band "mixed" is drawn differently from cell "mixed"; locus tags appear as gene names in labels; the small-groups panel lacks CK ids. | Fix (08) |
+| 7 | code | Note | Fragility: KG-call completeness printed, not asserted; no genome DE duplicate assert; the average row lists NaN strains; hard-coded sentences; no `unit_in_use` in gene_calls; weak 09 sample. All outputs verified complete today. | Fix (06, 07, 09, build) |
+| 8 | code | Note | Score denominator = kept time points where the gene is measured (plan: kept time points). Effect: 0 hli genes, 1 MED4 genome gene. | Recorded; stated in paper Methods |
+| 9 | code | Note | The genome label counts are lower than the proposal's by exactly the hli genes (the proposal's figures included them). | Fix: don't quote the proposal's range |
