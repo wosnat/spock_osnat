@@ -1,0 +1,23 @@
+group_id,n_genes_six_stress_strains,n_target_genes_incl_MIT9301_MIT9303,breadth,panel
+cyanorak:CK_00000050,6,8,shared,own heatmap
+cyanorak:CK_00001058,6,8,shared,own heatmap
+cyanorak:CK_00001313,6,8,shared,own heatmap
+cyanorak:CK_00001414,6,8,shared,own heatmap
+cyanorak:CK_00002025,19,21,pro_only,own heatmap
+cyanorak:CK_00002026,11,14,pro_only,own heatmap
+cyanorak:CK_00002168,12,14,pro_only,own heatmap
+cyanorak:CK_00002332,16,17,pro_only,own heatmap
+cyanorak:CK_00002661,5,6,pro_only,own heatmap
+cyanorak:CK_00003573,7,9,pro_only,own heatmap
+cyanorak:CK_00004195,15,15,pro_only,own heatmap
+cyanorak:CK_00045762,8,8,pro_only,own heatmap
+cyanorak:CK_00051839,9,9,pro_only,own heatmap
+cyanorak:CK_00002103,3,4,pro_only,small-groups panel
+cyanorak:CK_00003421,3,4,pro_only,small-groups panel
+cyanorak:CK_00003510,3,4,pro_only,small-groups panel
+cyanorak:CK_00003763,1,2,pro_only,small-groups panel
+cyanorak:CK_00003799,1,2,pro_only,small-groups panel
+cyanorak:CK_00043616,4,5,pro_only,small-groups panel
+cyanorak:CK_00048556,2,2,pro_only,small-groups panel
+cyanorak:CK_00050791,2,2,pro_only,small-groups panel
+cyanorak:CK_00057173,2,2,pro_only,small-groups panel

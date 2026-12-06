@@ -1,0 +1,6 @@
+locus_tag,organism,unit_id,cell_file,cell_hand,match,de_total_matching,raw_rows
+PMN2A_0604,Prochlorococcus NATL2A,NATL2A_plastic,not_changed,not_changed,True,0,120 min: absent (filtered_subset) | 90 min: absent (filtered_subset)
+PMM0064,Prochlorococcus MED4,MED4_iron,not_changed,not_changed,True,0,12h: absent (significant_any_timepoint) | 24h: absent (significant_any_timepoint) | 48h: absent (significant_any_timepoint)
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_chitosan,not_changed,not_changed,True,0,day 1: absent (significant_only)
+PMM0064,Prochlorococcus MED4,MED4_extended_light,up,up,True,2,14h: not_significant log2fc=0.501841013234676 padj=0.603470494981237 | 16h: significant_up log2fc=0.903983743040893 padj=0.0055536202041159
+PMM0816,Prochlorococcus MED4,MED4_salt,not_changed,not_changed,True,1,acclimated: not_significant log2fc=-5.13e-15 padj=1.0
