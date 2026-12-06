@@ -10,9 +10,10 @@ points, and marker set. The mapping below is written from proposal.md (design ta
 reference", Controls) and decisions 4.2-4.5, 5.17-5.22, 5.28-5.29, 5.40, 5.50.
 
 Units: experiments that share one control are one unit (plastic HDPE+PVC per strain, MIT0604 UV +
-(researcher decision 2026-12-06: MIT9313 nitrite+urea, MED4 urea+cyanate, WH8102 phoB+phoR stay one unit each)
-mitomycin C, MIT9313 nitrite + urea pending the control check below). The two MIT9313 coculture
-arms are separate units. NATL2A axenic darkness has no unit (sensitivity only).
+mitomycin C). MIT9313 nitrite+urea, MED4 urea+cyanate and WH8102 phoB+phoR, whose shared control the
+KG does not confirm, stay one unit each to avoid double counting (researcher decision 2026-12-06;
+evidence in qc_shared_controls.csv). The two MIT9313 coculture arms are separate units. NATL2A
+axenic darkness has no unit (sensitivity only).
 
 Outputs (methods/data/):
   experiments.csv          one row per experiment

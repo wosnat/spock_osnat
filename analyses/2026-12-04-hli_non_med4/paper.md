@@ -50,7 +50,7 @@ Raw time-point p-values were combined by the Simes method over an experiment's t
 
 **Controls.**
 - **Positive control (*hli*).** The method had to recover the known induction of *hli* at light onset in MED4 (Steglich et al. 2006): blue, red and two white light intensities against darkness, each read separately, with Benjamini–Hochberg correction over the testable conditions. The pass rule was at least three of four conditions both testable and up.
-- **Stress experiments.** Each stress experiment with known marker genes had to show at least half of them up at one or more kept time points (for iron, one of two). Experiments that failed were removed, and the stress counted as not testable rather than not induced.
+- **Stress experiments.** Each stress experiment with known marker genes had to show at least half of the measured markers, counted by gene name, up at one or more kept time points (for iron, one of two). Experiments that failed were removed, and the stress counted as not testable rather than not induced.
 - **Negative control.** Ribosomal proteins.
 
 The statistics module (`methods/hli_method.py`) was tested on synthetic inputs with hand-computed answers. Its gene-level calls and one enrichment result were checked against values obtained independently through separate knowledge-graph queries.
@@ -61,7 +61,7 @@ The statistics module (`methods/hli_method.py`) was tested on synthetic inputs w
 
 **Positive control.** *hli* was over-represented among induced genes after 45 min of blue light (13 of 23 genes; corrected p = 5.1 × 10⁻¹⁴), white light at 13 µmol photons m⁻² s⁻¹ (11 of 23; 8.6 × 10⁻¹¹) and white light at 55 µmol photons m⁻² s⁻¹ (12 of 23; 8.8 × 10⁻¹¹). Red light changed only 7 genes and could not be tested. With three of four conditions testable and all three up, the control passed at the minimum the plan required.
 
-**Stress markers.** Marker genes were induced in MIT9313 nitrogen deprivation (4 of 7), iron starvation (2 of 2) and phosphate starvation (6 of 9), and in WH8102 phosphate stress (9 of 9). In MIT0604, one of five DNA-repair markers was induced after UV (*umuD*) and one after mitomycin C (*recN*); *recA* was reduced after UV (log2 fold change −1.34). Both experiments were therefore removed. Six of the seven stress kinds, from 8 units in five strains, remained testable, against 6 not-stress units.
+**Stress markers.** Marker genes (counted by name, over those measured) were induced in MIT9313 nitrogen deprivation (4 of 7), iron starvation (2 of 2) and phosphate starvation (6 of 6), and in WH8102 phosphate stress (7 of 7). In MIT0604, one of four measured DNA-repair markers was induced after UV (*umuD*) and one after mitomycin C (*recN*); *lexA* was not measured; *recA* was reduced after UV (log2 fold change −1.34). Both experiments were therefore removed. Six of the seven stress kinds, from 8 units in five strains, remained testable, against 6 not-stress units.
 
 **Negative control.** Ribosomal proteins were induced in none of the 8 testable stress units. They were reduced under MIT9313 nitrogen and phosphate starvation and under NATL2A extended darkness (Supplementary Table S3).
 

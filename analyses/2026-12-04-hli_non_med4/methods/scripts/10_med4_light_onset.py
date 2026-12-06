@@ -62,7 +62,8 @@ for d in ["up", "down"]:
     out.append(sub)
 out = pd.concat(out)
 up = out[(out.direction == "up") & out.in_check]
-n_test, n_up = int(up["testable"].sum()), int(up["called"].sum())
+cond = up.groupby("unit_id")[["testable", "called"]].any().sum()  # count conditions, not rows
+n_test, n_up = int(cond["testable"]), int(cond["called"])
 verdict = "pass" if (n_test >= 3 and n_up >= 3) else "fail"
 out["verdict_testable_up"] = n_test
 out["verdict_called_up"] = n_up

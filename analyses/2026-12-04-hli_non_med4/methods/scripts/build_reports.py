@@ -86,9 +86,10 @@ lo_show = lo[["unit_id", "in_check", "direction", "timepoint", "k_hli_changed", 
               "n_background", "power_floor", "testable", "pvalue", "condition_p_simes", "bh_family_size", "bh_q", "called"]].copy()
 lo_show["call"] = np.where(lo_show["called"], lo_show["direction"], "")
 mk_show = mc[mc["marker_status"].isin(["pass", "fail_removed_from_unit"])][
-    ["organism", "experiment_id", "unit_id", "marker_set", "kept_timepoints", "n_markers", "n_up_any_timepoint",
-     "n_needed", "marker_status", "markers_up", "n_markers_without_fragments", "n_up_without_fragments",
-     "pass_without_fragments", "with_without_disagree"]]
+    ["organism", "experiment_id", "unit_id", "marker_set", "kept_timepoints", "n_names", "n_names_measured",
+     "names_not_measured", "n_names_up", "n_needed", "marker_status", "names_up",
+     "n_names_up_without_fragments", "pass_without_fragments", "with_without_disagree",
+     "n_up_per_copy", "n_markers_per_copy", "pass_per_copy"]]
 mg_show = mg[["organism", "experiment_id", "marker_set", "locus_tag", "gene_name", "timepoint", "table_scope",
               "expression_status", "log2fc", "padj", "call", "response_matrix_call", "pseudogene_fragment"]]
 tu_show = tu[tu["role"].isin(["target", "reference_MED4"])][
@@ -99,10 +100,24 @@ cc_show = cc[["family", "set_name", "organism", "class", "stress_kind", "unit_id
               "unit_p_down", "bh_q_down", "call", "mixed", "up_at_k_of_n", "down_at_k_of_n", "bh_family_size_up",
               "bh_family_size_down"]]
 rbr = rb.iloc[0]
+_tt = pd.read_csv(D / "testable.csv", encoding="utf-8")
+FLOOR_MAX = int(_tt["power_floor"].max())
+assert not ((~_tt["passes_floor"]) & _tt["passes_10_gene"]).any(), "reading rule (a) no longer holds"
 
 body = f"""
 <h1>Methods controls</h1>
 <p class="lead">hli analysis outside MED4 — methods milestone. Tables built from <code>methods/data/</code>; not yet reviewed.</p>
+
+<h2>Reading rules</h2>
+<ul>
+<li><b>Power floor.</b> The floor is 1 whenever fewer than 5% of the background changed in that direction (one changed hli gene then
+already gives p = K/N &lt; 0.05); its largest value here is {FLOOR_MAX} and no time point passes the 10-gene rule yet fails the floor, so in practice
+the 10-gene rule decides which time points are testable.</li>
+<li><b>Absent genes.</b> A gene absent from a table that lists only significant (or filtered) genes is read as "not significant" (plan step 5);
+absent from an all-genes table it is "not measured". The explorer's <code>response_matrix</code> reads absence from a filtered table as
+"not known"; 3 MIT9313 phosphate marker cells (PMT0508, PMT_0996, PMT_0997 at 24 h) differ for this reason.</li>
+<li><b>"Up at k of n time points"</b> counts the unit's testable time points with raw time-point p &lt; 0.05.</li>
+</ul>
 
 <h2>MED4 light-onset known-answer control</h2>
 <p>hli set (MED4, 23 genes) per light condition vs darkness; raw time-point p from gene_set_enrichment; Simes over testable
@@ -114,8 +129,9 @@ Rule: at least 3 conditions testable and at least 3 called up. Green and DCMU ar
 These tables list genes significant in any light condition; background = genome (approximate).</p>
 
 <h2>Stress-marker checks</h2>
-<p>Pass: at least half of the experiment's markers called up at one or more kept time points (iron: 1 of 2). A failing experiment is
-removed from its unit. MIT9313 phosphate is also computed without the two phoR fragments the KG calls likely pseudogenes; the call uses the frozen set.</p>
+<p>Markers are counted by gene name (copies of one name count once; a name is up if any copy is up at one or more kept time points).
+Pass: at least half of the names measured at one or more kept time points are up (iron: 1 of 2); unmeasured names are listed. The earlier
+per-copy count is shown for comparison. A failing experiment is removed from its unit. MIT9313 phosphate is also computed without the two phoR fragments the KG calls likely pseudogenes; the call uses the frozen set.</p>
 {table(mk_show)}
 <h3>Marker calls per time point</h3>
 {table(mg_show)}

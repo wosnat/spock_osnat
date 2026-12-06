@@ -117,6 +117,7 @@ print(ov[ov["overlap_bp"] > 0].to_string(index=False))
 final = hs.merge(bl[["locus_tag", "contig", "start", "end", "strand", "block_id", "block_size"]],
                  on="locus_tag", how="left", validate="one_to_one")
 assert final["block_id"].notna().all()
+final["copies_in_strain"] = final["copies_in_strain"].astype("Int64")  # integer, blank where no group
 final.to_csv(OUT / "hli_set.csv", index=False, encoding="utf-8")
 (OUT / "hli_set_noblocks.csv").unlink()
 print(f"\nhli_set.csv rows: {len(final)}")

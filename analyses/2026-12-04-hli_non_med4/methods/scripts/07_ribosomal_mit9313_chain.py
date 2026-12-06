@@ -26,9 +26,11 @@ E = "10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray
 ORG = "Prochlorococcus MIT9313"
 comp = pd.read_csv(D / "comparison_sets.csv", encoding="utf-8")
 rib = comp.loc[(comp.organism == ORG) & (comp.set_name == "ribosomal_proteins"), "locus_tag"].tolist()
-tt = pd.read_csv(D / "testable.csv", encoding="utf-8")
+tt = pd.read_csv(D / "testable.csv", encoding="utf-8", keep_default_na=False)
 tt = tt[tt.experiment_id == E][["experiment_id", "timepoint", "timepoint_order", "direction", "n_changed",
-                                "n_background", "power_floor", "testable"]]
+                                "n_background", "power_floor", "testable"]].copy()
+tt["timepoint_order"] = tt["timepoint_order"].astype(int)
+tt["testable"] = tt["testable"].map(hm._truthy)  # CSV strings -> bool
 
 res = gene_set_enrichment(organism=ORG, experiment_ids=[E], gene_sets={"ribosomal_proteins": rib},
                           include_nonsignificant=True)

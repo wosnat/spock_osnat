@@ -132,7 +132,7 @@ The KG does not say that they used the same control arrays. MED4 urea and cyanat
 
 ### Testable time points and units
 
-For all 190 time point × direction tests, our changed counts and background sizes match `gene_set_enrichment`'s own counts (`qc_testable_crosscheck.csv`, 0 mismatches). Power floors on target tests are 1–4. Every target time point that fails, fails the 10-gene rule; none fails on the floor alone.
+For all 190 time point × direction tests, our changed counts and background sizes match `gene_set_enrichment`'s own counts (`qc_testable_crosscheck.csv`, 0 mismatches). Power floors on target tests are 1–4 (largest over all tests, MED4 and Synechococcus included: 5). The floor is 1 whenever fewer than 5% of the background changed in that direction. Every target time point that fails, fails the 10-gene rule; none fails on the floor alone.
 
 **Target units, after the marker checks** (`testable_units.csv`):
 
@@ -181,16 +181,16 @@ The tool's p-values equal scipy's hypergeometric tail recomputed from the same c
 
 3 conditions are testable and all 3 are up. That is exactly the minimum the plan requires; with one more condition untestable, the check would have failed. No hli gene is down in any light condition.
 
-**Stress markers in their own experiments:**
+**Stress markers in their own experiments.** Markers are counted by gene name, a name being up if any of its copies is up. The denominator is the names measured at one or more kept time points (decision M3); the per-copy count is shown for comparison.
 
-| Experiment | Markers up / total (needed) | Result | Up |
-|---|---|---|---|
-| MIT9313 nitrogen (3, 6, 12, 48 h) | 4/7 (4) | pass, at the minimum | glnA, ntcA, amt1, urtA |
-| MIT9313 iron (16, 28, 53 h) | 2/2 (1) | pass | isiB, idiA2 |
-| MIT9313 phosphate (24 h) | 6/9 (5) | pass; 5/7 without the two phoR fragments, also a pass | pstB, pstA, pstC, pstS (PMT0993), phoB, phoR fragment PMT_0995 |
-| WH8102 phosphorus (early, late) | 9/9 (5) | pass | all |
-| MIT0604 mitomycin C (2 h) | 1/5 (3) | **fail: removed** | recN (+2.45) |
-| MIT0604 UV (1 h after shock) | 1/5 (3) | **fail: removed** | umuD (+0.23) |
+| Experiment | Names up / measured (needed) | Not measured | Result | Up | Per-copy count |
+|---|---|---|---|---|---|
+| MIT9313 nitrogen (3, 6, 12, 48 h) | 4/7 (4) | — | pass, at the minimum | glnA, ntcA, amt1, urtA | 4/7 |
+| MIT9313 iron (16, 28, 53 h) | 2/2 (1) | — | pass | isiB, idiA2 | 2/2 |
+| MIT9313 phosphate (24 h) | 6/6 (3); 5/6 without the two phoR fragments | — | pass either way | pstA, pstB, pstC, pstS, phoB, phoR (fragment PMT_0995) | 6/9 |
+| WH8102 phosphorus (early, late) | 7/7 (4) | — | pass | all | 9/9 |
+| MIT0604 mitomycin C (2 h) | 1/4 (2) | lexA | **fail: removed** | recN (+2.45) | 1/5 |
+| MIT0604 UV (1 h after shock) | 1/4 (2) | lexA | **fail: removed** | umuD (+0.23) | 1/5 |
 
 The other MIT0604 marker readings:
 - **UV:** recA is *down*, log2FC −1.34, padj 5.7e-50. recN is down (−0.64). umuC is not changed.
@@ -240,4 +240,16 @@ No unit is mixed.
 
 ## Decide-gate checklist
 
-*(finalized after the code review and the critic)*
+*(QC gate partly filled; finalized after the critic)*
+
+- **QC gate**
+  - Toy tests: 28 of 28 pass, with fixtures as CSV strings (layer 1).
+  - Independent answer, by me through separate MCP calls rather than the module's API (layer 2):
+    - MIT0604 marker gene calls: 10 of 10 values match;
+    - MED4 blue-light hli count: 13 up, matching;
+    - light-onset p-values recomputed from the counts with scipy: match to every printed digit.
+  - Code review by a fresh agent (layer 3): no Blockers, 4 Concerns, 11 Notes, all fixed or recorded; no output changed.
+    - Fixed: non-finite p now raises; light-onset pass counts conditions; marker rule counts names over measured names (M3); decisions M1–M5 logged; `call_lost`, `gene_call` and `unit_cell` guarded; reading rules added to the controls report.
+    - The reviewer independently rebuilt the block partitions (identical) and the whole comparison-set chain (236 rows, max q difference 4e-15).
+  - Random sample of each hli label checked by eye (layer 4): every sampled label is right (Results).
+  - Testable counts against the tool: 190 of 190 match.

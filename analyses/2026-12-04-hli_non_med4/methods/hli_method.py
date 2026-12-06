@@ -92,8 +92,18 @@ def timepoint_testable(n_changed: int, floor: int | None, n_set_in_background: i
     return {"passes_10_gene": passes_10, "passes_floor": passes_floor, "testable": passes_10 and passes_floor}
 
 
+def _finite(pvals) -> np.ndarray:
+    """p-values as floats; ValueError on NaN/inf or values outside [0, 1]."""
+    p = np.asarray([float(x) for x in pvals], dtype=float)
+    if not np.all(np.isfinite(p)):
+        raise ValueError(f"non-finite p-value in {list(p)}")
+    if p.size and (p.min() < 0 or p.max() > 1):
+        raise ValueError(f"p-value outside [0, 1] in {list(p)}")
+    return p
+
+
 def simes(pvals: Iterable[float]) -> float | None:
-    p = np.sort(np.asarray([float(x) for x in pvals], dtype=float))
+    p = np.sort(_finite(pvals))
     if p.size == 0:
         return None
     n = p.size
@@ -101,7 +111,7 @@ def simes(pvals: Iterable[float]) -> float | None:
 
 
 def bh(pvals: Sequence[float]) -> list[float]:
-    p = np.asarray([float(x) for x in pvals], dtype=float)
+    p = _finite(pvals)
     n = p.size
     if n == 0:
         return []
@@ -117,11 +127,13 @@ def bh(pvals: Sequence[float]) -> list[float]:
 def unit_chain(timepoints: Iterable[Mapping]) -> dict:
     """timepoints: rows with keys experiment_id, timepoint, pvalue (raw), testable (bool).
     Returns {'experiments': {exp: {'p': .., 'n_testable': .., 'pvalues': [..]}}, 'unit_p': ..}.
-    Only testable time points enter; experiments without one are left out."""
+    Only testable time points enter; experiments without one are left out.
+    A testable time point with a missing or non-finite p raises ValueError."""
     by_exp: dict[str, list[float]] = {}
     for r in timepoints:
         if _truthy(r["testable"]):
-            by_exp.setdefault(r["experiment_id"], []).append(float(r["pvalue"]))
+            p = _finite([r["pvalue"] if r["pvalue"] not in ("", None) else float("nan")])[0]
+            by_exp.setdefault(r["experiment_id"], []).append(float(p))
     exps = {e: {"pvalues": ps, "n_testable": len(ps), "p": simes(ps)} for e, ps in by_exp.items()}
     unit_p = simes([v["p"] for v in exps.values()]) if exps else None
     return {"experiments": exps, "unit_p": unit_p}
@@ -139,6 +151,11 @@ def bh_calls(unit_p: Mapping[str, float | None], alpha: float = ALPHA) -> dict:
 
 
 def call_lost(unit_p: Mapping[str, float | None], unit: str, new_p: float, alpha: float = ALPHA) -> bool:
+    """True if the unit's call is lost when new_p replaces its p (all other p unchanged).
+    Only defined for a unit that was called with its original p: otherwise ValueError (the block
+    check runs only on units called up)."""
+    if not bh_calls(unit_p, alpha)[unit]["called"]:
+        raise ValueError(f"call_lost: unit {unit!r} was not called with its original p")
     swapped = dict(unit_p)
     swapped[unit] = new_p
     return not bh_calls(swapped, alpha)[unit]["called"]
@@ -155,10 +172,14 @@ def unit_set_call(up_called: bool, down_called: bool) -> tuple[str, bool]:
 
 # ---------------------------------------------------------------- gene-level rules
 ALL_GENES_SCOPES = {"all_detected_genes"}
+KNOWN_SCOPES = {"all_detected_genes", "significant_only", "significant_any_timepoint", "filtered_subset", "top_n"}
 
 
 def gene_call(table_scope: str, listed, significant, direction) -> str:
-    """One gene at one time point. listed / significant may be bools or CSV strings."""
+    """One gene at one time point. listed / significant may be bools or CSV strings.
+    table_scope must be one of KNOWN_SCOPES (the KG's five values); anything else raises."""
+    if table_scope not in KNOWN_SCOPES:
+        raise ValueError(f"unknown table_scope {table_scope!r}")
     if not _truthy(listed):
         return "not_measured" if table_scope in ALL_GENES_SCOPES else "not_changed"
     if not _truthy(significant):
@@ -169,9 +190,19 @@ def gene_call(table_scope: str, listed, significant, direction) -> str:
     return d
 
 
-def unit_cell(calls: Iterable[str], unit_testable) -> str:
+def unit_cell(calls: Iterable[str], unit_testable, kept: Iterable | None = None) -> str:
+    """Heatmap cell for one gene x unit. calls: the gene's call at each of the unit's time points.
+    Only kept time points count (kept = proposal drops applied AND the time point testable in
+    either direction). Pass `kept` (booleans or CSV strings, parallel to calls) to filter here;
+    with kept=None the caller must pass kept time points only."""
     if not _truthy(unit_testable):
         return "not_testable"
+    calls = list(calls)
+    if kept is not None:
+        kept = list(kept)
+        if len(kept) != len(calls):
+            raise ValueError("kept must be parallel to calls")
+        calls = [c for c, k in zip(calls, kept) if _truthy(k)]
     measured = [c for c in calls if c != "not_measured"]
     if not measured:
         return "not_measured"

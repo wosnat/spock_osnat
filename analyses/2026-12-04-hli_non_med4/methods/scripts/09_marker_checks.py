@@ -7,8 +7,12 @@ at each kept time point is made with hli_method.gene_call from differential_expr
 Independent check: the same cells from response_matrix(group_by='timepoint')
 (up -> up, down -> down, not_responded -> not_changed, not_known -> not_measured).
 
-Pass rule: at least half of the experiment's markers called up at one or more kept time points
-(n_up >= n_markers / 2); iron: 1 of 2 (the same as the half rule with 2 markers).
+Pass rule (coordinator decision after code review, recorded in decisions_log.md): markers are
+counted by gene NAME (the marker name searched, query_name in marker_sets.csv: pstS x2, phoR x3,
+idiA2 -> idiA, pstS2 -> pstS each count as one name). A name is up if any of its copies is called up
+at one or more kept time points. The denominator is the names MEASURED (any copy measured at >= 1
+kept time point); unmeasured names are listed. Needed = ceil(measured names / 2); iron: 1 of 2.
+The old per-copy count is kept in *_per_copy columns for comparison.
 MIT9313 phosphate: the KG calls PMT_0995 and PMT_0996 (both named phoR) "fragment, likely
 pseudogene". The check is computed with them (the frozen set; this is the call) and without them;
 a disagreement is flagged.
@@ -49,6 +53,7 @@ with GraphConnection() as conn:
         assert r["returned"] == r["total_matching"]
         warns += [f"{e}: {w}" for w in r.get("warnings", [])]
         rows = {(x["locus_tag"], x["timepoint"]): x for x in r["results"]}
+        assert len(rows) == r["returned"], f"{e}: duplicate (locus_tag, timepoint) rows"
         rm = response_matrix(genes=tags, organism=org, experiment_ids=[e], group_by="timepoint", conn=conn)
         warns += [f"{e} response_matrix: {w}" for w in rm.attrs.get("warnings", [])]
         tpmap = {k: v.get("timepoint") for k, v in rm.attrs.get("timepoints", {}).items()}
@@ -66,7 +71,8 @@ with GraphConnection() as conn:
                     tord = int(tt.loc[(tt.experiment_id == e) & (tt.timepoint == tp), "timepoint_order"].iloc[0])
                     col = next((k for k in rm.columns if k.endswith(f"|{tord}")), None)
                 rmc = MAP_RM.get(rm.loc[t, col], rm.loc[t, col]) if (col is not None and t in rm.index) else "absent"
-                calls.append({"experiment_id": e, "organism": org, "marker_set": gr["marker_set"], "locus_tag": t,
+                calls.append({"experiment_id": e, "organism": org, "marker_set": gr["marker_set"],
+                              "marker_name": gr["query_name"], "locus_tag": t,
                               "gene_name": gr["gene_name"], "product": gr["product"], "timepoint": tp,
                               "table_scope": scope, "listed": x is not None, "expression_status": status,
                               "log2fc": x["log2fc"] if x else None, "padj": x["padj"] if x else None,
@@ -78,6 +84,15 @@ print(f"marker gene calls: {len(gc)} rows; response_matrix disagreements: {int((
 
 
 def verdict(sub):
+    """By name: measured names, up names, needed, pass, up names list, unmeasured names list."""
+    up = sub.groupby("marker_name")["call"].apply(lambda s: "up" in set(s))
+    meas = sub.groupby("marker_name")["call"].apply(lambda s: any(c != "not_measured" for c in s))
+    n, k = int(meas.sum()), int((up & meas).sum())
+    need = 1 if sub["marker_set"].iloc[0] == "iron" else math.ceil(n / 2)
+    return n, k, need, k >= need, ";".join(sorted(up[up].index)), ";".join(sorted(meas[~meas].index))
+
+
+def verdict_per_copy(sub):
     per = sub.groupby("locus_tag")["call"].apply(lambda s: "up" in set(s))
     n, k = len(per), int(per.sum())
     need = math.ceil(n / 2)
@@ -86,16 +101,20 @@ def verdict(sub):
 
 res = []
 for e, sub in gc.groupby("experiment_id"):
-    n, k, need, ok, ups = verdict(sub)
+    n, k, need, ok, ups, unmeas = verdict(sub)
+    n0, k0, need0, ok0, ups0 = verdict_per_copy(sub)
     row = {"experiment_id": e, "organism": sub["organism"].iloc[0], "marker_set": sub["marker_set"].iloc[0],
-           "kept_timepoints": ";".join(sub["timepoint"].unique()), "n_markers": n, "n_up_any_timepoint": k,
-           "n_needed": need, "pass": ok, "markers_up": ups}
+           "kept_timepoints": ";".join(sub["timepoint"].unique()),
+           "n_names": sub["marker_name"].nunique(), "n_names_measured": n, "names_not_measured": unmeas,
+           "n_names_up": k, "n_needed": need, "pass": ok, "names_up": ups,
+           "n_markers_per_copy": n0, "n_up_per_copy": k0, "n_needed_per_copy": need0, "pass_per_copy": ok0,
+           "copies_up": ups0, "rule_changes_status": ok != ok0}
     nop = sub[~sub["pseudogene_fragment"]]
     if len(nop) < len(sub):
-        n2, k2, need2, ok2, _ = verdict(nop)
-        row.update({"n_markers_without_fragments": n2, "n_up_without_fragments": k2,
+        n2, k2, need2, ok2, ups2, _ = verdict(nop)
+        row.update({"n_names_measured_without_fragments": n2, "n_names_up_without_fragments": k2,
                     "n_needed_without_fragments": need2, "pass_without_fragments": ok2,
-                    "with_without_disagree": ok != ok2})
+                    "names_up_without_fragments": ups2, "with_without_disagree": ok != ok2})
     res.append(row)
 mc = pd.DataFrame(res)
 

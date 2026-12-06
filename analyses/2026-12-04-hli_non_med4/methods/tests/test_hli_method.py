@@ -232,3 +232,48 @@ def test_block_retest_with_fisher_ora_matches_hand_value():
 def test_truthy_rejects_garbage():
     with pytest.raises(ValueError):
         hm._truthy("maybe")
+
+
+# ------------------------------------------------------------------ guards (code review)
+def test_simes_rejects_nan():
+    with pytest.raises(ValueError):
+        hm.simes([0.01, float("nan")])
+
+
+def test_bh_rejects_nan():
+    with pytest.raises(ValueError):
+        hm.bh([0.01, float("nan"), 0.2])
+
+
+def test_unit_chain_rejects_nan_and_blank_on_testable():
+    with pytest.raises(ValueError):
+        hm.unit_chain(rows("experiment_id,timepoint,pvalue,testable\nA,t1,nan,True"))
+    with pytest.raises(ValueError):
+        hm.unit_chain(rows("experiment_id,timepoint,pvalue,testable\nA,t1,,True"))
+    # a non-testable time point with a blank p is ignored
+    out = hm.unit_chain(rows("experiment_id,timepoint,pvalue,testable\nA,t1,,False\nA,t2,0.2,True"))
+    assert out["unit_p"] == pytest.approx(0.2)
+
+
+def test_call_lost_raises_for_unit_never_called():
+    up = {x["unit"]: (float(x["p"]) if x["p"] else None) for x in rows(UNITS)}
+    # D (p .5, q .5) was not called: the block check is undefined for it
+    with pytest.raises(ValueError):
+        hm.call_lost(up, "D", 0.001)
+
+
+def test_gene_call_rejects_unknown_scope():
+    with pytest.raises(ValueError):
+        hm.gene_call("whole_genome", "False", "", "")
+    # the five KG scopes are accepted; top_n absent reads as not changed
+    assert hm.gene_call("top_n", "False", "", "") == "not_changed"
+
+
+def test_unit_cell_kept_filter():
+    # t1 up (kept), t2 down (dropped time point) -> 'up', not 'mixed'
+    r = rows("call,kept\nup,True\ndown,False")
+    assert hm.unit_cell([x["call"] for x in r], "True", kept=[x["kept"] for x in r]) == "up"
+    # nothing kept -> not measured
+    assert hm.unit_cell(["up"], "True", kept=["False"]) == "not_measured"
+    with pytest.raises(ValueError):
+        hm.unit_cell(["up", "down"], "True", kept=["True"])
