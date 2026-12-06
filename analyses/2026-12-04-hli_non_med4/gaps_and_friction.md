@@ -9,3 +9,14 @@ Tagged entries: [KG] [explorer] [template] [process]. Release test run (template
 - [explorer] list_experiments(organism="Prochlorococcus", limit=80) overflowed the MCP output limit (111k chars); summary + jq worked. A compact non-verbose row would help.
 - [KG] 8 Cyanorak-annotated hli genes (AS9601, MIT0604, MIT9301, MIT9303, MIT9312, MIT9313) have no eggNOG group at all — same pattern as explorer ask X8 (eggNOG on Cyanorak-sequence genes).
 - [KG] Ferrochelatase sits in an eggNOG group whose consensus product is 'high light inducible protein' (PCC 7942, Cyanobacteria level): eggNOG consensus names alone would over-call hli.
+
+Methods milestone (2026-12-06):
+- [explorer] `gene_set_enrichment` defaults differ: Python API `include_nonsignificant=True`, MCP `False`. Easy to get only significant rows from one path and all rows from the other.
+- [explorer] `to_dataframe(list_experiments)` dropped the nested `timepoints` column on a Synechococcus call (UserWarning); time points had to come from `de_enrichment_inputs`.
+- [explorer] For significant-only tables, `background='auto'` uses the organism's KG gene count (MIT9313 2,906) though the MIT9313 array lists 2,241 genes; the "genome" background is larger than any measured universe.
+- [explorer] `response_matrix` reads genes absent from a `filtered_subset` table as "not_known"; our module (by the plan's rule) reads them as "not significant". Two readers of one table disagree on 3 marker cells.
+- [KG] Apostrophes in publication titles come through as `^` (e.g. "the ocean^s most abundant"), also in references.md.
+- [KG] MIT0604 lexA (EW14_1561) has no row in either all-genes DNA-damage table.
+- [KG] MIT9313 nitrite and urea (and MED4 urea, cyanate): the KG cannot say whether the two arms share control arrays; design notes are identical but silent.
+- [process] kg-coder applied one script patch through a shell heredoc against the no-heredoc rule; the script file is the record.
+- [process] The MED4 light-onset control passed at the edge (3 of 4 testable, red light 7 genes changed); a plan's control minimum can bind on testability, not only on the response.

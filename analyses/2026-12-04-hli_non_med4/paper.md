@@ -14,27 +14,91 @@ An earlier analysis of MED4 in this knowledge graph found *hli* genes induced by
 
 ## Methods
 
+**Data and versions.** All data were taken from the multiomics knowledge graph through the multiomics-explorer package. They were retrieved from a development build of the multiomics knowledge graph (built 2026-12-05, commit a44993e8-dirty) with multiomics-explorer 0.1.0-alpha.6 (commit ca3c032), using the Spock research template 0.2.0-alpha.2 (commit 82271c9). Only transcriptome experiments (RNA-seq and microarray) were used, with each study's own significance calls as published. Each experiment, its source publication, its role and its kept time points are listed in Supplementary Table S1 (`methods/data/experiments.csv`).
+
+**Pre-specification.** The prediction, gene sets, experiment roles, testability rules, controls and decision rule were fixed in a written plan before any *hli* result in the target strains was examined. The plan changed in two ways after it was fixed, both before any *hli* result in the target strains: two choices left open in it were settled (below), and the agreed marker rule removed one stress kind.
+
+**hli genes.** *hli* genes were identified by three routes:
+- the 36 curated Cyanorak ortholog groups named "high light inducible protein";
+- a search of gene names and products;
+- eggNOG ortholog groups at the Cyanobacteria level that contain known *hli* genes.
+
+Relatives with other roles were excluded: ferrochelatase, the *Prochlorococcus* light-harvesting proteins, CP43, IsiA and Psb34. Short genes carrying the chlorophyll a/b-binding domain or the *hli* motif within *hli* gene clusters were added after checks. Six short genes with a weaker motif and no *hli* neighbours were held out for a sensitivity analysis.
+
+The set has 9 to 41 genes per *Prochlorococcus* strain, 259 genes in 16 strains (Supplementary Table S2). Each gene was labelled by:
+- its Cyanorak ortholog group;
+- the group's breadth: found only in *Prochlorococcus*, or shared with *Synechococcus*/*Cyanobium*;
+- its copy number in the strain.
+
+Neighbouring *hli* genes were grouped into blocks: runs of *hli* genes separated by at most three other genes in the genome order, not joined across contigs. The blocks were fixed before any expression data were read.
+
+**Comparison and marker gene sets.** Four comparison sets were taken from Cyanorak functional categories: ribosomal proteins (K.2), photosystem II (J.8), chaperones (D.4) and oxidative stress (D.1.4). Chaperones were taken by gene name in strains outside Cyanorak. Stress-marker sets were defined by exact gene name:
+- nitrogen: *glnA*, *glnB*, *amt*, *ntcA*, *glsF*, *pipX*, *urtA*;
+- iron: *isiB*, *idiA*;
+- phosphate: *pst* and *pho* genes;
+- DNA repair: *recA*, *lexA*, *umuC*, *umuD*, *recN*.
+
+**Experiments and units.** Experiments were classed as stress, not stress or unclear, using the knowledge graph's design notes. Experiments that share one control were merged into a single unit. Where the knowledge graph could not confirm whether two experiments from one study shared a control, they were also treated as one unit, so that no comparison is counted twice. Time points whose control was not matched were dropped, as specified in the plan.
+
+**Set-level test.** For each experiment, time point and direction (up, down), the over-representation of a gene set among the genes the study called significant was tested with a one-sided Fisher exact test, using the explorer's `gene_set_enrichment`. The background was:
+- the genes listed, for tables that list every gene;
+- the genome, for tables that list only significant genes. These tests are approximate.
+
+A time point was testable in a direction if at least 10 genes changed in that direction genome-wide, and if the power floor was no larger than the number of *hli* genes in the background. The power floor is the smallest gene-set size whose members, all changed, would give p < 0.05.
+
+Raw time-point p-values were combined by the Simes method over an experiment's testable time points, then over the experiments of a unit. Benjamini–Hochberg correction was applied over all testable target units, separately for each gene set and direction, with MED4 corrected as its own family. A unit was called up or down at corrected p < 0.05.
+
+**Controls.**
+- **Positive control (*hli*).** The method had to recover the known induction of *hli* at light onset in MED4 (Steglich et al. 2006): blue, red and two white light intensities against darkness, each read separately, with Benjamini–Hochberg correction over the testable conditions. The pass rule was at least three of four conditions both testable and up.
+- **Stress experiments.** Each stress experiment with known marker genes had to show at least half of them up at one or more kept time points (for iron, one of two). Experiments that failed were removed, and the stress counted as not testable rather than not induced.
+- **Negative control.** Ribosomal proteins.
+
+The statistics module (`methods/hli_method.py`) was tested on synthetic inputs with hand-computed answers. Its gene-level calls and one enrichment result were checked against values obtained independently through separate knowledge-graph queries.
+
 ## Results
+
+### Methods checks
+
+**Positive control.** *hli* was over-represented among induced genes after 45 min of blue light (13 of 23 genes; corrected p = 5.1 × 10⁻¹⁴), white light at 13 µmol photons m⁻² s⁻¹ (11 of 23; 8.6 × 10⁻¹¹) and white light at 55 µmol photons m⁻² s⁻¹ (12 of 23; 8.8 × 10⁻¹¹). Red light changed only 7 genes and could not be tested. With three of four conditions testable and all three up, the control passed at the minimum the plan required.
+
+**Stress markers.** Marker genes were induced in MIT9313 nitrogen deprivation (4 of 7), iron starvation (2 of 2) and phosphate starvation (6 of 9), and in WH8102 phosphate stress (9 of 9). In MIT0604, one of five DNA-repair markers was induced after UV (*umuD*) and one after mitomycin C (*recN*); *recA* was reduced after UV (log2 fold change −1.34). Both experiments were therefore removed. Six of the seven stress kinds, from 8 units in five strains, remained testable, against 6 not-stress units.
+
+**Negative control.** Ribosomal proteins were induced in none of the 8 testable stress units. They were reduced under MIT9313 nitrogen and phosphate starvation and under NATL2A extended darkness (Supplementary Table S3).
 
 ## Discussion
 
 ## References
 
+<!-- generated by scripts/build_references.py; copy into paper.md References -->
+
 Data sources (publication metadata from the knowledge graph):
 
 - Dikla Aharonovich, Daniel Sher (2016). Transcriptional response of Prochlorococcus to co-culture with a marine Alteromonas: differences between strains and the involvement of putative infochemicals. *The ISME Journal*. https://doi.org/10.1038/ismej.2016.70
-- Sumaya Al-Hosani, Mai M. Oudah, Andreas Henschel, et al. (2015). Global transcriptome analysis of salt acclimated Prochlorococcus AS9601. *Microbiological Research*. https://doi.org/10.1016/j.micres.2015.04.006
-- Maya I. Anjur-Dietrich, Katelyn G. Jones, James I. Mullet, et al. (2026). Biofilm formation and dynamics in the marine cyanobacterium Prochlorococcus. *Nature Communications*. https://doi.org/10.1038/s41467-026-77598-7
-- Steven J. Biller, Allison Coe, Sara E. Roggensack, et al. (2018). Heterotroph interactions alter Prochlorococcus transcriptome dynamics during extended periods of darkness. *mSystems*. https://doi.org/10.1128/mSystems.00040-18
-- Giovanna Capovilla, Rogier Braakman, Gregory P. Fournier, et al. (2023). Chitin utilization by marine picocyanobacteria and the evolution of a planktonic lifestyle. *PNAS*. https://doi.org/10.1073/pnas.2213271120
-- Xiaoting Fang, Yaxin Liu, Yao Zhao, et al. (2019). Transcriptomic responses of the marine cyanobacterium Prochlorococcus to viral lysis products. *Environmental Microbiology*. https://doi.org/10.1111/1462-2920.14513
-- Thomas Hackl, Raphaël Laurenceau, Markus J. Ankenbrand, et al. (2023). Novel integrative elements and genomic plasticity in ocean ecosystems. *Cell*. https://doi.org/10.1016/j.cell.2022.12.006
+- Sumaya Al-Hosani, Mai M. Oudah, Andreas Henschel, Lina F. Yousef (2015). Global transcriptome analysis of salt acclimated Prochlorococcus AS9601. *Microbiological Research*. https://doi.org/10.1016/j.micres.2015.04.006
+- Maya I. Anjur-Dietrich, Katelyn G. Jones, James I. Mullet, Nhi Vo, Kurt G. Castro, Sierra M. Parker, Sallie W. Chisholm (2026). Biofilm formation and dynamics in the marine cyanobacterium Prochlorococcus. *Nature Communications*. https://doi.org/10.1038/s41467-026-77598-7
+- Sarah C Bagby, Sallie W Chisholm (2015). Response of Prochlorococcus to varying CO2:O2 ratios. *ISME Journal*. https://doi.org/10.1038/ismej.2015.36
+- Marcelo Malisano Barreto Filho, Zhiying Lu, Melissa Walker, J. Jeffrey Morris (2022). Community context and pCO 2 impact the transcriptome of the “helper” bacterium Alteromonas in co-culture with picocyanobacteria. *ISME Communications*. https://doi.org/10.1038/s43705-022-00197-2
+- Steven J Biller, Allison Coe, Sallie W Chisholm (2016). Torn apart and reunited: impact of a heterotroph on the transcriptome of Prochlorococcus. *The ISME Journal*. https://doi.org/10.1038/ismej.2016.82
+- Steven J. Biller, Allison Coe, Sara E. Roggensack, Sallie W. Chisholm (2018). Heterotroph interactions alter Prochlorococcus transcriptome dynamics during extended periods of darkness. *mSystems*. https://doi.org/10.1128/mSystems.00040-18
+- Giovanna Capovilla, Rogier Braakman, Gregory P. Fournier, Thomas Hackl, Julia Schwartzman, Xinda Lu, Alexis Yelton, Krista Longnecker, Melissa C. Kido-Soule, Elaina Thomas, Gretchen Swarr, Alessandro Mongero, Jack G. Payette, Kurt G. Castro, Jacob R. Waldbauer, Elizabeth B. Kujawinska, Otto X. Cordero, Sallie W. Chisholm (2023). Chitin utilization by marine picocyanobacteria and the evolution of a planktonic lifestyle. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.2213271120
+- Allison Coe, Rogier Braakman, Steven J. Biller, Aldo Arellano, Christina Bliem, Nhi N. Vo, Konnor von Emster, Elaina Thomas, Michelle DeMers, Claudia Steglich, Jef Huisman, Sallie W. Chisholm (2024). Emergence of metabolic coupling to the heterotroph Alteromonas promotes dark survival in Prochlorococcus. *ISME Communications*. https://doi.org/10.1093/ismeco/ycae131
+- Xiaoting Fang, Yaxin Liu, Yao Zhao, Yue Chen, Riyue Liu, Qi-Long Qin, Gang Li, Yu-Zhong Zhang, Wan Chan, Wolfgang R. Hess, Qinglu Zeng (2019). Transcriptomic responses of the marine cyanobacterium Prochlorococcus to viral lysis products. *Environmental Microbiology*. https://doi.org/10.1111/1462-2920.14513
+- Thomas Hackl, Raphaël Laurenceau, Markus J. Ankenbrand, Christina Bliem, Zev Cariani, Elaina Thomas, Keven D. Dooley, Aldo A. Arellano, Shane L. Hogle, Paul Berube, Gabriel E. Leventhal, Elaine Luo, John M. Eppley, Ahmed A. Zayed, John Beaulaurier, Ramunas Stepanauskas, Matthew B. Sullivan, Edward F. DeLong, Steven J. Biller, Sallie W. Chisholm (2023). Novel integrative elements and genomic plasticity in ocean ecosystems. *Cell*. https://doi.org/10.1016/j.cell.2022.12.006
 - Xiayu He, Huan Liu, Lijuan Long, Junde Dong, Sijun Huang (2022). Acclimation and stress response of Prochlorococcus to low salinity. *Frontiers in Microbiology*. https://doi.org/10.3389/fmicb.2022.1038136
+- Gwenn MM Hennon, J Jeffrey Morris, Sheean T Haley, Erik R Zinser, Alexander R Durrant, Elizabeth Entwistle, Terje Dokland, Sonya T Dyhrman (2018). The impact of elevated CO 2 on Prochlorococcus and microbial interactions with ‘helper’ bacterium Alteromonas. *The ISME Journal*. https://doi.org/10.1038/ismej.2017.189
+- Zachary Johnson, Natalie C. Sadler, Marci R. Garcia, Xiaolu Li, Jordan Rozum, Lindsey Anderson, Tong Zhang, Song Feng, Wei-Jun Qian, Margaret S. Cheung, Pavlo Bohutskyi (2026). Extreme genome reduction selectively retains modular regulatory architecture in Prochlorococcus MED4: conserved transcriptional modules reveal core physiological regulatory programs. *bioRxiv*. https://doi.org/10.64898/2026.04.15.718746
 - Adam C. Martiny, Maureen L. Coleman, Sallie W. Chisholm (2006). Phosphate acquisition genes in Prochlorococcus ecotypes: Evidence for genome-wide adaptation. *PNAS*. https://doi.org/10.1073/pnas.0601301103
-- Sasha G. Tetu, Indrani Sarker, Verena Schrameyer, et al. (2019). Plastic leachates impair growth and oxygen production in Prochlorococcus, the ocean's most abundant photosynthetic bacteria. *Communications Biology*. https://doi.org/10.1038/s42003-019-0410-x
+- Claudia Steglich, Matthias Futschik, Trent Rector, Robert Steen, Sallie W. Chisholm (2006). Genome-Wide Analysis of Light Sensing in Prochlorococcus. *Journal of Bacteriology*. https://doi.org/10.1128/JB.01097-06
+- Vera Tai, Ian T. Paulsen, Katherine Phillippy, D. Aaron Johnson, Brian Palenik (2009). Whole-genome microarray analyses of Synechococcus–Vibrio interaction. *Environmental Microbiology*. https://doi.org/10.1111/j.1462-2920.2009.01997.x
+- Sasha G Tetu, Bianca Brahamsha, Daniel A Johnson, Vera Tai, Katherine Phillippy, Brian Palenik, Ian T Paulsen (2009). Microarray analysis of phosphate regulation in the marine cyanobacterium Synechococcus sp. WH8102. *The ISME Journal*. https://doi.org/10.1038/ismej.2009.31
+- Sasha G. Tetu, Indrani Sarker, Verena Schrameyer, Russell Pickford, Liam D.H. Elbourne, Lisa R. Moore, Ian T. Paulsen (2019). Plastic leachates impair growth and oxygen production in Prochlorococcus, the ocean^s most abundant photosynthetic bacteria. *Communications Biology*. https://doi.org/10.1038/s42003-019-0410-x
 - Anne W Thompson, Katherine Huang, Mak A Saito, Sallie W Chisholm (2011). Transcriptome response of high- and low-light-adapted Prochlorococcus strains to changing iron availability. *The ISME Journal*. https://doi.org/10.1038/ismej.2011.49
-- Andrew C Tolonen, John Aach, Debbie Lindell, et al. (2006). Global gene expression of Prochlorococcus ecotypes in response to changes in nitrogen availability. *Molecular Systems Biology*. https://doi.org/10.1038/msb4100087
-
-(Full author lists and the complete reference list are generated with `scripts/build_references.py` in the methods milestone.)
+- Luke R. Thompson, Qinglu Zeng, Sallie W. Chisholm (2016). Gene Expression Patterns during Light and Dark Infection of Prochlorococcus by Cyanophage. *PLOS ONE*. https://doi.org/10.1371/journal.pone.0165375
+- Andrew C Tolonen, John Aach, Debbie Lindell, Zackary I Johnson, Trent Rector, Robert Steen, George M Church, Sallie W Chisholm (2006). Global gene expression of Prochlorococcus ecotypes in response to changes in nitrogen availability. *Molecular Systems Biology*. https://doi.org/10.1038/msb4100087
+- Osnat Weissberg, Dikla Aharonovich, Daniel Sher (2025). Transcriptomic and Proteomic Analysis Reveals Nitrogen Recycling as a Core Mechanism for Prochlorococcus Prolonged Survival. *bioRxiv*. https://doi.org/10.1101/2025.11.24.690089
 
 ## Supplementary information
+
+- Table S1. Experiments, roles, units and kept time points (`methods/data/experiments.csv`).
+- Table S2. *hli* genes with ortholog group, breadth, copy number and block (`methods/data/hli_set.csv`).
+- Table S3. Comparison-set calls per unit (`methods/data/comparison_set_calls.csv`).
