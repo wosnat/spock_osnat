@@ -31,7 +31,7 @@ Scripts are in `methods/scripts/`. Each was run from the repo root with `uv run 
 | `11_comparison_set_calls.py` | `comparison_set_calls.csv` (128), `comparison_set_timepoints.csv` (616), `qc_ribosomal_negative_control.csv` |
 | `build_reports.py` | `methods/reports/controls.html` |
 
-Tests are run with `uv run python -m pytest -q analyses/2026-12-04-hli_non_med4/methods/tests` and 22 of 22 pass.
+Tests are run with `uv run python -m pytest -q analyses/2026-12-04-hli_non_med4/methods/tests` and 28 of 28 pass.
 
 Versions (`methods/versions.json`): the KG is a development build (built 2026-12-05, commit a44993e8-dirty), with multiomics-explorer 0.1.0-alpha.6 (ca3c032) and template 0.2.0-alpha.2 (82271c9). The KG build is newer than the one used in the Plan (2aef5f4f). Every count checked in the Plan still matches (see Results).
 
@@ -132,7 +132,7 @@ The KG does not say that they used the same control arrays. MED4 urea and cyanat
 
 ### Testable time points and units
 
-For all 190 time point × direction tests, our changed counts and background sizes match `gene_set_enrichment`'s own counts (`qc_testable_crosscheck.csv`, 0 mismatches). Power floors on target tests are 1–4 (largest over all tests, MED4 and Synechococcus included: 5). The floor is 1 whenever fewer than 5% of the background changed in that direction. Every target time point that fails, fails the 10-gene rule; none fails on the floor alone.
+For all 190 time point × direction tests, our changed counts and background sizes match `gene_set_enrichment`'s own counts (`qc_testable_crosscheck.csv`, 0 mismatches). Power floors are 1–4 on target unit tests, and 5 on one NATL2A axenic-darkness row (sensitivity only). In practice the floor never decided testability (decision M5; critic note 5). The floor is 1 whenever fewer than 5% of the background changed in that direction. Every target time point that fails, fails the 10-gene rule; none fails on the floor alone.
 
 **Target units, after the marker checks** (`testable_units.csv`):
 
@@ -199,7 +199,17 @@ The other MIT0604 marker readings:
 
 By the agreed rule, both experiments are removed and DNA damage becomes "not testable". It is not read as "no".
 
-**Ribosomal proteins (negative control).** Of 8 testable target stress units, 0 are called up. 3 are called down: MIT9313 nitrogen, MIT9313 phosphorus and NATL2A darkness. The comparison with hli's count, which sets the "possibly growth-linked" flag, is made at analysis.
+**Ribosomal proteins (negative control).** Of 8 testable target stress units, 0 are called up. 3 are called down: MIT9313 nitrogen, MIT9313 phosphorus and NATL2A darkness. The control passes, but in practice its flag cannot fire. The plan flags hli "possibly growth-linked" only if ribosomal proteins are up in at least as many stress units as hli. With 0 ribosomal up calls, that happens only when hli is up nowhere, and then the reading is already "not induced" (critic Concern 2). Growth slowdown shows up here as ribosomal proteins going *down*.
+
+**Comparison sets against the plan's expectations** (8 testable target stress units):
+
+| Set | Expected (plan) | Observed | Met? |
+|---|---|---|---|
+| Chaperones | up under some stresses | up in 0 stress units (only up call: NATL2A dark-tolerant line, unclear) | not met |
+| Oxidative stress (D.1.4) | up under some stresses | no call in any unit, either direction | not met |
+| Photosystem II | down in darkness and under nutrient stress | down: salt, plastic, MIT9313 nitrogen; **up** in NATL2A darkness; no call in MIT9313 iron or phosphorus | partly met (nitrogen only of darkness + nutrient) |
+
+These sets carry no "if it fails" consequence; this is reporting. `[interpretation]` If hli is called up at analysis, it would be the only stress-linked set to respond in these units. That bears on how its calls are read, and is noted for the evaluation.
 
 **Comparison-set calls in the target strains** (BH per set and direction over 18 testable units each way; `comparison_set_calls.csv`):
 

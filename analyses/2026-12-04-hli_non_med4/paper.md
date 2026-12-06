@@ -16,7 +16,15 @@ An earlier analysis of MED4 in this knowledge graph found *hli* genes induced by
 
 **Data and versions.** All data were taken from the multiomics knowledge graph through the multiomics-explorer package. They were retrieved from a development build of the multiomics knowledge graph (built 2026-12-05, commit a44993e8-dirty) with multiomics-explorer 0.1.0-alpha.6 (commit ca3c032), using the Spock research template 0.2.0-alpha.2 (commit 82271c9). Only transcriptome experiments (RNA-seq and microarray) were used, with each study's own significance calls as published. Each experiment, its source publication, its role and its kept time points are listed in Supplementary Table S1 (`methods/data/experiments.csv`).
 
-**Pre-specification.** The prediction, gene sets, experiment roles, testability rules, controls and decision rule were fixed in a written plan before any *hli* result in the target strains was examined. The plan changed in two ways after it was fixed, both before any *hli* result in the target strains: two choices left open in it were settled (below), and the agreed marker rule removed one stress kind.
+**Pre-specification.** The prediction, gene sets, experiment roles, testability rules, controls and decision rule were fixed in a written plan before any *hli* result in the target strains was examined. After the plan was fixed, and before any *hli* result in the target strains:
+- two choices it left open were settled: the oxidative-stress gene set, and treating experiment pairs with an unconfirmed shared control as one unit;
+- three rules were made precise:
+  - markers are counted by gene name over those measured, set after the marker results were seen;
+  - the power floor's definition;
+  - correction over the testable light conditions only.
+- the agreed marker rule removed one stress kind.
+
+None of the clarifications changed an outcome.
 
 **hli genes.** *hli* genes were identified by three routes:
 - the 36 curated Cyanorak ortholog groups named "high light inducible protein";
@@ -38,13 +46,13 @@ Neighbouring *hli* genes were grouped into blocks: runs of *hli* genes separated
 - phosphate: *pst* and *pho* genes;
 - DNA repair: *recA*, *lexA*, *umuC*, *umuD*, *recN*.
 
-**Experiments and units.** Experiments were classed as stress, not stress or unclear, using the knowledge graph's design notes. Experiments that share one control were merged into a single unit. Where the knowledge graph could not confirm whether two experiments from one study shared a control, they were also treated as one unit, so that no comparison is counted twice. Time points whose control was not matched were dropped, as specified in the plan.
+**Experiments and units.** Experiments were classed as stress, not stress or unclear, using the knowledge graph's design notes. Experiments that share one control were merged into a single unit. Where the knowledge graph could not confirm whether two experiments from one study shared a control, they were also treated as one unit, so that no comparison is counted twice. Time points were dropped for the reasons set in the plan: an unmatched control, a table filtered to another time point, a sample taken before treatment, or pooled samples.
 
 **Set-level test.** For each experiment, time point and direction (up, down), the over-representation of a gene set among the genes the study called significant was tested with a one-sided Fisher exact test, using the explorer's `gene_set_enrichment`. The background was:
 - the genes listed, for tables that list every gene;
 - the genome, for tables that list only significant genes. These tests are approximate.
 
-A time point was testable in a direction if at least 10 genes changed in that direction genome-wide, and if the power floor was no larger than the number of *hli* genes in the background. The power floor is the smallest gene-set size whose members, all changed, would give p < 0.05.
+A time point was testable in a direction if at least 10 genes changed in that direction genome-wide, and if the power floor was no larger than the number of *hli* genes in the background. The power floor is the smallest gene-set size whose members, all changed, would give p < 0.05. In practice the floor never excluded a time point, so testability was set by the 10-gene rule.
 
 Raw time-point p-values were combined by the Simes method over an experiment's testable time points, then over the experiments of a unit. Benjamini–Hochberg correction was applied over all testable target units, separately for each gene set and direction, with MED4 corrected as its own family. A unit was called up or down at corrected p < 0.05.
 
@@ -59,11 +67,11 @@ The statistics module (`methods/hli_method.py`) was tested on synthetic inputs w
 
 ### Methods checks
 
-**Positive control.** *hli* was over-represented among induced genes after 45 min of blue light (13 of 23 genes; corrected p = 5.1 × 10⁻¹⁴), white light at 13 µmol photons m⁻² s⁻¹ (11 of 23; 8.6 × 10⁻¹¹) and white light at 55 µmol photons m⁻² s⁻¹ (12 of 23; 8.8 × 10⁻¹¹). Red light changed only 7 genes and could not be tested. With three of four conditions testable and all three up, the control passed at the minimum the plan required.
+**Positive control.** *hli* was over-represented among induced genes after 45 min of blue light (13 of 23 genes; corrected p = 5.1 × 10⁻¹⁴), white light at 13 µmol photons m⁻² s⁻¹ (11 of 23; 8.6 × 10⁻¹¹) and white light at 55 µmol photons m⁻² s⁻¹ (12 of 23; 8.8 × 10⁻¹¹). Red light induced only 7 genes (2 of them *hli*) and could not be tested. With three of four conditions testable and all three up, the control passed at the minimum the plan required. This is a check of the pipeline on a strong, known response, not an estimate of its sensitivity in the target strains, which have fewer *hli* genes and mostly non-light stresses.
 
 **Stress markers.** Marker genes (counted by name, over those measured) were induced in MIT9313 nitrogen deprivation (4 of 7), iron starvation (2 of 2) and phosphate starvation (6 of 6), and in WH8102 phosphate stress (7 of 7). In MIT0604, one of four measured DNA-repair markers was induced after UV (*umuD*) and one after mitomycin C (*recN*); *lexA* was not measured; *recA* was reduced after UV (log2 fold change −1.34). Both experiments were therefore removed. Six of the seven stress kinds, from 8 units in five strains, remained testable, against 6 not-stress units.
 
-**Negative control.** Ribosomal proteins were induced in none of the 8 testable stress units. They were reduced under MIT9313 nitrogen and phosphate starvation and under NATL2A extended darkness (Supplementary Table S3).
+**Negative control.** Ribosomal proteins were induced in none of the 8 testable stress units. They were reduced under MIT9313 nitrogen and phosphate starvation and under NATL2A extended darkness (Supplementary Table S3). Because they were induced nowhere, the planned flag for a growth-linked *hli* signal could not fire. Of the other comparison sets, chaperones and oxidative-stress genes were induced in none of the 8 stress units, and photosystem II genes were reduced under salt, plastic leachate and MIT9313 nitrogen deprivation but induced under NATL2A extended darkness.
 
 ## Discussion
 
