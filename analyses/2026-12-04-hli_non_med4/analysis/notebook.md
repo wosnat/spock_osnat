@@ -74,7 +74,7 @@ Target unit calls (q up / q down):
 
 | Check | Result |
 |---|---|
-| a. MIT9313 array background (restricted, phosphorus only) | not called either way; iron, chitosan and vDOM have no valid array universe in the KG; none of the 4 was called under the genome background |
+| a. MIT9313 array background (restricted, phosphorus only) | not called either way; iron, chitosan and vDOM have no valid array universe in the KG; none of the 4 pre-registered units was called under the genome background. Outside M7: MIT9313 iron re-addition (unclear) is called down on an approximate test that could not be re-checked |
 | b. Gene blocks | 1 call lost: MIT9313 coculture high density (unclear), q 9.7e-4 → 0.052. AS9601 salt q 2.9e-4 → 0.027 (kept) |
 | c. Kind-B genes added | no change |
 | d. Identical copies counted once (23 groups, 64 genes) | no change |
@@ -101,7 +101,7 @@ Prochlorococcus-only minus shared mean score:
 
 Gene categories:
 
-| Strain | Down only | Silent | Up | Up only via mixed |
+| Strain | Down only | Silent | Up | Up only via a mixed gene cell |
 |---|---|---|---|---|
 | AS9601 | 2 | 8 | 11 | 0 |
 | MIT9312 | 0 | 7 | 18 | 0 |
@@ -110,13 +110,13 @@ Gene categories:
 | NATL2A | 6 | 3 | 32 | 19 |
 | MED4 | 2 | 1 | 20 | 0 |
 
-AS9601 (salt-acclimated, 5% vs 3.8%) and NATL1A (low-salinity acclimation) each rest on one time point.
+AS9601 (salt-acclimated, 5% vs 3.8%) and NATL1A (low-salinity acclimation) each rest on one time point. NATL2A: 27 of 32 up genes are up only under darkness.
 
 ## Surprises
 
 - The 2,241-gene "MIT9313 array" used in methods (M7) is the nitrogen study's table, not a platform universe. The iron table has later loci. M7 was corrected (A2); no call is affected.
 - NATL2A darkness flips direction within 12 h (up, down, up). The KG doesn't record the diel control's light phase.
-- The only not-stress induction (urea) decides the Fisher outcome.
+- The only not-stress induction (urea) is enough to move the Fisher p across 0.05 (0.121 → 0.028 without it; exploratory).
 
 ## Decisions
 

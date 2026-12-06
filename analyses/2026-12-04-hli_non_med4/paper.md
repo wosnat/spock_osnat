@@ -75,7 +75,7 @@ Raw time-point p-values were combined by the Simes method over an experiment's t
 
 A gene's score was the share of time points at which it was called up in each testable stress unit, averaged over units with equal weight. Kept time points at which the gene was unmeasured were left out of the share; this affected no *hli* gene. Axenic darkness was excluded. A down-share was computed the same way.
 
-Prochlorococcus-only and shared genes were compared within each strain, and the strain differences were averaged with equal weight. The same score was computed for every non-*hli* gene in a Cyanorak group, labelled the same way, to give the genome's own difference. No p-values were computed for this part.
+Prochlorococcus-only and shared genes were compared within each strain, leaving out the 5 genes without a Cyanorak group, and the strain differences were averaged with equal weight. The same score was computed for every non-*hli* gene in a Cyanorak group, labelled the same way, to give the genome's own difference. No p-values were computed for this part.
 
 The statistics module (`methods/hli_method.py`) was tested on synthetic inputs with hand-computed answers. Its gene-level calls and one enrichment result were checked against values obtained independently through separate knowledge-graph queries.
 
@@ -100,29 +100,29 @@ Of the seven stress kinds, six were testable, in 8 units across five target stra
 It was not induced under MIT9313 iron or phosphate starvation. Four of six testable kinds is at least half, so the reading moved to the comparison with not-stress units. *hli* was induced in 5 of 8 stress units and in 1 of 6 not-stress units: MIT9313 growth on alternative nitrogen sources, carried by urea (1.6 × 10⁻⁹). The one-sided Fisher test gave p = 0.12, so by the pre-specified rule the reading is **a broad response, with stress selectivity not shown**.
 
 The margins are narrow on both sides:
-- **The kind count.** Four kinds against a threshold of three. The darkness unit was mixed: up after 1 h and 13 h of darkness, down after 5 h. The salt call rests on one time point in one of two strains.
+- **The kind count.** Four kinds against a threshold of three, and salt and plastic each had two units, so two chances to count as up. The darkness unit was mixed: up after 1 h and 13 h of darkness, down after 5 h. The salt call rests on one time point in one of two strains.
 - **The not-stress side.** Without the urea unit, the Fisher test would give p = 0.028; with one more stress unit induced, p = 0.051. These figures are exploratory and not part of the rule.
-- **Strain and kind.** Five of the seven kinds were measured in a single strain, so kind and strain cannot be separated, and the test has few units (8 against 6, 4 of the not-stress units in MIT9313).
+- **Strain and kind.** Five of the seven kinds were measured in a single strain, so kind and strain cannot be separated. The test is weak: it has few units (8 against 6, 4 of the not-stress units in MIT9313).
 
-Of the 18 target units tested in each direction, *hli* was also reduced in three unclear units (MIT9312 elevated CO₂, MIT9313 iron re-addition and NATL2A coculture, 2.0 × 10⁻³⁷) and in one not-stress unit (MIT9313 low-density coculture, 0.047). Ribosomal proteins were reduced in the same unit as an *hli* induction under MIT9313 nitrogen deprivation and NATL2A darkness, but not under salt or plastic leachate.
+Of the 18 target units tested in each direction, Among unclear units, which are corrected with the rest but enter no reading, *hli* was induced in MIT9313 high-density coculture (9.7 × 10⁻⁴) and the NATL2A dark-tolerant line (3.5 × 10⁻³). It was reduced in four: MIT9312 elevated CO₂, MIT9313 iron re-addition (an approximate test), NATL2A coculture (2.0 × 10⁻³⁷) and the NATL2A dark-tolerant line (5.1 × 10⁻⁶, so mixed). It was also reduced in one not-stress unit (MIT9313 low-density coculture, 0.047). Ribosomal proteins were reduced in the same unit as an *hli* induction under MIT9313 nitrogen deprivation and NATL2A darkness, but not under salt or plastic leachate.
 
 MED4, analysed with the same rules as a reference that does not count, showed *hli* induced in five of its stress units (CO₂ limitation, iron, nitrogen and both low-N starvations) and in two not-stress units. With only two testable not-stress units, its reading is a broad response with stress selectivity not testable.
 
-**Sensitivity checks.** No call in the reading was lost:
+**Sensitivity checks.** No up call in the reading was lost:
 - **Gene blocks.** Collapsing blocks removed one induction, MIT9313 high-density coculture (an unclear unit; corrected p 9.7 × 10⁻⁴ → 0.052). The AS9601 salt call weakened to 0.027 but held.
 - **Kind-B genes and identical copies.** Neither changed any call.
-- **NATL2A darkness.** Read from the axenic experiment, the darkness unit was induced (4.2 × 10⁻¹⁴) but not reduced.
-- **MIT9313 approximate tests.** None of the four units with approximate tests was called under the genome background, so over-calling did not arise. Phosphate starvation stayed uncalled on the array background.
+- **NATL2A darkness.** Read from the axenic experiment, the darkness unit was induced (4.2 × 10⁻¹⁴) but not reduced, so the darkness reduction did not hold there.
+- **MIT9313 approximate tests.** None of the four pre-registered units was called under the genome background, so over-calling could not affect the reading. Phosphate starvation stayed uncalled on the array background. One other approximate MIT9313 test does carry a call, the reduction under iron re-addition (unclear, outside the reading), and it could not be re-checked.
 - **NATL2A control light state.** The knowledge graph does not record whether the diel control was in light or dark at each sampled time, so the mixed darkness pattern cannot be checked against it.
 
 ### Gene-level description
 
 Across the five scored strains, Prochlorococcus-only *hli* genes scored higher than shared ones: the mean difference was 0.31, against −0.014 for all other Cyanorak-grouped genes (Supplementary Table S5). This average is driven by two strains that each have one stress unit with one or two time points: AS9601 (difference 0.65; salt, one time point) and MIT9312 (0.60; plastic, two). The other strains differed less: MIT9313 0.15, NATL2A 0.12 and NATL1A 0.03.
 
-Within each strain the shared side is four single-copy genes, and 15 of these 20 scored 0. Prochlorococcus-only genes are mostly multi-copy and often adjacent, so breadth cannot be separated from copy number. The genome difference shows the sign and size of the breadth effect for genes in general on a lower base rate; it is not a matched null.
+Within each strain the shared side is four single-copy genes, and 15 of these 20 scored 0. Prochlorococcus-only genes are mostly multi-copy and often adjacent, so breadth cannot be separated from copy number. Conserved groups may also be functionally specialised rather than less stress-linked, and near-identical adjacent copies can look alike through cross-hybridisation or shared reads. The genome difference shows the sign and size of the breadth difference for genes in general on a lower base rate; it is not a matched null.
 
 By category:
-- **NATL2A.** 32 of 41 genes were induced in at least one stress unit, 19 of them only through the mixed darkness unit.
+- **NATL2A.** 32 of 41 genes were induced in at least one stress unit. 27 of them were induced only under darkness, and for 19 of these the gene itself was mixed, up and down at different time points.
 - **NATL1A.** 40 of 41 genes were silent at the single time point of its low-salinity experiment.
 - **MIT9312 and MIT9313.** MIT9312 had 18 of 25 genes induced and MIT9313 7 of 9.
 - **AS9601.** 11 of 21 genes were induced at its single salt time point.

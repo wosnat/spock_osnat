@@ -57,3 +57,19 @@ The code reviewer also recomputed the MIT9312 genome comparison from the KG, and
 | 9 | code | Note | The genome label counts are lower than the proposal's by exactly the hli genes (the proposal's figures included them). | **Fixed.** |
 
 **Phase B fixes applied 2026-12-06:** cells, scores, breadth differences and categories asserted unchanged; test.html unchanged.
+
+## Delta pass (paper Methods + Results, notebook, overview), 2026-12-06
+
+A fresh critic (data-integrity + interpretation) checked the new prose against `analysis/data/`. Nearly every number traced exactly. It found no Blockers, 4 Concerns and 5 Notes. All are fixed in wording; no number changed.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | The paper said "three unclear units reduced"; the data have four (the NATL2A dark-tolerant line, mixed). The unclear-unit inductions were mentioned only via the block check. | **Fixed:** four listed; both unclear inductions named |
+| 2 | Concern | "None of the four approximate units was called" left out MIT9313 iron re-addition (unclear, called down, q 2.9e-4) on an approximate genome-background test | **Fixed:** scoped to the 4 pre-registered units; iron re-addition named as approximate and not re-checkable |
+| 3 | Concern | The required "salt and plastic had two chances" statement was missing | **Fixed** |
+| 4 | Concern | "19 only through the mixed darkness unit": 27 of 32 NATL2A up genes are up only under darkness (verified: `gene_categories.csv` up_kinds), 19 of them via mixed gene cells | **Fixed** (paper, notebook) |
+| 5 | Note | Two proposal limits missing (functional specialisation; cross-hybridisation); "breadth effect" wording; overview lacked the copy-number limit | **Fixed** |
+| 6 | Note | "No call lost": the axenic check loses the darkness down call | **Fixed:** "no up call lost"; the down call noted |
+| 7 | Note | The overview's fragility figure was not labelled exploratory; "decides" in Surprises was too strong | **Fixed** |
+| 8 | Note | The word "weak" was missing | **Fixed** |
+| 9 | Note | 5 genes without a Cyanorak group were left out silently | **Fixed** (Methods) |
