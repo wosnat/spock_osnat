@@ -12,6 +12,10 @@ direction (the direction the rule reads); the either-direction count is reported
 Fisher: one-sided (alternative='greater'), rows stress / not stress, columns hli up / not up, over
 units testable in the up direction.
 
+Also written to the JSON: kinds grouped by kind ("plastic (MIT9312, NATL2A)") and an exploratory Fisher
+"fragility" block (not part of the decision rule): the not-stress units called up; p with them set to not up;
+p with one more stress unit up.
+
 Outputs (analysis/data/): hli_unit_calls.csv, hli_kind_calls.csv, prediction1_reading.json,
   prediction1_steps.csv, hli_strain_summary.csv, qc_testable_units_check.csv
 Run from the repo root (after 01):
@@ -63,22 +67,28 @@ up = cc[cc.direction == "up"].set_index(["family", "set_name", "unit_id"])
 dn = cc[cc.direction == "down"].set_index(["family", "set_name", "unit_id"])
 w = up[["organism", "class", "stress_kind", "unit_p", "bh_q", "called", "n_testable_timepoints",
         "k_timepoints_p_lt_0.05", "bh_family_size"]].add_suffix("_up").join(
-    dn[["unit_p", "bh_q", "called", "n_testable_timepoints", "k_timepoints_p_lt_0.05", "bh_family_size"]].add_suffix("_down"),
+    dn[["organism", "class", "stress_kind", "unit_p", "bh_q", "called", "n_testable_timepoints",
+        "k_timepoints_p_lt_0.05", "bh_family_size"]].add_suffix("_down"),
     how="outer")
-w = w.rename(columns={"organism_up": "organism", "class_up": "class", "stress_kind_up": "stress_kind"})
+for c in ("organism", "class", "stress_kind"):  # a unit with rows in one direction only keeps its labels
+    w[c] = w[f"{c}_up"].where(w[f"{c}_up"].notna(), w[f"{c}_down"])
+w = w.drop(columns=[f"{c}_{d}" for c in ("organism", "class", "stress_kind") for d in ("up", "down")])
 calls2 = [hm.unit_set_call(bool(a) if a == a else False, bool(b) if b == b else False)
           for a, b in zip(w["called_up"], w["called_down"])]
 w["unit_call"] = [c[0] for c in calls2]
 w["mixed"] = [c[1] for c in calls2]
-w["up_at_k_of_n"] = [f"{int(k)} of {int(n)}" for k, n in zip(w["k_timepoints_p_lt_0.05_up"], w["n_testable_timepoints_up"])]
-w["down_at_k_of_n"] = [f"{int(k)} of {int(n)}" for k, n in zip(w["k_timepoints_p_lt_0.05_down"], w["n_testable_timepoints_down"])]
+w["up_at_k_of_n"] = [f"{int(k)} of {int(n)}" if n == n else "" for k, n in
+                     zip(w["k_timepoints_p_lt_0.05_up"], w["n_testable_timepoints_up"])]
+w["down_at_k_of_n"] = [f"{int(k)} of {int(n)}" if n == n else "" for k, n in
+                       zip(w["k_timepoints_p_lt_0.05_down"], w["n_testable_timepoints_down"])]
 w["testable_up"] = w["unit_p_up"].notna()
 w["testable_down"] = w["unit_p_down"].notna()
 w["status"] = ["tested" if (a or b) else "not testable" for a, b in zip(w["testable_up"], w["testable_down"])]
 w = w.reset_index()
 up_exp = up["min_p_experiment"].reset_index().rename(columns={"min_p_experiment": "min_p_experiment_up"})
 up_ep = up["experiment_p"].reset_index().rename(columns={"experiment_p": "experiment_p_up"})
-w = w.merge(up_exp, on=["family", "set_name", "unit_id"]).merge(up_ep, on=["family", "set_name", "unit_id"])
+w = w.merge(up_exp, on=["family", "set_name", "unit_id"], how="left", validate="one_to_one").merge(
+    up_ep, on=["family", "set_name", "unit_id"], how="left", validate="one_to_one")
 
 # units removed by markers (not in the family): listed with status
 fam_of = {"target": "target", "reference_MED4": "MED4"}
@@ -153,7 +163,15 @@ def decision(fam_name):
     n_up = sum(kind_up[kd] for kd in kinds if kind_testable_up[kd])
     named_up = k.loc[k["up"], "label"].tolist()
     named_test = k.loc[k["testable_up"], "label"].tolist()
-    steps, out = [], {"family": fam_name, "n_kinds_in_family": len(kinds), "kinds": kinds,
+    def grouped(mask):
+        g = k[mask].groupby("stress_kind")["strain"].apply(lambda x: ", ".join(sorted(x)))
+        return [f"{kd} ({st})" for kd, st in g.items()]
+
+    steps, out = [], {"family": fam_name,
+                      "kinds_testable_grouped": grouped(k["testable_up"]),
+                      "kinds_up_grouped": grouped(k["up"]),
+                      "kinds_testable_not_up_grouped": [x for x in grouped(k["testable_up"] & ~k["stress_kind"].isin(
+                          [kd for kd in kinds if kind_up[kd]]))], "n_kinds_in_family": len(kinds), "kinds": kinds,
                       "kinds_testable_definition": "kind testable = at least one unit testable in the up direction",
                       "n_kinds_testable_up": n_test, "n_kinds_testable_either": n_test_either,
                       "kinds_testable_named": named_test,
@@ -215,6 +233,21 @@ def decision(fam_name):
                                      "either_direction_table": te, "either_direction_p": float(pe),
                                      "either_direction_differs": te != t,
                                      "n_not_stress_testable_either": n_ns_either}
+                    # exploratory fragility (not part of the decision rule)
+                    ns_up = t_up[(t_up["class"] == "not_stress") & (t_up["called_up"] == True)]  # noqa: E712
+                    frag = {"label": "exploratory; not part of the decision rule",
+                            "not_stress_units_called_up": [
+                                {"unit_id": r["unit_id"], "q_up": r["bh_q_up"],
+                                 "experiment_carrying_up": r["min_p_experiment_up"],
+                                 "experiment_p_up": r["experiment_p_up"]} for _, r in ns_up.iterrows()]}
+                    t_drop = [[t[0][0], t[0][1]], [t[1][0] - len(ns_up), t[1][1] + len(ns_up)]]
+                    frag["table_if_not_stress_up_units_set_not_up"] = t_drop
+                    frag["p_if_not_stress_up_units_set_not_up"] = float(fisher_exact(t_drop, alternative="greater")[1])
+                    t_plus = [[t[0][0] + 1, t[0][1] - 1], t[1]] if t[0][1] > 0 else None
+                    frag["table_if_one_more_stress_unit_up"] = t_plus
+                    frag["p_if_one_more_stress_unit_up"] = (float(fisher_exact(t_plus, alternative="greater")[1])
+                                                            if t_plus else None)
+                    out["fisher"]["fragility"] = frag
                     s4b = p < 0.05
                     steps.append({"step": "4b", "test": "one-sided Fisher p < 0.05", "value": float(p), "met": s4b,
                                   "reading_if_met": "general stress response"})

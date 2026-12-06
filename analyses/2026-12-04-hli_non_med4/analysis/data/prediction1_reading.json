@@ -1,6 +1,24 @@
 {
   "target": {
     "family": "target",
+    "kinds_testable_grouped": [
+      "darkness (NATL2A)",
+      "iron (MIT9313)",
+      "nitrogen (MIT9313)",
+      "phosphorus (MIT9313)",
+      "plastic (MIT9312, NATL2A)",
+      "salt (AS9601, NATL1A)"
+    ],
+    "kinds_up_grouped": [
+      "darkness (NATL2A)",
+      "nitrogen (MIT9313)",
+      "plastic (MIT9312, NATL2A)",
+      "salt (AS9601)"
+    ],
+    "kinds_testable_not_up_grouped": [
+      "iron (MIT9313)",
+      "phosphorus (MIT9313)"
+    ],
     "n_kinds_in_family": 7,
     "kinds": [
       "DNA_damage",
@@ -99,7 +117,40 @@
       ],
       "either_direction_p": 0.12121212121212122,
       "either_direction_differs": false,
-      "n_not_stress_testable_either": 6
+      "n_not_stress_testable_either": 6,
+      "fragility": {
+        "label": "exploratory; not part of the decision rule",
+        "not_stress_units_called_up": [
+          {
+            "unit_id": "MIT9313_N_source",
+            "q_up": 1.5889582891576434e-09,
+            "experiment_carrying_up": "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray",
+            "experiment_p_up": "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray=1.77e-10"
+          }
+        ],
+        "table_if_not_stress_up_units_set_not_up": [
+          [
+            5,
+            3
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "p_if_not_stress_up_units_set_not_up": 0.027972027972027972,
+        "table_if_one_more_stress_unit_up": [
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "p_if_one_more_stress_unit_up": 0.05128205128205128
+      }
     },
     "step_reached": 4,
     "reading": "broad response, stress selectivity not shown",
@@ -143,6 +194,24 @@
   },
   "MED4_reference_already_seen": {
     "family": "MED4",
+    "kinds_testable_grouped": [
+      "CO2_limitation (MED4)",
+      "darkness (MED4)",
+      "iron (MED4)",
+      "more_light (MED4)",
+      "nitrogen (MED4)",
+      "salt (MED4)"
+    ],
+    "kinds_up_grouped": [
+      "CO2_limitation (MED4)",
+      "iron (MED4)",
+      "nitrogen (MED4)"
+    ],
+    "kinds_testable_not_up_grouped": [
+      "darkness (MED4)",
+      "more_light (MED4)",
+      "salt (MED4)"
+    ],
     "n_kinds_in_family": 6,
     "kinds": [
       "CO2_limitation",

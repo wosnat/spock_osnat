@@ -7,14 +7,16 @@ reproduces gene_set_enrichment's p exactly on the unmodified hli set (qc_hli_cro
 Testable time points stay the frozen hli-defined ones (testable.csv) except where a check says otherwise (a).
 
 Checks
- a  M7 array universe: MIT9313 target units whose tables list only significant genes (background_mode
-    organism; pre-registered list: iron, phosphorus, chitosan, viral organic matter) re-tested with
-    N = the MIT9313 nitrogen microarray table's gene list (all-genes table). k, M (hli in background),
-    K (genes changed) kept. Power floor recomputed with the new N. Flag: call lost (hm.call_lost, this
-    unit's p swapped, others unchanged); also reported: all four swapped together.
+ a  M7 array universe, restricted (review fix 1): N = the MIT9313 nitrogen-deprivation microarray table's gene
+    list, K = changed & list, M = hli & list, k = hli & changed & list; power floor and testability recomputed.
+    Run for MIT9313 phosphorus only (the list fits its table: 0 changed genes off it). Iron (its array covers
+    loci off the list), chitosan and vDOM (RNA-seq) get status rows "no valid array universe in KG"; so does
+    MIT9313 iron re-added (outside M7). The earlier unrestricted numbers are in
+    qc_sens_a_unrestricted_invalid.csv, labelled "invalid: N swapped, K not restricted".
  b  Block check (proposal step 7): every unit called up (both families), up direction: hli blocks
     collapsed (hm.collapse_blocks), re-test, call_lost -> flag "could be a single gene block".
-    Down calls are also re-tested and reported, marked outside the plan (plan: up only).
+    Down calls are also re-tested and reported, marked outside the plan (plan: up only); a lost down call
+    gets the flag "down call could be a single gene block".
  c  Kind-B: hli + the strain's kind-B genes; every unit of the target family re-tested, BH redone over
     the family; call changes flagged (lost / gained). Cross-checked against gene_set_enrichment.
  d  Identical non-neighbour copies: hli genes of one strain with identical amino-acid sequence
@@ -56,6 +58,8 @@ blocks = pd.read_csv(D / "hli_blocks.csv", encoding="utf-8")
 kindb = pd.read_csv(D / "hli_kind_b.csv", encoding="utf-8")
 ex = pd.read_csv(D / "experiments.csv", encoding="utf-8", keep_default_na=False)
 
+_keys = [(v["experiment_id"], v["timepoint"], v["direction"]) for v in cache.values()]
+assert len(_keys) == len(set(_keys)), "duplicate (experiment, timepoint, direction) keys in qc_de_inputs.json"
 key_of = {(v["experiment_id"], v["timepoint"], v["direction"]): k for k, v in cache.items()}
 HLI = {o: sorted(g["locus_tag"]) for o, g in hli.groupby("organism")}
 fam_tp = tp[tp["class"] != "sensitivity_only"]
@@ -110,10 +114,12 @@ def unit_retest(rows, gene_set, group_of=None, n_override=None, testable_col="te
 rows_out, warns = [], []
 
 
-def add(fam, unit, d, check, main_p, main_q, main_called, new_p, new_q, new_called, detail, flag_name):
+def add(fam, unit, d, check, main_p, main_q, main_called, new_p, new_q, new_called, detail, flag_name, status="run"):
     lost = bool(main_called) and not bool(new_called)
     gained = (not bool(main_called)) and bool(new_called)
-    rows_out.append({"family": fam, "unit_id": unit, "direction": d, "check": check,
+    if status != "run":
+        lost = gained = False
+    rows_out.append({"family": fam, "unit_id": unit, "direction": d, "check": check, "status": status,
                      "main_unit_p": main_p, "main_q": main_q, "main_called": bool(main_called),
                      "check_unit_p": new_p, "check_q": new_q, "check_called": bool(new_called),
                      "call_lost": lost, "call_gained": gained,
@@ -126,8 +132,14 @@ for (f, d), g in long.groupby(["family", "direction"]):
     for u, v in calls.items():
         main_calls[(f, d, u)] = v
 
-# ------------------------------------------------------------------ a: M7 array universe
+# ------------------------------------------------------------------ a: M7 array universe (restricted)
+# Review fix 1: the 2,241-gene list is the MIT9313 nitrogen-deprivation microarray table. The restricted test
+# uses N = the list, K = changed & list, M = hli & list, k = hli & changed & list. It is valid only where the
+# list is the table's universe: MIT9313 phosphorus (microarray; 0 changed genes off the list, asserted).
+# Iron: its array covers loci absent from the list; chitosan and vDOM are RNA-seq -> status rows only.
+# The earlier unrestricted numbers (N swapped, K not restricted) are kept in a qc file labelled invalid.
 M7_UNITS = ["MIT9313_iron", "MIT9313_phosphorus", "MIT9313_chitosan", "MIT9313_vDOM"]
+M7_VALID = ["MIT9313_phosphorus"]
 org13 = "Prochlorococcus MIT9313"
 sig_units = sorted(tp[(tp.organism == org13) & (tp.family == "target") & (tp.background_mode == "organism")
                       & (tp["class"] != "sensitivity_only")]["unit_id"].unique())
@@ -139,45 +151,65 @@ assert len(universes) == 1, "nitrogen table backgrounds differ across time point
 ARRAY = set(next(iter(universes)))
 N_ARRAY = len(ARRAY)
 hli13 = set(HLI[org13])
-print(f"array universe N = {N_ARRAY}; MIT9313 hli on array {len(hli13 & ARRAY)} of {len(hli13)}; "
-      f"MIT9313 kind-B gene on array: {sorted(set(kindb.locus_tag) & ARRAY)}")
-qa, newp_a = [], {}
+print(f"array list N = {N_ARRAY}; MIT9313 hli on list {len(hli13 & ARRAY)} of {len(hli13)}; "
+      f"MIT9313 kind-B gene on list: {sorted(set(kindb.locus_tag) & ARRAY)}")
+omics = dict(zip(ex["experiment_id"], ex["omics_type"]))
+qa, qa_bad = [], []
 for u in sig_units:
     for d in ("up", "down"):
-        rows = fam_tp[(fam_tp.unit_id == u) & (fam_tp.direction == d)].copy()
-        floors, tests = [], []
+        rows = fam_tp[(fam_tp.unit_id == u) & (fam_tp.direction == d)]
+        off = []
         for _, r in rows.iterrows():
-            fl = hm.power_floor(N_ARRAY, int(r["n_changed"]))
-            t = hm.timepoint_testable(int(r["n_changed"]), fl, len(hli13 & ARRAY))
-            floors.append(fl)
-            tests.append(t["testable"])
-        rows["power_floor_array"] = floors
-        rows["testable_array"] = tests
-        new_p, recs = unit_retest(rows, HLI[org13], n_override=N_ARRAY, testable_col="testable_array")
-        for rec, (_, r) in zip(recs, rows.iterrows()):
             c = cache[key_of[(r["experiment_id"], r["timepoint"], r["direction"])]]
-            qa.append({**rec, "in_m7_list": u in M7_UNITS, "power_floor_genome": r["power_floor"],
-                       "power_floor_array": r["power_floor_array"], "testable_genome": r["testable"],
-                       "testable_array": r["testable_array"], "N_genome": r["n_background"],
-                       "changed_not_on_array": len(set(c["changed"]) - ARRAY)})
-        newp_a[(u, d)] = new_p
-for d in ("up", "down"):
-    fp = family_p("target", d)
-    joint = dict(fp)
-    for u in M7_UNITS:
-        joint[u] = newp_a[(u, d)]
-    jcalls = hm.bh_calls(joint)
-    for u in sig_units:
+            off.append((r["timepoint"], len(set(c["changed"]) - ARRAY), len(c["changed"])))
+            # invalid unrestricted variant, kept for the record only
+            t_bad = test_row(r, HLI[org13], n_override=N_ARRAY)
+            qa_bad.append({"label": "invalid: N swapped, K not restricted", "unit_id": u, "timepoint": r["timepoint"],
+                           "direction": d, **t_bad, "p_main": r["pvalue"],
+                           "changed_not_on_array": len(set(c["changed"]) - ARRAY)})
         mc = main_calls[("target", d, u)]
-        nq = swapped_q(fp, u, newp_a[(u, d)])
-        label = "a: M7 array universe (N=%d)" % N_ARRAY + ("" if u in M7_UNITS else " - unit outside the M7 list")
-        detail = (f"joint swap of the 4 M7 units: q={jcalls[u]['q']}, called={jcalls[u]['called']}"
-                  if u in M7_UNITS else "not in joint swap")
+        label = "a: M7 array universe, restricted (N=%d)" % N_ARRAY + ("" if u in M7_UNITS else " - outside M7")
+        omt = sorted({omics[e] for e in rows["experiment_id"]})
+        if u not in M7_VALID:
+            if any(o != "MICROARRAY" for o in omt):
+                why = f"no valid array universe in KG: {'/'.join(omt)} experiment, no array"
+            else:
+                worst = max(off, key=lambda x: x[1])
+                why = (f"no valid array universe in KG: this array covers loci absent from the nitrogen-array list "
+                       f"({worst[1]} of {worst[2]} {d} genes off the list at {worst[0]})")
+            add("target", u, d, label, mc["p"], mc["q"], mc["called"], None, None, False, why, "",
+                status="no valid array universe in KG")
+            continue
+        assert all(o == 0 for _, o, _ in off), (u, d, off)  # the list fits this table
+        recs = []
+        for _, r in rows.iterrows():
+            c = cache[key_of[(r["experiment_id"], r["timepoint"], r["direction"])]]
+            ch = set(c["changed"]) & ARRAY
+            S = hli13 & ARRAY
+            k = len(S & ch)
+            fl = hm.power_floor(N_ARRAY, len(ch))
+            tst = hm.timepoint_testable(len(ch), fl, len(S))["testable"]
+            p = hm.hypergeom_upper(k, len(S), len(ch), N_ARRAY)
+            recs.append({"experiment_id": r["experiment_id"], "timepoint": r["timepoint"], "pvalue": p, "testable": tst})
+            qa.append({"unit_id": u, "timepoint": r["timepoint"], "direction": d, "k": k, "M": len(S), "K": len(ch),
+                       "N": N_ARRAY, "p": p, "p_main": r["pvalue"], "power_floor_genome": r["power_floor"],
+                       "power_floor_array": fl, "testable_genome": r["testable"], "testable_array": tst,
+                       "N_genome": r["n_background"], "changed_not_on_array": len(set(c["changed"]) - ARRAY)})
+        new_p = hm.unit_chain(recs)["unit_p"]
+        fp = family_p("target", d)
+        if new_p is None:
+            add("target", u, d, label, mc["p"], mc["q"], mc["called"], None, None, False,
+                "not testable under the restricted list", "", status="not testable under check")
+            continue
+        nq = swapped_q(fp, u, new_p)
         if mc["called"]:
-            assert hm.call_lost(fp, u, newp_a[(u, d)]) == (not nq["called"])
-        add("target", u, d, label, mc["p"], mc["q"], mc["called"], newp_a[(u, d)], nq["q"], nq["called"],
-            detail, "array-universe call lost")
+            assert hm.call_lost(fp, u, new_p) == (not nq["called"])
+        add("target", u, d, label, mc["p"], mc["q"], mc["called"], new_p, nq["q"], nq["called"],
+            "this unit's p swapped, others unchanged", "array-universe call lost")
 pd.DataFrame(qa).to_csv(OUT / "qc_sens_a_array_universe.csv", index=False, encoding="utf-8")
+pd.DataFrame(qa_bad).to_csv(OUT / "qc_sens_a_unrestricted_invalid.csv", index=False, encoding="utf-8")
+M7_CALLED_GENOME = {u: {d: bool(main_calls[("target", d, u)]["called"]) for d in ("up", "down")} for u in M7_UNITS}
+print("M7 units called under the genome background:", M7_CALLED_GENOME)
 
 # ------------------------------------------------------------------ b: block check
 block_of = dict(zip(blocks.locus_tag, blocks.block_id))
@@ -205,7 +237,8 @@ for (f, d, u), mc in main_calls.items():
     assert lost == (not nq["called"])
     label = "b: block check" + ("" if d == "up" else " (down call; outside the plan, which checks up calls)")
     add(f, u, d, label, mc["p"], mc["q"], mc["called"], new_p, nq["q"], nq["called"],
-        f"{len(hs)} hli genes -> {len({block_of[g] for g in hs})} blocks", "could be a single gene block")
+        f"{len(hs)} hli genes -> {len({block_of[g] for g in hs})} blocks",
+        "could be a single gene block" if d == "up" else "down call could be a single gene block")
 pd.DataFrame(qb).to_csv(OUT / "qc_sens_b_blocks.csv", index=False, encoding="utf-8")
 
 # ------------------------------------------------------------------ c: kind-B

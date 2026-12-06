@@ -198,3 +198,11 @@ Throwaway checks in spike/ (scripts 04–06). Only annotation and control genes 
 | M8 | At analysis, beside each hli up call, show whether ribosomal proteins are called down in the same unit; a description, not a test | researcher (Claude recommended; critic Concern 2), 2026-12-06 | The planned growth-linked flag (ribosomal up at least as often as hli) cannot fire: ribosomal proteins are up in 0 units; growth slowdown shows as ribosomal down |
 | M9 | Power floor kept as defined in M5, although it never decided testability in practice | researcher, 2026-12-06 | Matches the plan's definition |
 | — | **Methods approved** (2026-12-06) | researcher | — |
+
+### Run — analysis milestone
+
+| # | Decision | Who | Why |
+|---|---|---|---|
+| A1 | Phase A (the test) committed before phase B (the description), 51a829f | researcher (Claude suggested), 2026-12-06 | Fix the test's answer before any gene-level exploration |
+| A2 | M7 corrected after the phase A reviews: the array-universe check runs restricted (changed genes and hli intersected with the list) and for MIT9313 phosphorus only. Iron, chitosan and vDOM are reported as having no valid array universe in the KG. M7's concern did not arise, since none of the 4 units is called under the genome background | researcher (Claude recommended; code review + critic Concern 1), 2026-12-06 | The 2,241-gene list is the nitrogen table, not the iron array; chitosan and vDOM are RNA-seq; as run, the check swapped N without restricting K. No call changes under any variant |
+| A3 | MIT9313 N_source (urea) stays not-stress; the Fisher result's dependence on it (p 0.028 without it) is reported as exploratory, not part of the rule | researcher (Claude recommended; critic Concern 2), 2026-12-06 | Classes were frozen in the plan; growth on urea as mild N limitation is an alternative reading |

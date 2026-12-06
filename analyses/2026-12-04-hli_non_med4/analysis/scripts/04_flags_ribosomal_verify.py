@@ -88,7 +88,7 @@ for _, r in base.iterrows():
         if unit["mixed"]:
             flags.append("mixed")
         if f"{u}|{d}" in block_lost:
-            flags.append("could be a single gene block")
+            flags.append("could be a single gene block" if d == "up" else "down call could be a single gene block")
         if f"{u}|{d}" in array_lost:
             flags.append("array-universe call lost")
     rows.append({"family": r["family"], "organism": r["organism"], "class": r["class"], "stress_kind": r["stress_kind"],

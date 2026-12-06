@@ -20,3 +20,8 @@ Methods milestone (2026-12-06):
 - [KG] MIT9313 nitrite and urea (and MED4 urea, cyanate): the KG cannot say whether the two arms share control arrays; design notes are identical but silent.
 - [process] kg-coder applied one script patch through a shell heredoc against the no-heredoc rule; the script file is the record.
 - [process] The MED4 light-onset control passed at the edge (3 of 4 testable, red light 7 genes changed); a plan's control minimum can bind on testability, not only on the response.
+
+Analysis milestone (2026-12-06):
+- [KG] There is no per-platform gene universe for MIT9313 microarrays. The 2,241-gene list we used as "the array" is the nitrogen-deprivation table's gene list. The iron study's table holds genes absent from it (23 of 41 up genes at 53 h; loci up to PMT_2832), so a true array universe for significant-only tables can't be built from the KG.
+- [process] The methods friction entry above ("the MIT9313 array lists 2,241 genes") and decision M7 took one table's gene list as the platform's universe; the critic and the researcher accepted it. Both phase-A reviewers caught it when the check ran: the check is invalid for iron, and doesn't apply to RNA-seq (chitosan, vDOM). Cost: one re-run; no call affected.
+- [process] Asked by the researcher: separate code review and results review of phase A. Both independently reproduced every unit call; they converged on the same Concern (check a) from different angles.
