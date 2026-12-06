@@ -1,0 +1,64 @@
+unit_id,experiment_id,timepoint,direction,k,M,K,N,p,p_main,testable,family,n_hli,n_blocks
+MED4_air_vs_time0,10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray,max across 70min-24h,down,6,15,44,1965,3.8288513221597845e-07,3.705042321577629e-07,True,MED4,23,15
+MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,14h,down,6,15,58,1870,2.7655772659964032e-06,1.9680090322912315e-10,True,MED4,23,15
+MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,16h,down,7,15,575,1869,0.14518232063965836,0.0109703704084143,True,MED4,23,15
+MED4_iron_readded,10.1038/ismej.2011.49_iron_rescue_med4_microarray,R (rescue: 70h vs 48h),down,5,15,58,1965,4.511530069729546e-05,2.828049464463883e-06,True,MED4,23,15
+MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray,max across 70min-24h,up,7,15,70,1965,2.764461758659841e-07,9.185949957668212e-11,True,MED4,23,15
+MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray,max across 70min-24h,up,7,15,45,1965,1.1465803764568897e-08,2.466360383272081e-11,True,MED4,23,15
+MED4_N_source,10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray,steady state,up,6,13,12,1692,4.8047834837784094e-11,4.2485517066368165e-14,True,MED4,23,15
+MED4_N_source,10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray,steady state,up,6,13,13,1692,8.891329432342529e-11,8.136635703156055e-12,True,MED4,23,15
+MED4_coculture_2025,10.1101/2025.11.24.690089_coculture_alteromonas_hot1a3_med4_rnaseq,day 11,up,2,13,30,1847,0.017805422066154823,0.0234437724491996,True,MED4,23,15
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,12h,up,0,15,19,1965,1.0,1.0,True,MED4,23,15
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,24h,up,1,15,18,1965,0.12936656520896123,0.191023582834475,True,MED4,23,15
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,48h,up,5,15,43,1965,1.0112383267968126e-05,6.597078413710747e-06,True,MED4,23,15
+MED4_lowN_axenic,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic,day 14,up,8,13,549,1847,0.01686539918001364,0.003335404819314,True,MED4,23,15
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 18,up,2,13,22,1847,0.009760632398732023,0.0129245216952389,True,MED4,23,15
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 31,up,6,13,234,1847,0.0030733008898370857,0.0001809501709634,True,MED4,23,15
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 60,up,6,13,220,1847,0.0022222591290422845,0.0008779394282051,True,MED4,23,15
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 89,up,2,13,172,1847,0.3449241560733852,0.4136194176636036,True,MED4,23,15
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,3h,up,0,13,6,1692,1.0,1.0,False,MED4,23,15
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,6h,up,2,13,81,1692,0.1255183894559027,0.1932859225012095,True,MED4,23,15
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,12h,up,2,13,91,1692,0.15197585169152295,0.0604472497549381,True,MED4,23,15
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,48h,up,6,13,31,1692,3.576270858737583e-08,6.143783581984272e-14,True,MED4,23,15
+MIT9312_elevated_CO2,10.1038/ismej.2017.189_carbon_stress_elevated_co2_800_ppm_mit9312_rnaseq,acclimated,down,3,16,11,1961,7.074677614648873e-05,6.1753498359160115e-09,True,target,25,16
+MIT9312_elevated_CO2,10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_mit9312_rnaseq,mid-exponential,down,3,16,23,1961,0.0007151558696070798,1.6066290033568292e-08,True,target,25,16
+MIT9313_coculture_low_density,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_05e6,20h,down,2,6,50,2264,0.006776420754166793,0.0155486815512777,True,target,9,6
+MIT9313_iron_readded,10.1038/ismej.2011.49_iron_rescue_mit9313_microarray,R (rescue: 72h vs 53h),down,2,6,29,2903,0.0014102594571580767,8.00362625280854e-05,True,target,9,6
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,2h,down,0,15,0,2184,1.0,1.0,False,target,41,15
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,4h,down,0,15,0,2184,1.0,1.0,False,target,41,15
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,6h,down,4,15,4,2184,1.4438667371274404e-09,2.8719392977947186e-22,True,target,41,15
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,12h,down,8,15,57,2184,7.281876634425689e-10,2.7546644465367108e-39,True,target,41,15
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,24h,down,8,15,121,2184,3.282175955588955e-07,9.482709145872318e-32,True,target,41,15
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,48h,down,8,15,101,2184,7.824689980782774e-08,4.6542031702999946e-34,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,0h,down,6,15,745,2184,0.406612573363435,0.789028487474206,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,4h,down,2,15,447,2184,0.8443149628428517,0.9989984725341304,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,8h,down,10,15,471,2184,0.00020850126408856242,3.208796992817177e-07,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,13h,down,8,15,281,2184,0.0001940967292278397,1.8057210509361765e-07,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,16h,down,5,15,686,2184,0.5328405435374229,0.6713989936001672,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,20h,down,4,15,806,2184,0.8641338529727391,0.9995629593820796,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,24h,down,5,15,769,2184,0.6550616032339147,0.9021734007412376,True,target,41,15
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,1h extended darkness (36h),down,0,15,129,2184,1.0,1.0,True,target,41,15
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,5h extended darkness (40h),down,10,15,446,2184,0.00012810946162239493,5.859740734306819e-11,True,target,41,15
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,13h extended darkness (48h),down,2,15,825,2184,0.9919576062598965,0.9999999001677256,True,target,41,15
+AS9601_salt,10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq,acclimated,up,6,14,287,1890,0.011923134760471663,7.98165693576303e-05,True,target,21,14
+MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq,120 min,up,7,16,197,1961,0.00048329764308119045,1.6954493646299846e-08,True,target,25,16
+MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,90 min,up,11,16,295,1961,1.623985594030489e-06,2.399567094767237e-10,True,target,25,16
+MIT9313_N_source,10.1038/msb4100087_growth_medium_growth_on_nitrite_as_mit9313_microarray,steady state,up,1,6,8,2238,0.021280535443544808,0.0005088629431549,False,target,9,6
+MIT9313_N_source,10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray,steady state,up,3,6,25,2238,2.4113390604022645e-05,1.7655092101751595e-10,True,target,9,6
+MIT9313_coculture_high_density,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_5e6,20h,up,2,6,94,2265,0.022922166774313107,0.0003228058294755,True,target,9,6
+MIT9313_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,3h,up,0,6,1,2238,1.0,1.0,False,target,9,6
+MIT9313_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,6h,up,1,6,17,2238,0.044768706870844645,0.0021224042996719,True,target,9,6
+MIT9313_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,12h,up,2,6,18,2238,0.0008994624317749332,4.207275336325448e-05,True,target,9,6
+MIT9313_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,48h,up,4,6,79,2238,2.0474059475958112e-05,2.311008586508343e-09,True,target,9,6
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,0h,up,2,15,664,2184,0.9675450668555179,0.9999929569230326,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,4h,up,9,15,415,2184,0.0005021078109176892,0.0002234834395572,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,8h,up,0,15,265,2184,1.0,1.0,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,13h,up,2,15,325,2184,0.677814267557598,0.988662578063282,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,16h,up,3,15,681,2184,0.8928588639811745,0.999955477172764,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,20h,up,5,15,803,2184,0.7004297919928255,0.9671873494737578,True,target,41,15
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,24h,up,5,15,723,2184,0.5890230215968884,0.9813482319420502,True,target,41,15
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,1h extended darkness (36h),up,6,15,106,2184,3.9767831499450945e-05,0.0001153084651743,True,target,41,15
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,5h extended darkness (40h),up,0,15,273,2184,1.0,1.0,True,target,41,15
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,13h extended darkness (48h),up,12,15,397,2184,3.0206983078226264e-07,2.203683625481669e-15,True,target,41,15
+NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_natl2a_rnaseq,120 min,up,2,15,67,2184,0.07529905041108056,0.3549002773479708,True,target,41,15
+NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq,90 min,up,4,15,31,2184,4.071872601064142e-05,0.0002384055698548,True,target,41,15

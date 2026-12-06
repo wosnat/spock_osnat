@@ -1,0 +1,16 @@
+family,label_family,unit_id,organism,class,stress_kind,hli_unit_call,hli_mixed,hli_q_up,ribosomal_called_down,ribosomal_q_down,ribosomal_called_up,ribosomal_unit_call,ribosomal_testable_down
+MED4,"reference, already seen",MED4_N_source,Prochlorococcus MED4,not_stress,,up,False,1.019652409592836e-12,False,,False,not_up,False
+MED4,"reference, already seen",MED4_coculture_2025,Prochlorococcus MED4,not_stress,,up,False,0.04018932419862788,False,,False,not_up,False
+MED4,"reference, already seen",MED4_CO2_limitation,Prochlorococcus MED4,stress,CO2_limitation,up,False,1.9730883066176649e-10,True,2.883241781501934e-06,False,down,True
+MED4,"reference, already seen",MED4_iron,Prochlorococcus MED4,stress,iron,up,False,5.937370572339673e-05,False,1.0,False,not_up,True
+MED4,"reference, already seen",MED4_lowN_axenic,Prochlorococcus MED4,stress,nitrogen,up,False,0.006670809638628,True,4.193938216081235e-15,False,down,True
+MED4,"reference, already seen",MED4_lowN_coculture,Prochlorococcus MED4,stress,nitrogen,up,False,0.00173712164124864,False,1.0,False,not_up,True
+MED4,"reference, already seen",MED4_nitrogen,Prochlorococcus MED4,stress,nitrogen,up,False,1.105881044757169e-12,True,1.285530232616196e-29,False,down,True
+target,target,MIT9313_N_source,Prochlorococcus MIT9313,not_stress,,up,False,1.5889582891576434e-09,False,1.0,False,not_up,True
+target,target,AS9601_salt,Prochlorococcus AS9601,stress,salt,up,False,0.0002873396496874691,False,0.3654566326295108,False,not_up,True
+target,target,MIT9312_plastic,Prochlorococcus MIT9312,stress,plastic,up,False,2.879480513720684e-09,False,0.07736033481638135,False,not_up,True
+target,target,MIT9313_nitrogen,Prochlorococcus MIT9313,stress,nitrogen,up,False,3.119861591786263e-08,True,9.041534172165383e-25,False,down,True
+target,target,NATL2A_darkness,Prochlorococcus NATL2A,stress,darkness,up,True,1.1899891577601014e-13,True,1.3223748266035717e-06,False,down,True
+target,target,NATL2A_plastic,Prochlorococcus NATL2A,stress,plastic,up,False,0.0012260857878246857,False,1.0,False,not_up,True
+target,target,MIT9313_coculture_high_density,Prochlorococcus MIT9313,unclear,,up,False,0.0009684174884265002,False,,False,not_up,False
+target,target,NATL2A_dark_tolerant_line,Prochlorococcus NATL2A,unclear,,up,True,0.0035198641730258997,True,1.4455842019009204e-15,False,down,True
