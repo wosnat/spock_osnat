@@ -86,3 +86,19 @@ Verdict (reviewer): no Blockers; changes faithful to 5.46–5.48; four Concerns 
 | F9 | Note | Without-MIT9313 is always "not testable" | "will read"; Deliverable 3 reworded | applied |
 | F10 | Note | Strain with no testable stress unit | Drops out of prediction 2; genes shown "no testable stress unit" | applied |
 | F11 | Note | Random-set rate 5–10% has no outcome | Pass with a flag | applied |
+
+# Proposal critical review — pass 5 (simplified proposal, decision 5.50)
+
+Reviewer: fresh `proposal-critic` agent, interpretation lens, 2026-12-06, over Approach to the end plus the header. Read: proposal.md, decisions_log.md, proposal_critical_review.md, og_sizes.csv, hli_group_breadth.csv. No expression data opened; no files written (git status: only usage/ logs modified).
+
+Verdict (reviewer): no Blockers; the simplified test is valid; counts match; no leftovers of dropped parts; earlier Blockers stay closed or were dropped knowingly. Main weakness: the random-block control (G1) — its 10% cut has no clear meaning given operon co-induction, and it does not ask whether hli's own call rests on one block. Dropping plain random sets leaves no validity gap.
+
+| # | Severity | Finding (reviewer, condensed verbatim) | Suggestion to researcher | Disposition |
+|---|---|---|---|---|
+| G1 | Concern | Random adjacent blocks: rate reflects operon co-induction and how much of the genome changed, not calibration; wrong contrast for "does hli's call rest on one block"; per unit or pooled unclear | Drop random blocks; instead re-run hli's unit p with each adjacent hli block counted as one gene (and with the top-contributing block removed); flag "could be a single gene block" if a unit's call is lost; folds into the count-once sensitivity check | awaiting researcher |
+| G2 | Concern | Marker failure in a two-experiment unit (MIT0604) gives two answers; unit testability per direction unstated | Failed experiment removed from its unit; unit testable in a direction if any remaining experiment has a testable time point in that direction | applied in proposal.md |
+| G3 | Note | Coculture arms' unit status and axenic darkness's place unstated | Arms are separate units; axenic darkness is not a unit, read only in the sensitivity check | applied in proposal.md |
+| G4 | Note | "5 of them MIT9313" | "4–5 of them MIT9313" | applied in proposal.md |
+| G5 | Note | Nothing rules out a verdict on prediction 2 | "No verdict on prediction 2; numbers reported, not judged against a threshold" | applied in proposal.md |
+| G6 | Note | Ribosomal "as often" undefined | "called up in at least as many testable stress units as hli" | applied in proposal.md |
+| G7 | Note | Synechococcus testability rules unstated | Synechococcus cells show gene calls with the same testability rules; no calls, no correction | applied in proposal.md |

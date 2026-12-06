@@ -78,7 +78,7 @@ Target strains: the Prochlorococcus strains other than MED4. Six have stress exp
 1. **Set-level test.** For each strain, experiment, kept time point and direction (up, down), the explorer's gene-set enrichment tool asks whether hli genes are over-represented among the genes the study called significant (Fisher exact test), run with every row returned. Background: the genes listed, for a table that lists every gene; the whole genome, for a table that lists only significant genes (those tests are labelled approximate).
 2. **Testable.**
    - A time point is testable in a direction if at least 10 genes genome-wide changed in that direction, and the power floor — the smallest number of hli genes that could reach significance, computed from the table size and genome-wide counts only — is no larger than the number of hli genes in its background.
-   - A unit (experiments sharing one control) is testable if at least one of its time points is testable and it passed its marker check (or has no marker). A kind is testable if at least one of its units is.
+   - An experiment that fails its marker check is removed from its unit. A unit (experiments sharing one control) is testable in a direction if any remaining experiment has a testable time point in that direction. A kind is testable if at least one of its units is. The two MIT9313 coculture arms are separate units (one not stress, one unclear); NATL2A axenic darkness is not a unit and is read only in the sensitivity check.
    - The testable units are set by hli and used for every gene set. Untestable units are removed before any combining or correction and leave every count; they stay as heatmap columns marked "not testable".
 3. **Combining and correcting** (per gene set and direction). From the raw time-point p-values (not the tool's adjusted ones): Simes over an experiment's testable time points, then Simes over the experiments of a unit, gives the unit p. Benjamini–Hochberg over every testable target unit — stress, not stress and unclear — gives the unit call: "up" at corrected p < 0.05. This is the only correction. MED4 is corrected in its own family the same way. "Up at k of n time points" is shown beside each call.
 4. **Kind call.** A stress kind is "up" if at least one of its testable units is called up. Salt and plastic have two units each (in different strains) and so two chances; this is stated with the result.
@@ -91,10 +91,10 @@ Target strains: the Prochlorococcus strains other than MED4. Six have stress exp
 | Control | Kind | Expected result | If it fails |
 |---|---|---|---|
 | MED4 light onset: blue, red, white 13 and white 55 µmol photons m⁻² s⁻¹ vs dark (one study, shared dark control) | positive, known answer; checks the pipeline | read per condition, outside the unit rule: Simes over time points, Benjamini–Hochberg over the 4 conditions; hli up in at least 3 of the 4 | fewer than 3 testable, or fewer than 3 up: the method cannot be trusted and nothing else is read |
-| Stress markers in their own experiments: nitrogen (glnA, glnB, amt, ntcA, glsF, pipX, urtA) in MIT9313 nitrogen; iron (isiB / idiA) in MIT9313 iron; phosphate (pst / pho) in MIT9313 and WH8102 phosphorus; DNA repair (recA, lexA, umuC/D, recN) in MIT0604 UV and mitomycin C | positive, per experiment | at least half of the experiment's markers called up at one or more kept time points (iron: 1 of 2) | that unit is untestable ("uninterpretable"), not "no" |
+| Stress markers in their own experiments: nitrogen (glnA, glnB, amt, ntcA, glsF, pipX, urtA) in MIT9313 nitrogen; iron (isiB / idiA) in MIT9313 iron; phosphate (pst / pho) in MIT9313 and WH8102 phosphorus; DNA repair (recA, lexA, umuC/D, recN) in MIT0604 UV and mitomycin C | positive, per experiment | at least half of the experiment's markers called up at one or more kept time points (iron: 1 of 2) | that experiment is removed from its unit ("uninterpretable"), not read as "no" |
 | Salt, darkness and plastic experiments | — | no marker exists | flagged "no marker check" |
 | Random blocks of adjacent genes, sized like the strain's hli gene blocks, 200 per strain, through the same chain | negative: can a block of neighbouring genes alone produce an "up" call? | before correction, unit p < 0.05 in at most 10% of blocks, per strain and direction | above 10% in a strain: that strain's hli calls carry the flag "could be a single gene block" |
-| Ribosomal proteins | negative | not up under stress (down where growth slows) — an expectation from general knowledge, not a KG known answer | if up under stress as often as hli, the hli reading carries the flag "possibly growth-linked" |
+| Ribosomal proteins | negative | not up under stress (down where growth slows) — an expectation from general knowledge, not a KG known answer | if called up in at least as many testable stress units as hli, the hli reading carries the flag "possibly growth-linked" |
 | Chaperones, oxidative stress | comparison | up under some stresses | — |
 | Photosystem II | comparison | down in darkness and under nutrient stress | — |
 
@@ -104,7 +104,7 @@ Target Prochlorococcus strains only; MED4 and Synechococcus do not count. Readin
 1. Fewer than 4 of the 7 kinds testable → **"too little data"**.
 2. No kind up → **"not induced"**.
 3. Up in fewer than half of the testable kinds → **"stress-specific"**, the kinds named.
-4. Otherwise, if fewer than 3 not-stress units are testable → **"broad response, stress selectivity not testable"**. Otherwise a one-sided Fisher test on testable units with hli up, stress vs not stress: p < 0.05 → **"general stress response"**; otherwise → **"broad response, stress selectivity not shown"**. With about 9 stress and 6–7 not-stress units, 5 of them MIT9313, the test is weak; this is stated up front.
+4. Otherwise, if fewer than 3 not-stress units are testable → **"broad response, stress selectivity not testable"**. Otherwise a one-sided Fisher test on testable units with hli up, stress vs not stress: p < 0.05 → **"general stress response"**; otherwise → **"broad response, stress selectivity not shown"**. With about 9 stress and 6–7 not-stress units, 4–5 of them MIT9313, the test is weak; this is stated up front.
 
 - Every kind is named "kind (strain)": kind and strain cannot be separated.
 - For DNA damage, the experiment that carried the call (UV, which is also light, or mitomycin C) is named.
@@ -116,7 +116,7 @@ Fixed before any target data are seen; shown with no p-values.
 
 **Gene score.** For each testable stress unit, the share of the unit's kept time points at which the study called the gene up; averaged over the gene's testable stress units, each unit weighing the same. Not-measured units are left out; axenic darkness is left out. A strain with no testable stress unit has no scores.
 
-**Prochlorococcus-only vs shared (prediction 2, described).** In the six strains with stress experiments (24 shared genes in 4 groups, 123 Prochlorococcus-only genes in 18 groups):
+**Prochlorococcus-only vs shared (prediction 2, described).** No verdict on prediction 2 is given; the numbers are reported, not judged against a threshold. In the six strains with stress experiments (24 shared genes in 4 groups, 123 Prochlorococcus-only genes in 18 groups):
 - per strain, the mean score of Prochlorococcus-only genes minus that of shared genes, and the average of the strain differences (each strain weighing the same; NATL1A and NATL2A hold 70 of the 123 Prochlorococcus-only genes);
 - each of the 4 shared groups on its own; Prochlorococcus-only groups split into core (in all six strains: 3 groups, 37 genes) and accessory (15 groups, 86 genes);
 - the genome's own difference per strain: the same score for every non-hli gene in a Cyanorak group, labelled the same way (372–727 Prochlorococcus-only and 1,554–2,106 shared genes per strain), so hli's difference can be read against genes in general.
@@ -135,7 +135,7 @@ MED4 runs through exactly the same rules, as a reference beside the target strai
 
 ## Synechococcus
 
-Synechococcus appears only as rows in the heatmaps of the 4 shared ortholog groups, using its experiments in the design table (WH8102 phosphorus; CO2 and phoB/phoR as unclear; cocultures as not stress), labelled "described". It counts toward nothing. Phage experiments stay dropped.
+Synechococcus appears only as rows in the heatmaps of the 4 shared ortholog groups, using its experiments in the design table (WH8102 phosphorus; CO2 and phoB/phoR as unclear; cocultures as not stress), labelled "described". Its cells follow the same testability rules and show gene calls only (no set calls, no correction). It counts toward nothing. Phage experiments stay dropped.
 
 ## Run order
 
