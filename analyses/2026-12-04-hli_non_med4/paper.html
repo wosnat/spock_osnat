@@ -41,7 +41,8 @@ code { font-size: 13px; }
   - markers are counted by gene name over those measured, set after the marker results were seen;
   - the power floor's definition;
   - correction over the testable light conditions only.
-- the agreed marker rule removed one stress kind.</p>
+- the agreed marker rule removed one stress kind;
+- a sensitivity reading was added for the approximate MIT9313 tests (below), and a description of ribosomal-protein reduction beside each <em>hli</em> induction.</p>
 <p>None of the clarifications changed an outcome.</p>
 <p><strong>hli genes.</strong> <em>hli</em> genes were identified by three routes:
 - the 36 curated Cyanorak ortholog groups named "high light inducible protein";
@@ -62,8 +63,9 @@ code { font-size: 13px; }
 <p><strong>Set-level test.</strong> For each experiment, time point and direction (up, down), the over-representation of a gene set among the genes the study called significant was tested with a one-sided Fisher exact test, using the explorer's <code>gene_set_enrichment</code>. The background was:
 - the genes listed, for tables that list every gene;
 - the genome, for tables that list only significant genes. These tests are approximate.</p>
+<p>For MIT9313, the genome in the knowledge graph (2,906 genes) is larger than the array that measured it (2,241 genes), which makes the approximate tests anti-conservative. The four MIT9313 target units built from such tables (iron, phosphorus, chitosan and viral dissolved organic matter) were therefore also tested with the array as background, and any call that did not survive is reported.</p>
 <p>A time point was testable in a direction if at least 10 genes changed in that direction genome-wide, and if the power floor was no larger than the number of <em>hli</em> genes in the background. The power floor is the smallest gene-set size whose members, all changed, would give p &lt; 0.05. In practice the floor never excluded a time point, so testability was set by the 10-gene rule.</p>
-<p>Raw time-point p-values were combined by the Simes method over an experiment's testable time points, then over the experiments of a unit. Benjamini–Hochberg correction was applied over all testable target units, separately for each gene set and direction, with MED4 corrected as its own family. A unit was called up or down at corrected p &lt; 0.05.</p>
+<p>Raw time-point p-values were combined by the Simes method over an experiment's testable time points, then over the experiments of a unit. Benjamini–Hochberg correction was applied over all testable target units, separately for each gene set and direction, with MED4 corrected as its own family. A unit was called up or down at corrected p &lt; 0.05. Beside each <em>hli</em> induction, we report whether ribosomal proteins were reduced in the same unit, as a description of possible growth slowdown rather than a test.</p>
 <p><strong>Controls.</strong>
 - <strong>Positive control (<em>hli</em>).</strong> The method had to recover the known induction of <em>hli</em> at light onset in MED4 (Steglich et al. 2006): blue, red and two white light intensities against darkness, each read separately, with Benjamini–Hochberg correction over the testable conditions. The pass rule was at least three of four conditions both testable and up.
 - <strong>Stress experiments.</strong> Each stress experiment with known marker genes had to show at least half of the measured markers, counted by gene name, up at one or more kept time points (for iron, one of two). Experiments that failed were removed, and the stress counted as not testable rather than not induced.

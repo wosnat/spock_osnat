@@ -22,7 +22,8 @@ An earlier analysis of MED4 in this knowledge graph found *hli* genes induced by
   - markers are counted by gene name over those measured, set after the marker results were seen;
   - the power floor's definition;
   - correction over the testable light conditions only.
-- the agreed marker rule removed one stress kind.
+- the agreed marker rule removed one stress kind;
+- a sensitivity reading was added for the approximate MIT9313 tests (below), and a description of ribosomal-protein reduction beside each *hli* induction.
 
 None of the clarifications changed an outcome.
 
@@ -52,9 +53,11 @@ Neighbouring *hli* genes were grouped into blocks: runs of *hli* genes separated
 - the genes listed, for tables that list every gene;
 - the genome, for tables that list only significant genes. These tests are approximate.
 
+For MIT9313, the genome in the knowledge graph (2,906 genes) is larger than the array that measured it (2,241 genes), which makes the approximate tests anti-conservative. The four MIT9313 target units built from such tables (iron, phosphorus, chitosan and viral dissolved organic matter) were therefore also tested with the array as background, and any call that did not survive is reported.
+
 A time point was testable in a direction if at least 10 genes changed in that direction genome-wide, and if the power floor was no larger than the number of *hli* genes in the background. The power floor is the smallest gene-set size whose members, all changed, would give p < 0.05. In practice the floor never excluded a time point, so testability was set by the 10-gene rule.
 
-Raw time-point p-values were combined by the Simes method over an experiment's testable time points, then over the experiments of a unit. Benjamini–Hochberg correction was applied over all testable target units, separately for each gene set and direction, with MED4 corrected as its own family. A unit was called up or down at corrected p < 0.05.
+Raw time-point p-values were combined by the Simes method over an experiment's testable time points, then over the experiments of a unit. Benjamini–Hochberg correction was applied over all testable target units, separately for each gene set and direction, with MED4 corrected as its own family. A unit was called up or down at corrected p < 0.05. Beside each *hli* induction, we report whether ribosomal proteins were reduced in the same unit, as a description of possible growth slowdown rather than a test.
 
 **Controls.**
 - **Positive control (*hli*).** The method had to recover the known induction of *hli* at light onset in MED4 (Steglich et al. 2006): blue, red and two white light intensities against darkness, each read separately, with Benjamini–Hochberg correction over the testable conditions. The pass rule was at least three of four conditions both testable and up.

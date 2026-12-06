@@ -106,7 +106,7 @@ assert not ((~_tt["passes_floor"]) & _tt["passes_10_gene"]).any(), "reading rule
 
 body = f"""
 <h1>Methods controls</h1>
-<p class="lead">hli analysis outside MED4 — methods milestone. Tables built from <code>methods/data/</code>; not yet reviewed.</p>
+<p class="lead">hli analysis outside MED4 — methods milestone. Tables built from <code>methods/data/</code>; reviewed (critic pass 1, 2026-12-06; see <code>methods/critical_review.md</code>).</p>
 
 <h2>Reading rules</h2>
 <ul>
@@ -147,6 +147,13 @@ direction over every testable unit of the family (target strains; MED4 separatel
 <p><b>Ribosomal proteins, target stress units:</b> {int(rbr['n_stress_units'])} units, {int(rbr['n_testable_up'])} testable up,
 {int(rbr['n_called_up'])} called up; {int(rbr['n_called_down'])} called down ({html.escape(str(rbr['units_called_down']))}).</p>
 {table(cc_show)}
+<h3>Comparison sets against the plan's expectations (8 testable target stress units)</h3>
+<div class="wrap"><table><thead><tr><th>Set</th><th>Expected (plan)</th><th>Observed</th><th>Met?</th></tr></thead><tbody>
+<tr><td>Chaperones</td><td>up under some stresses</td><td>up in 0 stress units (only up call: NATL2A dark-tolerant line, unclear)</td><td>not met</td></tr>
+<tr><td>Oxidative stress (D.1.4)</td><td>up under some stresses</td><td>no call in any unit, either direction</td><td>not met</td></tr>
+<tr><td>Photosystem II</td><td>down in darkness and under nutrient stress</td><td>down: salt, plastic, MIT9313 nitrogen; <b>up</b> in NATL2A darkness; no call in MIT9313 iron or phosphorus</td><td>partly met</td></tr>
+</tbody></table></div>
+<p class="note">Ribosomal proteins are up in no unit, so the planned growth-linked flag cannot fire; at analysis each hli up call is shown beside whether ribosomal proteins are down in the same unit (decision M8).</p>
 
 <h2>hli set</h2>
 {table(hc)}

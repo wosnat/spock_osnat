@@ -237,7 +237,7 @@ No unit is mixed.
 - **The MED4 light-onset control passes at the edge.** Red light changed only 7 genes up, so it could not be tested.
 - **Photosystem II is called up under NATL2A darkness,** at 1 of 3 time points. The plan expected "down in darkness". This is a comparison set, so it is recorded, not acted on.
 - **Oxidative-stress genes (D.1.4) are not called in any target or MED4 unit, in either direction.**
-- **Significant-only tables use a larger background.** For these tables, the tool's "genome" background is the organism's KG gene count (MIT9313 2,906). That is larger than the 2,241 genes on the MIT9313 array, which makes those approximate tests somewhat anti-conservative for small sets; to be weighed by the critic.
+- **Significant-only tables use a larger background.** For these tables, the tool's "genome" background is the organism's KG gene count (MIT9313 2,906). That is larger than the 2,241 genes on the MIT9313 array, which makes those approximate tests anti-conservative (critic Concern 1). A sensitivity reading with the array universe was added for the 4 affected units (decision M7).
 - **3 marker cells disagree between readers.** For MIT9313 phosphate 24 h, PMT0508, PMT_0996 and PMT_0997 are absent from a `filtered_subset` table. The module reads them as "not changed"; the explorer's `response_matrix` reads them as "not known". Neither counts them as up, so no pass/fail changes.
 
 ## Decisions
@@ -247,10 +247,11 @@ No unit is mixed.
 - **2026-12-06, by the agreed rule:** MIT0604 UV and mitomycin C are removed for failing their marker checks. DNA damage is not testable, leaving 6 of 7 stress kinds.
 - **2026-12-06, Claude (stated, open to change):** the MIT9313 phosphate marker check counts the two phoR fragments (the frozen set). Without them the result is the same.
 - MED4 stress units have no marker check. The proposal lists markers only for target-strain and WH8102 experiments.
+- **2026-12-06, researcher (M7):** the 4 MIT9313 target units from significant-only tables (iron, phosphorus, chitosan, viral organic matter) get a pre-registered sensitivity reading with the array universe (2,241 genes) as background; calls that do not survive are flagged. Headline unchanged.
+- **2026-12-06, researcher (M8):** at analysis, each hli up call is shown beside whether ribosomal proteins are down in the same unit (description, not a test).
+- **2026-12-06, researcher (M9):** power floor kept as defined, though inert in practice.
 
 ## Decide-gate checklist
-
-*(QC gate partly filled; finalized after the critic)*
 
 - **QC gate**
   - Toy tests: 28 of 28 pass, with fixtures as CSV strings (layer 1).
@@ -263,3 +264,7 @@ No unit is mixed.
     - The reviewer independently rebuilt the block partitions (identical) and the whole comparison-set chain (236 rows, max q difference 4e-15).
   - Random sample of each hli label checked by eye (layer 4): every sampled label is right (Results).
   - Testable counts against the tool: 190 of 190 match.
+  - Critical review (data-integrity + interpretation), pass 1: no Blockers, 4 Concerns, 9 Notes; every Note and Concerns 3–4 fixed; Concerns 1–2 settled by the researcher (M7, M8). Record: `critical_review.md`. No delta pass: the changes after it add a pre-registered reading and a description, no new result or claim.
+- **Outputs:** `methods/hli_method.py` (+ 28 tests); `methods/data/` — `hli_set.csv`, `hli_blocks.csv`, `comparison_sets.csv`, `marker_sets.csv`, `experiments.csv`, `testable.csv`, `testable_units.csv`, `marker_checks.csv`, `marker_gene_calls.csv`, `control_med4_light_onset.csv`, `comparison_set_calls.csv`, `comparison_set_timepoints.csv`, `qc_*`, `versions.json`; `methods/reports/controls.html`; paper Methods and Methods checks; `references.md`.
+- **Results presented:** to the researcher on 2026-12-06 — controls, critic findings and two design choices (M7, M8) plus the floor question (M9).
+- **Advance rationale:** the positive control passes (3 of 3 testable light conditions); markers pass in every target stress experiment except MIT0604 DNA damage, removed by rule; 6 of 7 stress kinds testable in 8 units against 6 not-stress units, which meets the plan's minimum of 4 kinds; the method is frozen. Approved by the researcher on 2026-12-06.
