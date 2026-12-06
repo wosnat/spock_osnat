@@ -76,10 +76,13 @@ lim = [
     f"effectively {h6.loc[h6.breadth == 'shared', 'group_id'].nunique()} observations. NATL1A and NATL2A hold {natl} of the {len(po)} "
     f"Prochlorococcus-only genes in the scored strains.",
     f"Breadth and copy number cannot be separated: {n_po_multi} of {len(po)} Prochlorococcus-only genes in the scored strains have another copy "
-    f"in the same group in their strain; every shared gene is single-copy in these strains.",
+    f"in the same group in their strain; "
+    + (f"every shared gene is single-copy in these strains." if (h6.loc[h6.breadth == 'shared', 'copies_in_strain'].astype(str) == '1').all()
+       else f"{int((h6.loc[h6.breadth == 'shared', 'copies_in_strain'].astype(str) != '1').sum())} shared genes have another copy in their group."),
     "Conserved groups may be functionally specialised rather than less stress-linked.",
-    f"Only {', '.join(multi_kinds)} were measured in more than one target strain"
-    + (f"; phosphorus also in Synechococcus WH8102 (described)." if len(syn_p) else "."),
+    f"Only {' and '.join(multi_kinds)} were measured in more than one target strain"
+    + ("; " + "; ".join(f"{k} also in Synechococcus {o.replace('Synechococcus ', '')} (described)" for o, k in
+                          zip(syn_p.organism, syn_p.stress_kind)) + "." if len(syn_p) else "."),
     f"Copies of one group in one strain are often near-identical and adjacent: {n_in_block} of {len(h6)} hli genes in the scored strains sit in "
     f"an hli block of 2 or more; {len(id_in)} groups of identical amino-acid sequence in different blocks hold {int(id_in.n_genes.sum())} genes. "
     "Cross-hybridisation, shared reads and co-transcription can make them look alike.",
@@ -87,6 +90,65 @@ lim = [
     "\"stress only\" in MIT9313 partly reflects its small significant-only not-stress tables.",
 ]
 LIM = "<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in lim) + "</ul>"
+
+# ---- review fixes 1-5: evidence lines, every number from the data
+gcl = pd.read_csv(D / "gene_calls.csv", encoding="utf-8", keep_default_na=False)
+ex = pd.read_csv(MD / "experiments.csv", encoding="utf-8", keep_default_na=False)
+st_all = tu[tu.role.isin(["target", "reference_MED4"]) & (tu["class"] == "stress") & (tu.testable_either.astype(str) == "True")]
+kept_u = (gcl[(gcl.kept_gene_level.astype(str) == "True") & (gcl.unit_in_use.astype(str) == "True")]
+          .drop_duplicates(["unit_id", "experiment_id", "timepoint"]).groupby("unit_id").size())
+ev = {}
+for org, g in st_all.groupby("organism"):
+    ev[org.replace("Prochlorococcus ", "")] = [(u, k, int(kept_u.get(u, 0))) for u, k in zip(g.unit_id, g.stress_kind)]
+def _unit_lab(s_, u, k, v):
+    dup = sum(1 for _, kk, _ in v if kk == k) > 1  # a kind with several units: name the unit
+    return u.replace(s_ + "_", "") if dup else k
+
+
+ev_txt = "; ".join(f"{s_}: " + ", ".join(f"{_unit_lab(s_, u, k, v)} {n} time point{'s' if n != 1 else ''}" for u, k, n in v)
+                   for s_, v in sorted(ev.items()))
+per = bd[(bd.metric == "score") & (bd.set == "hli") & (bd.comparison == "pro_only minus shared") & (bd.family == "target")
+         & ~bd.strain.str.startswith("average")].sort_values("difference", ascending=False)
+top = per.head(2)
+drv = "; ".join(f"{r.strain} {r.difference:.3f} (" + ", ".join(f"{k}, {n} time point{'s' if n != 1 else ''}" for _, k, n in ev[r.strain]) + ")"
+                for r in top.itertuples())
+rest = ", ".join(f"{r.strain} {r.difference:.3f}" for r in per.iloc[2:].itertuples())
+shs = gsc[(gsc.family == "target") & (gsc.breadth == "shared") & (gsc.score != "")]
+n_sh0 = int((shs.score.astype(float) == 0).sum())
+EV1 = [f"Evidence behind the scores (testable stress units and kept time points per strain): {ev_txt}.",
+       f"The average of {main_avg['difference']:.3f} is driven by {drv}; the other strains: {rest}.",
+       f"{n_sh0} of {len(shs)} shared-gene scores in the target strains are 0."]
+gen_t = bd[(bd.metric == "score") & bd.set.str.startswith("genome") & (bd.comparison == "pro_only minus shared") & (bd.family == "target")
+           & ~bd.strain.str.startswith("average")]
+EV4 = (f"The genome difference shows the sign and size of the breadth effect for genes in general; it is not a matched null, and the hli and "
+       f"genome means sit on different base rates: across the target strains the hli means are {per.mean_a.min():.3f}–{per.mean_a.max():.3f} "
+       f"(Prochlorococcus-only) and {per.mean_b.min():.3f}–{per.mean_b.max():.3f} (shared); the genome means are "
+       f"{gen_t.mean_a.min():.3f}–{gen_t.mean_a.max():.3f} and {gen_t.mean_b.min():.3f}–{gen_t.mean_b.max():.3f}.")
+EV1 += [EV4]
+EV1_HTML = "<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in EV1) + "</ul>"
+# fix 2: strains whose categories rest on a single time point
+single = [s_ for s_, v in ev.items() if sum(n for _, _, n in v) == 1]
+exn = ex.set_index("experiment_id")["name"]
+sg = []
+for s_ in sorted(single):
+    u = ev[s_][0][0]
+    e = gcl.loc[gcl.unit_id == u, "experiment_id"].iloc[0]
+    tpl = gcl.loc[gcl.unit_id == u, "timepoint"].iloc[0]
+    sg.append(f"{s_} categories rest on one time point ({tpl}) of one experiment: \"{exn.get(e, e)}\" ({e}).")
+# fix 3: up only through mixed cells; NATL2A darkness time course
+mx = []
+for (fam, org), g in ct[ct.category == "up"].groupby(["family", "organism"]):
+    only_mixed = sum(1 for c in g.cells if "=up" not in c and "=mixed" in c)
+    mx.append(f"{org.replace('Prochlorococcus ', '')} {only_mixed} of {len(g)}")
+dk = gcl[(gcl.unit_id == "NATL2A_darkness") & (gcl.kept_gene_level.astype(str) == "True")]
+dk_t = dk.groupby(["timepoint_order", "timepoint"]).agg(up=("call", lambda c: int((c == "up").sum())),
+                                                         down=("call", lambda c: int((c == "down").sum())),
+                                                         n=("locus_tag", "nunique")).reset_index()
+dk_txt = "; ".join(f"{r.timepoint}: {r.up} up, {r.down} down (of {r.n})" for r in dk_t.itertuples())
+CAT_NOTES = sg + [f"\"Up\" genes that are up only through a mixed cell (no unit with a plain up cell): {', '.join(mx)}.",
+                  f"NATL2A darkness, hli genes per kept time point: {dk_txt}."]
+CAT_HTML = "<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in CAT_NOTES) + "</ul>"
+LAB_NOTE = ("Counts exclude hli and kind-B genes; the per-strain counts quoted in the proposal included hli genes.")
 
 bd_show = bd[["metric", "family", "strain", "set", "comparison", "n_a", "mean_a", "n_b", "mean_b", "difference", "n_strains"]]
 main_cmp = ["pro_only minus shared", "pro_only core minus shared", "pro_only accessory minus shared"]
@@ -139,6 +201,7 @@ MED4 [ref] and, for the shared groups, Synechococcus [described].</p>
 the genome's own difference uses every non-hli gene in a Cyanorak group, labelled by the same rule as the hli genes. Genes in no Cyanorak group are left out.
 Average over the target strains: hli {main_avg['difference']:.3f} ({int(main_avg['n_strains'])} strains); genome {gen_avg['difference']:.3f}.</p>
 <h3>Read with</h3>
+{EV1_HTML}
 {LIM}
 <h3>Score differences: all Prochlorococcus-only, core, accessory</h3>
 {table(t_main)}
@@ -147,12 +210,15 @@ Average over the target strains: hli {main_avg['difference']:.3f} ({int(main_avg
 <h3>Down-share differences</h3>
 {table(t_down)}
 <h3>Genome genes labelled (non-hli, in a Cyanorak group)</h3>
+<p class="note">{html.escape(LAB_NOTE)}</p>
 {table(lab)}
 
 <h2>Gene categories</h2>
 <p>Over the strain's testable stress units: not measured (in all), silent (measured, never up, down or mixed), up (up or mixed in at least one),
 down only. Up genes split into several-stress vs one-stress where the strain has more than one testable stress kind, and stress-only vs also up
 without stress in MIT9313 and MED4. Strains without a testable stress unit get no category.</p>
+<h3>Read with</h3>
+{CAT_HTML}
 {table(cat_counts)}
 {table(sub)}
 {table(ct_show)}
@@ -163,8 +229,8 @@ without stress in MIT9313 and MED4. Strains without a testable stress unit get n
 <h2>Checks</h2>
 <ul>
 <li>hli genes called up / down per testable time point against k in hli_timepoints.csv: {len(xk)} time points, {int((~xk['match']).sum())} mismatches.</li>
-<li>5 random cells re-derived from fresh DE rows: {int(rc['match'].sum())} of {len(rc)} match.</li>
-<li>3 gene scores recomputed by hand: largest difference {float((hs.score_hand - hs.score_file).abs().max()):.2g}.</li>
+<li>{len(rc)} random cells (2 per value: {', '.join(sorted(rc.stratum.unique()))}) re-derived from fresh DE rows: {int(rc['match'].sum())} of {len(rc)} match.</li>
+<li>3 gene scores recomputed by hand from raw DE rows: largest difference {float((hs.score_hand - hs.score_file).abs().max()):.2g}.</li>
 </ul>
 {table(rc)}
 {table(hs)}

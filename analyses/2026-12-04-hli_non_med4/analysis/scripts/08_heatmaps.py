@@ -23,6 +23,7 @@ Also analysis/data/heatmap_columns.csv (column order and membership) and qc_heat
 Run from the repo root (after 06):
   uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/08_heatmaps.py
 """
+import re
 import sys
 from pathlib import Path
 
@@ -74,8 +75,9 @@ cols["units"] = cols["utype"].map(members)
 cols.drop(columns=["k", "c"]).to_csv(OUT / "heatmap_columns.csv", index=False, encoding="utf-8")
 
 # ---------------------------------------------------------------- band calls
-blk_lost = set(zip(sc.loc[sc.check.str.startswith("b:") & (sc.call_lost.astype(str) == "True"), "unit_id"],
-                   sc.loc[sc.check.str.startswith("b:") & (sc.call_lost.astype(str) == "True"), "direction"]))
+_b = sc[sc.check.str.startswith("b:") & (sc.call_lost.astype(str) == "True") & (sc.direction == "up")]
+blk_lost = set(zip(_b["unit_id"], _b["direction"]))  # "b" mark: up-direction block losses only
+ALL_UNITS = set(tu["unit_id"])
 SETS = [("hli", "hli"), ("ribosomal_proteins", "ribosomal"), ("chaperones", "chaperones"),
         ("oxidative_stress", "oxid. stress"), ("photosystem_II", "PSII")]
 
@@ -83,13 +85,14 @@ SETS = [("hli", "hli"), ("ribosomal_proteins", "ribosomal"), ("chaperones", "cha
 def band_call(df, unit, is_hli):
     r = df[df.unit_id == unit]
     if r.empty:
-        return None, ""
+        # a unit that exists but has no call row (e.g. removed by the marker check) is not testable
+        return ("not_testable", "") if unit in ALL_UNITS else (None, "")
     r = r.iloc[0]
     tu_, td = hm._truthy(r["testable_up"]), hm._truthy(r["testable_down"])
     cu, cd = hm._truthy(r["called_up"]), hm._truthy(r["called_down"])
     if not (tu_ or td):
         return "not_testable", ""
-    call = "up" if cu else ("down" if cd else "not_changed")
+    call = ("mixed" if cd else "up") if cu else ("down" if cd else "not_changed")
     marks = ""
     if cu and cd:
         marks += "m"
@@ -163,10 +166,16 @@ def heatmap(rows, colsel, title, stem, band_rows=None, row_label_w=2.6, note="")
                 draw_cell(ax, j + 0.05, y + 0.05, call, 0.9, 0.9)
                 if marks:
                     ax.text(j + 0.5, y + 0.55, marks, ha="center", va="center", fontsize=8,
-                            color="white" if call in ("up", "down") else INK, fontweight="bold")
+                            color="white" if call in ("up", "down", "mixed") else INK, fontweight="bold")
             y += 1
         y += 0.6
     for r in rows:
+        if r.get("header"):
+            if y > 0:
+                ax.plot([-row_label_w / cw * 0.85, n_c], [y, y], color=MUTED, lw=0.5, clip_on=False)
+            ax.text(-0.15, y + 0.5, r["label"], ha="right", va="center", fontsize=8, fontweight="bold", color=INK)
+            y += 1
+            continue
         ax.text(-0.15, y + 0.5, r["label"], ha="right", va="center", fontsize=8, color=r.get("color", INK))
         for j, c in enumerate(colsel.itertuples()):
             draw_cell(ax, j + 0.05, y + 0.05, cellmap.get((r["locus_tag"], c.utype), "blank"), 0.9, 0.9)
@@ -192,8 +201,11 @@ def heatmap(rows, colsel, title, stem, band_rows=None, row_label_w=2.6, note="")
     plt.close(fig)
 
 
+LOCUS_LIKE = re.compile(r"^[A-Za-z0-9]+_[A-Z]{0,2}\d+$")  # a gene_name that is itself a locus tag (PMN2A_RS05105)
+
+
 def label(r, with_strain=False):
-    name = f" {r['gene_name']}" if r["gene_name"] else ""
+    name = f" {r['gene_name']}" if r["gene_name"] and not LOCUS_LIKE.match(r["gene_name"]) else ""
     br = {"pro_only": "Pro-only", "shared": "shared", "no_group": "no group", "syn_only": "Syn-only"}[r["breadth"]]
     cp = f" x{r['copies_in_strain']}" if r["copies_in_strain"] not in ("", "nan") else ""
     s = f"{STRAIN(r['organism'])}  " if with_strain else ""
@@ -217,7 +229,7 @@ for s in ORDER:
         prev = r["group_id"]
     t = f"hli genes x units, {s}" + (" (reference, already seen)" if s == "MED4" else "")
     heatmap(rows, colsel, t, f"heatmap_strain_{s}", band_rows=band,
-            note="band: unit calls; m = mixed, * = near threshold (0.01 <= q < 0.05), b = lost under the block check")
+            note="band: unit calls; split cell + m = mixed, * = 0.01 <= q < 0.05, b = up call lost under block check")
     figs.append(f"heatmap_strain_{s}")
 
 # ---------------------------------------------------------------- ortholog-group heatmaps (deliverable 4)
@@ -239,7 +251,7 @@ print(f"groups with >= 5 target genes: {len(big)}; smaller groups: {len(small)};
 ROW_STRAINS = ["AS9601", "MIT0604", "MIT9312", "MIT9313", "NATL1A", "NATL2A", "MIT9301", "MIT9303", "MED4"]
 
 
-def group_rows(gids, include_ungrouped=False):
+def group_rows(gids, include_ungrouped=False, headers=False):
     sel = hli[hli.group_id.isin(gids) | (include_ungrouped & (hli.group_id == "") & hli.organism.str.startswith("Prochlorococcus"))]
     sel = sel[sel.organism.str.startswith("Prochlorococcus") | (sel.breadth == "shared")]
     rows, prev = [], None
@@ -252,10 +264,13 @@ def group_rows(gids, include_ungrouped=False):
         elif r["organism"].startswith("Synechococcus"):
             lab += " [described]"
         key = (r["gg"], r["organism"])
-        rows.append({"label": lab, "locus_tag": r["locus_tag"], "sep_before": prev is not None and key[0] != prev[0],
+        if headers and (prev is None or key[0] != prev[0]):
+            rows.append({"header": True, "label": r["group_id"].split(":")[-1] if r["group_id"] else "no Cyanorak group",
+                         "locus_tag": None})
+        rows.append({"label": lab, "locus_tag": r["locus_tag"], "sep_before": (not headers) and prev is not None and key[0] != prev[0],
                      "color": MUTED if r["organism"].startswith("Synechococcus") or r["organism"].endswith("MED4") else INK})
         prev = key
-    used = set(cl.loc[cl.locus_tag.isin([r["locus_tag"] for r in rows]), "utype"])
+    used = set(cl.loc[cl.locus_tag.isin([r["locus_tag"] for r in rows if r["locus_tag"]]), "utype"])
     return rows, cols[cols.utype.isin(used)]
 
 
@@ -267,7 +282,7 @@ for g in big:
             f"{int(gsize[g])} genes in the six stress strains", stem, row_label_w=3.5,
             note="[ref] = MED4, reference, already seen; [described] = Synechococcus, described only")
     figs.append(stem)
-rows, colsel = group_rows(small, include_ungrouped=True)
+rows, colsel = group_rows(small, include_ungrouped=True, headers=True)
 heatmap(rows, colsel, f"{len(small)} smaller ortholog groups and {len(ungrouped)} ungrouped hli genes", "heatmap_small_groups",
         row_label_w=3.5, note="[ref] = MED4, reference, already seen")
 figs.append("heatmap_small_groups")

@@ -93,10 +93,13 @@ with GraphConnection() as conn:
         q = f"MATCH (g:Gene {{organism_name: '{org}'}}) RETURN g.locus_tag AS locus_tag"
         r = run_cypher(query=q, limit=20000, conn=conn)
         warns += [f"{org} run_cypher: {w}" for w in r.get("warnings", [])]
+        assert not r.get("truncated") and r["returned"] < 20000, (org, "run_cypher truncated")
         tags = sorted({x["locus_tag"] for x in r["results"]})
+        assert len(tags) == r["returned"], (org, "duplicate locus tags from run_cypher")
         print(f"{org}: run_cypher genes returned={r['returned']} truncated={r.get('truncated')}")
         h = gene_homologs(locus_tags=tags, source="cyanorak", limit=None, conn=conn)
         warns += [f"{org} gene_homologs: {w}" for w in h.get("warnings", [])]
+        assert h["returned"] == h["total_matching"], (org, "gene_homologs incomplete")
         hd = to_dataframe(h)
         print(f"   gene_homologs cyanorak total_matching={h['total_matching']} returned={h['returned']} "
               f"no_groups={len(h.get('no_groups', []))}")
@@ -114,6 +117,7 @@ with GraphConnection() as conn:
         warns += [f"{org} differential_expression_by_gene: {w}" for w in d.get("warnings", [])]
         print(f"   differential_expression_by_gene experiments={len(ids)} total_matching={d['total_matching']}")
         de = {(x["locus_tag"], x["experiment_id"], x["timepoint"]): x for x in d["results"]}
+        assert len(de) == len(d["results"]), (org, "duplicate (locus_tag, experiment, timepoint) DE rows")
         gl = sorted(set(hd["locus_tag"]))
         for _, k in kept.iterrows():
             for t in gl:
@@ -130,6 +134,7 @@ with GraphConnection() as conn:
     mem = []
     for i in range(0, len(gids), 500):
         r = genes_by_homolog_group(group_ids=gids[i:i + 500], limit=None, conn=conn)
+        assert r["returned"] == r["total_matching"], "genes_by_homolog_group incomplete"
         warns += [f"genes_by_homolog_group: {w}" for w in r.get("warnings", [])]
         mem.append(to_dataframe(r))
     mem = pd.concat(mem, ignore_index=True)
@@ -195,7 +200,7 @@ for metric in ("score", "down_share"):
 bd = pd.DataFrame(rows)
 avg = (bd[bd.family == "target"].groupby(["metric", "set", "comparison"])
        .agg(difference=("difference", "mean"), n_strains=("difference", "count"),
-            strains=("strain", lambda s: ";".join(s))).reset_index())
+            strains=("strain", lambda s: ";".join(s[bd.loc[s.index, "difference"].notna()]))).reset_index())
 avg["family"] = "target"
 avg["strain"] = "average over target strains with scores (each strain weighs the same)"
 bd = pd.concat([bd, avg], ignore_index=True)

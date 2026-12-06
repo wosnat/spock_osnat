@@ -46,12 +46,14 @@ The code reviewer also recomputed the MIT9312 genome comparison from the KG, and
 
 | # | From | Severity | Finding (summary) | Disposition |
 |---|---|---|---|---|
-| 1 | critic | Concern | The 0.310 average rests mostly on AS9601 (0.647) and MIT9312 (0.600), each one unit with 1–2 time points; 17 of 20 shared-gene scores are 0. Not stated. | Fix: "Read with" line, computed |
-| 2 | critic | Concern | AS9601 and NATL1A categories (NATL1A 40 of 41 silent) rest on one time point of an acclimated low-salinity experiment. | Fix: caveat beside the categories |
-| 3 | critic | Concern | 19 of NATL2A's 32 "up" genes are up only via mixed darkness cells (down at 5 h, up at 13 h). | Fix: up-via-mixed count per strain |
-| 4 | critic | Note | hli and genome differences sit on different base rates; the genome figure is not a matched null. | Fix: one sentence |
-| 5 | code | Concern | The MIT0604 comparison-set band draws the removed unit as "blank" ("no unit") instead of "not testable". | Fix (08) |
-| 6 | both | Note | Smaller fixes: the "b" mark could take down-direction losses; band "mixed" is drawn differently from cell "mixed"; locus tags appear as gene names in labels; the small-groups panel lacks CK ids. | Fix (08) |
-| 7 | code | Note | Fragility: KG-call completeness printed, not asserted; no genome DE duplicate assert; the average row lists NaN strains; hard-coded sentences; no `unit_in_use` in gene_calls; weak 09 sample. All outputs verified complete today. | Fix (06, 07, 09, build) |
+| 1 | critic | Concern | The 0.310 average rests mostly on AS9601 (0.647) and MIT9312 (0.600), each one unit with 1–2 time points; 17 of 20 shared-gene scores are 0. Not stated. | **Fixed:** "Read with" line, computed. The critic's count was off: the data give 15 of 20 shared-gene scores at 0, not 17 (`gene_scores.csv`, checked by hand). |
+| 2 | critic | Concern | AS9601 and NATL1A categories (NATL1A 40 of 41 silent) rest on one time point of an acclimated low-salinity experiment. | **Fixed.** Correction: only NATL1A is low salinity; AS9601 is salt-acclimated at 5% vs 3.8% (KG names quoted in the report). |
+| 3 | critic | Concern | 19 of NATL2A's 32 "up" genes are up only via mixed darkness cells (down at 5 h, up at 13 h). | **Fixed:** NATL2A 19 of 32, all other strains 0; darkness time course shown (1 h: 9 up, 0 down; 5 h: 0 up, 28 down; 13 h: 31 up, 2 down). |
+| 4 | critic | Note | hli and genome differences sit on different base rates; the genome figure is not a matched null. | **Fixed.** |
+| 5 | code | Concern | The MIT0604 comparison-set band draws the removed unit as "blank" ("no unit") instead of "not testable". | **Fixed.** |
+| 6 | both | Note | Smaller fixes: the "b" mark could take down-direction losses; band "mixed" is drawn differently from cell "mixed"; locus tags appear as gene names in labels; the small-groups panel lacks CK ids. | **Fixed.** |
+| 7 | code | Note | Fragility: KG-call completeness printed, not asserted; no genome DE duplicate assert; the average row lists NaN strains; hard-coded sentences; no `unit_in_use` in gene_calls; weak 09 sample. All outputs verified complete today. | **Fixed:** asserts pass; 09 now stratified, 8 of 8 cells match; hand scores from raw DE rows match. |
 | 8 | code | Note | Score denominator = kept time points where the gene is measured (plan: kept time points). Effect: 0 hli genes, 1 MED4 genome gene. | Recorded; stated in paper Methods |
-| 9 | code | Note | The genome label counts are lower than the proposal's by exactly the hli genes (the proposal's figures included them). | Fix: don't quote the proposal's range |
+| 9 | code | Note | The genome label counts are lower than the proposal's by exactly the hli genes (the proposal's figures included them). | **Fixed.** |
+
+**Phase B fixes applied 2026-12-06:** cells, scores, breadth differences and categories asserted unchanged; test.html unchanged.

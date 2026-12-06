@@ -12,7 +12,7 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max
 .flow line,.flow path{stroke:var(--mut);stroke-width:1.3;fill:none;marker-end:url(#ar)}
 </style></head><body>
 <h1>hli genes outside MED4: a general stress response?</h1>
-<p class="map">✓ Plan (approved 2026-12-06) &nbsp;|&nbsp; ✓ Methods (approved 2026-12-06) · <b>→ Analysis</b> · Evaluation</p>
+<p class="map">✓ Plan (approved 2026-12-06) &nbsp;|&nbsp; ✓ Methods (approved 2026-12-06) · <b>→ Analysis</b> (awaiting approval) · Evaluation</p>
 <p><b>Plan approved.</b> One test — is hli induced across many kinds of stress, and more often than in comparisons that are not stresses? — with everything else (Prochlorococcus-only vs shared genes, one heatmap per ortholog group, silent / up / down-only genes) described, not tested. MED4 is the reference throughout. Full plan: <code>proposal.md</code>; six review rounds: <code>proposal_critical_review.md</code>.</p>
 <h2>Methods milestone (approved 2026-12-06)</h2>
 <p><b>Built and frozen:</b> the hli set (259 genes; counts match the plan in every strain), each gene's ortholog group, breadth, copy number and block; the comparison sets (ribosomal proteins, photosystem II, chaperones, oxidative stress = Cyanorak "Oxidative stress", your choice); the marker sets; the experiment list with units and kept time points; which time points can be tested.</p>
@@ -24,6 +24,23 @@ body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max
 <tr><td>Ribosomal proteins</td><td>up in 0 of 8 stress units; down in 3 (MIT9313 nitrogen and phosphate, NATL2A darkness)</td></tr>
 <tr><td>Comparison sets</td><td>chaperones up in no stress unit; oxidative-stress genes called in no unit; photosystem II down under salt, plastic, nitrogen, but up in NATL2A darkness — mostly not as the plan expected</td></tr></table>
 <p><b>What the test now has:</b> 6 of 7 stress kinds testable (salt, darkness, nitrogen, iron, phosphorus, plastic) in 8 units, and 6 not-stress units (4 in MIT9313). No hli result in the target strains has been opened. Reports: <a href="methods/reports/controls.html">controls report</a>, <a href="index.html">index</a>.</p>
+<h2>Analysis milestone (reviewed — awaiting your approval)</h2>
+<p><b>The test's answer</b> (fixed and committed before the gene-level description was built):</p>
+<table><tr><th>Step</th><th>Result</th></tr>
+<tr><td>Stress kinds testable</td><td>6 of 7 (DNA damage removed)</td></tr>
+<tr><td>Kinds with hli up</td><td>4: salt (AS9601), darkness (NATL2A), nitrogen (MIT9313), plastic (MIT9312, NATL2A). Not up: MIT9313 iron and phosphorus, NATL1A salt</td></tr>
+<tr><td>Up in at least half?</td><td>yes, 4 against a threshold of 3</td></tr>
+<tr><td>Stress vs not stress</td><td>up in 5 of 8 stress units vs 1 of 6 not-stress units; p = 0.12</td></tr>
+<tr><td><b>Reading</b></td><td><b>broad response, stress selectivity not shown</b></td></tr></table>
+<p><b>How firm it is:</b>
+the one not-stress unit with hli up is MIT9313 grown on urea, and without it p would be 0.028;
+darkness goes up, then down, then up again within 12 h, and the KG doesn't say whether the control was in light or dark at each sampling;
+salt is up in one of two strains, at one time point.
+Ribosomal proteins go down alongside the nitrogen and darkness rises, but not salt or plastic.
+No check changed a call in the reading.</p>
+<p><b>Description (no p-values):</b> Prochlorococcus-only hli genes respond more often than the 4 shared ones per strain (average difference 0.31, against −0.01 for other genes), but this rests mostly on AS9601 and MIT9312, each with one stress experiment of 1–2 time points. NATL1A's hli are almost all silent at its single time point.</p>
+<p><b>Review:</b> as you asked, each phase had a separate code review and results review; both recomputed every call, cell and score from the files. No blocking problems; one check (the MIT9313 background) was set up wrongly and was corrected, with no call affected.
+Reports: <a href="analysis/reports/test.html">test</a>, <a href="analysis/reports/description.html">description and heatmaps</a>.</p>
 <h2>The question</h2>
 <p>In <i>Prochlorococcus</i> and <i>Synechococcus</i> strains other than MED4, are the high-light-inducible (hli) genes part of a general stress response, and in which strains and which stresses? Light is treated as one stress among the others.</p>
 <p><b>Mode:</b> a test. The method is first checked on cases with a known answer, then applied to the question.</p>

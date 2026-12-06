@@ -70,12 +70,48 @@ code { font-size: 13px; }
 - <strong>Positive control (<em>hli</em>).</strong> The method had to recover the known induction of <em>hli</em> at light onset in MED4 (Steglich et al. 2006): blue, red and two white light intensities against darkness, each read separately, with Benjamini–Hochberg correction over the testable conditions. The pass rule was at least three of four conditions both testable and up.
 - <strong>Stress experiments.</strong> Each stress experiment with known marker genes had to show at least half of the measured markers, counted by gene name, up at one or more kept time points (for iron, one of two). Experiments that failed were removed, and the stress counted as not testable rather than not induced.
 - <strong>Negative control.</strong> Ribosomal proteins.</p>
+<p><strong>Sensitivity checks.</strong> None of these could change a call; each could only flag one.
+- <strong>Gene blocks.</strong> Each block of neighbouring <em>hli</em> genes was collapsed to a single gene, and the unit was re-tested with only its own p-value replaced.
+- <strong>Kind-B genes.</strong> Six borderline <em>hli</em>-like genes were added to the set.
+- <strong>Identical copies.</strong> <em>hli</em> copies with identical amino-acid sequences that lie in different blocks were counted once. Amino-acid identity was used as a proxy for the nucleotide identity that governs cross-hybridisation and shared reads. In these two checks, all affected units were re-tested together.
+- <strong>NATL2A darkness.</strong> The darkness unit was re-read from the axenic experiment.
+- <strong>MIT9313 array background.</strong> For the MIT9313 approximate tests, the gene list of the nitrogen-deprivation array (2,241 genes) was used as an alternative background, with the changed genes and the set restricted to it. This was possible only for phosphate starvation. The iron-starvation table contains genes absent from that list, and the chitosan and viral-lysate experiments are RNA-seq; the knowledge graph holds no gene list for those platforms.</p>
+<p><strong>Gene-level description.</strong> Each <em>hli</em> gene was called up, down or not changed at every kept time point. A gene absent from a table listing every gene was treated as not measured; absent from a table listing only significant genes, it was treated as measured and not changed. Each gene × unit cell was summarised as mixed, up, down, not changed, not measured or not testable.</p>
+<p>A gene's score was the share of time points at which it was called up in each testable stress unit, averaged over units with equal weight. Kept time points at which the gene was unmeasured were left out of the share; this affected no <em>hli</em> gene. Axenic darkness was excluded. A down-share was computed the same way.</p>
+<p>Prochlorococcus-only and shared genes were compared within each strain, and the strain differences were averaged with equal weight. The same score was computed for every non-<em>hli</em> gene in a Cyanorak group, labelled the same way, to give the genome's own difference. No p-values were computed for this part.</p>
 <p>The statistics module (<code>methods/hli_method.py</code>) was tested on synthetic inputs with hand-computed answers. Its gene-level calls and one enrichment result were checked against values obtained independently through separate knowledge-graph queries.</p>
 <h2>Results</h2>
 <h3>Methods checks</h3>
 <p><strong>Positive control.</strong> <em>hli</em> was over-represented among induced genes after 45 min of blue light (13 of 23 genes; corrected p = 5.1 × 10⁻¹⁴), white light at 13 µmol photons m⁻² s⁻¹ (11 of 23; 8.6 × 10⁻¹¹) and white light at 55 µmol photons m⁻² s⁻¹ (12 of 23; 8.8 × 10⁻¹¹). Red light induced only 7 genes (2 of them <em>hli</em>) and could not be tested. With three of four conditions testable and all three up, the control passed at the minimum the plan required. This is a check of the pipeline on a strong, known response, not an estimate of its sensitivity in the target strains, which have fewer <em>hli</em> genes and mostly non-light stresses.</p>
 <p><strong>Stress markers.</strong> Marker genes (counted by name, over those measured) were induced in MIT9313 nitrogen deprivation (4 of 7), iron starvation (2 of 2) and phosphate starvation (6 of 6), and in WH8102 phosphate stress (7 of 7). In MIT0604, one of four measured DNA-repair markers was induced after UV (<em>umuD</em>) and one after mitomycin C (<em>recN</em>); <em>lexA</em> was not measured; <em>recA</em> was reduced after UV (log2 fold change −1.34). Both experiments were therefore removed. Six of the seven stress kinds, from 8 units in five strains, remained testable, against 6 not-stress units.</p>
 <p><strong>Negative control.</strong> Ribosomal proteins were induced in none of the 8 testable stress units. They were reduced under MIT9313 nitrogen and phosphate starvation and under NATL2A extended darkness (Supplementary Table S3). Because they were induced nowhere, the planned flag for a growth-linked <em>hli</em> signal could not fire. Of the other comparison sets, chaperones and oxidative-stress genes were induced in none of the 8 stress units, and photosystem II genes were reduced under salt, plastic leachate and MIT9313 nitrogen deprivation but induced under NATL2A extended darkness.</p>
+<h3><em>hli</em> across stresses (prediction 1)</h3>
+<p>Of the seven stress kinds, six were testable, in 8 units across five target strains. <em>hli</em> was induced in at least one unit of four kinds (Supplementary Table S4):
+- salt, in AS9601 (corrected p = 2.9 × 10⁻⁴) but not NATL1A;
+- extended darkness, in NATL2A (1.2 × 10⁻¹³; also reduced, 1.6 × 10⁻⁹);
+- nitrogen deprivation, in MIT9313 (3.1 × 10⁻⁸);
+- plastic leachate, in MIT9312 (2.9 × 10⁻⁹) and NATL2A (1.2 × 10⁻³).</p>
+<p>It was not induced under MIT9313 iron or phosphate starvation. Four of six testable kinds is at least half, so the reading moved to the comparison with not-stress units. <em>hli</em> was induced in 5 of 8 stress units and in 1 of 6 not-stress units: MIT9313 growth on alternative nitrogen sources, carried by urea (1.6 × 10⁻⁹). The one-sided Fisher test gave p = 0.12, so by the pre-specified rule the reading is <strong>a broad response, with stress selectivity not shown</strong>.</p>
+<p>The margins are narrow on both sides:
+- <strong>The kind count.</strong> Four kinds against a threshold of three. The darkness unit was mixed: up after 1 h and 13 h of darkness, down after 5 h. The salt call rests on one time point in one of two strains.
+- <strong>The not-stress side.</strong> Without the urea unit, the Fisher test would give p = 0.028; with one more stress unit induced, p = 0.051. These figures are exploratory and not part of the rule.
+- <strong>Strain and kind.</strong> Five of the seven kinds were measured in a single strain, so kind and strain cannot be separated, and the test has few units (8 against 6, 4 of the not-stress units in MIT9313).</p>
+<p>Of the 18 target units tested in each direction, <em>hli</em> was also reduced in three unclear units (MIT9312 elevated CO₂, MIT9313 iron re-addition and NATL2A coculture, 2.0 × 10⁻³⁷) and in one not-stress unit (MIT9313 low-density coculture, 0.047). Ribosomal proteins were reduced in the same unit as an <em>hli</em> induction under MIT9313 nitrogen deprivation and NATL2A darkness, but not under salt or plastic leachate.</p>
+<p>MED4, analysed with the same rules as a reference that does not count, showed <em>hli</em> induced in five of its stress units (CO₂ limitation, iron, nitrogen and both low-N starvations) and in two not-stress units. With only two testable not-stress units, its reading is a broad response with stress selectivity not testable.</p>
+<p><strong>Sensitivity checks.</strong> No call in the reading was lost:
+- <strong>Gene blocks.</strong> Collapsing blocks removed one induction, MIT9313 high-density coculture (an unclear unit; corrected p 9.7 × 10⁻⁴ → 0.052). The AS9601 salt call weakened to 0.027 but held.
+- <strong>Kind-B genes and identical copies.</strong> Neither changed any call.
+- <strong>NATL2A darkness.</strong> Read from the axenic experiment, the darkness unit was induced (4.2 × 10⁻¹⁴) but not reduced.
+- <strong>MIT9313 approximate tests.</strong> None of the four units with approximate tests was called under the genome background, so over-calling did not arise. Phosphate starvation stayed uncalled on the array background.
+- <strong>NATL2A control light state.</strong> The knowledge graph does not record whether the diel control was in light or dark at each sampled time, so the mixed darkness pattern cannot be checked against it.</p>
+<h3>Gene-level description</h3>
+<p>Across the five scored strains, Prochlorococcus-only <em>hli</em> genes scored higher than shared ones: the mean difference was 0.31, against −0.014 for all other Cyanorak-grouped genes (Supplementary Table S5). This average is driven by two strains that each have one stress unit with one or two time points: AS9601 (difference 0.65; salt, one time point) and MIT9312 (0.60; plastic, two). The other strains differed less: MIT9313 0.15, NATL2A 0.12 and NATL1A 0.03.</p>
+<p>Within each strain the shared side is four single-copy genes, and 15 of these 20 scored 0. Prochlorococcus-only genes are mostly multi-copy and often adjacent, so breadth cannot be separated from copy number. The genome difference shows the sign and size of the breadth effect for genes in general on a lower base rate; it is not a matched null.</p>
+<p>By category:
+- <strong>NATL2A.</strong> 32 of 41 genes were induced in at least one stress unit, 19 of them only through the mixed darkness unit.
+- <strong>NATL1A.</strong> 40 of 41 genes were silent at the single time point of its low-salinity experiment.
+- <strong>MIT9312 and MIT9313.</strong> MIT9312 had 18 of 25 genes induced and MIT9313 7 of 9.
+- <strong>AS9601.</strong> 11 of 21 genes were induced at its single salt time point.</p>
 <h2>Discussion</h2>
 <h2>References</h2>
 <!-- generated by scripts/build_references.py; copy into paper.md References -->
@@ -110,6 +146,12 @@ code { font-size: 13px; }
 <ul>
 <li>Table S1. Experiments, roles, units and kept time points (<code>methods/data/experiments.csv</code>).</li>
 <li>Table S2. <em>hli</em> genes with ortholog group, breadth, copy number and block (<code>methods/data/hli_set.csv</code>).</li>
-<li>Table S3. Comparison-set calls per unit (<code>methods/data/comparison_set_calls.csv</code>).</li>
+<li>
+<p>Table S3. Comparison-set calls per unit (<code>methods/data/comparison_set_calls.csv</code>).</p>
+</li>
+<li>
+<p><strong>Supplementary Table S4.</strong> <em>hli</em> unit calls, every test with its background and flags (<code>analysis/data/test_table.csv</code>, <code>hli_unit_calls.csv</code>).</p>
+</li>
+<li><strong>Supplementary Table S5.</strong> Gene scores, categories and the Prochlorococcus-only vs shared difference with the genome's (<code>analysis/data/gene_scores.csv</code>, <code>gene_categories.csv</code>, <code>breadth_difference.csv</code>).</li>
 </ul>
 </main></body></html>

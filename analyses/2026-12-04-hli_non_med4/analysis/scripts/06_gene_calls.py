@@ -15,6 +15,7 @@ methods/data/testable_units.csv (after marker checks); "blank" is assigned in th
 Cross-check: for every testable time point x direction in analysis/data/hli_timepoints.csv, the number of
 hli genes called in that direction equals k_hli_changed.
 
+Column unit_in_use: False for MIT0604 DNA-damage rows (removed by the marker check) and NATL2A axenic darkness.
 Outputs (analysis/data/): gene_calls.csv, gene_unit_cells.csv, qc_gene_calls_vs_k.csv, qc_06_warnings.txt
 Run from the repo root:
   uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/06_gene_calls.py
@@ -93,6 +94,8 @@ with GraphConnection() as conn:
 gc = pd.DataFrame(rows)
 gc = gc.merge(genes[["locus_tag", "gene_name", "group_id", "breadth", "copies_in_strain", "core_or_accessory",
                      "block_id"]], on="locus_tag", how="left", validate="many_to_one")
+# unit_in_use: False for experiments outside every unit (removed by the marker check; NATL2A axenic darkness)
+gc["unit_in_use"] = ~((gc["marker_status"] == "fail_removed_from_unit") | (gc["class"] == "sensitivity_only"))
 gc = gc.sort_values(["organism", "locus_tag", "unit_id", "experiment_id", "timepoint_order"])
 gc.to_csv(OUT / "gene_calls.csv", index=False, encoding="utf-8")
 print(f"gene_calls rows {len(gc)}; genes {gc.locus_tag.nunique()}; calls:\n{gc['call_detail'].value_counts().to_string()}")
