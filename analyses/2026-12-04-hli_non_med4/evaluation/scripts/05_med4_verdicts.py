@@ -31,8 +31,8 @@ ROWS = [
      "same fall; approximate test, outside the test", "other strain, same study", True),
     ("E07", "no response to low salinity", "none", "NATL1A none", "strengthened",
      "same null in another strain; high salt raised hli in AS9601", "other strain, same study", True),
-    ("E26", "every inducing stress was in the light", "all in light", "darkness up", "extended",
-     "hli rose in extended darkness (NATL2A); control light phase unknown", "other strain and study", True),
+    ("E26", "every inducing stress was in the light", "all in light", "dark vs lit control", "can't tell",
+     "darkness compared with lit controls whose hli cycle daily (Biller 2018)", "other strain and study", True),
     ("E23", "rise follows growth arrest", "N: ribosomes first", "2 of 4 kinds", "extended",
      "salt and plastic rises without a ribosomal fall", "other strains, mostly other studies", True),
     ("E22", "brief if acute, slow if nutrient", "timing pattern", "up-down-up", "can't tell",
@@ -64,7 +64,7 @@ ROWS = [
     ("E29", "multi-copy Prochlorococcus-only genes carry the response", "responders", "see E14-E16", "strengthened",
      "duplicate of E14, refined by E15-E16", "", False),
     ("E30", "Steglich constitutive genes are quiet", "4 genes", "no statement", "can't tell", "no KG statement outside MED4", "", False),
-    ("E31", "broad, but all in the light", "see E26", "see E26", "extended", "duplicate of E26", "", False),
+    ("E31", "broad, but all in the light", "see E26", "see E26", "can't tell", "duplicate of E26", "", False),
     ("E01", "earlier analysis exploratory", "design", "this one tested", "can't tell", "design statement, not a finding", "", False),
 ]
 
