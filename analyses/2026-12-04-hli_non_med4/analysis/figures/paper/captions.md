@@ -114,7 +114,7 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 
 **(c) Comparison sets.** The unit call of each comparison gene set in the 8 testable target stress units (grouped by kind, labelled strain · condition) and, after a divider, the 6 not-stress units.
 - **Rows:** *hli* (the test, from `analysis/data/hli_unit_calls.csv`) first for reference, then ribosomal proteins (the negative control), chaperones, oxidative-stress genes and photosystem II genes.
-- **Calls:** each cell gives one word with a coloured bar: up (orange), down (blue) or mixed (called both up and down, half orange and half blue). "–" means not called in either direction; "n.t." means not testable in either direction.
+- **Calls:** each cell gives one word with a coloured bar: up (orange), down (blue) or both (called up and down, half orange and half blue). "–" means not called in either direction; "n.t." means not testable in either direction.
 - **Correction:** calls are at a corrected q < 0.05, with the same Simes and Benjamini–Hochberg chain as the *hli* test, run separately for each set.
 - **Source:** `methods/data/comparison_set_calls.csv`.
 

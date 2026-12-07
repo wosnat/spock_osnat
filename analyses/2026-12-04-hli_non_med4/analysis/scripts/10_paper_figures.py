@@ -203,7 +203,7 @@ def unit_block(u):
         st_t = f"Stress experiments ({n_t}; {n_tu} testable for a rise)"
     else:
         st_t = f"Stress experiments ({n_t} testable)"
-    return [(st_t, st), (f"Not-stress experiments ({len(ns)})", ns), (f"Other comparisons ({len(un)}; not classed as stress)", un)]
+    return [(st_t, st), (f"Not-stress experiments ({len(ns)})", ns), (f"Other comparisons ({len(un)}; neither stress nor not stress)", un)]
 
 
 # row list: ("H1", text) family heading, ("H2", text) class heading, ("U", row) unit
@@ -304,7 +304,7 @@ leg = [Patch(color=UP, label="up, called (corrected p < 0.05)"), Patch(color=DOW
        Patch(color=NC, label="not called")]
 fig.legend(handles=leg, loc="upper right", bbox_to_anchor=(1 - fx(0.05), 1 - 0.04 / fig_h), ncol=3,
            frameon=False, handlelength=1.2, columnspacing=1.2, borderaxespad=0)
-fig.text(fx(0.30), 1 - 0.06 / fig_h, "n.t. = not testable (too few genes changed)", ha="left", va="top", fontsize=FS,
+fig.text(fx(0.12), 1 - 0.26 / fig_h, "n.t. = not testable (too few genes changed, or experiment removed)", ha="left", va="top", fontsize=FS,
          color=MUTED)
 
 # panel b
@@ -1217,7 +1217,7 @@ def word(r):
     if not r.testable_up and not r.testable_down:
         return "n.t."
     if r.called_up and r.called_down:
-        return "mixed"
+        return "both"
     if r.called_up:
         return "up"
     if r.called_down:
@@ -1352,7 +1352,7 @@ for i, (sname, slab) in enumerate(C_SETS):
                  color=INK if w_ not in ("–", "n.t.") else MUTED)
         bw, bh = 0.24, 0.035
         by = (yc - 0.095) / fig_h1
-        if w_ == "mixed":
+        if w_ == "both":
             fig.add_artist(Rectangle(((xc - bw / 2) / W, by), bw / 2 / W, bh / fig_h1, color=UP, lw=0))
             fig.add_artist(Rectangle((xc / W, by), bw / 2 / W, bh / fig_h1, color=DOWN, lw=0))
         elif w_ in ("up", "down"):

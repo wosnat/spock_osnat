@@ -141,3 +141,25 @@ A fresh critic checked every Fig. 1 value (all 70 panel-c cells, every marker co
 | 3 | Note | Fig. 1a: grey zero ticks drawn on not-testable down directions; grey red-light bar clashes with panel b "not changed" | **Fixed** |
 | 4 | Note | "Core and accessory behaved alike" is generous (0.50 vs 0.38) | **Fixed:** wording |
 | 5 | Note | Near-overlapping markers in Fig. 4c | **Fixed:** shares printed beside rows |
+
+## Delta pass (paper rewritten for a journal reader), 2026-12-07
+
+A fresh critic, using the interpretation and reader lens, checked every number in the rewritten text against the data files and the earlier reviewed text: no number was wrong. It found no Blockers, 6 Concerns and 9 Notes, all about wording strength, dropped caveats or rule wording.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | Results 3 heading ("carry the response; shared rarely respond") gives a verdict on the descriptive part and partly contradicts the numbers (shared 0.16 vs genome 0.078; 3 of 4 shared groups above baseline). Pro-only genes also fell more often (0.17 vs 0.09) | **Fixed:** heading "Prochlorococcus-only hli genes changed more often than shared ones (descriptive)". Both directions are stated, and so is the planned-as-description status. The heading changes the agreed storyline wording, so the researcher was told |
+| 2 | Concern | "19 of 22 above genes in general" lost its qualifiers: the pooled baseline is dominated by MIT9313 (0.020), and many groups rest on few pairs | **Fixed:** qualifiers restored in Results. The critic's strain-weighted baseline (0.105 / 0.085, not in a file) is not cited |
+| 3 | Concern | "No rise was lost" contradicts the Supplementary Text (high-density coculture lost) | **Fixed:** "no rise in a stress or not-stress experiment" |
+| 4 | Concern | "two do not [coincide with slower growth]" is too strong: MIT9312 plastic ribosomal fall at q = 0.077 (checked), and the source paper reports impaired growth | **Fixed:** "do not show it in ribosomal proteins", with the 0.077 value |
+| 5 | Concern | Methods missing the kind-level rule and the two-chances caveat; the "not testable" branch was merged into "not shown" | **Fixed:** rule written in full, in proposal order |
+| 6 | Concern | "Experiment" used both for a combined comparison and for a single dataset | **Fixed:** "dataset" = single published comparison, "experiment" = combined |
+| 7 | Note | Background lost its knowledge-graph scope | **Fixed** |
+| 8 | Note | "None of these changed an outcome" reads as contradicting the marker removal | **Fixed:** "the result" |
+| 9 | Note | Verification sentence implied a human reviewer | **Fixed:** "independent, automated review" |
+| 10 | Note | "single sample" | **Fixed:** "single time point" |
+| 11 | Note | HDPE / PVC not named | **Fixed** |
+| 12 | Note | "most widespread core groups" was wrong (all 3 are in 9 strains) | **Fixed:** "with the most stress pairs" |
+| 13 | Note | MED4 "9 of 13" ambiguous | **Fixed:** "9 of the 11 rises" |
+| 14 | Note | MED4 paragraph omits the fall under extended light | **Fixed:** added (q 4.3 × 10⁻⁹) |
+| 15 | Note | Reader items: S1c "mixed"; Fig. 1 n.t. legend; "Other comparisons" header ambiguous; "dirty" commit; uncited references; "without the urea experiment" is actually the call reversed (0.028; removal gives 0.044) | **Fixed:** figure labels; commit hash dropped; references header added; wording changed to "had hli not risen in the urea dataset" |
