@@ -55,6 +55,9 @@ CAP = 15.0  # -log10 q axis clipped here; bars beyond it carry their value as te
 ALPHA = 0.05
 W = PAGE_W
 HLI, PRO = r"$\it{hli}$", r"$\it{Prochlorococcus}$"
+PRO_SHORT = r"$\it{Pro.}$"
+SPEC, CONS = f"{PRO}-specific", "conserved"  # figure words for pro_only / shared
+TAG_LABEL = {"shared": "conserved"}  # figure label for the data tag (data files keep "shared")
 MED4_HEAD = "MED4 (reference)"
 
 
@@ -601,8 +604,8 @@ groups_po = carry[(carry.breadth == "pro_only") & (carry.index != "no group")]
 assert len(groups_sh) + len(groups_po) == gs_all.group_id.nunique()
 assert set(syn.group_id) <= set(groups_sh.index), set(syn.group_id)  # Synechococcus genes only in shared groups
 order_c = lambda df: df.sort_values(["n_strains", "n_genes"], ascending=False).index.tolist()  # noqa: E731
-sec_c = [(f"shared with {r'$\it{Synechococcus}$'}/{r'$\it{Cyanobium}$'}", order_c(groups_sh)),
-         (f"{PRO}-only", order_c(groups_po)), ("no Cyanorak group", ["no group"])]
+sec_c = [(f"conserved (also in {r'$\it{Synechococcus}$'}/{r'$\it{Cyanobium}$'})", order_c(groups_sh)),
+         (SPEC, order_c(groups_po)), ("no Cyanorak group", ["no group"])]
 rows_c = []
 for t, gl in sec_c:
     rows_c.append(("H", t))
@@ -647,12 +650,12 @@ axa.set_xlabel("gene score (share of time points up)")
 for xv in (0.25, 0.5, 0.75, 1):
     axa.axvline(xv, color=RULE, lw=0.5, zorder=0)
 clean_spines(axa, keep=("bottom",))
-axa.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=f"{PRO}-only mean"),
+axa.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=f"{SPEC} mean"),
                     Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=6,
-                           label="shared mean"),
+                           label="conserved mean"),
                     Line2D([], [], marker="o", color=MUTED, alpha=0.55, lw=0, ms=3, label="one gene")],
-           loc="lower left", bbox_to_anchor=(0.30 / W, LEG_Y), bbox_transform=fig.transFigure, ncol=3,
-           frameon=False, handlelength=0.8, columnspacing=0.8, handletextpad=0.3, borderaxespad=0)
+           loc="lower left", bbox_to_anchor=(0.22 / W, LEG_Y), bbox_transform=fig.transFigure, ncol=3,
+           frameon=False, handlelength=0.8, columnspacing=0.5, handletextpad=0.3, borderaxespad=0)
 
 labs = {s: s for s in STRAINS}
 labs[AVG] = "5-strain average"
@@ -675,7 +678,7 @@ axb.tick_params(axis="y", length=0)
 axb.set_xlim(-0.27, 0.75)
 axb.set_xticks([-0.2, 0, 0.2, 0.4, 0.6])
 axb.set_xticklabels(["−0.2", "0", "0.2", "0.4", "0.6"])
-axb.set_xlabel("difference in mean score\n" + f"({PRO}-only − shared)", linespacing=1.1)
+axb.set_xlabel("difference in mean score\n" + f"({SPEC} − conserved)", linespacing=1.1)
 clean_spines(axb, keep=("bottom",))
 axb.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=f"{HLI} genes"),
                     Line2D([], [], marker="^", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=6,
@@ -903,8 +906,8 @@ for slot, (kd, obj) in enumerate(rows4):
         if slot > 0:
             axm.axhline(slot - 0.5, color=MUTED, lw=0.6, xmin=-0.35, xmax=1.0, clip_on=False)
         continue
-    fig.text((M_L - 0.62) / W, yy, obj.replace("cyanorak:", ""), ha="right", va="center", fontsize=FS, color=INK)
-    fig.text((M_L - 0.57) / W, yy, TAG[obj], ha="left", va="center", fontsize=FS,
+    fig.text((M_L - 0.72) / W, yy, obj.replace("cyanorak:", ""), ha="right", va="center", fontsize=FS, color=INK)
+    fig.text((M_L - 0.67) / W, yy, TAG_LABEL.get(TAG[obj], TAG[obj]), ha="left", va="center", fontsize=FS,
              color=INK if TAG[obj] != "–" else MUTED)
     for _, r in og[(og.panel == "a") & (og.group == obj)].iterrows():
         xc = XPOS[(r.block, r.column)]
@@ -1065,7 +1068,7 @@ axs.set_ylim(NR - 0.5, -0.5)
 axs.set_xlim(-0.08, 1.07)
 for xv in (0.25, 0.5, 0.75, 1):
     axs.axvline(xv, color=RULE, lw=0.5, zorder=0)
-NAME = {"pro_only": f"{PRO}-only", "shared": "shared"}
+NAME = {"pro_only": SPEC, "shared": CONS}
 X_LAB, X_SH, X_NS, X_NN = C4_L - 1.62, C4_L - 1.55, C4_L - 0.82, C4_L - 0.42
 blocks_y = {}
 for i, row in enumerate(BS_ROWS):
@@ -1085,7 +1088,7 @@ for i, row in enumerate(BS_ROWS):
         axs.scatter([ns_v.share_up], [i], s=62, facecolor="white", edgecolor=INK, lw=1.0, zorder=3)
     if st_v.n_cells:
         axs.scatter([st_v.share_up], [i], s=16, color=INK, lw=0, zorder=4)
-    lab = NAME[br_] if not sub_ else f"   {sub_}"
+    lab = NAME[br_] if not sub_ else f"{PRO_SHORT} {sub_}"
     fig.text(X_LAB / W, yy, lab, ha="right", va="center", fontsize=FS, color=INK if not sub_ else MUTED)
     fig.text(X_SH / W, yy, f"{st_v.share_up:.2f} / {ns_v.share_up:.2f}", ha="left", va="center", fontsize=FS,
              color=INK)
@@ -1099,7 +1102,7 @@ hy4 = (C4_BOT + NR * C4_ROW + 0.04) / fig4_h
 fig.text(X_SH / W, hy4, "share up\nstress / not", ha="left", va="bottom", fontsize=FS, color=MUTED, linespacing=1.0)
 fig.text(X_NS / W, hy4, "n\nstress", ha="left", va="bottom", fontsize=FS, color=MUTED, linespacing=1.0)
 fig.text(X_NN / W, hy4, "n not\nstress", ha="left", va="bottom", fontsize=FS, color=MUTED, linespacing=1.0)
-fig.text(0.30 / W, hy4 + 0.30 / fig4_h, f"{PRO}-only vs shared {HLI} genes, stress vs not stress", ha="left",
+fig.text(0.30 / W, hy4 + 0.30 / fig4_h, f"{SPEC} vs conserved {HLI} genes, stress vs not stress", ha="left",
          va="bottom", fontsize=FS, fontweight="bold", color=INK)
 axs.set_yticks([])
 axs.set_xticks([0, 0.5, 1])

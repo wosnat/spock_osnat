@@ -58,11 +58,11 @@ The right-hand column gives the call for the ribosomal-protein set in the same u
 The unit of counting is one gene × unit cell: one *hli* gene in one experimental unit, called up, down, mixed (up at one kept time point and down at another) or not changed over the unit's kept time points. Only units testable in at least one direction are used. Cells not measured or not testable are left out. Unclear units are not shown.
 
 **(a)** Groups by condition, one row per *hli* Cyanorak group (22 groups) plus one row for *hli* genes without a group.
-- **Rows:** in the order of Fig. S2c, first the 4 groups shared with *Synechococcus*/*Cyanobium*, then the *Prochlorococcus*-only groups (core, then accessory, by the number of *Prochlorococcus* strains carrying the group). Each row is tagged shared, core or accessory.
+- **Rows:** in the order of Fig. S2c, first the 4 conserved groups (also in *Synechococcus*/*Cyanobium*), then the *Prochlorococcus*-specific groups (core, then accessory, by the number of *Prochlorococcus* strains carrying the group). Each row is tagged conserved, core or accessory (core and accessory: *Prochlorococcus* core and accessory groups).
 - **Columns, target strains:**
   - the 6 testable stress kinds (salt, darkness, nitrogen, iron, phosphorus, plastic leachate), pooling the target stress units of each kind;
   - after a divider, one column pooling the 6 not-stress units (MIT9301 free-living vs biofilm; MIT9303 chitosan; MIT9313 alternative N sources, chitosan, low-density coculture and viral lysis products).
-- **Columns, reference only:** after a heavy divider, the MED4 reference with its stress kinds (salt, darkness, nitrogen, iron, CO₂ limitation, more light) and its 2 not-stress units pooled. MED4 darkness includes constant dark, which was testable down only. After a second heavy divider, *Synechococcus* WH8102 phosphorus stress, which has genes only in the shared groups.
+- **Columns, reference only:** after a heavy divider, the MED4 reference with its stress kinds (salt, darkness, nitrogen, iron, CO₂ limitation, more light) and its 2 not-stress units pooled. MED4 darkness includes constant dark, which was testable down only. After a second heavy divider, *Synechococcus* WH8102 phosphorus stress, which has genes only in the conserved groups.
 - **Cell glyph:** an orange bar above a grey line gives the share of the cells in that row and column called up; a blue bar below it gives the share called down. Mixed cells count toward both. A share of 1 fills the half-row.
   - A grey line with no bar means cells were measured and none was called.
   - A blank cell means no gene of the group was measured there.
@@ -72,18 +72,18 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 - Where the two shares are equal, the dot sits inside the ring (CK_00001058, CK_00002103, CK_00003573). A row with a dot and no ring has no gene of the group in a not-stress unit.
 - "≠" marks rows where the stress and not-stress values come from different strains: the group's not-stress cells are all from MIT9301, and its stress cells from other strains (7 groups).
 - **Genome baseline:** two vertical lines give the same share for all non-*hli* genes of the target strains in the same units: solid for stress units (0.078; 18,328 gene × unit cells) and dashed for not-stress units (0.037; 15,273 cells). These cells were built with the same call rule as the *hli* cells; kind-B genes are left out. Per-strain values are in `analysis/data/og_stress_baseline.csv`.
-- n per marker is in `analysis/data/og_stress_summary.csv` (panel b rows), with a `strains_overlap` column. Not-stress n is 1 or 2 for 7 of the 9 accessory groups that have a not-stress value.
+- n per marker is in `analysis/data/og_stress_summary.csv` (panel b rows), with a `strains_overlap` column. Not-stress n is 1 or 2 for 7 of the 9 *Prochlorococcus* accessory groups that have a not-stress value.
 - No p-values were computed for this figure; it is descriptive.
 
-**(c) *Prochlorococcus*-only vs shared.** The same share as in panel b (up plus mixed, over measured gene × unit cells in testable units), pooled over all *hli* genes of each breadth class. Ungrouped genes are left out.
+**(c) *Prochlorococcus*-specific vs conserved.** The same share as in panel b (up plus mixed, over measured gene × unit cells in testable units), pooled over all *hli* genes of each breadth class. Ungrouped genes are left out.
 - **Markers:** filled dot = stress units, larger open ring = not-stress units, as in panel b. Each row also prints the two shares (stress / not stress) and n (cells) for each side.
 - **Three blocks, divided:**
-  - **Target strains, pooled:** *Prochlorococcus*-only 0.41 (n = 155) under stress and 0.19 (n = 37) under not stress; its core sub-row 0.50 (46) and 0.21 (19); its accessory sub-row 0.38 (109) and 0.17 (18); shared 0.16 (32) and 0.12 (24).
-  - **MIT9313 only:** the one target strain with both stress and not-stress units. *Prochlorococcus*-only 0.40 (6 of 15) and 0.30 (6 of 20); shared 0.17 (2 of 12) and 0.06 (1 of 16).
-  - **MED4 reference:** *Prochlorococcus*-only 0.38 (144) and 0.46 (24); shared 0.17 (36) and 0 (8).
+  - **Target strains, pooled:** *Prochlorococcus*-specific 0.41 (n = 155) under stress and 0.19 (n = 37) under not stress; its core sub-row 0.50 (46) and 0.21 (19); its accessory sub-row 0.38 (109) and 0.17 (18); conserved 0.16 (32) and 0.12 (24).
+  - **MIT9313 only:** the one target strain with both stress and not-stress units. *Prochlorococcus*-specific 0.40 (6 of 15) and 0.30 (6 of 20); conserved 0.17 (2 of 12) and 0.06 (1 of 16).
+  - **MED4 reference:** *Prochlorococcus*-specific 0.38 (144) and 0.46 (24); conserved 0.17 (36) and 0 (8).
 - **Different strains on the two sides:** the pooled target stress side comes mostly from AS9601, MIT9312, NATL1A and NATL2A. The not-stress side comes only from MIT9301, MIT9303 and MIT9313. The pooled contrast is therefore mostly between strains; the MIT9313 rows compare the same strain.
-- **MED4 constant dark:** MED4 stress includes constant dark under the either-direction rule, although up was not testable there. It adds 19 *Prochlorococcus*-only and 4 shared cells, none of them up. Without it, MED4 stress is 0.44 (55 of 125) for *Prochlorococcus*-only and 0.19 (6 of 32) for shared.
-- **MED4 not stress, per unit:** *Prochlorococcus*-only is 9 of 13 under alternative N sources and 2 of 11 in coculture.
+- **MED4 constant dark:** MED4 stress includes constant dark under the either-direction rule, although up was not testable there. It adds 19 *Prochlorococcus*-specific and 4 conserved cells, none of them up. Without it, MED4 stress is 0.44 (55 of 125) for *Prochlorococcus*-specific and 0.19 (6 of 32) for conserved.
+- **MED4 not stress, per unit:** *Prochlorococcus*-specific is 9 of 13 under alternative N sources and 2 of 11 in coculture.
 - **Genome lines:** vertical lines give the non-*hli* genome shares for the same cells (solid stress, dashed not stress): pooled target strains, 0.078 and 0.037; MIT9313, 0.020 and 0.042. No genome baseline was computed for MED4.
 - **Data:** values, per-strain rows, MED4 without constant dark and MED4 per-unit rows are in `analysis/data/breadth_stress_summary.csv` (column `scope`). MED4 core and accessory sub-rows are in the file, not drawn. Descriptive only; no p-values.
 
@@ -120,17 +120,17 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 
 ## Figure S2
 
-**Gene scores of *Prochlorococcus*-only and shared *hli* genes in each strain, the difference between them set against the same difference for the rest of the genome, and the *hli* ortholog groups strain by strain.**
+**Gene scores of *Prochlorococcus*-specific and conserved *hli* genes in each strain, the difference between them set against the same difference for the rest of the genome, and the *hli* ortholog groups strain by strain.**
 
 **(a) Mean gene scores.** For each of the five target strains with a testable stress unit, and for MED4 below a divider:
-- **Encoding:** the filled circle is the mean gene score of *Prochlorococcus*-only *hli* genes, the open circle the mean of shared *hli* genes. Small grey points are single genes, with vertical jitter: *Prochlorococcus*-only genes above the row, shared genes below it.
+- **Encoding:** the filled circle is the mean gene score of *Prochlorococcus*-specific *hli* genes, the open circle the mean of conserved *hli* genes. Small grey points are single genes, with vertical jitter: *Prochlorococcus*-specific genes above the row, conserved genes below it.
 - **Score:** the share of kept time points at which the gene was called up in each testable stress unit of its strain, averaged over those units with equal weight.
-- **Genes (*Prochlorococcus*-only, shared):** AS9601 17, 4; MIT9312 20, 4; MIT9313 5, 4; NATL1A 37, 4; NATL2A 33, 4; MED4 19, 4. Genes without a Cyanorak group are left out.
+- **Genes (*Prochlorococcus*-specific, conserved):** AS9601 17, 4; MIT9312 20, 4; MIT9313 5, 4; NATL1A 37, 4; NATL2A 33, 4; MED4 19, 4. Genes without a Cyanorak group are left out.
 - **Annotation:** under each strain name, the stress kinds of its units and the number of kept time points. MED4 has 9 stress units of 6 kinds (salt, darkness, nitrogen, iron, CO₂ limitation, more light) and 19 time points.
 - **Overlaps:** in NATL1A the two means overlap (0.027 and 0); single genes with the same score overlap.
 - **MED4 constant dark:** MED4 constant dark is included under the either-direction rule although up was not testable there; it contributes an up-share of 0 to every MED4 gene (without it the MED4 means are 0.289 and 0.117, difference 0.172).
 
-**(b) Difference in mean score.** The difference (*Prochlorococcus*-only − shared) for *hli* genes (filled circle) and for all other genes in a Cyanorak group in the same strain (genome, open triangle).
+**(b) Difference in mean score.** The difference (*Prochlorococcus*-specific − conserved) for *hli* genes (filled circle) and for all other genes in a Cyanorak group in the same strain (genome, open triangle).
 - Shown per target strain, as the average over the five target strains with equal weight, and for MED4 below a divider.
 - The averages are printed (*hli* 0.31, genome −0.014). MED4 is not included in the 5-strain average.
 - In NATL1A the two markers overlap (*hli* 0.027, genome 0.021).
@@ -138,8 +138,8 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 
 **(c) The *hli* Cyanorak ortholog groups.** One row per group (22 groups), plus one row for *hli* genes without a Cyanorak group.
 - **Row order:**
-  - first the 4 groups shared with *Synechococcus*/*Cyanobium*;
-  - then the *Prochlorococcus*-only groups, ordered by the number of the 9 *Prochlorococcus* strains in this analysis that carry the group, then by gene count;
+  - first the 4 conserved groups (also in *Synechococcus*/*Cyanobium*);
+  - then the *Prochlorococcus*-specific groups, ordered by the number of the 9 *Prochlorococcus* strains in this analysis that carry the group, then by gene count;
   - then the ungrouped genes.
 - **Columns:**
   - the five target strains;
@@ -151,6 +151,6 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
   - **Blank:** the strain has no gene in the group.
 - **Right-hand columns:** the number of the 9 *Prochlorococcus* strains in this analysis carrying the group (including MIT0604, MIT9301 and MIT9303, which have no scores), and the core or accessory label where the data give one ("–" where they give none).
 - **"no group" row:** dot size is the number of ungrouped *hli* genes in the strain. Its *Prochlorococcus* strains count (3 of 9) includes MIT0604, which has no score.
-- ***Synechococcus* (reference):** shown as a reference that counts toward nothing, and only for the 4 shared groups, the only ones in which its genes are in the data. Its *Synechococcus*/*Cyanobium*-only *hli* groups were not followed in this analysis.
+- ***Synechococcus* (reference):** shown as a reference that counts toward nothing, and only for the 4 conserved groups, the only ones in which its genes are in the data. Its *Synechococcus*/*Cyanobium*-only *hli* groups were not followed in this analysis.
   - **WH8102:** scored with the same score definition on its one stress unit, phosphorus stress (one microarray experiment, 2 time points): 0.5 for its CK_00000050 gene (up at one time point, down at the other) and 0 for its other three genes. The scores are in `analysis/data/synechococcus_reference_scores.csv`.
-  - **CC9311:** has no stress experiment (only elevated CO₂, an unclear unit), so its dots are drawn as open outlines sized by copy number, with no score: 5 copies in CK_00000050 and 1 in each other shared group.
+  - **CC9311:** has no stress experiment (only elevated CO₂, an unclear unit), so its dots are drawn as open outlines sized by copy number, with no score: 5 copies in CK_00000050 and 1 in each other conserved group.
