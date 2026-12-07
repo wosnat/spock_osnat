@@ -337,9 +337,9 @@ add("E26", "paper.md", "Discussion: Is the response a general stress response un
     "So the response is broad, but these data cannot show that it is unrelated to light. Every stress that induced the responders was applied in the light.",
     "exploratory", "breadth of conditions / light specificity",
     "Breadth: 4 of 6 kinds of stress raised hli (see E06). A stress applied in darkness: NATL2A extended darkness raised hli at 1 h and 13 h "
-    "(up " + per_tp("NATL2A_darkness") + ") and lowered it at 5 h; control on a day-night cycle with light state at sampling not recorded. "
-    "Axenic culture: up, no fall.",
-    "analysis/data/hli_unit_calls.csv; gene_calls.csv; paper.md",
+    "(up " + per_tp("NATL2A_darkness") + ") and lowered it at 5 h; controls sampled in their light period on a 13:11 cycle, hli rhythmic "
+    "(Biller 2018, from the paper). Axenic culture: up, no fall.",
+    "analysis/data/hli_unit_calls.csv; gene_calls.csv; Biller et al. 2018 (paper text, via the coordinator)",
     "independent: different strain (NATL2A) and study (Biller 2018)", u("MED4_extended_darkness") + "; " + u("MED4_constant_dark"))
 
 add("E27", "paper.md", "Discussion: Is the response a general stress response unrelated to light?",
