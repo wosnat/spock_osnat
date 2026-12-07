@@ -1,16 +1,18 @@
 """Paper figure set (figures-and-reports.md, "Paper figures"): Fig. 1-3 for paper.md Results,
 "hli across stresses (prediction 1)" and "Gene-level description". No KG calls: every value is read from
-existing CSV / JSON files; nothing in them is changed.
+existing CSV / JSON files; nothing in them is changed. Target strains first; MED4, the reference analysed
+before (own correction family, counts toward nothing), in its own labelled block in every figure.
 
 Inputs:
   analysis/data/hli_unit_calls.csv, hli_up_with_ribosomal.csv, prediction1_reading.json,
-  analysis/data/hli_timepoints.csv, gene_scores.csv, breadth_difference.csv,
-  methods/data/comparison_set_calls.csv (ribosomal-protein set calls for every target unit)
+  analysis/data/hli_timepoints.csv, gene_scores.csv, breadth_difference.csv, gene_unit_cells.csv,
+  methods/data/comparison_set_calls.csv (ribosomal-protein set calls for every unit, target and MED4)
 Outputs (analysis/figures/paper/): fig1, fig2, fig3 (.png + .svg), built with scripts/paper_fig.py.
 
 Colours: up = orange #eb6834, down = blue #2a78d6 (template pair; dataviz validator: all checks pass),
-not called = grey #c4c3be (neutral, as in 08_heatmaps.py). Fig. 3 uses no colour category: marker shape and
-fill (filled / open) carry identity, in ink.
+not called = grey #c4c3be (neutral, as in 08_heatmaps.py). Fig. 3a/b: no colour category; marker shape and
+fill carry identity, in ink. Fig. 3c: sequential violet (matplotlib Purples, from step 0.25 so a score of 0
+is still a visible light violet; every dot outlined in ink).
 
 Run from the repo root:
   uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/10_paper_figures.py
@@ -19,6 +21,7 @@ import json
 import math
 import re
 import sys
+import textwrap
 from pathlib import Path
 
 import matplotlib
@@ -26,6 +29,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
+from matplotlib.colors import LinearSegmentedColormap, Normalize, to_hex  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
@@ -42,10 +46,14 @@ plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "axes.linewid
                      "xtick.major.width": 0.6, "ytick.major.width": 0.6, "xtick.labelsize": 8,
                      "ytick.labelsize": 8, "axes.labelsize": 8, "legend.fontsize": 8})
 UP, DOWN, NC, INK, MUTED, RULE = "#eb6834", "#2a78d6", "#c4c3be", "#1f1f1d", "#6b6b66", "#d9d8d3"
+ZERO = "#8e8d88"  # Fig 2: a testable time point with no hli gene changed
 FS = 8
 Q_LINE = -math.log10(0.05)
 CAP = 15.0  # -log10 q axis clipped here; bars beyond it carry their value as text
 ALPHA = 0.05
+W = PAGE_W
+HLI, PRO = r"$\it{hli}$", r"$\it{Prochlorococcus}$"
+MED4_HEAD = "MED4 reference (analysed before; own correction family; counts toward nothing)"
 
 
 def read(path):
@@ -89,124 +97,184 @@ CONDITION = {
     "MIT9313_iron_readded": "iron re-addition",
     "NATL2A_coculture": "coculture",
     "NATL2A_dark_tolerant_line": "dark-tolerant line",
+    # MED4 reference
+    "MED4_N_source": "alternative N sources",
+    "MED4_coculture_2025": "coculture",
+    "MED4_CO2_limitation": "CO₂ limitation",
+    "MED4_constant_dark": "constant dark",
+    "MED4_extended_darkness": "extended darkness",
+    "MED4_extended_light": "extended light",
+    "MED4_iron": "iron starvation",
+    "MED4_lowN_axenic": "low-N starvation, axenic",
+    "MED4_lowN_coculture": "low-N starvation, coculture",
+    "MED4_nitrogen": "nitrogen deprivation",
+    "MED4_salt": "low-salinity acclimation",
+    "MED4_air_vs_time0": "air vs time 0",
+    "MED4_iron_readded": "iron re-addition",
 }
+# Short experiment labels where one unit holds two experiments at the same time point (labels only).
+EXP_LABEL = {"_plastic_hdpe_": "HDPE", "_plastic_pvc_": "PVC",
+             "_low_co2_0004_co2_": "low CO₂", "_low_co2_and_no_": "low CO₂\nno O₂"}
 # Stress kinds in the order the paper reads them (up kinds, then not up, then not testable).
-KIND_ORDER = ["salt", "darkness", "nitrogen", "plastic", "iron", "phosphorus", "DNA_damage"]
+KIND_ORDER = ["salt", "darkness", "nitrogen", "plastic", "iron", "phosphorus", "CO2_limitation", "more_light",
+              "DNA_damage"]
 STRAINS = ["AS9601", "MIT9312", "MIT9313", "NATL1A", "NATL2A"]
+FAMS = ("target", "MED4")
 
-checks = []
 
-# ---------------------------------------------------------------- data
-uc = read(D / "hli_unit_calls.csv")
-uc = uc[uc.family == "target"].copy()
-for c in ["called_up", "called_down", "mixed", "testable_up", "testable_down"]:
-    uc[c] = truthy(uc[c])
-uc["strain"] = uc.organism.map(strain_of)
-missing = set(uc.unit_id) - set(CONDITION)
-assert not missing, f"no label for units {missing}"
-uc["label"] = uc.strain + " · " + uc.unit_id.map(CONDITION)
-reading = json.loads((D / "prediction1_reading.json").read_text(encoding="utf-8"))["target"]
-fisher = reading["fisher"]
-
-cs = read(MD / "comparison_set_calls.csv")
-rib = cs[(cs.family == "target") & (cs.set_name == "ribosomal_proteins")].copy()
-for c in ["called_down", "testable_down"]:
-    rib[c] = truthy(rib[c])
-rib = rib.set_index("unit_id")
-ribu = read(D / "hli_up_with_ribosomal.csv")
-ribu = ribu[ribu.family == "target"]
-for _, r in ribu.iterrows():  # the analysis file and the methods set calls agree on every hli-up unit
-    assert bool(truthy(pd.Series([r.ribosomal_called_down]))[0]) == bool(rib.loc[r.unit_id, "called_down"]), r.unit_id
-checks.append(f"ribosomal down calls: methods comparison_set_calls agrees with hli_up_with_ribosomal.csv "
-              f"on all {len(ribu)} target hli-up units")
-
-# ---------------------------------------------------------------- prediction-1 counts
-stress_t = uc[(uc["class"] == "stress") & uc.testable_up]
-ns_t = uc[(uc["class"] == "not_stress") & uc.testable_up]
-counts = {"stress": (int(stress_t.called_up.sum()), int((~stress_t.called_up).sum())),
-          "not_stress": (int(ns_t.called_up.sum()), int((~ns_t.called_up).sum()))}
-assert [list(counts["stress"]), list(counts["not_stress"])] == fisher["table"]["values"], (counts, fisher["table"])
-assert sorted(stress_t.unit_id) == sorted(fisher["stress_units"])
-assert sorted(ns_t.unit_id) == sorted(fisher["not_stress_units"])
-checks.append(f"Fig 1b counts derived from hli_unit_calls (testable up) = prediction1_reading.json table "
-              f"{fisher['table']['values']}; unit lists match")
-
-# ================================================================= Fig. 1
 def kind_rank(k):
     return KIND_ORDER.index(k) if k in KIND_ORDER else len(KIND_ORDER)
 
 
-blocks = []
-st = uc[uc["class"] == "stress"].copy()
-st["testable_either"] = st.testable_up | st.testable_down
-st["_nt"] = (~st.testable_either).astype(int)
-st["_k"] = st.stress_kind.map(kind_rank)
-st = st.sort_values(["_nt", "_k", "strain"])
-n_st_t, n_st_nt = int(st.testable_either.sum()), int((~st.testable_either).sum())
-blocks.append((f"Stress units ({n_st_t} testable, {n_st_nt} not testable)", st))
-ns = uc[uc["class"] == "not_stress"].sort_values(["strain", "unit_id"])
-blocks.append((f"Not-stress units ({len(ns)})", ns))
-un = uc[uc["class"] == "unclear"].sort_values(["strain", "unit_id"])
-blocks.append((f"Unclear units ({len(un)}; corrected with the rest, enter no reading)", un))
-assert sum(len(b) for _, b in blocks) == len(uc)
+def kind_name(k):
+    return str(k).replace("_", " ").replace("CO2", "CO₂")
 
-ROW = 0.19
-n_slots = len(uc) + len(blocks)
+
+checks = []
+
+# ---------------------------------------------------------------- data
+ucall = read(D / "hli_unit_calls.csv")
+for c in ["called_up", "called_down", "mixed", "testable_up", "testable_down"]:
+    ucall[c] = truthy(ucall[c])
+ucall["strain"] = ucall.organism.map(strain_of)
+ucall["testable_either"] = ucall.testable_up | ucall.testable_down
+missing = set(ucall.unit_id) - set(CONDITION)
+assert not missing, f"no label for units {missing}"
+ucall["label"] = ucall.strain + " · " + ucall.unit_id.map(CONDITION)
+assert set(ucall.family) == set(FAMS), set(ucall.family)
+UNITS = {f: ucall[ucall.family == f].copy() for f in FAMS}
+uc = UNITS["target"]
+UIDX = ucall.set_index("unit_id")
+
+RJ = json.loads((D / "prediction1_reading.json").read_text(encoding="utf-8"))
+reading = {"target": RJ["target"], "MED4": RJ["MED4_reference_already_seen"]}
+fisher = reading["target"]["fisher"]
+
+cs = read(MD / "comparison_set_calls.csv")
+rib = cs[cs.set_name == "ribosomal_proteins"].copy()
+for c in ["called_down", "testable_down"]:
+    rib[c] = truthy(rib[c])
+rib = rib.set_index(["family", "unit_id"])
+ribu = read(D / "hli_up_with_ribosomal.csv")
+for _, r in ribu.iterrows():  # the analysis file and the methods set calls agree on every hli-up unit
+    assert bool(truthy(pd.Series([r.ribosomal_called_down]))[0]) == bool(rib.loc[(r.family, r.unit_id), "called_down"]), r.unit_id
+checks.append(f"ribosomal down calls: methods comparison_set_calls agrees with hli_up_with_ribosomal.csv on all "
+              f"{len(ribu)} hli-up units (target and MED4); MED4 rows in comparison_set_calls: "
+              f"{int((rib.index.get_level_values(0) == 'MED4').sum())}")
+
+# ---------------------------------------------------------------- prediction-1 counts
+counts = {}
+for f in FAMS:
+    u = UNITS[f]
+    for k in ("stress", "not_stress"):
+        t = u[(u["class"] == k) & u.testable_up]
+        counts[(f, k)] = (int(t.called_up.sum()), int((~t.called_up).sum()))
+assert [list(counts[("target", "stress")]), list(counts[("target", "not_stress")])] == fisher["table"]["values"]
+assert sorted(uc[(uc["class"] == "stress") & uc.testable_up].unit_id) == sorted(fisher["stress_units"])
+assert sorted(uc[(uc["class"] == "not_stress") & uc.testable_up].unit_id) == sorted(fisher["not_stress_units"])
+# MED4: no Fisher test; the reading stops at step 4a (too few not-stress units testable up)
+m4 = reading["MED4"]
+step4a = [s for s in m4["steps"] if s["step"] == "4a"]
+assert len(step4a) == 1 and step4a[0]["met"] and "fisher" not in m4
+n_med4_ns = sum(counts[("MED4", "not_stress")])
+assert step4a[0]["value"] == n_med4_ns, (step4a, n_med4_ns)
+assert m4["reading"] == step4a[0]["reading_if_met"] == "broad response, stress selectivity not testable"
+m4_threshold = int(re.search(r"< (\d+)", step4a[0]["test"]).group(1))
+checks.append(f"Fig 1b counts from hli_unit_calls (testable up): {counts}; target = prediction1_reading.json "
+              f"Fisher table; MED4 step 4a value {step4a[0]['value']} (= not-stress testable up, threshold "
+              f"< {m4_threshold}), reading '{m4['reading']}'")
+
+# ================================================================= Fig. 1
+def unit_block(u):
+    st = u[u["class"] == "stress"].copy()
+    st["_nt"] = (~st.testable_either).astype(int)
+    st["_k"] = st.stress_kind.map(kind_rank)
+    st = st.sort_values(["_nt", "_k", "strain", "unit_id"])
+    ns = u[u["class"] == "not_stress"].sort_values(["strain", "unit_id"])
+    un = u[u["class"] == "unclear"].sort_values(["strain", "unit_id"])
+    assert len(st) + len(ns) + len(un) == len(u)
+    n_t, n_nt = int(st.testable_either.sum()), int((~st.testable_either).sum())
+    st_t = f"Stress units ({n_t} testable" + (f", {n_nt} not testable)" if n_nt else ")")
+    return [(st_t, st), (f"Not-stress units ({len(ns)})", ns), (f"Unclear units ({len(un)})", un)]
+
+
+# row list: ("H1", text) family heading, ("H2", text) class heading, ("U", row) unit
+rows1 = []
+tb = unit_block(UNITS["target"])
+tb[2] = (tb[2][0].replace(")", "; corrected with the rest, enter no reading)"), tb[2][1])
+for t, b in tb:
+    rows1.append(("H2", t))
+    rows1 += [("U", r) for _, r in b.iterrows()]
+rows1.append(("H1", MED4_HEAD))
+for t, b in unit_block(UNITS["MED4"]):
+    rows1.append(("H2", t))
+    rows1 += [("U", r) for _, r in b.iterrows()]
+assert sum(1 for k, _ in rows1 if k == "U") == len(ucall)
+
+ROW = 0.162
+n_slots = len(rows1)
 ax_h = n_slots * ROW
 TOP, LEG = 0.30, 0.48           # space for legend, column headers
-B_H = 0.62                      # panel b axes height
-fig_h = TOP + LEG + ax_h + 0.50 + 0.40 + B_H + 0.42
+B_ROWH = 0.24                   # panel b: inches per bar slot
+B_SLOTS = 5                     # target stress, target not-stress, gap, MED4 stress, MED4 not-stress
+B_H = B_SLOTS * B_ROWH
+b_bot = 0.42
+fig_h = TOP + LEG + ax_h + 0.50 + 0.30 + B_H + b_bot
 fig = figure(fig_h)
 AX_L, AX_W = 3.05, 2.95
 ax_b0 = fig_h - TOP - LEG - ax_h
 ax = axes_at(fig, AX_L, ax_b0, AX_W, ax_h)
 ax.set_ylim(n_slots - 0.5, -0.5)
 ax.set_xlim(-CAP - 1.0, CAP + 1.0)
-W = PAGE_W
 fx = lambda inch: inch / W  # noqa: E731  (figure-fraction from inches)
 y_in = lambda slot: ax_b0 + ax_h * (1 - (slot + 0.5) / n_slots)  # noqa: E731
 LBL_R, KIND_X, RIB_X = 2.30, 2.40, AX_L + AX_W + 0.18
 
-slot = 0
+
+def hline(slot, lw=0.6, color=MUTED):
+    fig.add_artist(Line2D([fx(0.12), fx(W - 0.05)], [y_in(slot - 0.5) / fig_h] * 2, color=color, lw=lw))
+
+
 clipped = []
-for bi, (title, b) in enumerate(blocks):
-    fig.text(fx(0.12), y_in(slot) / fig_h, title, ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
-    if bi > 0:
-        ax.axhline(slot - 0.5, color=MUTED, lw=0.6, clip_on=False)
-        fig.add_artist(Line2D([fx(0.12), fx(W - 0.05)], [y_in(slot - 0.5) / fig_h] * 2, color=MUTED, lw=0.6))
-    slot += 1
-    for _, r in b.iterrows():
-        yy = y_in(slot) / fig_h
-        fig.text(fx(LBL_R), yy, r.label, ha="right", va="center", fontsize=FS, color=INK)
-        if r["class"] == "stress":
-            fig.text(fx(KIND_X), yy, str(r.stress_kind).replace("_", " "), ha="left", va="center",
-                     fontsize=FS, color=MUTED)
-        for d, sign, colr in (("up", 1, UP), ("down", -1, DOWN)):
-            q = r[f"bh_q_{d}"]
-            if not r[f"testable_{d}"] or pd.isna(q):
-                ax.text(sign * (Q_LINE + 0.4), slot, "n.t.", ha="left" if sign > 0 else "right", va="center",
-                        fontsize=FS, color=MUTED)
-                continue
-            v = -math.log10(q)
-            vv = min(v, CAP)
-            ax.barh(slot, sign * vv, height=0.62, color=colr if r[f"called_{d}"] else NC, lw=0)
-            if v > CAP:
-                clipped.append((r.unit_id, d, q))
-                ax.text(sign * (CAP - 0.4), slot, f"q = {sci(q)}", ha="left" if sign < 0 else "right",
-                        va="center", fontsize=FS, color="white")
-        # ribosomal proteins, same unit
-        rr = rib.loc[r.unit_id] if r.unit_id in rib.index else None  # untestable unit: no set call row
-        if rr is None or not rr.testable_down or pd.isna(rr.bh_q_down):
-            txt, mk = "n.t.", None
-        elif rr.called_down:
-            txt, mk = "down", DOWN
-        else:
-            txt, mk = "–", None
-        fig.text(fx(RIB_X + 0.17), yy, txt, ha="left", va="center", fontsize=FS,
-                 color=INK if mk else MUTED)
-        if mk:
-            fig.add_artist(Line2D([fx(RIB_X + 0.07)], [yy], marker="v", ms=5, color=mk, lw=0))
-        slot += 1
+for slot, (kind, obj) in enumerate(rows1):
+    yy = y_in(slot) / fig_h
+    if kind == "H1":
+        hline(slot, lw=1.4, color=INK)
+        fig.text(fx(0.12), yy, obj, ha="left", va="center", fontsize=FS, fontweight="bold", color=INK, zorder=5,
+                 bbox=dict(facecolor="white", edgecolor="none", pad=1.0))
+        continue
+    if kind == "H2":
+        if slot > 0 and rows1[slot - 1][0] != "H1":
+            hline(slot)
+        fig.text(fx(0.12), yy, obj, ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+        continue
+    r = obj
+    fig.text(fx(LBL_R), yy, r.label, ha="right", va="center", fontsize=FS, color=INK)
+    if r["class"] == "stress":
+        fig.text(fx(KIND_X), yy, kind_name(r.stress_kind), ha="left", va="center", fontsize=FS, color=MUTED)
+    for d, sign, colr in (("up", 1, UP), ("down", -1, DOWN)):
+        q = r[f"bh_q_{d}"]
+        if not r[f"testable_{d}"] or pd.isna(q):
+            ax.text(sign * (Q_LINE + 0.4), slot, "n.t.", ha="left" if sign > 0 else "right", va="center",
+                    fontsize=FS, color=MUTED)
+            continue
+        v = -math.log10(q)
+        ax.barh(slot, sign * min(v, CAP), height=0.66, color=colr if r[f"called_{d}"] else NC, lw=0)
+        if v > CAP:
+            clipped.append((r.unit_id, d, q))
+            ax.text(sign * (CAP - 0.4), slot, f"q = {sci(q)}", ha="left" if sign < 0 else "right",
+                    va="center", fontsize=FS, color="white")
+    key = (r.family, r.unit_id)
+    rr = rib.loc[key] if key in rib.index else None  # untestable unit: no set call row
+    if rr is None or not rr.testable_down or pd.isna(rr.bh_q_down):
+        txt, mk = "n.t.", None
+    elif rr.called_down:
+        txt, mk = "down", DOWN
+    else:
+        txt, mk = "–", None
+    fig.text(fx(RIB_X + 0.17), yy, txt, ha="left", va="center", fontsize=FS, color=INK if mk else MUTED)
+    if mk:
+        fig.add_artist(Line2D([fx(RIB_X + 0.07)], [yy], marker="v", ms=5, color=mk, lw=0))
 
 for xv in (Q_LINE, -Q_LINE):
     ax.axvline(xv, color=INK, lw=0.6, ls=(0, (3, 2)))
@@ -218,94 +286,130 @@ ax.set_yticks([])
 clean_spines(ax, keep=("bottom",))
 ax.set_xlabel("−log₁₀ BH-corrected q (down ← | → up)")
 ax.text(Q_LINE + 0.3, -0.62, "q = 0.05", ha="left", va="bottom", fontsize=FS, color=MUTED)
-# column headers
 hy = (ax_b0 + ax_h + 0.22) / fig_h
 fig.text(fx(KIND_X), hy, "stress kind", ha="left", va="bottom", fontsize=FS, color=INK)
 fig.text(fx(RIB_X), hy, "ribosomal\nproteins", ha="left", va="bottom", fontsize=FS, color=INK, linespacing=1.0)
-fig.text(fx(AX_L + AX_W / 2), hy, r"$\it{hli}$ set, unit call", ha="center", va="bottom", fontsize=FS, color=INK)
+fig.text(fx(AX_L + AX_W / 2), hy, f"{HLI} set, unit call", ha="center", va="bottom", fontsize=FS, color=INK)
+fig.text(fx(0.12), hy, "Target strains", ha="left", va="bottom", fontsize=FS, fontweight="bold", color=INK)
 panel_letter(fig, 0.02, 0.05, "a")
 leg = [Patch(color=UP, label="up, called (q < 0.05)"), Patch(color=DOWN, label="down, called"),
-       Patch(color=NC, label="not called"), ]
+       Patch(color=NC, label="not called")]
 fig.legend(handles=leg, loc="upper right", bbox_to_anchor=(1 - fx(0.05), 1 - 0.04 / fig_h), ncol=3,
            frameon=False, handlelength=1.2, columnspacing=1.2, borderaxespad=0)
 fig.text(fx(0.30), 1 - 0.06 / fig_h, "n.t. = direction not testable", ha="left", va="top", fontsize=FS,
          color=MUTED)
 
 # panel b
-b_bot = 0.42
 axb = axes_at(fig, AX_L, b_bot, AX_W * 0.62, B_H)
-rows_b = [("stress", "Stress units"), ("not_stress", "Not-stress units")]
-for i, (k, lab) in enumerate(rows_b):
-    upn, notn = counts[k]
-    axb.barh(i, upn, height=0.55, color=UP, lw=0)
-    axb.barh(i, notn, left=upn, height=0.55, color=NC, lw=0)
-    axb.text(upn + notn + 0.15, i, f"{upn} of {upn + notn} up", ha="left", va="center", fontsize=FS, color=INK)
-    fig.text(fx(LBL_R), (b_bot + B_H * (1 - (i + 0.5) / 2)) / fig_h, lab + " (testable up)", ha="right",
-             va="center", fontsize=FS, color=INK)
-axb.set_ylim(1.5, -0.5)
+slots_b = [(0, "target", "stress"), (1, "target", "not_stress"), (3, "MED4", "stress"), (4, "MED4", "not_stress")]
+y_b = lambda s: (b_bot + B_H * (1 - (s + 0.5) / B_SLOTS)) / fig_h  # noqa: E731
+for s, f, k in slots_b:
+    upn, notn = counts[(f, k)]
+    axb.barh(s, upn, height=0.62, color=UP, lw=0)
+    axb.barh(s, notn, left=upn, height=0.62, color=NC, lw=0)
+    axb.text(upn + notn + 0.15, s, f"{upn} of {upn + notn} up", ha="left", va="center", fontsize=FS, color=INK)
+    lab = ("Stress units" if k == "stress" else "Not-stress units") + " (testable up)"
+    fig.text(fx(LBL_R), y_b(s), lab, ha="right", va="center", fontsize=FS, color=INK)
+fig.text(fx(0.12), y_b(-0.75), "Target strains", ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+fig.text(fx(0.12), y_b(2.3), "MED4 reference", ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+fig.add_artist(Line2D([fx(0.12), fx(W - 0.05)], [y_b(1.75)] * 2, color=INK, lw=1.4))
+axb.set_ylim(B_SLOTS - 0.5, -0.5)
 axb.set_yticks([])
 nmax = max(sum(v) for v in counts.values())
 axb.set_xlim(0, nmax)
 axb.set_xticks(range(0, nmax + 1, 2))
 axb.set_xlabel("units")
 clean_spines(axb, keep=("bottom",))
-fig.text(fx(AX_L + AX_W * 0.62 + 0.75), (b_bot + B_H / 2) / fig_h,
-         f"one-sided Fisher's\nexact test\np = {fisher['p_one_sided']:.2f}", ha="left", va="center",
-         fontsize=FS, color=INK)
-fig.legend(handles=[Patch(color=UP, label=r"$\it{hli}$ up"), Patch(color=NC, label=r"$\it{hli}$ not up")],
+TXT_X = fx(AX_L + AX_W * 0.62 + 0.75)
+fig.text(TXT_X, y_b(0.5), f"one-sided Fisher's\nexact test\np = {fisher['p_one_sided']:.2f}", ha="left",
+         va="center", fontsize=FS, color=INK)
+fig.text(TXT_X, y_b(3.5), f"not tested:\n{n_med4_ns} not-stress units\n(fewer than {m4_threshold})", ha="left",
+         va="center", fontsize=FS, color=INK)
+fig.legend(handles=[Patch(color=UP, label=f"{HLI} up"), Patch(color=NC, label=f"{HLI} not up")],
            loc="lower left", bbox_to_anchor=(fx(AX_L), (b_bot + B_H + 0.06) / fig_h), ncol=2, frameon=False,
            handlelength=1.2, borderaxespad=0)
 panel_letter(fig, 0.02, fig_h - (b_bot + B_H + 0.32), "b")
 save_paper_figure(fig, PF / "fig1")
-checks.append(f"Fig 1 saved; bars clipped at {CAP}: {clipped}")
+checks.append(f"Fig 1: {len(ucall)} unit rows ({len(uc)} target, {len(UNITS['MED4'])} MED4); bars clipped at "
+              f"{CAP}: {clipped}")
 
 # ================================================================= Fig. 2
 tp = read(D / "hli_timepoints.csv")
-tp = tp[(tp.family == "target") & (tp["class"] == "stress") & truthy(tp.in_unit_after_markers)].copy()
+tp = tp[truthy(tp.in_unit_after_markers)].copy()
 tp["testable"] = truthy(tp.testable)
-key = ["unit_id", "experiment_id", "timepoint"]
-kept = tp.groupby(key, as_index=False).agg(kept=("testable", "any"), order=("timepoint_order", "first"))
-dropped = kept[~kept.kept]
-kept = kept[kept.kept]
-units2 = st[st.testable_up | st.testable_down].copy()
-assert sorted(units2.unit_id) == sorted(fisher["stress_units"])
-assert set(kept.unit_id) == set(units2.unit_id)
-up_order = ["salt", "darkness", "nitrogen", "plastic"]
-units2["grp"] = (~units2.called_up).astype(int)
-units2["k"] = units2.stress_kind.map(lambda k: up_order.index(k) if k in up_order else kind_rank(k) + 10)
-units2 = units2.sort_values(["grp", "k", "strain"])
-assert list(units2[units2.called_up].stress_kind) == ["salt", "darkness", "nitrogen", "plastic", "plastic"]
+tp["fam"] = np.where(tp.family == "target", "target", "MED4")
+key = ["fam", "unit_id", "experiment_id", "timepoint"]
+kept_all = tp.groupby(key, as_index=False).agg(kept=("testable", "any"), order=("timepoint_order", "first"))
+dropped_all = kept_all[~kept_all.kept]
+kept_all = kept_all[kept_all.kept]
+tps = tp[tp["class"] == "stress"]
+
+
+def fig2_units(f):
+    u = UNITS[f]
+    u = u[(u["class"] == "stress") & u.testable_either].copy()
+    u["grp"] = (~u.called_up).astype(int)
+    u["k"] = u.stress_kind.map(kind_rank)
+    return u.sort_values(["grp", "k", "strain", "unit_id"])
+
+
+units2 = {f: fig2_units(f) for f in FAMS}
+assert sorted(units2["target"].unit_id) == sorted(fisher["stress_units"])
+assert list(units2["target"][units2["target"].called_up].stress_kind) == ["salt", "darkness", "nitrogen", "plastic",
+                                                                          "plastic"]
+for f in FAMS:
+    assert set(units2[f].unit_id) <= set(kept_all.unit_id)
 
 
 def short_tp(exp, t):
     t = str(t)
-    m = re.match(r"^(\d+)\s*(h|min)\b", t)
-    lab = f"{m.group(1)} {m.group(2)}" if m else t
-    mat = re.search(r"_plastic_(hdpe|pvc)_", exp)
-    return f"{mat.group(1).upper()}\n{lab}" if mat else lab
+    m = re.match(r"^(\d+(?:\.\d+)?)\s*(h|min)\b", t)
+    if m:
+        lab = f"{m.group(1)} {m.group(2)}"
+    elif re.match(r"^day \d+$", t):
+        lab = t.replace(" ", "\n")
+    elif t.startswith("max across"):
+        lab = ""
+    else:
+        lab = t
+    tag = [v for k, v in EXP_LABEL.items() if k in exp]
+    return "\n".join([x for x in (tag[0] if tag else "", lab) if x])
 
 
-n_by_unit = {}
-n_zero_ticks = []
-ZERO = "#8e8d88"
-platform = {}
-PW, PH, GAP, LEFT = 1.45, 1.30, 0.20, 0.62
-TOP2, TITLE2, XLAB2 = 0.28, 0.58, 0.40   # legend strip, panel-title space, tick-label space
+n_by_unit, n_zero_ticks, platform = {}, [], {}
+OMICS = read(MD / "experiments.csv").set_index("experiment_id").omics_type.str.replace("RNASEQ", "RNA-seq").str.lower().str.replace("rna-seq", "RNA-seq").to_dict()
+NCOL = 5
+LEFT, GAP = 0.62, 0.14
+PW = (W - LEFT - 0.05 - (NCOL - 1) * GAP) / NCOL
+PH = 0.92
+TOP2, HEAD2, TITLE2, XLAB2 = 0.28, 0.26, 0.62, 0.40
 PITCH = TITLE2 + PH + XLAB2
-fig2_h = TOP2 + 2 * PITCH + 0.02
+grid = []  # (family, row in family, col, unit)
+row_count = {}
+for f in FAMS:
+    u = units2[f]
+    r_i = 0
+    for g in (0, 1):  # up units on one row, the rest on the next
+        part = u[u.grp == g]
+        for i, (_, uu) in enumerate(part.iterrows()):
+            rr, cc = divmod(i, NCOL)
+            grid.append((f, r_i + rr, cc, uu))
+        r_i += max(1, math.ceil(len(part) / NCOL))
+    row_count[f] = r_i
+fig2_h = TOP2 + sum(HEAD2 + row_count[f] * PITCH for f in FAMS) + 0.04
 fig = figure(fig2_h)
-for i, (_, u) in enumerate(units2.iterrows()):
-    rr, cc = divmod(i, 4)
+block_top = {"target": fig2_h - TOP2}
+block_top["MED4"] = block_top["target"] - HEAD2 - row_count["target"] * PITCH
+for f, rr, cc, u in grid:
     x0 = LEFT + cc * (PW + GAP)
-    y0 = fig2_h - TOP2 - rr * PITCH - TITLE2 - PH
+    y0 = block_top[f] - HEAD2 - rr * PITCH - TITLE2 - PH
     a = axes_at(fig, x0, y0, PW, PH)
-    k = kept[kept.unit_id == u.unit_id].sort_values(["order", "experiment_id"])
+    k = kept_all[(kept_all.fam == f) & (kept_all.unit_id == u.unit_id)].sort_values(["order", "experiment_id"])
     ns_ = set()
-    plats = {"microarray" if "microarray" in e else "RNA-seq" if "rnaseq" in e else "?" for e in k.experiment_id}
-    assert "?" not in plats, u.unit_id
+    plats = {OMICS[e] for e in k.experiment_id}
     platform[u.unit_id] = "/".join(sorted(plats))
     for j, (_, kk) in enumerate(k.iterrows()):
-        rows = tp[(tp.unit_id == u.unit_id) & (tp.experiment_id == kk.experiment_id) & (tp.timepoint == kk.timepoint)]
+        rows = tps[(tps.unit_id == u.unit_id) & (tps.experiment_id == kk.experiment_id) & (tps.timepoint == kk.timepoint)]
         for d, sign, colr in (("up", 1, UP), ("down", -1, DOWN)):
             r = rows[rows.direction == d]
             assert len(r) == 1, (u.unit_id, kk.timepoint, d)
@@ -316,22 +420,22 @@ for i, (_, u) in enumerate(units2.iterrows()):
                 continue
             n = int(r.n_hli_in_background)
             ns_.add(n)
-            f = r.k_hli_changed / n
+            fr = r.k_hli_changed / n
             if r.k_hli_changed == 0:  # testable, nothing changed: a grey tick at zero, not an empty slot
                 a.bar(j, sign * 0.03, width=0.55, color=ZERO, lw=0)
                 n_zero_ticks.append((u.unit_id, kk.timepoint, d))
             else:
-                a.bar(j, sign * f, width=0.55, color=colr, lw=0)
+                a.bar(j, sign * fr, width=0.55, color=colr, lw=0)
             if r.pvalue < ALPHA:
-                a.text(j, sign * (f + 0.03), "*", ha="center", va="bottom" if sign > 0 else "top",
+                a.text(j, sign * (fr + 0.03), "*", ha="center", va="bottom" if sign > 0 else "top",
                        fontsize=11, color=INK, fontweight="bold")
     assert len(ns_) == 1, (u.unit_id, ns_)
     n_by_unit[u.unit_id] = ns_.pop()
     a.axhline(0, color=INK, lw=0.6)
     a.text(0.98, 0.02, f"n = {n_by_unit[u.unit_id]}", transform=a.transAxes, ha="right", va="bottom",
            fontsize=FS, color=MUTED)
-    a.set_ylim(-1.05, 1.05)
-    pad = (max(len(k), 2) - len(k)) / 2  # same bar width in every panel; a lone bar is centred
+    a.set_ylim(-1.28, 1.05)  # room under -1 for the n label
+    pad = (max(len(k), 2) - len(k)) / 2  # same bar width in panels of 1-2 time points; a lone bar is centred
     a.set_xlim(-0.6 - pad, len(k) - 0.4 + pad)
     a.set_xticks(range(len(k)))
     a.set_xticklabels([short_tp(kk.experiment_id, kk.timepoint) for _, kk in k.iterrows()], linespacing=1.0)
@@ -341,7 +445,7 @@ for i, (_, u) in enumerate(units2.iterrows()):
         a.axhline(yv, color=RULE, lw=0.5, zorder=0)
     if cc == 0:
         a.set_yticklabels(["1", "0.5", "0", "0.5", "1"])
-        a.set_ylabel(r"share of $\it{hli}$ genes" + "\n← down | up →", linespacing=1.1)
+        a.set_ylabel(f"share of {HLI} genes" + "\n← down | up →", linespacing=1.1)
     else:
         a.set_yticklabels([])
     clean_spines(a, keep=("left",))
@@ -353,63 +457,146 @@ for i, (_, u) in enumerate(units2.iterrows()):
         call = f"down, q = {sci(u.bh_q_down)}"
     else:
         call = "not called"
-    a.set_title((f"{u.strain} · {CONDITION[u.unit_id]}" if len(CONDITION[u.unit_id]) <= 16
-                 else f"{u.strain} · {CONDITION[u.unit_id].replace(' ', chr(10), 1)}") + f"\n{call}", fontsize=FS,
+    if not u.testable_up:
+        call += "; up n.t."
+    a.set_title(textwrap.fill(f"{u.strain} · {CONDITION[u.unit_id]}", 21) + f"\n{call}", fontsize=FS,
                 color=INK, loc="left", linespacing=1.15, pad=4)
+for f, txt in (("target", "Target strains: stress units"), ("MED4", MED4_HEAD)):
+    yh = block_top[f] - 0.04
+    fig.text(0.07 / W, yh / fig2_h, txt, ha="left", va="top", fontsize=FS, fontweight="bold", color=INK)
+    if f == "MED4":
+        fig.add_artist(Line2D([0.07 / W, 1 - 0.05 / W], [(block_top[f] + 0.02) / fig2_h] * 2, color=INK, lw=1.4))
 fig.legend(handles=[Patch(color=UP, label="up"), Patch(color=DOWN, label="down"),
                     Line2D([], [], marker="$*$", color=INK, lw=0, ms=7, label="time point p < 0.05 (uncorrected)")],
-           loc="upper right", bbox_to_anchor=(1 - 0.05 / PAGE_W, 1 - 0.04 / fig2_h), ncol=3, frameon=False,
+           loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig2_h), ncol=3, frameon=False,
            handlelength=1.2, columnspacing=1.2, borderaxespad=0)
 save_paper_figure(fig, PF / "fig2")
-checks.append(f"Fig 2: {len(units2)} units, {len(kept)} kept time points; n per unit {n_by_unit}; "
-              f"time points dropped (neither direction testable): "
-              f"{[(r.unit_id, r.timepoint) for _, r in dropped.iterrows()]}; zero ticks {n_zero_ticks}; "
+kept2 = kept_all[kept_all.unit_id.isin(pd.concat([units2[f] for f in FAMS]).unit_id)]
+drop2 = dropped_all[dropped_all.unit_id.isin(pd.concat([units2[f] for f in FAMS]).unit_id)]
+checks.append(f"Fig 2 ({fig2_h:.2f} in tall): units {[list(units2[f].unit_id) for f in FAMS]}; {len(kept2)} kept "
+              f"time points; n per unit {n_by_unit}; time points dropped (neither direction testable): "
+              f"{[(r.unit_id, r.timepoint) for _, r in drop2.iterrows()]}; zero ticks {n_zero_ticks}; "
               f"platform per unit {platform}")
 
 # ================================================================= Fig. 3
-gs = read(D / "gene_scores.csv")
-gs = gs[(gs.family == "target") & gs.breadth.isin(["pro_only", "shared"])].copy()
-gs["strain"] = gs.organism.map(strain_of)
-assert sorted(gs.strain.unique()) == sorted(STRAINS)
+gs_all = read(D / "gene_scores.csv")
+gs_all["strain"] = gs_all.organism.map(strain_of)
+gs_all["fam"] = np.where(gs_all.family == "target", "target", "MED4")
+gs = gs_all[gs_all.breadth.isin(["pro_only", "shared"])].copy()
+STR3 = STRAINS + ["MED4"]
+assert sorted(gs[gs.fam == "target"].strain.unique()) == sorted(STRAINS)
+assert list(gs[gs.fam == "MED4"].strain.unique()) == ["MED4"]
 bd = read(D / "breadth_difference.csv")
-bd = bd[(bd.metric == "score") & (bd.family == "target") & (bd.comparison == "pro_only minus shared")]
+bd = bd[(bd.metric == "score") & (bd.comparison == "pro_only minus shared")]
 hli_bd = bd[bd.set == "hli"].set_index("strain")
 gen_bd = bd[bd.set.str.startswith("genome")].set_index("strain")
 avg_key = [s for s in hli_bd.index if s.startswith("average")]
 assert len(avg_key) == 1
 AVG = avg_key[0]
+assert "MED4" not in str(hli_bd.loc[AVG, "strains"]).split(";")
+assert sorted(str(hli_bd.loc[AVG, "strains"]).split(";")) == sorted(STRAINS)
 means = gs.groupby(["strain", "breadth"]).score.agg(["mean", "size"]).unstack()
-for s in STRAINS:
+for s in STR3:
     h = hli_bd.loc[s]
     assert np.isclose(means.loc[s, ("mean", "pro_only")], h.mean_a) and np.isclose(means.loc[s, ("mean", "shared")], h.mean_b), s
     assert int(means.loc[s, ("size", "pro_only")]) == int(h.n_a) and int(means.loc[s, ("size", "shared")]) == int(h.n_b), s
     assert np.isclose(h.mean_a - h.mean_b, h.difference), s
 assert np.isclose(hli_bd.loc[STRAINS, "difference"].mean(), hli_bd.loc[AVG, "difference"])
 assert np.isclose(gen_bd.loc[STRAINS, "difference"].mean(), gen_bd.loc[AVG, "difference"])
-checks.append("Fig 3: per-strain means and n from gene_scores.csv = breadth_difference.csv (hli); strain "
-              "differences average to the file's 5-strain average for hli and genome")
+checks.append("Fig 3: per-strain means and n from gene_scores.csv = breadth_difference.csv (hli) for the 5 target "
+              "strains and MED4; the file's average lists the 5 target strains only (MED4 excluded) and equals the "
+              "mean of their differences, for hli and genome")
 
-# stress units and kept time points per strain (from gene_scores units_used and hli_timepoints)
 ann = {}
-for s in STRAINS:
+for s in STR3:
+    fam = "MED4" if s == "MED4" else "target"
     used = sorted(set(";".join(gs[gs.strain == s].units_used.unique()).split(";")))
-    nkept = int(kept[kept.unit_id.isin(used)].shape[0])
-    kinds = [str(uc.set_index("unit_id").loc[x, "stress_kind"]) for x in used]
-    kinds = sorted(kinds, key=kind_rank)
-    ann[s] = (", ".join(k.replace("_", " ") for k in kinds), nkept)
+    nkept = int(kept_all[(kept_all.fam == fam) & kept_all.unit_id.isin(used)].shape[0])
+    kinds = sorted({str(UIDX.loc[x, "stress_kind"]) for x in used}, key=kind_rank)
+    ann[s] = (", ".join(kind_name(k) for k in kinds), nkept, len(used))
 
-ROW3 = 0.50
-BOT3 = 0.54
-TOP_AX = BOT3 + ROW3 * 6          # both panels share this top; strain rows line up
-fig3_h = TOP_AX + 0.42
-LEG_Y = (TOP_AX + 0.10) / fig3_h    # legends: one row, above the plots, same height in both panels
+# ---- Synechococcus reference scores (panel c only). The score function is taken from 07_scores_categories.py
+# (its source, not a copy): 07 runs KG queries at import, so only the `scores` definition is executed here.
+import ast  # noqa: E402
+src7 = (A / "analysis/scripts/07_scores_categories.py").read_text(encoding="utf-8")
+fn = next(n for n in ast.parse(src7).body if isinstance(n, ast.FunctionDef) and n.name == "scores")
+tu_all = read(MD / "testable_units.csv")
+tu_all["testable_either"] = truthy(tu_all.testable_either)
+syn_units = tu_all[(tu_all.role == "synechococcus") & (tu_all["class"] == "stress") & tu_all.testable_either]
+ns7 = {"pd": pd, "stress_units": syn_units}
+exec(compile(ast.Module(body=[fn], type_ignores=[]), "07_scores_categories.py:scores", "exec"), ns7)
+gcalls = read(D / "gene_calls.csv")
+gcalls["kept_gene_level"] = truthy(gcalls.kept_gene_level)
+syn_calls = gcalls[gcalls.organism.str.startswith("Synechococcus")]
+syn_sc, syn_per = ns7["scores"](syn_calls)
+cells_all = read(D / "gene_unit_cells.csv")
+syn_cells = cells_all[cells_all.organism.str.startswith("Synechococcus")]
+SYN = sorted(syn_cells.organism.map(lambda o: o.replace("Synechococcus ", "")).unique(), key=lambda x: x != "WH8102")
+# the calls used agree with gene_unit_cells (n_up / n_down per gene x unit)
+chk = syn_per.merge(syn_cells[["locus_tag", "unit_id", "n_up", "n_down", "n_measured", "cell"]], on=["locus_tag", "unit_id"],
+                    suffixes=("", "_cells"))
+assert len(chk) == len(syn_per) and (chk.n_up == chk.n_up_cells).all() and (chk.n_down == chk.n_down_cells).all() \
+    and (chk.n_measured == chk.n_measured_cells).all(), chk
+expected = {"SYNW0616": ("down", 0.0), "SYNW2180": ("mixed", 0.5), "SYNW0330": ("not_changed", 0.0),
+            "SYNW1833": ("not_changed", 0.0)}  # stated by the researcher, checked here
+for t, (cl_, sc_) in expected.items():
+    assert chk.loc[chk.locus_tag == t, "cell"].item() == cl_, t
+    assert np.isclose(syn_sc.loc[syn_sc.locus_tag == t, "score"].item(), sc_), t
+syn_genes = syn_cells.drop_duplicates("locus_tag")[["locus_tag", "organism", "group_id", "copies_in_strain"]]
+syn_out = syn_genes.merge(syn_sc[["locus_tag", "score", "units_used"]], on="locus_tag", how="left")
+syn_out = syn_out.rename(columns={"copies_in_strain": "copies"}).sort_values(["organism", "group_id", "locus_tag"])
+syn_out.to_csv(D / "synechococcus_reference_scores.csv", index=False, encoding="utf-8")
+syn = read(D / "synechococcus_reference_scores.csv")  # the figure reads the file
+syn["strain"] = syn.organism.str.replace("Synechococcus ", "", regex=False)
+assert syn[syn.strain != "WH8102"].score.isna().all()
+assert set(syn.group_id) <= set(groups_sh.index) if "groups_sh" in globals() else True
+checks.append(f"Synechococcus scores (07 `scores` on gene_calls, units {list(syn_units.unit_id)}): "
+              f"{syn[['locus_tag', 'strain', 'group_id', 'copies', 'score']].to_dict('records')}; calls match "
+              f"gene_unit_cells; expected WH8102 cells and scores confirmed")
+
+# ---- layout: a and b on top (rows aligned), c full width below
+ROW3 = 0.47
+SLOT = {s: i for i, s in enumerate(STRAINS)}
+SLOT[AVG] = len(STRAINS)
+SLOT["MED4"] = len(STRAINS) + 1
+N3 = len(SLOT)
+# panel c sizes
+gcell = read(D / "gene_unit_cells.csv")
+gcell = gcell[gcell.organism.str.startswith("Prochlorococcus")].drop_duplicates("locus_tag").copy()
+N_PRO = gcell.organism.nunique()
+gcell["gkey"] = gcell.group_id.fillna("no group")
+carry = gcell.groupby("gkey").agg(n_strains=("organism", "nunique"), n_genes=("locus_tag", "size"),
+                                  coa=("core_or_accessory", lambda x: ";".join(sorted(set(x.dropna())))),
+                                  breadth=("breadth", "first"))
+gs_all["gkey"] = gs_all.group_id.fillna("no group")
+assert set(gs_all.gkey) <= set(carry.index)
+groups_sh = carry[(carry.breadth == "shared") & (carry.index != "no group")]
+groups_po = carry[(carry.breadth == "pro_only") & (carry.index != "no group")]
+assert len(groups_sh) + len(groups_po) == gs_all.group_id.nunique()
+assert set(syn.group_id) <= set(groups_sh.index), set(syn.group_id)  # Synechococcus genes only in shared groups
+order_c = lambda df: df.sort_values(["n_strains", "n_genes"], ascending=False).index.tolist()  # noqa: E731
+sec_c = [(f"shared with {r'$\it{Synechococcus}$'}/{r'$\it{Cyanobium}$'}", order_c(groups_sh)),
+         (f"{PRO}-only", order_c(groups_po)), ("no Cyanorak group", ["no group"])]
+rows_c = []
+for t, gl in sec_c:
+    rows_c.append(("H", t))
+    rows_c += [("G", g) for g in gl]
+ROWC = 0.150
+C_H = len(rows_c) * ROWC
+C_BOT = 0.12
+C_TOP = C_BOT + C_H
+AB_BOT = C_TOP + 1.42          # a/b axes bottom (room for c's column headers and a/b x-labels)
+AB_TOP = AB_BOT + ROW3 * N3
+fig3_h = AB_TOP + 0.42
+LEG_Y = (AB_TOP + 0.10) / fig3_h
 fig = figure(fig3_h)
 LA, WA = 1.62, 2.00
 LB, WB = LA + WA + 1.40, 2.05
-axa = axes_at(fig, LA, BOT3 + ROW3, WA, ROW3 * 5)
-axb = axes_at(fig, LB, BOT3, WB, ROW3 * 6)
+axa = axes_at(fig, LA, AB_BOT, WA, ROW3 * N3)
+axb = axes_at(fig, LB, AB_BOT, WB, ROW3 * N3)
 rng = np.random.default_rng(7)
-for i, s in enumerate(STRAINS):
+for s in STR3:
+    i = SLOT[s]
     po, sh = means.loc[s, ("mean", "pro_only")], means.loc[s, ("mean", "shared")]
     for b, off in (("pro_only", -0.17), ("shared", 0.17)):
         g = gs[(gs.strain == s) & (gs.breadth == b)].score.to_numpy()
@@ -418,9 +605,14 @@ for i, s in enumerate(STRAINS):
     axa.scatter([po], [i], s=40, color=INK, zorder=3, lw=0)
     axa.scatter([sh], [i], s=40, facecolor="white", edgecolor=INK, lw=1.2, zorder=3)
     nk = ann[s][1]
-    axa.text(-0.06, i, f"{s}\n{ann[s][0]}\n{nk} time point{'s' if nk != 1 else ''}", transform=axa.get_yaxis_transform(),
-             ha="right", va="center", fontsize=FS, color=INK, linespacing=1.1)
-axa.set_ylim(len(STRAINS) - 0.5, -0.5)
+    kinds = ann[s][0] if s != "MED4" else f"{ann[s][2]} stress units, {len(ann[s][0].split(', '))} kinds"
+    name = "MED4 (reference)" if s == "MED4" else s
+    axa.text(-0.06, i, f"{name}\n{kinds}\n{nk} time point{'s' if nk != 1 else ''}",
+             transform=axa.get_yaxis_transform(), ha="right", va="center", fontsize=FS, color=INK, linespacing=1.1)
+for a_ in (axa, axb):
+    a_.axhline(SLOT["MED4"] - 0.5, color=INK, lw=1.4, xmin=-0.02, clip_on=False)
+axb.axhline(SLOT[AVG] - 0.5, color=MUTED, lw=0.6)
+axa.set_ylim(N3 - 0.5, -0.5)
 axa.set_xlim(-0.04, 1.04)
 axa.set_yticks([])
 axa.set_xticks([0, 0.25, 0.5, 0.75, 1])
@@ -429,42 +621,133 @@ axa.set_xlabel("gene score (share of time points up)")
 for xv in (0.25, 0.5, 0.75, 1):
     axa.axvline(xv, color=RULE, lw=0.5, zorder=0)
 clean_spines(axa, keep=("bottom",))
-axa.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=r"$\it{Prochlorococcus}$-only mean"),
+axa.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=f"{PRO}-only mean"),
                     Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=6,
                            label="shared mean"),
                     Line2D([], [], marker="o", color=MUTED, alpha=0.55, lw=0, ms=3, label="one gene")],
-           loc="lower left", bbox_to_anchor=(0.30 / PAGE_W, LEG_Y), bbox_transform=fig.transFigure, ncol=3, frameon=False, handlelength=0.8,
-           columnspacing=0.8, handletextpad=0.3, borderaxespad=0)
+           loc="lower left", bbox_to_anchor=(0.30 / W, LEG_Y), bbox_transform=fig.transFigure, ncol=3,
+           frameon=False, handlelength=0.8, columnspacing=0.8, handletextpad=0.3, borderaxespad=0)
 
-labs = STRAINS + ["5-strain average"]
-for i, s in enumerate(STRAINS + [AVG]):
+labs = {s: s for s in STRAINS}
+labs[AVG] = "5-strain average"
+labs["MED4"] = "MED4 (reference)"
+for s in STRAINS + [AVG, "MED4"]:
+    i = SLOT[s]
     h, g = hli_bd.loc[s, "difference"], gen_bd.loc[s, "difference"]
     axb.plot([g, h], [i, i], color=RULE, lw=1.0, zorder=1)
     axb.scatter([h], [i], s=40, color=INK, zorder=3, lw=0)
     axb.scatter([g], [i], s=40, marker="^", facecolor="white", edgecolor=INK, lw=1.1, zorder=3)
     if s == AVG:
-        axb.text(h, i + 0.22, f"{h:.2f}", ha="center", va="top", fontsize=FS, color=INK)
-        axb.text(g - 0.02, i + 0.22, f"{g:.3f}".replace("-", "−"), ha="right", va="top", fontsize=FS, color=INK)
-axb.axhline(len(STRAINS) - 0.5, color=MUTED, lw=0.6)
+        axb.text(h + 0.035, i, f"{h:.2f}", ha="left", va="center", fontsize=FS, color=INK)
+        axb.text(g - 0.035, i, f"{g:.3f}".replace("-", "−"), ha="right", va="center", fontsize=FS, color=INK)
 axb.axvline(0, color=INK, lw=0.6)
-axb.set_ylim(len(labs) - 0.5, -0.5)
-axb.set_yticks(range(len(labs)))
-axb.set_yticklabels(labs)
+axb.set_ylim(N3 - 0.5, -0.5)
+order_b = sorted(SLOT, key=SLOT.get)
+axb.set_yticks([SLOT[s] for s in order_b])
+axb.set_yticklabels([labs[s] for s in order_b])
 axb.tick_params(axis="y", length=0)
-axb.set_xlim(-0.2, 0.75)
+axb.set_xlim(-0.27, 0.75)
 axb.set_xticks([-0.2, 0, 0.2, 0.4, 0.6])
 axb.set_xticklabels(["−0.2", "0", "0.2", "0.4", "0.6"])
-axb.set_xlabel("difference in mean score\n" + r"($\it{Prochlorococcus}$-only − shared)", linespacing=1.1)
+axb.set_xlabel("difference in mean score\n" + f"({PRO}-only − shared)", linespacing=1.1)
 clean_spines(axb, keep=("bottom",))
-axb.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=r"$\it{hli}$ genes"),
+axb.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=f"{HLI} genes"),
                     Line2D([], [], marker="^", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=6,
-                           label=r"genome (non-$\it{hli}$)")],
-           loc="lower left", bbox_to_anchor=((LB - 0.90) / PAGE_W, LEG_Y), bbox_transform=fig.transFigure, ncol=2, frameon=False,
-           handlelength=0.8, columnspacing=0.8, handletextpad=0.3, borderaxespad=0)
+                           label=f"genome (non-{HLI})")],
+           loc="lower left", bbox_to_anchor=((LB - 0.90) / W, LEG_Y), bbox_transform=fig.transFigure, ncol=2,
+           frameon=False, handlelength=0.8, columnspacing=0.8, handletextpad=0.3, borderaxespad=0)
 panel_letter(fig, 0.02, 0.05, "a")
 panel_letter(fig, LB - 1.05, 0.05, "b")
+
+# ---- panel c: dot matrix, hli Cyanorak groups x strains
+cell = gs_all.groupby(["gkey", "strain"]).agg(n=("locus_tag", "size"), copies=("copies_in_strain", "max"),
+                                                score=("score", "mean")).reset_index()
+grp_cells = cell[cell.gkey != "no group"]
+assert (grp_cells.n == grp_cells.copies).all(), grp_cells[grp_cells.n != grp_cells.copies]
+per_strain = cell.groupby("strain").n.sum()
+gs_count = gs_all.groupby("strain").size()
+assert per_strain.sort_index().equals(gs_count.sort_index()), (per_strain, gs_count)
+checks.append(f"Fig 3c: dot counts per strain = hli genes per strain in gene_scores.csv {per_strain.to_dict()}; "
+              f"grouped dot counts = copies_in_strain; {N_PRO} Prochlorococcus strains in gene_unit_cells")
+COLX = {s: i for i, s in enumerate(STRAINS)}
+COLX["MED4"] = len(STRAINS) + 0.6
+for j, s_ in enumerate(SYN):
+    COLX[s_] = COLX["MED4"] + 1.2 + j
+CM_L, CM_STEP = 1.55, 0.36
+CM_W = CM_STEP * (max(COLX.values()) + 1)
+axc = axes_at(fig, CM_L, C_BOT, CM_W, C_H)
+axc.set_xlim(-0.5, max(COLX.values()) + 0.5)
+axc.set_ylim(len(rows_c) - 0.5, -0.5)
+axc.axis("off")
+cmap = LinearSegmentedColormap.from_list("purples_from_025", plt.get_cmap("Purples")(np.linspace(0.25, 1, 256)))
+norm = Normalize(0, 1)
+SIZE = 11.0  # marker area (pt^2) per copy
+cy = lambda slot: C_BOT + C_H * (1 - (slot + 0.5) / len(rows_c))  # noqa: E731
+ANN_X1, ANN_X2 = CM_L + CM_W + 0.05, CM_L + CM_W + 0.50
+for slot, (kd, obj) in enumerate(rows_c):
+    yy = cy(slot) / fig3_h
+    if kd == "H":
+        fig.text(0.12 / W, yy, obj, ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+        if slot > 0:
+            fig.add_artist(Line2D([0.12 / W, (ANN_X2 + 0.75) / W], [(cy(slot) + ROWC / 2) / fig3_h] * 2,
+                                  color=MUTED, lw=0.6))
+        continue
+    fig.text((CM_L - 0.05) / W, yy, obj.replace("cyanorak:", ""), ha="right", va="center", fontsize=FS, color=INK)
+    c = cell[cell.gkey == obj]
+    for _, cc_ in c.iterrows():
+        axc.scatter([COLX[cc_.strain]], [slot], s=SIZE * cc_.n, color=cmap(norm(cc_.score)), edgecolor=INK,
+                    lw=0.5, zorder=3, clip_on=False)
+    for _, sg in syn[syn.group_id == obj].groupby("strain"):
+        n_ = len(sg)
+        assert (sg.copies == n_).all(), (obj, sg)
+        if sg.score.notna().all():
+            axc.scatter([COLX[sg.strain.iloc[0]]], [slot], s=SIZE * n_, color=cmap(norm(sg.score.mean())),
+                        edgecolor=INK, lw=0.5, zorder=3, clip_on=False)
+        else:  # no stress experiment: copy number only
+            axc.scatter([COLX[sg.strain.iloc[0]]], [slot], s=SIZE * n_, facecolor="white", edgecolor=INK,
+                        lw=0.8, zorder=3, clip_on=False)
+    cr = carry.loc[obj]
+    fig.text(ANN_X1 / W, yy, f"{int(cr.n_strains)}", ha="left", va="center", fontsize=FS, color=INK)
+    fig.text(ANN_X2 / W, yy, cr.coa if cr.coa else "–", ha="left", va="center", fontsize=FS,
+             color=INK if cr.coa else MUTED)
+for s, x in COLX.items():
+    axc.text(x - 0.15, -0.75, s, ha="left", va="bottom", fontsize=FS, color=INK, rotation=45,
+             rotation_mode="anchor")
+axc.axvline((COLX["MED4"] + len(STRAINS) - 1) / 2, color=INK, lw=1.4, ymax=1.02, clip_on=False)
+axc.axvline((COLX["MED4"] + COLX[SYN[0]]) / 2, color=INK, lw=1.4, ymax=1.02, clip_on=False)
+axc.text(COLX[SYN[0]] + 0.25, -3.9, r"$\it{Synechococcus}$" + "\n(reference, described)", ha="left", va="bottom",
+         fontsize=FS, color=INK, linespacing=1.1)
+axc.text(COLX["MED4"] - 0.4, -3.9, "MED4\nreference", ha="left", va="bottom", fontsize=FS, color=INK,
+         linespacing=1.1)
+axc.text(-0.4, -3.9, "target strains", ha="left", va="bottom", fontsize=FS, color=INK)
+fig.text(ANN_X1 / W, (C_TOP + 0.05) / fig3_h, f"strains\n(of {N_PRO})", ha="left", va="bottom", fontsize=FS,
+         color=INK, linespacing=1.0)
+fig.text(ANN_X2 / W, (C_TOP + 0.05) / fig3_h, "core /\naccessory", ha="left", va="bottom", fontsize=FS,
+         color=INK, linespacing=1.0)
+panel_letter(fig, 0.02, fig3_h - C_TOP - 0.40, "c")
+# colour bar and size key, right of the annotations
+cax = axes_at(fig, ANN_X2 + 0.75, C_BOT + C_H - 1.75, 0.12, 1.5)
+cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), cax=cax)
+cb.set_ticks([0, 0.5, 1])
+cb.outline.set_linewidth(0.5)
+cb.set_label("mean gene score\n(share of time points up)", fontsize=FS, linespacing=1.1)
+cmax = int(cell.n.max())
+size_vals = sorted({1, 2, 4, cmax})
+sk = axes_at(fig, ANN_X2 + 0.68, C_BOT + 0.05, 0.75, 0.22 * (len(size_vals) + 2) + 0.40)
+sk.axis("off")
+sk.set_xlim(0, 1)
+sk.set_ylim(len(size_vals) + 1.8, -1.6)
+sk.text(0, -1.1, "copies\nin strain", ha="left", va="center", fontsize=FS, color=INK, linespacing=1.0)
+for j, v in enumerate(size_vals):
+    sk.scatter([0.15], [j], s=SIZE * v, color=NC, edgecolor=INK, lw=0.5, clip_on=False)
+    sk.text(0.45, j, str(v), ha="left", va="center", fontsize=FS, color=INK)
+sk.scatter([0.15], [len(size_vals) + 0.6], s=SIZE, facecolor="white", edgecolor=INK, lw=0.8, clip_on=False)
+sk.text(0.35, len(size_vals) + 0.6, "no stress\nexperiment", ha="left", va="center", fontsize=FS, color=INK,
+        linespacing=1.0)
 save_paper_figure(fig, PF / "fig3")
-checks.append(f"Fig 3 annotations (kinds, kept time points): {ann}")
+lightest = to_hex(cmap(0.0))
+checks.append(f"Fig 3 ({fig3_h:.2f} in tall) annotations (kinds, kept time points, units): {ann}; panel c rows "
+              f"{[o for k, o in rows_c if k == 'G']}; lightest violet (score 0) {lightest}; max copies {cmax}")
 
 for c in checks:
     print("CHECK:", c)

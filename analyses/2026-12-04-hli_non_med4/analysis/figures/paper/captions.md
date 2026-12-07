@@ -1,25 +1,85 @@
 # Paper figure captions
 
-Figures made by `analysis/scripts/10_paper_figures.py` from `analysis/data/` (and `methods/data/comparison_set_calls.csv` for the ribosomal-protein calls). Target strains only; MED4 is not shown.
+Figures made by `analysis/scripts/10_paper_figures.py` from `analysis/data/` (and `methods/data/comparison_set_calls.csv` for the ribosomal-protein calls, `methods/data/experiments.csv` for the platform). In every figure the target strains come first; MED4, the reference analysed before, is a separate labelled block below them. MED4 has its own correction family and counts toward nothing.
 
 ## Figure 1
 
-**Calls for the *hli* gene set in every target unit, and how many stress and not-stress units had *hli* called up.**
+**Calls for the *hli* gene set in every target unit and every MED4 unit, and how many stress and not-stress units had *hli* called up.**
 
-**(a)** One row per target unit (20 units in six strains), labelled strain · condition and grouped into stress units (8 testable, 1 not testable), not-stress units (6) and unclear units (5). Unclear units were corrected together with the others but enter no reading. For stress units, the stress kind is given. Bars show −log10 of the Benjamini–Hochberg corrected unit q value for the *hli* set, signed by direction: up to the right, down to the left. Orange and blue bars are called (q < 0.05); grey bars are not called. A unit with q = 1 has no bar. Dashed lines mark q = 0.05 on each side. "n.t." marks a direction that was not testable. The axis is cut at 15; the one longer bar (NATL2A coculture, down) is printed with its q value. The right-hand column gives the call for the ribosomal-protein set in the same unit: "down" (called down, q < 0.05), "–" (not called down) or "n.t." (not testable down). MIT0604 UV and mitomycin C were removed by the stress-marker check, so that unit has no calls.
+**(a)** One row per unit, labelled strain · condition.
+- **Target strains:** 20 units in six strains. They are grouped into stress units (8 testable, 1 not testable), not-stress units (6) and unclear units (5). Unclear units were corrected together with the others but enter no reading.
+- **MED4 reference:** below a heavy divider, 13 units: stress (9, all testable), not stress (2) and unclear (2). MED4 q values come from MED4's own Benjamini–Hochberg family (12 units testable up, 11 testable down), not from the target family.
+- For stress units, the stress kind is given.
 
-**(b)** Units testable in the up direction, stress (n = 8) and not stress (n = 6), split into *hli* called up (orange) and not called up (grey): 5 of 8 and 1 of 6. The one-sided Fisher's exact test on this 2 × 2 table gave p = 0.12.
+Bars show −log10 of the Benjamini–Hochberg corrected unit q value for the *hli* set, signed by direction: up to the right, down to the left.
+- Orange and blue bars are called (q < 0.05); grey bars are not called. A unit with q = 1 has no bar.
+- Dashed lines mark q = 0.05 on each side. "n.t." marks a direction that was not testable.
+- The axis is cut at 15; the one longer bar (NATL2A coculture, down) is printed with its q value.
+
+The right-hand column gives the call for the ribosomal-protein set in the same unit, for target and MED4 units alike: "down" (called down, q < 0.05), "–" (not called down) or "n.t." (not testable down). MIT0604 UV and mitomycin C were removed by the stress-marker check, so that unit has no calls.
+
+**(b)** Units testable in the up direction, split into *hli* called up (orange) and not called up (grey).
+- **Target strains:** stress 5 of 8, not stress 1 of 6. The one-sided Fisher's exact test on this 2 × 2 table gave p = 0.12.
+- **MED4 reference:** stress 5 of 8, not stress 2 of 2. No test was made, because fewer than 3 not-stress units were testable up; by the pre-specified rule the MED4 reading is "broad response, stress selectivity not testable".
 
 ## Figure 2
 
-**The time points under each stress-unit call: the share of *hli* genes changed at each kept time point in the 8 testable target stress units.**
+**The time points under each stress-unit call: the share of *hli* genes changed at each kept time point, in the 8 testable target stress units and the 9 MED4 stress units with a testable direction.**
 
-One panel per unit, the 5 units with *hli* called up first (salt, darkness, nitrogen, plastic leachate × 2), then the 3 not called up. The panel title gives the unit and its call with the corrected q value; NATL2A extended darkness was called both up and down. Bars give the number of *hli* genes changed at that time point as a share of the *hli* genes in the background (n, bottom right of each panel; n differs between strains, 9 to 41): up above zero in orange, down below zero in blue. One gene is 1/n of the bar scale, so heights are not comparable across panels with different n. MIT9313 values (nitrogen deprivation, iron starvation, phosphate starvation) are from microarrays; the other five units (AS9601, MIT9312, NATL1A, NATL2A) are from RNA-seq. A testable time point with no *hli* gene changed is drawn as a grey tick at zero (e.g. MIT9313 phosphate starvation). An asterisk marks a time point and direction with p < 0.05 in the per-time-point *hli* set test (uncorrected). "n.t." marks a direction not testable at that time point (MIT9313 iron starvation, 16 h, down). Time points are in the order of each experiment; for the plastic-leachate units the two experiments (HDPE, 120 min; PVC, 90 min) are shown side by side. Time points at which neither direction was testable are not shown (MIT9313 iron starvation 28 h; MIT9313 nitrogen deprivation 3 h). In total 15 time points are shown. Darkness time points are hours into extended darkness.
+**Layout.** One panel per unit.
+- The target block comes first. Its first row holds the 5 units with *hli* called up (salt, darkness, nitrogen, plastic leachate × 2) and its second row the 3 not called up.
+- The MED4 block follows below a heavy divider. Its first row holds the 5 units called up (two low-N starvations, nitrogen deprivation, iron, CO₂ limitation) and its second row the 4 not called up. MED4 constant dark is testable only down, at one time point (8.5 h), and is marked "up n.t.".
+- The panel title gives the unit and its call with the corrected q value. NATL2A extended darkness was called both up and down; MED4 q values are from MED4's own correction family.
+
+**Bars.** Each bar gives the number of *hli* genes changed at that time point as a share of the *hli* genes in the background: up above zero in orange, down below zero in blue.
+- n is printed under each panel and differs between strains: 9 to 41 in the target strains, 15 to 23 in MED4. One gene is 1/n of the bar scale, so heights are not comparable across panels with different n.
+- **Platforms.**
+  - Target: MIT9313 values (nitrogen deprivation, iron starvation, phosphate starvation) are from microarrays; the other five target units (AS9601, MIT9312, NATL1A, NATL2A) are from RNA-seq.
+  - MED4 microarrays: nitrogen deprivation, iron starvation and CO₂ limitation.
+  - MED4 RNA-seq: the two low-N starvations, low-salinity acclimation, constant dark, extended darkness and extended light.
+- A testable time point with no *hli* gene changed is drawn as a grey tick at zero (e.g. MIT9313 phosphate starvation).
+- An asterisk marks a time point and direction with p < 0.05 in the per-time-point *hli* set test (uncorrected).
+- "n.t." marks a direction not testable at that time point.
+
+**Time points.** Time points follow the order of each experiment.
+- Two-experiment units are shown side by side:
+  - the plastic-leachate units: HDPE, 120 min; PVC, 90 min;
+  - MED4 CO₂ limitation: low CO₂ with or without O₂, each the maximum across 70 min to 24 h.
+- Darkness time points are hours into extended darkness; MED4 low-N time points are days.
+- Time points at which neither direction was testable are not shown: MIT9313 iron starvation 28 h; MIT9313 nitrogen deprivation 3 h; MED4 nitrogen deprivation 3 h; MED4 constant dark 1.5, 2.5 and 4.5 h.
+- In total 34 time points are shown (15 target, 19 MED4).
 
 ## Figure 3
 
-**Gene scores of Prochlorococcus-only and shared *hli* genes in each target strain, and the difference between the two set against the same difference for the rest of the genome.**
+**Gene scores of *Prochlorococcus*-only and shared *hli* genes in each strain, the difference between them set against the same difference for the rest of the genome, and the *hli* ortholog groups strain by strain.**
 
-**(a)** For each of the five strains with a testable stress unit, the mean gene score of Prochlorococcus-only *hli* genes (filled circle) and of shared *hli* genes (open circle). Small grey points are single genes; Prochlorococcus-only genes are drawn above the row and shared genes below it, with vertical jitter. The score of a gene is the share of kept time points at which it was called up in each testable stress unit of its strain, averaged over those units with equal weight. Genes: AS9601 17 Prochlorococcus-only, 4 shared; MIT9312 20, 4; MIT9313 5, 4; NATL1A 37, 4; NATL2A 33, 4. Genes without a Cyanorak group are left out. Under each strain name: the stress kinds of its units and the number of kept time points in them. In NATL1A the two means overlap (0.027 and 0); single genes with the same score overlap.
+**(a) Mean gene scores.** For each of the five target strains with a testable stress unit, and for MED4 below a divider:
+- **Encoding:** the filled circle is the mean gene score of *Prochlorococcus*-only *hli* genes, the open circle the mean of shared *hli* genes. Small grey points are single genes, with vertical jitter: *Prochlorococcus*-only genes above the row, shared genes below it.
+- **Score:** the share of kept time points at which the gene was called up in each testable stress unit of its strain, averaged over those units with equal weight.
+- **Genes (*Prochlorococcus*-only, shared):** AS9601 17, 4; MIT9312 20, 4; MIT9313 5, 4; NATL1A 37, 4; NATL2A 33, 4; MED4 19, 4. Genes without a Cyanorak group are left out.
+- **Annotation:** under each strain name, the stress kinds of its units and the number of kept time points. MED4 has 9 stress units of 6 kinds (salt, darkness, nitrogen, iron, CO₂ limitation, more light) and 19 time points.
+- **Overlaps:** in NATL1A the two means overlap (0.027 and 0); single genes with the same score overlap.
 
-**(b)** The difference in mean score (Prochlorococcus-only − shared) for *hli* genes (filled circle) and for all other genes in a Cyanorak group in the same strain (genome, open triangle), per strain and averaged over the five strains with equal weight. The averages are printed (*hli* 0.31, genome −0.014). In NATL1A the two markers overlap (*hli* 0.027, genome 0.021). No p-values were computed for this figure.
+**(b) Difference in mean score.** The difference (*Prochlorococcus*-only − shared) for *hli* genes (filled circle) and for all other genes in a Cyanorak group in the same strain (genome, open triangle).
+- Shown per target strain, as the average over the five target strains with equal weight, and for MED4 below a divider.
+- The averages are printed (*hli* 0.31, genome −0.014). MED4 is not included in the 5-strain average.
+- In NATL1A the two markers overlap (*hli* 0.027, genome 0.021).
+- No p-values were computed for this figure.
+
+**(c) The *hli* Cyanorak ortholog groups.** One row per group (22 groups), plus one row for *hli* genes without a Cyanorak group.
+- **Row order:**
+  - first the 4 groups shared with *Synechococcus*/*Cyanobium*;
+  - then the *Prochlorococcus*-only groups, ordered by the number of the 9 *Prochlorococcus* strains in this analysis that carry the group, then by gene count;
+  - then the ungrouped genes.
+- **Columns:**
+  - the five target strains;
+  - MED4 after a divider;
+  - after a second divider, *Synechococcus* WH8102 and CC9311.
+- **Dots:**
+  - **Size:** dot area is proportional to the number of copies of the group in that strain (1 to 7).
+  - **Fill:** the mean gene score of those copies, on a sequential violet scale from 0 (lightest) to 1. Every dot is outlined so that a score of 0 stays visible.
+  - **Blank:** the strain has no gene in the group.
+- **Right-hand columns:** the number of the 9 *Prochlorococcus* strains in this analysis carrying the group (including MIT0604, MIT9301 and MIT9303, which have no scores), and the core or accessory label where the data give one ("–" where they give none).
+- ***Synechococcus* (reference):** shown as a reference that counts toward nothing, and only for the 4 shared groups, the only ones in which its genes are in the data. Its *Synechococcus*/*Cyanobium*-only *hli* groups were not followed in this analysis.
+  - **WH8102:** scored with the same score definition on its one stress unit, phosphorus stress (one microarray experiment, 2 time points): 0.5 for its CK_00000050 gene (up at one time point, down at the other) and 0 for its other three genes. The scores are in `analysis/data/synechococcus_reference_scores.csv`.
+  - **CC9311:** has no stress experiment (only elevated CO₂, an unclear unit), so its dots are drawn as open outlines sized by copy number, with no score: 5 copies in CK_00000050 and 1 in each other shared group.
