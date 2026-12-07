@@ -47,3 +47,27 @@ A fresh critic checked every number in the revised Results, Extended Methods and
 | N6 | Note | "(11 in extended darkness)" unclear | **Fixed** |
 | N7 | Note | MED4 darkness columns may confuse | **Fixed:** caption clause |
 | N8 | Note | "Genes in each strain" lacks a lead-in | **Fixed** |
+
+## Pass 3 (final: Abstract, Discussion, Fig. 4, Supplementary Discussion; commit ec6ab4b), 2026-12-07
+
+A fresh critic checked the new parts against the data, the plan and the decisions log. Its counts all checked out, including the urea counterfactual, which it recomputed. It found no Blockers, 9 Concerns and 8 Notes, all fixed in wording or figure labels.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| C1 | Concern | Abstract: "slower growth does not explain the response" is causal | **Fixed:** "not simply a sign of slower growth" |
+| C2 | Concern | "Copy number did not explain" reverted from "alone"; it is post hoc | **Fixed:** "alone" everywhere; marked descriptive |
+| C3 | Concern | "Carried by" stated as fact; the pooled ratio hides that the NATL strains barely rose | **Fixed:** "descriptively … mainly"; NATL strains stated in the Discussion |
+| C4 | Concern | "Expanded … narrower role" reads as an untested evolutionary claim | **Fixed:** "One interpretation, not tested here …"; "other, perhaps specialised, roles" |
+| C5 | Concern | The urea dependence had disappeared (without darkness, p = 0.049 had hli not risen with urea) | **Fixed:** restored in Results, computed by `evaluation/scripts/10_urea_counterfactual.py`; urea as possible mild N limitation added to the Discussion and caveats |
+| C6 | Concern | Abstract and table lead with post-hoc counts; the pooled 30%/11% labelled planned | **Fixed:** the Abstract gives both p values and marks darkness as set aside after the results; the table leads with the planned counts and labels the pooled shares exploratory |
+| C7 | Concern | Fig. 4 shows salt as two kinds; the Abstract omits NATL1A | **Fixed:** salt "in one of two strains"; Fig. 4 shows one salt box |
+| C8 | Concern | The urea arrow merged into the stress flow | **Fixed:** separate dashed arrow; bars labelled stress-only |
+| C9 | Concern | Caveats missing or not tied to findings (salt one time point, no markers for salt or plastic, positive-control sensitivity, urea, identical copies); "did stress the cells" overclaimed | **Fixed:** caveats grouped by the finding they limit; Results sentence limited to the experiments with markers |
+| N1 | Note | AS9601 statement embellished | **Fixed:** quotes "many of the highly expressed genes", direction not stated |
+| N2 | Note | Independent MED4 publications agree with the Prochlorococcus-specific pattern | Recorded; outside the scope "outside MED4" |
+| N3 | Note | The MED4 summary omits the iron divergence and two consistent rows; "test" too strong | **Fixed** |
+| N4 | Note | Two tables numbered 1 | **Fixed:** the findings table is unnumbered ("Summary of findings") |
+| N5 | Note | Stale pointer to the Discussion | **Fixed** |
+| N6 | Note | Abstract states the MED4 result as fact | **Fixed:** "an earlier, exploratory analysis … suggested" |
+| N7 | Note | Title and Question promise light | **Fixed:** researcher chose title B; Question states that light is only via the MED4 control |
+| N8 | Note | Ribosomal row label | **Fixed:** "description added before the hli results" |

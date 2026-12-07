@@ -62,4 +62,26 @@ A10–A14, in `decisions_log.md`.
 
 ## Decide-gate checklist
 
-(to be filled at decide)
+- **QC gate**
+  - Every exploratory recomputation reproduces the approved values before changing anything (scripts 06–10 assert).
+  - MED4 genome table: reproduces all 253 MED4 hli cells.
+  - Figures pass the print check, and reruns are byte-identical.
+  - Critical review, three passes (`critical_review.md`):
+    - pass 1: 0 Blockers / 6 Concerns;
+    - pass 2: 0 / 4;
+    - pass 3: 0 / 9.
+    All findings were fixed or recorded.
+- **Outputs**
+  - `evaluation/scripts/01–10`.
+  - `evaluation/data/`: literature, MED4 claims and verdicts, explore_*, wd_*, fig_nodark_*, MED4 genome baseline, urea counterfactual.
+  - Figs E1 (now Supplementary Fig. S4) and E2 (now Supplementary Fig. S5).
+  - In `paper.md`: Abstract, Discussion, Supplementary Discussion, and the revised Results and figures without NATL2A darkness.
+- **Researcher requests during the milestone** (A11–A19):
+  - the MED4 question reframed;
+  - the "both directions" dig;
+  - figures;
+  - darkness taken out;
+  - the MED4 genome table;
+  - the narrative Discussion and Fig. 4;
+  - the title.
+- **External source:** Biller et al. 2018 (paper and Table S4A), used at the researcher's direction and labelled as from the paper.
