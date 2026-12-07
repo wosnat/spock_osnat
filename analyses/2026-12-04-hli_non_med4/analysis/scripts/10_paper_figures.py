@@ -870,18 +870,20 @@ for b, (m, cols) in BLOCKS.items():
         x += 1
     x += 0.7
 XMAX = max(XPOS.values())
-ROW4 = 0.21
+ROW4 = 0.19
 rows4 = rows_c
 N4 = len(rows4)
 TOP4 = 0.46 + 0.98            # legend strip + block labels + rotated column labels
 # panel c (breadth x stress summary) sits under panels a and b
-BS_ROWS = [("target", "pro_only", None), ("target", "pro_only", "core"), ("target", "pro_only", "accessory"),
-           ("target", "shared", None), ("MED4", "pro_only", None), ("MED4", "pro_only", "core"),
-           ("MED4", "pro_only", "accessory"), ("MED4", "shared", None)]
-C4_ROW = 0.18
-C4_H = len(BS_ROWS) * C4_ROW + 0.12
+# rows: ("H", heading) or (block, breadth, subset); blocks: target pooled, MIT9313 alone, MED4 pooled
+BS_ROWS = [("H", "Target strains, pooled"), ("target", "pro_only", None), ("target", "pro_only", "core"),
+           ("target", "pro_only", "accessory"), ("target", "shared", None),
+           ("H", "MIT9313 only (both kinds of unit)"), ("MIT9313", "pro_only", None), ("MIT9313", "shared", None),
+           ("H", "MED4 reference"), ("MED4", "pro_only", None), ("MED4", "shared", None)]
+C4_ROW = 0.16
+C4_H = len(BS_ROWS) * C4_ROW + 0.34
 C4_BOT = 0.55
-BOT4 = C4_BOT + C4_H + 0.90
+BOT4 = C4_BOT + C4_H + 0.78
 fig4_h = TOP4 + N4 * ROW4 + BOT4
 fig = figure(fig4_h)
 M_L, UNIT = 1.80, 0.215
@@ -976,41 +978,104 @@ fig.legend(handles=[Patch(color=UP, label="share up (a)"), Patch(color=DOWN, lab
            loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig4_h), ncol=3, frameon=False,
            handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
 # ---- panel c: Prochlorococcus-only vs shared, stress vs not stress (same cell rule as panel b)
-ROLE = {"target": "target", "MED4": "reference_MED4"}
+gg = gu[gu.group_id.notna() & gu.breadth.isin(["pro_only", "shared"])]
+gg = gg.assign(strain=gg.organism.str.split(" ").str[1])
+
+
+def bsel(role, breadth, subset=None, cls=None, strain=None, unit=None, drop_unit=None):
+    d_ = gg[(gg.role == role) & (gg.breadth == breadth)]
+    if subset:
+        d_ = d_[d_.core_or_accessory == subset]
+    if cls:
+        d_ = d_[d_["class"] == cls]
+    if strain:
+        d_ = d_[d_.strain == strain]
+    if unit:
+        d_ = d_[d_.unit_id == unit]
+    if drop_unit:
+        d_ = d_[d_.unit_id != drop_unit]
+    return d_
+
+
+SIDES = (("stress", "stress"), ("not stress", "not_stress"))
+SUBS = (("pro_only", None), ("pro_only", "core"), ("pro_only", "accessory"), ("shared", None))
 bs_rows = []
-for fam_, br_, sub_ in BS_ROWS:
-    for side, cls in (("stress", "stress"), ("not stress", "not_stress")):
-        d_ = gu[(gu.role == ROLE[fam_]) & (gu.breadth == br_) & (gu["class"] == cls) & gu.group_id.notna()]
-        if sub_:
-            d_ = d_[d_.core_or_accessory == sub_]
-        bs_rows.append(dict(block=fam_, breadth=br_, subset=sub_ or "all", side=side, **tally(d_)))
+for role, block in (("target", "target"), ("reference_MED4", "MED4")):
+    for br_, sub_ in SUBS:
+        for side, cls in SIDES:
+            bs_rows.append(dict(scope="pooled", block=block, strain="all", breadth=br_, subset=sub_ or "all", side=side,
+                                **tally(bsel(role, br_, sub_, cls))))
+for st_ in sorted(gg[gg.role == "target"].strain.unique()):
+    for br_, sub_ in SUBS:
+        for side, cls in SIDES:
+            d_ = bsel("target", br_, sub_, cls, strain=st_)
+            if len(d_):
+                bs_rows.append(dict(scope="per strain", block="target", strain=st_, breadth=br_, subset=sub_ or "all",
+                                    side=side, **tally(d_)))
+CD = "MED4_constant_dark"
+for br_, sub_ in SUBS:
+    bs_rows.append(dict(scope="MED4 without constant dark", block="MED4", strain="MED4", breadth=br_,
+                        subset=sub_ or "all", side="stress", **tally(bsel("reference_MED4", br_, sub_, "stress", drop_unit=CD))))
+    bs_rows.append(dict(scope="MED4 constant dark only", block="MED4", strain="MED4", breadth=br_, subset=sub_ or "all",
+                        side="stress", **tally(bsel("reference_MED4", br_, sub_, "stress", unit=CD))))
+    for u_ in sorted(gg[(gg.role == "reference_MED4") & (gg["class"] == "not_stress")].unit_id.unique()):
+        bs_rows.append(dict(scope=f"MED4 per unit: {u_}", block="MED4", strain="MED4", breadth=br_, subset=sub_ or "all",
+                            side="not stress", **tally(bsel("reference_MED4", br_, sub_, "not_stress", unit=u_))))
 bs = pd.DataFrame(bs_rows)
-# reconcile the target values with the per-group sums of og_stress_summary.csv (panel b rows)
+# reconcile: target pooled = per-group sums in og_stress_summary.csv (panel b); per-strain rows sum to pooled
 pbs = og[og.panel == "b"].copy()
 pbs["side"] = np.where(pbs.column == "not stress", "not stress", "stress")
 TAGSETS = {("pro_only", "all"): {"core", "accessory"}, ("pro_only", "core"): {"core"},
            ("pro_only", "accessory"): {"accessory"}, ("shared", "all"): {"shared"}}
-for _, r in bs[bs.block == "target"].iterrows():
+for _, r in bs[(bs.scope == "pooled") & (bs.block == "target")].iterrows():
     ref = pbs[pbs.tag.isin(TAGSETS[(r.breadth, r.subset)]) & (pbs.side == r.side)]
     assert (int(ref.n_cells.sum()), int(ref.n_up.sum()), int(ref.n_mixed.sum())) == (r.n_cells, r.n_up, r.n_mixed), r
-# MED4 totals reconcile with og panel-a MED4 cells (grouped genes; all MED4 hli genes are grouped)
-assert bs[(bs.block == "MED4") & (bs.subset == "all")].n_cells.sum() == og[(og.panel == "a") & (og.block == "MED4")].n_cells.sum()
+    per = bs[(bs.scope == "per strain") & (bs.breadth == r.breadth) & (bs.subset == r.subset) & (bs.side == r.side)]
+    assert (per.n_cells.sum(), per.n_up.sum(), per.n_mixed.sum()) == (r.n_cells, r.n_up, r.n_mixed), r
+med_pool = bs[(bs.scope == "pooled") & (bs.block == "MED4")].set_index(["breadth", "subset", "side"])
+for _, r in bs[bs.scope == "MED4 without constant dark"].iterrows():
+    cd_ = bs[(bs.scope == "MED4 constant dark only") & (bs.breadth == r.breadth) & (bs.subset == r.subset)].iloc[0]
+    assert r.n_cells + cd_.n_cells == med_pool.loc[(r.breadth, r.subset, "stress"), "n_cells"]
+for (br_, sub_), g_ in bs[bs.scope.str.startswith("MED4 per unit")].groupby(["breadth", "subset"]):
+    assert g_.n_cells.sum() == med_pool.loc[(br_, sub_, "not stress"), "n_cells"]
+assert bs[(bs.scope == "pooled") & (bs.block == "MED4") & (bs.subset == "all")].n_cells.sum() == \
+    og[(og.panel == "a") & (og.block == "MED4")].n_cells.sum()
 bs.to_csv(D / "breadth_stress_summary.csv", index=False, encoding="utf-8")
 bs = read(D / "breadth_stress_summary.csv")
 bs["subset"] = bs.subset.fillna("all")
+
+
+def bs_get(block, br_, sub_):
+    if block == "MIT9313":
+        q_ = bs[(bs.scope == "per strain") & (bs.strain == "MIT9313")]
+    else:
+        q_ = bs[(bs.scope == "pooled") & (bs.block == block)]
+    return q_[(q_.breadth == br_) & (q_.subset == (sub_ or "all"))].set_index("side")
+
+
+blf = read(D / "og_stress_baseline.csv")
+GLINE = {"target": blf[blf.scope == "pooled"].set_index("side").share_up,
+         "MIT9313": blf[(blf.scope == "per strain") & (blf.strain == "MIT9313")].set_index("side").share_up}
 C4_L, C4_W = B_L, B_W  # same x scale and width as panel b
-axs = axes_at(fig, C4_L, C4_BOT, C4_W, len(BS_ROWS) * C4_ROW)
-axs.set_ylim(len(BS_ROWS) - 0.5, -0.5)
+NR = len(BS_ROWS)
+axs = axes_at(fig, C4_L, C4_BOT, C4_W, NR * C4_ROW)
+axs.set_ylim(NR - 0.5, -0.5)
 axs.set_xlim(-0.08, 1.07)
 for xv in (0.25, 0.5, 0.75, 1):
     axs.axvline(xv, color=RULE, lw=0.5, zorder=0)
-n_t = sum(1 for f_, _, _ in BS_ROWS if f_ == "target")
-for side, ls in (("stress", "-"), ("not stress", (0, (3, 2)))):  # target genome lines, target rows only
-    axs.plot([bl[side]] * 2, [-0.5, n_t - 0.5], color=MUTED, lw=0.8, ls=ls, zorder=0.5)
-axs.axhline(n_t - 0.5, color=INK, lw=1.4, xmin=-1.9, clip_on=False)
 NAME = {"pro_only": f"{PRO}-only", "shared": "shared"}
-for i, (fam_, br_, sub_) in enumerate(BS_ROWS):
-    sel = bs[(bs.block == fam_) & (bs.breadth == br_) & (bs.subset == (sub_ or "all"))].set_index("side")
+X_LAB, X_SH, X_NS, X_NN = C4_L - 1.62, C4_L - 1.55, C4_L - 0.82, C4_L - 0.42
+blocks_y = {}
+for i, row in enumerate(BS_ROWS):
+    yy = (C4_BOT + NR * C4_ROW * (1 - (i + 0.5) / NR)) / fig4_h
+    if row[0] == "H":
+        fig.text(0.30 / W, yy, row[1], ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+        if i > 0:
+            axs.axhline(i - 0.5, color=INK, lw=1.4, xmin=-4.2, clip_on=False)
+        continue
+    block, br_, sub_ = row
+    blocks_y.setdefault(block, []).append(i)
+    sel = bs_get(block, br_, sub_)
     st_v, ns_v = sel.loc["stress"], sel.loc["not stress"]
     if ns_v.n_cells and st_v.n_cells:
         axs.plot([st_v.share_up, ns_v.share_up], [i, i], color=RULE, lw=1.0, zorder=1)
@@ -1018,26 +1083,32 @@ for i, (fam_, br_, sub_) in enumerate(BS_ROWS):
         axs.scatter([ns_v.share_up], [i], s=62, facecolor="white", edgecolor=INK, lw=1.0, zorder=3)
     if st_v.n_cells:
         axs.scatter([st_v.share_up], [i], s=16, color=INK, lw=0, zorder=4)
-    yy = (C4_BOT + len(BS_ROWS) * C4_ROW * (1 - (i + 0.5) / len(BS_ROWS))) / fig4_h
-    lab = (("MED4 · " if fam_ == "MED4" else "target · ") + NAME[br_]) if not sub_ else f"   {sub_}"
-    fig.text((C4_L - 1.05) / W, yy, lab, ha="right", va="center", fontsize=FS, color=INK if not sub_ else MUTED)
-    fig.text((C4_L - 0.95) / W, yy, f"{int(st_v.n_cells)}", ha="left", va="center", fontsize=FS, color=INK)
-    fig.text((C4_L - 0.50) / W, yy, f"{int(ns_v.n_cells)}", ha="left", va="center", fontsize=FS, color=INK)
-hy4 = (C4_BOT + len(BS_ROWS) * C4_ROW + 0.04) / fig4_h
-fig.text((C4_L - 0.95) / W, hy4, "n\nstress", linespacing=1.0, ha="left", va="bottom", fontsize=FS, color=MUTED)
-fig.text((C4_L - 0.50) / W, hy4, "n not\nstress", linespacing=1.0, ha="left", va="bottom", fontsize=FS, color=MUTED)
-fig.text(0.30 / W, hy4, f"{PRO}-only vs shared {HLI} genes, stress vs not stress", ha="left", va="bottom",
-         fontsize=FS, fontweight="bold", color=INK)
+    lab = NAME[br_] if not sub_ else f"   {sub_}"
+    fig.text(X_LAB / W, yy, lab, ha="right", va="center", fontsize=FS, color=INK if not sub_ else MUTED)
+    fig.text(X_SH / W, yy, f"{st_v.share_up:.2f} / {ns_v.share_up:.2f}", ha="left", va="center", fontsize=FS,
+             color=INK)
+    fig.text(X_NS / W, yy, f"{int(st_v.n_cells)}", ha="left", va="center", fontsize=FS, color=INK)
+    fig.text(X_NN / W, yy, f"{int(ns_v.n_cells)}", ha="left", va="center", fontsize=FS, color=INK)
+for block, ys in blocks_y.items():  # genome lines where a baseline exists (target pooled, MIT9313)
+    if block in GLINE:
+        for side, ls in (("stress", "-"), ("not stress", (0, (3, 2)))):
+            axs.plot([GLINE[block][side]] * 2, [min(ys) - 0.5, max(ys) + 0.5], color=MUTED, lw=0.8, ls=ls, zorder=0.5)
+hy4 = (C4_BOT + NR * C4_ROW + 0.04) / fig4_h
+fig.text(X_SH / W, hy4, "share up\nstress / not", ha="left", va="bottom", fontsize=FS, color=MUTED, linespacing=1.0)
+fig.text(X_NS / W, hy4, "n\nstress", ha="left", va="bottom", fontsize=FS, color=MUTED, linespacing=1.0)
+fig.text(X_NN / W, hy4, "n not\nstress", ha="left", va="bottom", fontsize=FS, color=MUTED, linespacing=1.0)
+fig.text(0.30 / W, hy4 + 0.30 / fig4_h, f"{PRO}-only vs shared {HLI} genes, stress vs not stress", ha="left",
+         va="bottom", fontsize=FS, fontweight="bold", color=INK)
 axs.set_yticks([])
 axs.set_xticks([0, 0.5, 1])
 axs.set_xticklabels(["0", "0.5", "1"])
 axs.set_xlabel("share of gene × unit\ncells up", linespacing=1.1)
 clean_spines(axs, keep=("bottom",))
-panel_letter(fig, 0.02, fig4_h - hy4 * fig4_h - 0.18, "c")
+panel_letter(fig, 0.02, fig4_h - hy4 * fig4_h - 0.42, "c")
 save_paper_figure(fig, PF / "fig4")  # ortholog groups
 checks.append("breadth_stress_summary.csv:\n  " + "\n  ".join(
-    f"{r.block} {r.breadth} {r.subset} {r.side}: {r.share_up:.3f} (n={r.n_cells}; up {r.n_up}, mixed {r.n_mixed})"
-    if r.n_cells else f"{r.block} {r.breadth} {r.subset} {r.side}: no cells" for _, r in bs.iterrows()))
+    f"{r.scope} | {r.block} {r.strain} {r.breadth} {r.subset} {r.side}: "
+    + (f"{r.share_up:.3f} ({r.n_up + r.n_mixed}/{r.n_cells})" if r.n_cells else "no cells") for _, r in bs.iterrows()))
 cmp_rows = []
 for g in GROUPS3:
     st_ = pb[(pb.group == g) & (pb.column == "stress (all kinds)")]
@@ -1168,11 +1239,14 @@ for j, uid in enumerate(COND_ORDER):
     for d_, sign, colr in (("up", 1, UP), ("down", -1, DOWN)):
         r = ctl[(ctl.unit_id == uid) & (ctl.direction == d_)].iloc[0]
         f = r.k_hli_changed / r.n_hli_in_background
-        tst = bool(up_rows.loc[uid, "testable"])
-        if r.k_hli_changed == 0:
+        tst = bool(r.testable)  # testability per direction
+        if not tst:  # not testable: outlined, hatched bar if anything changed; nothing otherwise
+            if r.k_hli_changed > 0:
+                axc_.bar(j, sign * f, width=0.5, facecolor="white", edgecolor=INK, lw=0.6, hatch="////")
+        elif r.k_hli_changed == 0:
             axc_.bar(j, sign * 0.03, width=0.5, color=ZERO, lw=0)
         else:
-            axc_.bar(j, sign * f, width=0.5, color=colr if tst else NC, lw=0)
+            axc_.bar(j, sign * f, width=0.5, color=colr, lw=0)
     ru = up_rows.loc[uid]
     sub = (f"q = {sci(ru.bh_q)}" if ru.testable else
            f"not testable\n({int(ru.n_changed)} genes up,\n{int(ru.k_hli_changed)} {HLI})")
@@ -1284,8 +1358,9 @@ for i, (sname, slab) in enumerate(C_SETS):
                                      lw=0))
 fig.legend(handles=[Patch(color=UP, label="up"), Patch(color=DOWN, label="down"),
                     Patch(color=NC, label="not changed (b)"),
-                    Patch(facecolor="white", edgecolor=INK, lw=0.6, label="not measured (b)")],
-           loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig_h1), ncol=4, frameon=False,
+                    Patch(facecolor="white", edgecolor=INK, lw=0.6, label="not measured (b)"),
+                    Patch(facecolor="white", edgecolor=INK, lw=0.6, hatch="////", label="not testable (a)")],
+           loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig_h1), ncol=5, frameon=False,
            handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
 save_paper_figure(fig, PF / "fig1")  # the methods checks
 checks.append(f"Fig 1 (controls, {fig_h1:.2f} in tall): positive control testable {v_test} of {n_cond}, up {v_up}, "

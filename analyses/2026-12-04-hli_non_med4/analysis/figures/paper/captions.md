@@ -7,9 +7,9 @@ Figures made by `analysis/scripts/10_paper_figures.py` from `analysis/data/` (an
 **The three methods checks: the positive control, the stress-marker checks, and the comparison gene sets in the target units.**
 
 **(a) Positive control.** MED4, 45 min of light after dark (microarray), four conditions: blue light, white light at 13 µmol photons m⁻² s⁻¹, white light at 55 µmol photons m⁻² s⁻¹ and red light.
-- **Bars:** the share of the 23 MED4 *hli* genes in the background that were changed. Up is orange above zero, down is blue below zero. A grey tick at zero is a testable direction with no *hli* gene changed.
+- **Bars:** the share of the 23 MED4 *hli* genes in the background that were changed. Up is orange above zero, down is blue below zero. A grey tick at zero is a testable direction with no *hli* gene changed. Testability is read per direction: a direction that is not testable and has no change is left blank (white 13 down, red down).
 - **Labels:** each condition carries its corrected q value for the up direction (Benjamini–Hochberg over the testable conditions).
-- **Red light:** not testable, because only 7 genes were induced in total, 2 of them *hli*. Its bars are grey.
+- **Red light:** not testable, because only 7 genes were induced in total, 2 of them *hli*. Its up bar is drawn as a hatched outline, labelled not testable.
 - **Rule and result:** the pre-specified rule required at least 3 testable conditions and at least 3 of them up. 3 of the 4 conditions were testable and all 3 were up, so the control passed.
 - **Not shown:** DCMU and green light were reported beside the check and are not part of it.
 - **Source:** `methods/data/control_med4_light_onset.csv`.
@@ -101,21 +101,16 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 - No p-values were computed for this figure; it is descriptive.
 
 **(c) *Prochlorococcus*-only vs shared.** The same share as in panel b (up plus mixed, over measured gene × unit cells in testable units), pooled over all *hli* genes of each breadth class. Ungrouped genes are left out.
-- **Rows:** target strains first: *Prochlorococcus*-only, its core and accessory sub-rows, and shared. Then, below a heavy divider, the same rows for the MED4 reference.
-- **Markers:** filled dot = stress units, larger open ring = not-stress units, as in panel b. n (cells) for each side is printed to the left.
-- **Target values:**
-  - *Prochlorococcus*-only: 0.41 under stress (n = 155) and 0.19 under not stress (n = 37);
-  - core: 0.50 (46) and 0.21 (19);
-  - accessory: 0.38 (109) and 0.17 (18);
-  - shared: 0.16 (32) and 0.13 (24).
-- **MED4 values:**
-  - *Prochlorococcus*-only: 0.38 (144) and 0.46 (24);
-  - core: 0.43 (58) and 0.64 (11);
-  - accessory: 0.35 (86) and 0.31 (13);
-  - shared: 0.17 (36) and 0 (8).
-- **Genome lines:** the vertical lines in the target rows are the pooled non-*hli* genome shares from panel b. No genome baseline was computed for MED4.
-- **Limit:** for the target strains, the not-stress cells, shared and *Prochlorococcus*-only alike, come from MIT9301, MIT9303 and MIT9313 only.
-- **Data:** values in `analysis/data/breadth_stress_summary.csv`. Descriptive only; no p-values.
+- **Markers:** filled dot = stress units, larger open ring = not-stress units, as in panel b. Each row also prints the two shares (stress / not stress) and n (cells) for each side.
+- **Three blocks, divided:**
+  - **Target strains, pooled:** *Prochlorococcus*-only 0.41 (n = 155) under stress and 0.19 (n = 37) under not stress; its core sub-row 0.50 (46) and 0.21 (19); its accessory sub-row 0.38 (109) and 0.17 (18); shared 0.16 (32) and 0.12 (24).
+  - **MIT9313 only:** the one target strain with both stress and not-stress units. *Prochlorococcus*-only 0.40 (6 of 15) and 0.30 (6 of 20); shared 0.17 (2 of 12) and 0.06 (1 of 16).
+  - **MED4 reference:** *Prochlorococcus*-only 0.38 (144) and 0.46 (24); shared 0.17 (36) and 0 (8).
+- **Different strains on the two sides:** the pooled target stress side comes mostly from AS9601, MIT9312, NATL1A and NATL2A. The not-stress side comes only from MIT9301, MIT9303 and MIT9313. The pooled contrast is therefore mostly between strains; the MIT9313 rows compare the same strain.
+- **MED4 constant dark:** MED4 stress includes constant dark under the either-direction rule, although up was not testable there. It adds 19 *Prochlorococcus*-only and 4 shared cells, none of them up. Without it, MED4 stress is 0.44 (55 of 125) for *Prochlorococcus*-only and 0.19 (6 of 32) for shared.
+- **MED4 not stress, per unit:** *Prochlorococcus*-only is 9 of 13 under alternative N sources and 2 of 11 in coculture.
+- **Genome lines:** vertical lines give the non-*hli* genome shares for the same cells (solid stress, dashed not stress): pooled target strains, 0.078 and 0.037; MIT9313, 0.020 and 0.042. No genome baseline was computed for MED4.
+- **Data:** values, per-strain rows, MED4 without constant dark and MED4 per-unit rows are in `analysis/data/breadth_stress_summary.csv` (column `scope`). MED4 core and accessory sub-rows are in the file, not drawn. Descriptive only; no p-values.
 
 **Kinds and strains.** Kinds are largely tied to single strains. Of the 6 kinds shown for the target strains, 4 come from one strain each: darkness from NATL2A; nitrogen, iron and phosphorus from MIT9313. Salt (AS9601, NATL1A) and plastic leachate (MIT9312, NATL2A) each come from two strains. A column therefore mostly reflects one strain's experiment, and a group present in only some strains can have no gene in a column.
 

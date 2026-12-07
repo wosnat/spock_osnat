@@ -129,3 +129,15 @@ A fresh critic checked script 11 against 06: same kept time points, call rule an
 | 4 | Note | Pooled line understates the bar for groups in high-share strains. The critic's unit-matched recomputation leaves every count unchanged (19 of 22; 8 of 16) | Recorded; not claimed in the paper (no script in the analysis computes it) |
 | 5 | Note | Nothing presented as a test | Verified |
 | 6 | Note | Script 11 gene universe = every Gene node, which slightly enlarges denominators in significant-only tables; same rule as 06, documented | Recorded |
+
+## Delta pass (controls Fig. 1, renumbering, Fig. 4c), 2026-12-07
+
+A fresh critic checked every Fig. 1 value (all 70 panel-c cells, every marker colour), the renumbering (fig2/fig3 byte-identical to the old fig1/fig2, and every reference maps N → N+1), the corrected Methods-checks sentences, and all 16 rows of `breadth_stress_summary.csv`. It found no Blockers, 2 Concerns and 3 Notes.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | The pooled target stress vs not-stress gap in Fig. 4c is mostly a difference between strains. Within MIT9313, the only strain with both kinds of unit: Pro-only 0.40 vs 0.30, shared 0.17 vs 0.06 | **Fixed:** MIT9313-only rows in Fig. 4c, per-strain rows in the CSV, paragraph and caption say so |
+| 2 | Concern | MED4 stress side includes constant dark (up not testable; 23 cells, 0 up), not disclosed for 4c. Without it: Pro-only 0.44, shared 0.19. The MED4 not-stress up cells come mostly from N_source (9/13 vs coculture 2/11) | **Fixed:** disclosed; values without constant dark and per-unit not-stress counts in the CSV and paragraph |
+| 3 | Note | Fig. 1a: grey zero ticks drawn on not-testable down directions; grey red-light bar clashes with panel b "not changed" | **Fixed** |
+| 4 | Note | "Core and accessory behaved alike" is generous (0.50 vs 0.38) | **Fixed:** wording |
+| 5 | Note | Near-overlapping markers in Fig. 4c | **Fixed:** shares printed beside rows |
