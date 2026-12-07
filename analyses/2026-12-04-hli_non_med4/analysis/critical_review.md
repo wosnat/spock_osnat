@@ -116,3 +116,16 @@ A fresh critic recomputed `og_stress_summary.csv` from `gene_unit_cells.csv` (24
 | 5 | Note | CK_00002661 "1.00" is 1 of 1 cell, n not given | **Fixed:** n added |
 | 6 | Note | "mixed counts as up, as in the gene score" is loose | **Fixed:** caption wording |
 | 7 | Note | thin grey "measured, no call" line may fade in print | **Fixed:** heavier line |
+
+## Delta pass (genome baseline, script 11, rewritten Fig. 3 paragraph), 2026-12-07
+
+A fresh critic checked script 11 against 06: same kept time points, call rule and cell rule, and a real assert reproducing all 257 hli cells. It recomputed `og_stress_baseline.csv`, checked every paragraph number, and confirmed the ≠ marks sit on the 7 non-overlapping rows. It found no Blockers, 2 Concerns and 4 Notes.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | "4 of the 11" groups with non-overlapping strains should be 5 (CK_00002332, 00002168, 00043616, 00003421, 00003510) | **Fixed:** "5 of the 11 … only 6 of the 11 compare the same strains" |
+| 2 | Concern | "About twice as often under stress" comes from the strain mix: 67% of not-stress cells are MIT9313, and within MIT9313 the genome goes the other way (stress 0.020, not stress 0.042) | **Fixed:** sentence replaced with the strain mix and the within-MIT9313 reversal |
+| 3 | Note | 0.038 in the paper vs 0.037 in the caption; the true value is 0.0375 | **Fixed:** 0.037 |
+| 4 | Note | Pooled line understates the bar for groups in high-share strains. The critic's unit-matched recomputation leaves every count unchanged (19 of 22; 8 of 16) | Recorded; not claimed in the paper (no script in the analysis computes it) |
+| 5 | Note | Nothing presented as a test | Verified |
+| 6 | Note | Script 11 gene universe = every Gene node, which slightly enlarges denominators in significant-only tables; same rule as 06, documented | Recorded |
