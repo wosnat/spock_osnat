@@ -80,43 +80,17 @@ Whether these genes respond to stress specifically is less clear. They also rose
 
 ## Discussion
 
-### What we found
+*hli* genes are best known for rising when *Prochlorococcus* is exposed to high light. We asked whether, in strains other than MED4, they also respond to other stresses. They do: as a set, *hli* genes rose under salt, nitrogen deprivation and plastic leachate, in four strains and three studies, while they did not rise under iron or phosphate starvation (Fig. 4). Together with the earlier MED4 analysis, which found *hli* induced by several stresses as well as by light, this points to a family that responds broadly, not to light alone.
 
-Table 1. Main findings, and whether each was tested as planned or found later.
+The response does not look like a simple by-product of slower growth. Only the rise under nitrogen deprivation came with lower ribosomal-protein expression, the usual sign of slowing growth; the rises under salt and plastic leachate did not, although growth may still have been affected. One possible common thread, which these data cannot test, is that many stresses reduce how much of the absorbed light energy a cell can use, so that proteins that help cope with excess light become useful even when the light itself has not changed.
 
-| Finding | Result | Status |
-|---|---|---|
-| *hli* genes rise as a set under several kinds of stress | Salt, nitrogen deprivation and plastic leachate (3 of 5 kinds); not iron or phosphate | Tested as planned |
-| The rise is specific to stress | Not shown (4 of 7 against 1 of 6, p = 0.18) | Tested as planned; weak test |
-| Extended darkness can be read as a stress response | No: a response cannot be told from the controls' daily cycle | Found after the results |
-| A rise comes with lower ribosomal-protein expression | Only under nitrogen deprivation | Planned description |
-| *Prochlorococcus*-specific *hli* genes respond more than conserved ones | 30% against 11% (all other genes 5.8%) | Planned description |
-| Copy number explains the difference | No: single-copy *Prochlorococcus*-specific genes also rose more often | Exploratory |
+The response is carried by the *hli* genes found only in *Prochlorococcus*. These rose about five times as often as genes in general, while the four conserved genes, shared with *Synechococcus* and *Cyanobium*, rose about twice as often and only in a few cases; MED4 shows the same order. The earlier MED4 analysis linked the response to multi-copy genes, but copy number does not explain the difference here: single-copy *Prochlorococcus*-specific genes also rose more often than the conserved genes, which are single-copy too. A simple reading is that the expanded *Prochlorococcus*-specific part of the family took on a broad stress role, while the conserved genes keep a narrower one; the numbers behind this are small, and it remains a description, not a tested result (Supplementary Discussion).
 
-### What it means
+Two parts of the question remain open. First, we could not show that the response is specific to stress: *hli* also rose when MIT9313 grew on urea, and with only seven stress and six not-stress experiments, mostly one strain each, only a large difference could have been detected. Second, light itself could not be addressed outside MED4. The one experiment that changed the light, extended darkness in NATL2A, compared dark cells with controls sampled in their light period whose *hli* genes cycle daily, so a response could not be separated from the controls' rhythm.
 
-1. **The *hli* response is not limited to light.** Outside MED4, *hli* genes rose under salt, nitrogen deprivation and plastic leachate, in four strains.
-2. **It is broad, but not shown to be specific to stress.** *hli* also rose on urea, and the test could only have detected a large difference.
-3. **It is not simply a sign of slower growth.** Only the nitrogen rise came with lower ribosomal-protein expression.
-4. ***Prochlorococcus*-specific *hli* genes carry the response.** They rose about five times as often as genes in general, conserved genes about twice as often. MED4 shows the same order (38% and 17%, against 14% for its other genes). Copy number alone does not explain it.
-5. **Light cannot be addressed outside MED4** in these data.
+Both gaps point to the experiments that would settle them: stress and matched not-stress conditions in the same strain, and light shifts in strains other than MED4, with controls sampled at the same point of the day. Comparing single-copy *Prochlorococcus*-specific and conserved *hli* genes in such experiments would test whether being *Prochlorococcus*-specific, rather than copy number, marks the stress-responsive genes. A detailed account of each finding, its comparison with the published studies and with the earlier MED4 analysis, and the limits of this study is given in the Supplementary Discussion.
 
-### Comparison with other studies
-
-**Studies in the knowledge graph.** Of the 60 publications in the knowledge graph, only the source studies of our data say anything about *hli* in these experiments, so agreement with them shows consistency, not independent support. They agree on salt in AS9601 (described as prominent among highly expressed genes), on nitrogen deprivation and alternative nitrogen sources in MIT9313 (among the most induced genes), and on the fall of *hli* in NATL2A grown with a heterotroph. For iron starvation in MIT9313 the source study gives no direction. No publication compares *Prochlorococcus*-specific and conserved *hli* genes outside MED4.
-
-**The earlier MED4 analysis.** An earlier analysis of MED4 concluded that *hli* genes respond to several stresses as well as to light, and that the responding genes are multi-copy genes found only in *Prochlorococcus*. The strains studied here, mostly measured in other studies, test those conclusions (Fig. 4). They extend the breadth of the response (salt, plastic leachate) and show that not every rise follows a fall in ribosomal proteins. They strengthen the conclusion that the responding genes are *Prochlorococcus*-specific, but weaken the link to copy number. Several results from the same studies in another strain are consistent (nitrogen deprivation, alternative nitrogen sources, iron re-addition), and conclusions that need light, CO₂, DCMU or phage experiments cannot be tested outside MED4. Overall, the other strains support the MED4 picture of a broad response carried by *Prochlorococcus*-specific genes, but not its link to copy number.
-
-![Fig. 4. What the strains other than MED4 add to the conclusions of the earlier MED4 analysis. Each row is one conclusion of the earlier analysis about hli genes, with the MED4 evidence, the evidence from the strains studied here, our verdict and how independent that evidence is. Strengthened: supported by planned results in other strains. Consistent: the same result in another strain from the same study. Extended: the conclusion holds and reaches further. Weakened: the evidence here points the other way. Can't tell: no suitable evidence. Fifteen of 31 conclusions are shown; the others have no matching evidence here or repeat a row.](evaluation/figures/figE2.png)
-
-### Caveats
-
-- **Kind of stress and strain cannot be separated**, because most kinds were measured in one strain.
-- **Few experiments.** Seven stress and six not-stress experiments give the stress comparison little power.
-- **Different platforms and thresholds.** Each study's own significance calls were used; some tests had to be approximate (Extended Methods).
-- **Darkness was set aside after the results**, on the source study's design; the planned answer was the same with it.
-- **The gene-level shares are pooled over strains** that respond at very different rates, rest on few cases, and the conserved side is four genes per strain.
-- **The copy-number and core-against-accessory breakdowns were made after the results** (Supplementary Fig. S4).
+![Fig. 4. Summary of the findings. Left, the conditions tested in strains other than MED4: stresses under which hli genes rose (salt, nitrogen deprivation, plastic leachate), stresses under which they did not (iron and phosphate starvation, low salinity), and the one not-stress condition under which they also rose (growth on urea); light was tested only in MED4, as a control. Middle, the hli family: Prochlorococcus-specific genes rose in 30% of gene–experiment pairs under stress, the four conserved genes in 11%, and all other genes in 5.8%. Right, the reading. Only the nitrogen-deprivation rise came with lower ribosomal-protein expression. NATL2A extended darkness is set aside (Supplementary Fig. S3).](analysis/figures/paper/fig4.png)
 
 ## References
 
@@ -223,6 +197,38 @@ In MED4, *Prochlorococcus*-specific genes rose about as often in its two not-str
 **Gene scores (Supplementary Fig. S2).** Averaged over the five strains, *Prochlorococcus*-specific genes scored 0.30 higher than conserved genes. For comparison, the same difference for all other genes, grouped the same way, was −0.020. The difference came mostly from AS9601 (0.65) and MIT9312 (0.60), each of which has one stress experiment with one or two time points. It was smaller in MIT9313 (0.15), NATL2A (0.06, plastic leachate only) and NATL1A (0.03). Seventeen of the 20 conserved genes scored 0. The figure for all other genes shows how large a difference to expect for genes in general; because those genes change less often overall, it is not an exact like-for-like comparison. Two other explanations remain open: the conserved groups may have specialised functions rather than being less stress-linked, and near-identical neighbouring copies can appear to change together because their transcripts are hard to tell apart.
 
 **Synechococcus (reference).** In *Synechococcus* only the four conserved groups were followed. In WH8102 the only stress experiment is phosphate stress, with two time points. One conserved gene rose at the early time point and fell at the late one, and the other three did not change. CC9311 has no stress experiment, so it is shown by copy number only.
+
+### Supplementary Discussion
+
+#### What we found
+
+Supplementary Table 1. Main findings, and whether each was tested as planned or found later.
+
+| Finding | Result | Status |
+|---|---|---|
+| *hli* genes rise as a set under several kinds of stress | Salt, nitrogen deprivation and plastic leachate (3 of 5 kinds); not iron or phosphate | Tested as planned |
+| The rise is specific to stress | Not shown (4 of 7 against 1 of 6, p = 0.18) | Tested as planned; weak test |
+| Extended darkness can be read as a stress response | No: a response cannot be told from the controls' daily cycle | Found after the results |
+| A rise comes with lower ribosomal-protein expression | Only under nitrogen deprivation | Planned description |
+| *Prochlorococcus*-specific *hli* genes respond more than conserved ones | 30% against 11% (all other genes 5.8%) | Planned description |
+| Copy number explains the difference | No: single-copy *Prochlorococcus*-specific genes also rose more often | Exploratory |
+
+#### Comparison with other studies
+
+**Studies in the knowledge graph.** Of the 60 publications in the knowledge graph, only the source studies of our data say anything about *hli* in these experiments, so agreement with them shows consistency, not independent support. They agree on salt in AS9601 (described as prominent among highly expressed genes), on nitrogen deprivation and alternative nitrogen sources in MIT9313 (among the most induced genes), and on the fall of *hli* in NATL2A grown with a heterotroph. For iron starvation in MIT9313 the source study gives no direction. No publication compares *Prochlorococcus*-specific and conserved *hli* genes outside MED4.
+
+**The earlier MED4 analysis.** An earlier analysis of MED4 concluded that *hli* genes respond to several stresses as well as to light, and that the responding genes are multi-copy genes found only in *Prochlorococcus*. The strains studied here, mostly measured in other studies, test those conclusions (Supplementary Fig. S5). They extend the breadth of the response (salt, plastic leachate) and show that not every rise follows a fall in ribosomal proteins. They strengthen the conclusion that the responding genes are *Prochlorococcus*-specific, but weaken the link to copy number. Several results from the same studies in another strain are consistent (nitrogen deprivation, alternative nitrogen sources, iron re-addition), and conclusions that need light, CO₂, DCMU or phage experiments cannot be tested outside MED4. Overall, the other strains support the MED4 picture of a broad response carried by *Prochlorococcus*-specific genes, but not its link to copy number.
+
+![Supplementary Fig. S5. What the strains other than MED4 add to the conclusions of the earlier MED4 analysis. Each row is one conclusion of the earlier analysis about hli genes, with the MED4 evidence, the evidence from the strains studied here, our verdict and how independent that evidence is. Strengthened: supported by planned results in other strains. Consistent: the same result in another strain from the same study. Extended: the conclusion holds and reaches further. Weakened: the evidence here points the other way. Can't tell: no suitable evidence. Fifteen of 31 conclusions are shown; the others have no matching evidence here or repeat a row.](evaluation/figures/figE2.png)
+
+#### Caveats
+
+- **Kind of stress and strain cannot be separated**, because most kinds were measured in one strain.
+- **Few experiments.** Seven stress and six not-stress experiments give the stress comparison little power.
+- **Different platforms and thresholds.** Each study's own significance calls were used; some tests had to be approximate (Extended Methods).
+- **Darkness was set aside after the results**, on the source study's design; the planned answer was the same with it.
+- **The gene-level shares are pooled over strains** that respond at very different rates, rest on few cases, and the conserved side is four genes per strain.
+- **The copy-number and core-against-accessory breakdowns were made after the results** (Supplementary Fig. S4).
 
 ### Supplementary Tables
 

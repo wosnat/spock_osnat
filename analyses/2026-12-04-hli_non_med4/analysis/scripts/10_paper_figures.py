@@ -1577,5 +1577,174 @@ checks.append(f"Fig S3: coculture up {ud.bh_q_up:.3g}, down {ud.bh_q_down:.3g}; 
               f"{sens.loc['up', 'check_q']:.3g} ({sens.loc['up', 'check_called']}), down "
               f"{sens.loc['down', 'check_q']:.3g} ({sens.loc['down', 'check_called']})")
 
+# ================================================================= Fig. 4: conceptual summary (schematic)
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Polygon as MPolygon  # noqa: E402
+# numbers read from the data
+bsn = read(EV / "fig_nodark_breadth_stress.csv")
+bsn["subset"] = bsn.subset.fillna("all")
+sel_ = bsn[(bsn.scope == "pooled") & (bsn.block == "target") & (bsn.side == "stress") & (bsn.subset == "all")]
+SH_SPEC = float(sel_[sel_.breadth == "pro_only"].share_up.item())
+SH_CONS = float(sel_[sel_.breadth == "shared"].share_up.item())
+gbn = read(EV / "fig_nodark_genome_baseline.csv")
+SH_GEN = float(gbn[(gbn.scope == "pooled") & (gbn.side == "stress")].share_up.item())
+P_ND = float(read(EV / "wd_fisher.csv").set_index("variant").loc["without NATL2A darkness", "p_one_sided"])
+w3c_ = read(EV / "wd_fig3c_rows.csv").set_index(["row", "variant"])
+assert np.isclose(SH_SPEC, w3c_.loc[("Prochlorococcus-specific", "without darkness"), "share_up"])
+assert np.isclose(SH_CONS, w3c_.loc[("conserved", "without darkness"), "share_up"])
+# the grouping of conditions agrees with the unit calls; urea carries the not-stress rise; ribosomal down only
+# beside nitrogen deprivation among the rises; the MED4 light control passed
+RAISED = ["AS9601_salt", "MIT9313_nitrogen", "MIT9312_plastic", "NATL2A_plastic"]
+NOT_RAISED = ["MIT9313_iron", "MIT9313_phosphorus", "NATL1A_salt"]
+cu_ = uc.set_index("unit_id")
+assert all(cu_.loc[u_, "called_up"] for u_ in RAISED + ["MIT9313_N_source"])
+assert not any(cu_.loc[u_, "called_up"] for u_ in NOT_RAISED)
+assert sorted(RAISED + NOT_RAISED) == NODARK_STRESS
+assert [x["unit_id"] for x in fisher["fragility"]["not_stress_units_called_up"]] == ["MIT9313_N_source"]
+assert "urea" in fisher["fragility"]["not_stress_units_called_up"][0]["experiment_carrying_up"]
+rib_up = ribu[(ribu.family == "target") & ribu.unit_id.isin(RAISED)]
+assert sorted(rib_up[truthy(rib_up.ribosomal_called_down)].unit_id) == ["MIT9313_nitrogen"]
+assert verdict == "pass"
+cons_copies = gs_all[(gs_all.fam == "target") & (gs_all.breadth == "shared")].copies_in_strain
+assert (cons_copies == 1).all()
+n_cons_groups = gs_all[(gs_all.fam == "target") & (gs_all.breadth == "shared")].group_id.nunique()
+
+
+def pct(x):
+    return f"{x * 100:.0f}%" if x >= 0.095 else f"{x * 100:.1f}%"
+
+
+F4_H = 4.70
+fig = figure(F4_H)
+ax4 = axes_at(fig, 0, 0, W, F4_H)
+ax4.set_xlim(0, W)
+ax4.set_ylim(0, F4_H)
+ax4.axis("off")
+
+
+def box(x, y, w, h, edge=MUTED, fill="white", lw=0.9, ls="-"):
+    ax4.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.05", facecolor=fill,
+                                 edgecolor=edge, lw=lw, ls=ls))
+
+
+def gene(x, y, w=0.17, h=0.10, fill="white"):
+    ax4.add_patch(MPolygon([(x, y), (x + w * 0.7, y), (x + w, y + h / 2), (x + w * 0.7, y + h), (x, y + h)],
+                           closed=True, facecolor=fill, edgecolor=INK, lw=0.6))
+
+
+def txt(x, y, s_, **kw):
+    kw.setdefault("fontsize", FS)
+    kw.setdefault("color", INK)
+    kw.setdefault("va", "center")
+    ax4.text(x, y, s_, **kw)
+
+
+# column headers
+TOPY = F4_H - 0.18
+for x_, t_ in ((0.10, "Conditions"), (2.80, f"{HLI} gene family"), (5.40, "Reading")):
+    txt(x_, TOPY, t_, fontweight="bold", va="top")
+# ---- column 1: conditions
+C1X, C1W, BH = 0.10, 2.20, 0.24
+rows_c1 = []  # (y centre, kind)
+y = TOPY - 0.42
+txt(C1X, y, f"Stresses that raised {HLI}", color=MUTED, va="bottom")
+y -= 0.06
+for lab in ("salt · AS9601", "nitrogen deprivation · MIT9313", "plastic leachate · MIT9312, NATL2A"):
+    y -= BH
+    box(C1X, y, C1W, BH - 0.04, edge=UP, lw=1.2)
+    txt(C1X + 0.08, y + (BH - 0.04) / 2, lab)
+    rows_c1.append((y + (BH - 0.04) / 2, "raised"))
+    if lab.startswith("nitrogen"):
+        y -= 0.30
+        txt(C1X + 0.16, y + 0.16, "with slower growth\n(ribosomal genes down)", color=MUTED, style="italic",
+            linespacing=1.05)
+y -= 0.30
+txt(C1X, y, f"Not stress, also raised {HLI}", color=MUTED, va="bottom")
+y -= 0.06 + BH
+box(C1X, y, C1W, BH - 0.04, edge=UP, lw=1.2)
+txt(C1X + 0.08, y + (BH - 0.04) / 2, "growth on urea · MIT9313")
+y_urea = y + (BH - 0.04) / 2
+rows_c1.append((y_urea, "raised"))
+y -= 0.30
+txt(C1X, y, "Stresses that did not", color=MUTED, va="bottom")
+y -= 0.06
+for lab in ("iron starvation · MIT9313", "phosphate starvation · MIT9313", "low salinity · NATL1A"):
+    y -= BH
+    box(C1X, y, C1W, BH - 0.04, edge=NC, lw=0.9)
+    txt(C1X + 0.08, y + (BH - 0.04) / 2, lab, color=MUTED)
+y -= 0.30
+txt(C1X, y, "Light (MED4 only)", color=MUTED, va="bottom")
+y -= 0.06 + BH
+box(C1X, y, C1W, BH - 0.04, edge=MUTED, lw=0.9, ls=(0, (3, 2)))
+txt(C1X + 0.08, y + (BH - 0.04) / 2, f"light onset · known {HLI} inducer", color=MUTED)
+y -= 0.24
+txt(C1X + 0.08, y, "control only; no interpretable light\nexperiment outside MED4", color=MUTED, style="italic",
+    fontsize=FS, linespacing=1.05)
+Y_FOOT = 0.10
+# ---- column 2: the hli family
+C2X, C2W = 2.80, 2.35
+NODE = (2.62, None)
+# Prochlorococcus-specific box
+ps_top, ps_h = TOPY - 0.40, 1.25
+box(C2X, ps_top - ps_h, C2W, ps_h, edge=INK, lw=0.9)
+txt(C2X + 0.08, ps_top - 0.15, f"{PRO}-specific {HLI}", fontweight="bold")
+txt(C2X + 0.08, ps_top - 0.36, "many genes; multi- and single-copy", color=MUTED)
+gx, gy = C2X + 0.10, ps_top - 0.62
+for i_, gap_ in enumerate([0, 0, 0, 0.10, 0, 0.10, 0, 0, 0.10]):
+    gx += gap_
+    gene(gx, gy)
+    gx += 0.19
+# share bar
+def share_bar(x, y, frac, colr, label):
+    L = 0.90
+    ax4.add_patch(FancyBboxPatch((x, y), L, 0.09, boxstyle="square,pad=0", facecolor=RULE, edgecolor="none"))
+    ax4.add_patch(FancyBboxPatch((x, y), L * frac, 0.09, boxstyle="square,pad=0", facecolor=colr, edgecolor="none"))
+    txt(x + L + 0.08, y + 0.045, label)
+
+
+share_bar(C2X + 0.10, ps_top - 1.05, SH_SPEC, UP, f"rose in {pct(SH_SPEC)} of cases")
+ps_mid = ps_top - ps_h / 2
+# conserved box
+cs_top, cs_h = ps_top - ps_h - 0.25, 1.22
+box(C2X, cs_top - cs_h, C2W, cs_h, edge=INK, lw=0.9)
+txt(C2X + 0.08, cs_top - 0.15, f"conserved {HLI}", fontweight="bold")
+txt(C2X + 0.08, cs_top - 0.36, f"{n_cons_groups} single-copy genes, also in", color=MUTED)
+txt(C2X + 0.08, cs_top - 0.53, r"$\it{Synechococcus}$/$\it{Cyanobium}$", color=MUTED)
+gx = C2X + 0.10
+for i_ in range(n_cons_groups):
+    gene(gx, cs_top - 0.78)
+    gx += 0.29
+share_bar(C2X + 0.10, cs_top - 1.07, SH_CONS, UP, pct(SH_CONS))
+cs_mid = cs_top - cs_h / 2
+# genome reference
+gn_y = cs_top - cs_h - 0.36
+txt(C2X + 0.08, gn_y + 0.17, "all other genes", color=MUTED)
+share_bar(C2X + 0.10, gn_y - 0.05, SH_GEN, MUTED, pct(SH_GEN))
+txt(C2X + 0.08, gn_y - 0.28, "share of gene–experiment pairs up, stress", color=MUTED, fontsize=FS)
+# ---- arrows: raised conditions -> node -> thick into Prochlorococcus-specific, thin into conserved
+node_x, node_y = 2.52, (ps_mid + cs_mid) / 2 + 0.25
+for y_, k_ in rows_c1:
+    ax4.add_patch(FancyArrowPatch((C1X + C1W, y_), (node_x, node_y), arrowstyle="-", color=UP, lw=1.0,
+                                  connectionstyle="arc3,rad=0", shrinkA=0, shrinkB=0))
+ax4.add_patch(FancyArrowPatch((node_x, node_y), (C2X, ps_mid), arrowstyle="-|>,head_length=3.5,head_width=2.5",
+                              color=UP, lw=5.0, mutation_scale=2.2, shrinkA=0, shrinkB=1))
+ax4.add_patch(FancyArrowPatch((node_x, node_y), (C2X, cs_mid), arrowstyle="-|>,head_length=4,head_width=2.5",
+                              color=UP, lw=1.2, mutation_scale=2.2, shrinkA=0, shrinkB=1))
+# ---- column 3: the reading
+C3X, C3W = 5.40, 1.72
+READ = [("Broad response to\nseveral stresses", ps_top),
+        (f"Specificity to stress\nnot shown (urea;\np = {P_ND:.2f})", ps_top - 0.75),
+        (f"Carried by {PRO}-\nspecific genes, not\nexplained by copy number", cs_top - 0.10)]
+for t_, ytop in READ:
+    nl = t_.count("\n") + 1
+    hh = 0.14 + 0.155 * nl
+    box(C3X, ytop - hh, C3W, hh, edge="none", fill="#f1f0ec")
+    txt(C3X + 0.08, ytop - hh / 2, t_, linespacing=1.15)
+# footnote
+txt(0.10, Y_FOOT, "Strains other than MED4; NATL2A extended darkness set aside (Supplementary Fig. S3).",
+    color=MUTED, va="bottom")
+save_paper_figure(fig, PF / "fig4")  # conceptual summary
+checks.append(f"Fig 4 schematic: Pro-specific {SH_SPEC:.4f}, conserved {SH_CONS:.4f}, genome {SH_GEN:.4f}, "
+              f"p (without darkness) {P_ND:.4f}; conserved groups {n_cons_groups}")
+
 for c in checks:
     print("CHECK:", c)

@@ -92,6 +92,17 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 
 **Reference only.** MED4 and *Synechococcus* WH8102 are shown as references only and count toward nothing.
 
+## Figure 4
+
+**Conceptual summary: which conditions raised *hli*, which part of the family carried the rise, and how the result reads.** Draft; a schematic, not a chart. The numbers on it are read from the data files.
+
+- **Conditions (left).** Stresses that raised *hli* (corrected p < 0.05) are in orange boxes: salt (AS9601), nitrogen deprivation (MIT9313) and plastic leachate (MIT9312, NATL2A). Growth on urea (MIT9313) is a not-stress condition that also raised *hli*. Stresses that did not raise *hli* are in grey boxes: iron and phosphate starvation (MIT9313) and low salinity (NATL1A). Only nitrogen deprivation carries the note "with slower growth (ribosomal genes down)", because among the rises the ribosomal-protein set was called down only there. Light onset, the known *hli* inducer, was tested only as the positive control in MED4 (dashed box); no interpretable light experiment exists outside MED4.
+- **Arrows.** Orange lines join the conditions that raised *hli* and lead to the two parts of the family. The arrow width only suggests the difference between the two parts; it is not scaled to a value.
+- ***hli* gene family (middle).** Two boxes with stylised genes. *Prochlorococcus*-specific *hli* (many genes, multi- and single-copy) rose in 30% of gene–experiment pairs under stress; conserved *hli* (4 single-copy genes, also in *Synechococcus*/*Cyanobium*) rose in 11%. The grey bar gives all other genes in the same experiments, 5.8%. Each bar is the share of gene–experiment pairs called up (up or both up and down) in the stress experiments of the strains other than MED4.
+- **Reading (right).** Three short statements: a broad response to several stresses; specificity to stress not shown (the urea rise; one-sided Fisher p = 0.18); a rise carried by *Prochlorococcus*-specific genes and not explained by copy number.
+- **Scope (footnote).** Strains other than MED4; NATL2A extended darkness set aside (Fig. S3).
+- **Sources.** `evaluation/data/fig_nodark_breadth_stress.csv` (30%, 11%; equal to `wd_fig3c_rows.csv`), `fig_nodark_genome_baseline.csv` (5.8%), `wd_fisher.csv` (p = 0.18); the condition groups are checked against `analysis/data/hli_unit_calls.csv` and `hli_up_with_ribosomal.csv`.
+
 ## Figure S1
 
 **The three methods checks: the positive control, the stress-marker checks, and the comparison gene sets in the target units.**
