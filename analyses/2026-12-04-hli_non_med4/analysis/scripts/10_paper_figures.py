@@ -190,11 +190,17 @@ checks.append(f"Fig 1b counts from hli_unit_calls (testable up): {counts}; targe
               f"< {m4_threshold}), reading '{m4['reading']}'")
 
 # ================================================================= Fig. 1
+# Fig 1: set aside (drawn grey, still counted in the planned rule): controls sampled in their light period
+SET_ASIDE = {"NATL2A_darkness"}
+LIGHT_TXT, LIGHT_BAR = "#9c9b96", "#e4e3de"
+
+
 def unit_block(u):
     st = u[u["class"] == "stress"].copy()
     st["_nt"] = (~st.testable_either).astype(int)
     st["_k"] = st.stress_kind.map(kind_rank)
-    st = st.sort_values(["_nt", "_k", "strain", "unit_id"])
+    st["_aside"] = st.unit_id.isin(SET_ASIDE).astype(int)
+    st = st.sort_values(["_nt", "_aside", "_k", "strain", "unit_id"])
     ns = u[u["class"] == "not_stress"].sort_values(["strain", "unit_id"])
     un = u[u["class"] == "unclear"].sort_values(["strain", "unit_id"])
     assert len(st) + len(ns) + len(un) == len(u)
@@ -222,14 +228,14 @@ for t, b in unit_block(UNITS["MED4"]):
     rows1 += [("U", r) for _, r in b.iterrows()]
 assert sum(1 for k, _ in rows1 if k == "U") == len(ucall)
 
-ROW = 0.162
+ROW = 0.152
 n_slots = len(rows1)
 ax_h = n_slots * ROW
-TOP, LEG = 0.30, 0.48           # space for legend, column headers
+TOP, LEG = 0.30, 0.74           # space for legend, column headers
 B_ROWH = 0.24                   # panel b: inches per bar slot
 B_SLOTS = 5                     # target stress, target not-stress, gap, MED4 stress, MED4 not-stress
 B_H = B_SLOTS * B_ROWH
-b_bot = 0.42
+b_bot = 0.70
 fig_h = TOP + LEG + ax_h + 0.50 + 0.30 + B_H + b_bot
 fig = figure(fig_h)
 AX_L, AX_W = 3.05, 2.95
@@ -260,9 +266,12 @@ for slot, (kind, obj) in enumerate(rows1):
         fig.text(fx(0.12), yy, obj, ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
         continue
     r = obj
-    fig.text(fx(LBL_R), yy, r.label, ha="right", va="center", fontsize=FS, color=INK)
+    aside = r.family == "target" and r.unit_id in SET_ASIDE
+    fig.text(fx(LBL_R), yy, r.label + (" †" if aside else ""), ha="right", va="center", fontsize=FS,
+             color=LIGHT_TXT if aside else INK)
     if r["class"] == "stress":
-        fig.text(fx(KIND_X), yy, kind_name(r.stress_kind), ha="left", va="center", fontsize=FS, color=MUTED)
+        fig.text(fx(KIND_X), yy, kind_name(r.stress_kind), ha="left", va="center", fontsize=FS,
+                 color=LIGHT_TXT if aside else MUTED)
     for d, sign, colr in (("up", 1, UP), ("down", -1, DOWN)):
         q = r[f"bh_q_{d}"]
         if not r[f"testable_{d}"] or pd.isna(q):
@@ -270,6 +279,12 @@ for slot, (kind, obj) in enumerate(rows1):
                     fontsize=FS, color=MUTED)
             continue
         v = -math.log10(q)
+        if aside:  # light grey with a thin outline; corrected p printed inside the bar
+            ax.barh(slot, sign * min(v, CAP), height=0.66, facecolor=LIGHT_BAR, edgecolor=LIGHT_TXT, lw=0.5,
+                    zorder=3)  # in front of the p = 0.05 lines so its text stays clean
+            ax.text(sign * (min(v, CAP) - 0.3), slot, f"p = {sci(q)}", ha="right" if sign > 0 else "left",
+                    va="center", fontsize=FS, color=MUTED, zorder=4)
+            continue
         ax.barh(slot, sign * min(v, CAP), height=0.66, color=colr if r[f"called_{d}"] else NC, lw=0)
         if v > CAP:
             clipped.append((r.unit_id, d, q))
@@ -283,9 +298,10 @@ for slot, (kind, obj) in enumerate(rows1):
         txt, mk = "down", DOWN
     else:
         txt, mk = "–", None
-    fig.text(fx(RIB_X + 0.17), yy, txt, ha="left", va="center", fontsize=FS, color=INK if mk else MUTED)
+    fig.text(fx(RIB_X + 0.17), yy, txt, ha="left", va="center", fontsize=FS,
+             color=LIGHT_TXT if aside else INK if mk else MUTED)
     if mk:
-        fig.add_artist(Line2D([fx(RIB_X + 0.07)], [yy], marker="v", ms=5, color=mk, lw=0))
+        fig.add_artist(Line2D([fx(RIB_X + 0.07)], [yy], marker="v", ms=5, color=LIGHT_TXT if aside else mk, lw=0))
 
 for xv in (Q_LINE, -Q_LINE):
     ax.axvline(xv, color=INK, lw=0.6, ls=(0, (3, 2)))
@@ -307,6 +323,8 @@ leg = [Patch(color=UP, label="up, called (corrected p < 0.05)"), Patch(color=DOW
        Patch(color=NC, label="not called")]
 fig.legend(handles=leg, loc="upper right", bbox_to_anchor=(1 - fx(0.05), 1 - 0.04 / fig_h), ncol=3,
            frameon=False, handlelength=1.2, columnspacing=1.2, borderaxespad=0)
+fig.text(fx(0.12), 1 - 0.42 / fig_h, "† compared with controls in their light period (Biller et al. 2018); "
+         "not interpretable as a stress response", ha="left", va="top", fontsize=FS, color=MUTED)
 fig.text(fx(0.12), 1 - 0.26 / fig_h, "n.t. = not testable (too few genes changed, or experiment removed)", ha="left", va="top", fontsize=FS,
          color=MUTED)
 
@@ -340,6 +358,16 @@ fig.legend(handles=[Patch(color=UP, label=f"{HLI} up"), Patch(color=NC, label=f"
            loc="lower left", bbox_to_anchor=(fx(AX_L), (b_bot + B_H + 0.06) / fig_h), ncol=2, frameon=False,
            handlelength=1.2, borderaxespad=0)
 panel_letter(fig, 0.02, fig_h - (b_bot + B_H + 0.32), "b")
+wd = read(A / "evaluation/data/wd_fisher.csv").set_index("variant")
+wo = wd.loc["without NATL2A darkness"]
+assert sorted(wo.stress_units.split(";")) == sorted(set(fisher["stress_units"]) - SET_ASIDE)
+assert [int(wd.loc["original (check)", c]) for c in ("stress_up", "stress_not_up", "not_stress_up", "not_stress_not_up")] \
+    == [x for row_ in fisher["table"]["values"] for x in row_]
+fig.text(fx(0.12), 0.05 / fig_h, f"Planned count, including darkness; without it, {int(wo.stress_up)} of "
+         f"{int(wo.stress_up + wo.stress_not_up)} stress experiments, p = {wo.p_one_sided:.2f}", ha="left",
+         va="bottom", fontsize=FS, color=MUTED)
+checks.append(f"Fig 1b note from wd_fisher.csv: without darkness {int(wo.stress_up)}/{int(wo.stress_up + wo.stress_not_up)}, "
+              f"p = {wo.p_one_sided}")
 save_paper_figure(fig, PF / "fig1")  # the test
 checks.append(f"Fig 1: {len(ucall)} unit rows ({len(uc)} target, {len(UNITS['MED4'])} MED4); bars clipped at "
               f"{CAP}: {clipped}")

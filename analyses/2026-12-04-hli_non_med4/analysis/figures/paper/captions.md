@@ -12,6 +12,7 @@ In-figure wording: an experiment = a unit in the analysis files (experiments sha
 - **Target strains:** 20 units in six strains. They are grouped into stress units (8 testable, 1 not testable), not-stress units (6) and unclear units (5). Unclear units were corrected together with the others but enter no reading.
 - **MED4 reference:** below a heavy divider, 13 units: stress (9; 8 testable up, constant dark testable down only), not stress (2) and unclear (2). MED4 q values come from MED4's own Benjamini–Hochberg family (12 units testable up, 11 testable down), not from the target family.
 - For stress units, the stress kind is given.
+- **NATL2A extended darkness (set aside, †):** this row is placed last among the testable target stress units, above MIT0604. Its label, kind and ribosomal call are in light grey. Its bars are light grey with a thin outline, and its corrected values are printed inside them (up 1.2 × 10⁻¹³, down 1.6 × 10⁻⁹). A note at the top explains the mark: the dark cells were compared with controls sampled in their light period (Biller et al. 2018), so the row cannot be read as a stress response. The row is not struck out, because the planned rule counted it and panel b still counts it.
 
 Bars show −log10 of the Benjamini–Hochberg corrected unit q value for the *hli* set, signed by direction: up to the right, down to the left.
 - Orange and blue bars are called (q < 0.05); grey bars are not called. A unit with q = 1 has no bar.
@@ -22,6 +23,7 @@ The right-hand column gives the call for the ribosomal-protein set in the same u
 
 **(b)** Units testable in the up direction, split into *hli* called up (orange) and not called up (grey).
 - **Target strains:** stress 5 of 8, not stress 1 of 6. The one-sided Fisher's exact test on this 2 × 2 table gave p = 0.12.
+- **Note under the panel:** the target count is the planned one and includes NATL2A darkness. Without it, 4 of 7 stress experiments had *hli* up, and the one-sided Fisher p is 0.18 (from `evaluation/data/wd_fisher.csv`).
 - **MED4 reference:** stress 5 of 8, not stress 2 of 2. No test was made, because fewer than 3 not-stress units were testable up; by the pre-specified rule the MED4 reading is "broad response, stress selectivity not testable".
 
 ## Figure 2
