@@ -7,7 +7,8 @@ Inputs:
   analysis/data/hli_unit_calls.csv, hli_up_with_ribosomal.csv, prediction1_reading.json,
   analysis/data/hli_timepoints.csv, gene_scores.csv, breadth_difference.csv, gene_unit_cells.csv,
   methods/data/comparison_set_calls.csv (ribosomal-protein set calls for every unit, target and MED4)
-Outputs (analysis/figures/paper/): fig1, fig2, fig3 (.png + .svg), built with scripts/paper_fig.py.
+Outputs (analysis/figures/paper/): fig1, fig2, fig3, figS1 (.png + .svg), built with scripts/paper_fig.py;
+analysis/data/synechococcus_reference_scores.csv, analysis/data/og_stress_summary.csv.
 
 Colours: up = orange #eb6834, down = blue #2a78d6 (template pair; dataviz validator: all checks pass),
 not called = grey #c4c3be (neutral, as in 08_heatmaps.py). Fig. 3a/b: no colour category; marker shape and
@@ -766,10 +767,201 @@ for j, v in enumerate(size_vals):
 sk.scatter([0.15], [len(size_vals) + 0.6], s=SIZE, facecolor="white", edgecolor=INK, lw=0.8, clip_on=False)
 sk.text(0.35, len(size_vals) + 0.6, "no stress\nexperiment", ha="left", va="center", fontsize=FS, color=INK,
         linespacing=1.0)
-save_paper_figure(fig, PF / "fig3")
+save_paper_figure(fig, PF / "figS1")  # former Fig 3, now supplementary
 lightest = to_hex(cmap(0.0))
-checks.append(f"Fig 3 ({fig3_h:.2f} in tall) annotations (kinds, kept time points, units): {ann}; panel c rows "
+checks.append(f"Fig S1 ({fig3_h:.2f} in tall) annotations (kinds, kept time points, units): {ann}; panel c rows "
               f"{[o for k, o in rows_c if k == 'G']}; lightest violet (score 0) {lightest}; max copies {cmax}")
+
+# ================================================================= Fig. 3 (new): ortholog group x condition
+# Source: gene_unit_cells.csv (one row per gene x unit). A cell counts when the unit is testable (either
+# direction) and the gene's cell is measured: up / down / mixed / not_changed. not_measured and not_testable
+# are left out. Mixed counts toward up and toward down in panel a, toward up in panel b (as the gene score).
+CALLED = ["up", "down", "mixed", "not_changed"]
+gu = read(D / "gene_unit_cells.csv")
+gu = gu[truthy(gu.unit_testable_either) & gu["class"].isin(["stress", "not_stress"])].copy()
+gu["gkey"] = gu.group_id.fillna("no group")
+gu["kind"] = np.where(gu["class"] == "stress", gu.stress_kind.astype(str), "not_stress")
+gu = gu[gu.cell.isin(CALLED)]
+BLOCKS = {  # block -> (row filter, column order)
+    "target": (gu.role == "target", ["salt", "darkness", "nitrogen", "iron", "phosphorus", "plastic", "not_stress"]),
+    "MED4": (gu.role == "reference_MED4", ["salt", "darkness", "nitrogen", "iron", "CO2_limitation", "more_light",
+                                            "not_stress"]),
+    "WH8102": ((gu.role == "synechococcus") & (gu.organism == "Synechococcus WH8102") & (gu["class"] == "stress"),
+               ["phosphorus"]),
+}
+# the columns cover every kind present in each block (nothing dropped silently)
+for b, (m, cols) in BLOCKS.items():
+    assert set(gu[m].kind) == set(cols), (b, set(gu[m].kind), cols)
+assert set(gu[BLOCKS["WH8102"][0]].unit_id) == {"WH8102_phosphorus"}
+
+
+def tally(df):
+    n_up, n_dn, n_mx = int((df.cell == "up").sum()), int((df.cell == "down").sum()), int((df.cell == "mixed").sum())
+    n = len(df)
+    return dict(n_cells=n, n_up=n_up, n_down=n_dn, n_mixed=n_mx, n_not_changed=n - n_up - n_dn - n_mx,
+                share_up=(n_up + n_mx) / n if n else np.nan, share_down=(n_dn + n_mx) / n if n else np.nan,
+                n_units=df.unit_id.nunique(), n_genes=df.locus_tag.nunique(), strains=";".join(sorted(
+                    df.organism.str.split(" ").str[1].unique())))
+
+
+TAG = {g: ("–" if g == "no group" else "shared" if carry.loc[g, "breadth"] == "shared" else carry.loc[g, "coa"])
+       for g in carry.index}
+GROUPS3 = [o for k, o in rows_c if k == "G"]
+rows_og = []
+for b, (m, cols) in BLOCKS.items():
+    sub = gu[m]
+    for g in GROUPS3:
+        for col in cols:
+            d = sub[(sub.gkey == g) & (sub.kind == col)]
+            if len(d):
+                rows_og.append(dict(panel="a", block=b, group=g, tag=TAG[g], column=col, **tally(d)))
+    # reconcile: every counted cell of the block lands in exactly one column
+    assert sum(r["n_cells"] for r in rows_og if r["panel"] == "a" and r["block"] == b) == len(sub), b
+tg = gu[BLOCKS["target"][0]]
+for g in GROUPS3:
+    for col, d in (("stress (all kinds)", tg[(tg.gkey == g) & (tg["class"] == "stress")]),
+                   ("not stress", tg[(tg.gkey == g) & (tg["class"] == "not_stress")])):
+        if len(d):
+            rows_og.append(dict(panel="b", block="target", group=g, tag=TAG[g], column=col, **tally(d)))
+og = pd.DataFrame(rows_og)
+pa_t = og[(og.panel == "a") & (og.block == "target")]
+pb = og[og.panel == "b"]
+for g in GROUPS3:  # panel b stress n = sum of the stress-kind columns of panel a; not stress = the panel-a column
+    st_cols = pa_t[(pa_t.group == g) & (pa_t.column != "not_stress")]
+    sb = pb[(pb.group == g) & (pb.column == "stress (all kinds)")]
+    if len(sb):
+        assert sb.n_cells.item() == st_cols.n_cells.sum() and sb.n_up.item() == st_cols.n_up.sum() \
+            and sb.n_mixed.item() == st_cols.n_mixed.sum(), g
+# totals reconcile with gene_unit_cells.csv (testable stress + not-stress units, measured cells)
+src = read(D / "gene_unit_cells.csv")
+src = src[truthy(src.unit_testable_either) & src["class"].isin(["stress", "not_stress"]) & src.cell.isin(CALLED)]
+n_src_target = int((src.role == "target").sum())
+assert og[(og.panel == "a") & (og.block == "target")].n_cells.sum() == n_src_target
+assert pb.n_cells.sum() == n_src_target
+og.to_csv(D / "og_stress_summary.csv", index=False, encoding="utf-8")
+og = read(D / "og_stress_summary.csv")  # the figure reads the file
+checks.append(f"og_stress_summary.csv: {len(og)} rows; target cells {n_src_target} reconcile with gene_unit_cells; "
+              f"MED4 cells {int(og[(og.panel == 'a') & (og.block == 'MED4')].n_cells.sum())}, WH8102 cells "
+              f"{int(og[(og.panel == 'a') & (og.block == 'WH8102')].n_cells.sum())}")
+# strains behind each target stress kind (for the caption)
+kind_strains = tg[tg["class"] == "stress"].groupby("kind").organism.apply(
+    lambda x: sorted(x.str.split(" ").str[1].unique())).to_dict()
+checks.append(f"target stress kinds and their strains: {kind_strains}")
+
+# ---- layout
+COLNAME = {"salt": "salt", "darkness": "darkness", "nitrogen": "nitrogen", "iron": "iron",
+           "phosphorus": "phosphorus", "plastic": "plastic", "not_stress": "not stress",
+           "CO2_limitation": "CO₂ limitation", "more_light": "more light"}
+XPOS = {}
+x = 0.0
+for b, (m, cols) in BLOCKS.items():
+    for col in cols:
+        if col == "not_stress":
+            x += 0.5
+        XPOS[(b, col)] = x
+        x += 1
+    x += 0.7
+XMAX = max(XPOS.values())
+ROW4 = 0.235
+rows4 = rows_c
+N4 = len(rows4)
+TOP4 = 0.30 + 0.98            # legend strip + block labels + rotated column labels
+BOT4 = 0.55
+fig4_h = TOP4 + N4 * ROW4 + BOT4
+fig = figure(fig4_h)
+M_L, UNIT = 1.80, 0.215
+M_W = UNIT * (XMAX + 1)
+axm = axes_at(fig, M_L, BOT4, M_W, N4 * ROW4)
+axm.set_xlim(-0.5, XMAX + 0.5)
+axm.set_ylim(N4 - 0.5, -0.5)
+axm.axis("off")
+HALF = 0.42  # bar half-height (row units) for a share of 1
+BW = 0.55
+for slot, (kd, obj) in enumerate(rows4):
+    yy = (BOT4 + N4 * ROW4 * (1 - (slot + 0.5) / N4)) / fig4_h
+    if kd == "H":
+        fig.text(0.10 / W, yy, obj, ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+        if slot > 0:
+            axm.axhline(slot - 0.5, color=MUTED, lw=0.6, xmin=-0.35, xmax=1.0, clip_on=False)
+        continue
+    fig.text((M_L - 0.62) / W, yy, obj.replace("cyanorak:", ""), ha="right", va="center", fontsize=FS, color=INK)
+    fig.text((M_L - 0.57) / W, yy, TAG[obj], ha="left", va="center", fontsize=FS,
+             color=INK if TAG[obj] != "–" else MUTED)
+    for _, r in og[(og.panel == "a") & (og.group == obj)].iterrows():
+        xc = XPOS[(r.block, r.column)]
+        axm.plot([xc - 0.4, xc + 0.4], [slot, slot], color=MUTED, lw=0.5, zorder=1)
+        if r.share_up > 0:
+            axm.bar(xc, -r.share_up * HALF, bottom=slot, width=BW, color=UP, lw=0, zorder=2)
+        if r.share_down > 0:
+            axm.bar(xc, r.share_down * HALF, bottom=slot, width=BW, color=DOWN, lw=0, zorder=2)
+# dividers between blocks and before not-stress columns
+for b, (m, cols) in BLOCKS.items():
+    if "not_stress" in cols:
+        xd = XPOS[(b, "not_stress")] - 0.75
+        axm.axvline(xd, color=MUTED, lw=0.6, ymin=0, ymax=1.0)
+xs = [XPOS[("target", "not_stress")] + 0.85, XPOS[("MED4", "not_stress")] + 0.85]
+for xd in xs:
+    axm.axvline(xd, color=INK, lw=1.4, ymin=0, ymax=1.0)
+for (b, col), xc in XPOS.items():
+    axm.text(xc - 0.2, -0.75, COLNAME[col], ha="left", va="bottom", fontsize=FS, color=INK, rotation=45,
+             rotation_mode="anchor")
+BLK_Y = -0.5 - 0.70 / ROW4
+axm.text(XPOS[("target", "salt")] - 0.4, BLK_Y, "Target strains", ha="left", va="bottom", fontsize=FS,
+         fontweight="bold", color=INK)
+axm.text(XPOS[("MED4", "salt")] - 0.4, BLK_Y, "MED4\n(reference only)", ha="left", va="bottom", fontsize=FS,
+         fontweight="bold", color=INK, linespacing=1.05)
+axm.text(XPOS[("WH8102", "phosphorus")] - 0.4, BLK_Y, r"$\it{Syn.}$ WH8102" + "\n(reference only)", ha="left",
+         va="bottom", fontsize=FS, fontweight="bold", color=INK, linespacing=1.05)
+panel_letter(fig, 0.02, 0.05, "a")
+
+# panel b
+B_L = M_L + M_W + 0.30
+B_W = W - B_L - 0.12
+axq = axes_at(fig, B_L, BOT4, B_W, N4 * ROW4)
+axq.set_ylim(N4 - 0.5, -0.5)
+axq.set_xlim(-0.04, 1.04)
+for slot, (kd, obj) in enumerate(rows4):
+    if kd == "H":
+        if slot > 0:
+            axq.axhline(slot - 0.5, color=MUTED, lw=0.6)
+        continue
+    st_ = pb[(pb.group == obj) & (pb.column == "stress (all kinds)")]
+    ns_ = pb[(pb.group == obj) & (pb.column == "not stress")]
+    xs_ = [v.share_up.item() for v in (st_, ns_) if len(v)]
+    if len(xs_) == 2:
+        axq.plot(xs_, [slot, slot], color=RULE, lw=1.0, zorder=1)
+    if len(ns_):
+        axq.scatter([ns_.share_up.item()], [slot], s=28, facecolor="white", edgecolor=INK, lw=1.0, zorder=3)
+    if len(st_):
+        axq.scatter([st_.share_up.item()], [slot], s=28, color=INK, lw=0, zorder=4)
+for xv in (0.25, 0.5, 0.75, 1):
+    axq.axvline(xv, color=RULE, lw=0.5, zorder=0)
+axq.set_yticks([])
+axq.set_xticks([0, 0.5, 1])
+axq.set_xticklabels(["0", "0.5", "1"])
+axq.set_xlabel("share of gene × unit\ncells up (target)", linespacing=1.1)
+clean_spines(axq, keep=("bottom",))
+fig.text((B_L + 0.16) / W, (BOT4 + N4 * ROW4 + 0.06) / fig4_h, "stress vs\nnot stress", ha="left", va="bottom",
+         fontsize=FS, fontweight="bold", color=INK, linespacing=1.05)
+panel_letter(fig, B_L - 0.08, TOP4 - 0.30, "b")
+fig.legend(handles=[Patch(color=UP, label="share up (a)"), Patch(color=DOWN, label="share down (a)"),
+                    Line2D([], [], marker="o", color=INK, lw=0, ms=5, label="stress (b)"),
+                    Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=5,
+                           label="not stress (b)")],
+           loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig4_h), ncol=4, frameon=False,
+           handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
+save_paper_figure(fig, PF / "fig3")
+cmp_rows = []
+for g in GROUPS3:
+    st_ = pb[(pb.group == g) & (pb.column == "stress (all kinds)")]
+    ns_ = pb[(pb.group == g) & (pb.column == "not stress")]
+    cmp_rows.append((g.replace("cyanorak:", ""), TAG[g],
+                     f"{st_.share_up.item():.2f} (n={int(st_.n_cells.item())})" if len(st_) else "–",
+                     f"{ns_.share_up.item():.2f} (n={int(ns_.n_cells.item())})" if len(ns_) else "–",
+                     ("higher under stress" if len(st_) and len(ns_) and st_.share_up.item() > ns_.share_up.item()
+                      else "not higher" if len(st_) and len(ns_) else "no comparison")))
+checks.append(f"Fig 3 (new, {fig4_h:.2f} in tall) panel b, group: stress up share vs not-stress up share:\n  "
+              + "\n  ".join(" | ".join(r) for r in cmp_rows))
 
 for c in checks:
     print("CHECK:", c)

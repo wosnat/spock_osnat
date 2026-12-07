@@ -51,6 +51,32 @@ The right-hand column gives the call for the ribosomal-protein set in the same u
 
 ## Figure 3
 
+**For each *hli* ortholog group, how often its genes went up or down under each kind of stress and under not-stress conditions.**
+
+The unit of counting is one gene × unit cell: one *hli* gene in one experimental unit, called up, down, mixed (up at one kept time point and down at another) or not changed over the unit's kept time points. Only units testable in at least one direction are used. Cells not measured or not testable are left out. Unclear units are not shown.
+
+**(a)** Groups by condition, one row per *hli* Cyanorak group (22 groups) plus one row for *hli* genes without a group.
+- **Rows:** in the order of Fig. S1c, first the 4 groups shared with *Synechococcus*/*Cyanobium*, then the *Prochlorococcus*-only groups (core, then accessory, by the number of *Prochlorococcus* strains carrying the group). Each row is tagged shared, core or accessory.
+- **Columns, target strains:**
+  - the 6 testable stress kinds (salt, darkness, nitrogen, iron, phosphorus, plastic leachate), pooling the target stress units of each kind;
+  - after a divider, one column pooling the 6 not-stress units (MIT9301 free-living vs biofilm; MIT9303 chitosan; MIT9313 alternative N sources, chitosan, low-density coculture and viral lysis products).
+- **Columns, reference only:** after a heavy divider, the MED4 reference with its stress kinds (salt, darkness, nitrogen, iron, CO₂ limitation, more light) and its 2 not-stress units pooled. MED4 darkness includes constant dark, which was testable down only. After a second heavy divider, *Synechococcus* WH8102 phosphorus stress, which has genes only in the shared groups.
+- **Cell glyph:** an orange bar above a thin grey line gives the share of the cells in that row and column called up; a blue bar below it gives the share called down. Mixed cells count toward both. A share of 1 fills the half-row.
+  - A grey line with no bar means cells were measured and none was called.
+  - A blank cell means no gene of the group was measured there.
+- **n:** each cell rests on 1 to 10 gene × unit cells in the target block (257 in total), 1 to 9 in MED4 (212) and 1 in WH8102 (4). The counts per cell (n_cells, n_up, n_down, n_mixed, n_not_changed) are in `analysis/data/og_stress_summary.csv`; they are too small to print at 8 pt.
+
+**(b)** Target strains only, on the same rows: the share of the group's gene × unit cells called up in testable stress units (filled circle, all six kinds pooled) and in testable not-stress units (open circle). Mixed counts as up here, as in the gene score.
+- A row with only a filled circle has no gene of the group in a not-stress unit.
+- n per marker is in `analysis/data/og_stress_summary.csv` (panel b rows). Not-stress n is 1 or 2 for 7 of the 9 accessory groups that have a not-stress value.
+- No p-values were computed for this figure; it is descriptive.
+
+**Kinds and strains.** Kinds are largely tied to single strains. Of the 6 kinds shown for the target strains, 4 come from one strain each: darkness from NATL2A; nitrogen, iron and phosphorus from MIT9313. Salt (AS9601, NATL1A) and plastic leachate (MIT9312, NATL2A) each come from two strains. A column therefore mostly reflects one strain's experiment, and a group present in only some strains can have no gene in a column.
+
+**Reference only.** MED4 and *Synechococcus* WH8102 are shown as references only and count toward nothing.
+
+## Figure S1
+
 **Gene scores of *Prochlorococcus*-only and shared *hli* genes in each strain, the difference between them set against the same difference for the rest of the genome, and the *hli* ortholog groups strain by strain.**
 
 **(a) Mean gene scores.** For each of the five target strains with a testable stress unit, and for MED4 below a divider:
