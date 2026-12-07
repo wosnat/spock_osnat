@@ -107,15 +107,18 @@ panel_letter(fig, 0.05, 0.1, "a")
 TXT(0.3, 0.13, "Strains other than MED4, under stress", fontsize=9, color=INK)
 
 # ---------------------------------------------------------------- (d) MED4 reference
-axd = AX(5.8, 0.7, 0.7, 0.9)
+# "all other genes" for MED4: evaluation/data/med4_genome_baseline.csv (09_genome_unit_cells_med4.py), all MED4
+# stress units, as the hli rows (which include MED4 constant darkness)
+axd = AX(5.8, 0.7, 0.7, 1.3)
 sub = c1[(c1.family == "MED4") & (c1.variant == "all stress experiments")].set_index("breadth")
+mg = pd.read_csv(DATA / "med4_genome_baseline.csv", encoding="utf-8").set_index("scope").loc["all stress units"]
+mg = {"n": mg.n_cells, "up_only": mg.n_up, "mixed": mg.n_mixed, "down_only": mg.n_down}
 diverging(axd, [(f"{PRO}-\nspecific hli", *counts_from(sub.loc["Pro-specific"])),
-                ("conserved hli", *counts_from(sub.loc["conserved"]))], 0.5)
+                ("conserved hli", *counts_from(sub.loc["conserved"])),
+                ("all other genes", *counts_from(mg))], 0.5)
 axd.set_xticks([-0.5, 0, 0.5], ["50%", "0", "50%"])
 panel_letter(fig, 4.4, 0.1, "d")
 TXT(4.65, 0.13, "MED4 (reference), under stress", fontsize=9, color=INK)
-TXT(4.65, 1.95, "No MED4 value for all other genes:\nthe genome table covers the\nother strains only.",
-         fontsize=8, color=INK2)
 
 # legend for (a), (c), (d)
 handles = [Patch(color=UP, label="rose"), Patch(color=UP_L, label="rose and fell\n(counted in both)"),
