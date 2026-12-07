@@ -155,3 +155,7 @@ AS9601 (salt-acclimated, 5% vs 3.8%) and NATL1A (low-salinity acclimation) each 
   - reports `test.html`, `description.html`;
   - paper figures (researcher's request, 2026-12-07): `analysis/figures/paper/fig1–3` (PNG + SVG, print-checked) from `scripts/10_paper_figures.py`, captions in `captions.md`, embedded in `paper.md`; delta critic pass on the figures: 0 Blockers, 1 Concern fixed (`critical_review.md`);
   - paper Methods (sensitivity checks, gene-level description) and Results.
+- **Results presented (2026-12-07):** test reading, fragility, time courses, ribosomal coincidence, per-group and Prochlorococcus-specific vs conserved description with the genome baseline; paper figures 1–3 and S1–S2; paper rewritten for a journal reader (A8) with renamed terms (A9). Every addition had a fresh delta review; all findings dispositioned in `critical_review.md`.
+- **Waivers / researcher requests during explore:** paper figures, MED4 in figures, Fig. 3 redesign around "is each group related to stress", controls figure, summary panel, plain-language rewrite (A4–A9).
+- **Advance rationale:** the test's answer is fixed and checked (broad response, stress selectivity not shown); the description is complete and its limits stated; what remains is interpretation, comparison with other KG studies and MED4 against the earlier analysis, which belong to evaluation.
+- **Approved by the researcher 2026-12-07.**
