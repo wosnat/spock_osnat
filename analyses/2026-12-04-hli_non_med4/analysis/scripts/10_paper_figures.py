@@ -177,6 +177,22 @@ for f in FAMS:
 assert [list(counts[("target", "stress")]), list(counts[("target", "not_stress")])] == fisher["table"]["values"]
 assert sorted(uc[(uc["class"] == "stress") & uc.testable_up].unit_id) == sorted(fisher["stress_units"])
 assert sorted(uc[(uc["class"] == "not_stress") & uc.testable_up].unit_id) == sorted(fisher["not_stress_units"])
+# Without NATL2A extended darkness (set aside: controls sampled in their light period). Computed here and
+# checked against evaluation/data/wd_fisher.csv.
+DARK = "NATL2A_darkness"
+EV = A / "evaluation/data"
+wd = read(EV / "wd_fisher.csv").set_index("variant")
+wo = wd.loc["without NATL2A darkness"]
+assert [int(wd.loc["original (check)", c]) for c in ("stress_up", "stress_not_up", "not_stress_up", "not_stress_not_up")] \
+    == [x for row_ in fisher["table"]["values"] for x in row_]
+ucn = uc[uc.unit_id != DARK]
+for k in ("stress", "not_stress"):
+    t = ucn[(ucn["class"] == k) & ucn.testable_up]
+    counts[("target_nodark", k)] = (int(t.called_up.sum()), int((~t.called_up).sum()))
+assert counts[("target_nodark", "stress")] == (int(wo.stress_up), int(wo.stress_not_up))
+assert counts[("target_nodark", "not_stress")] == (int(wo.not_stress_up), int(wo.not_stress_not_up))
+assert sorted(wo.stress_units.split(";")) == sorted(ucn[(ucn["class"] == "stress") & ucn.testable_up].unit_id)
+NODARK_STRESS = sorted(wo.stress_units.split(";"))
 # MED4: no Fisher test; the reading stops at step 4a (too few not-stress units testable up)
 m4 = reading["MED4"]
 step4a = [s for s in m4["steps"] if s["step"] == "4a"]
@@ -190,8 +206,8 @@ checks.append(f"Fig 1b counts from hli_unit_calls (testable up): {counts}; targe
               f"< {m4_threshold}), reading '{m4['reading']}'")
 
 # ================================================================= Fig. 1
-# Fig 1: set aside (drawn grey, still counted in the planned rule): controls sampled in their light period
-SET_ASIDE = {"NATL2A_darkness"}
+# NATL2A extended darkness is left out of Fig 1 (shown in Fig S3); the set-aside drawing stays for reuse
+SET_ASIDE = set()
 LIGHT_TXT, LIGHT_BAR = "#9c9b96", "#e4e3de"
 
 
@@ -217,7 +233,7 @@ def unit_block(u):
 
 # row list: ("H1", text) family heading, ("H2", text) class heading, ("U", row) unit
 rows1 = []
-tb = unit_block(UNITS["target"])
+tb = unit_block(UNITS["target"][UNITS["target"].unit_id != DARK])
 tb[2] = (tb[2][0], tb[2][1])
 for t, b in tb:
     rows1.append(("H2", t))
@@ -226,12 +242,12 @@ rows1.append(("H1", MED4_HEAD))
 for t, b in unit_block(UNITS["MED4"]):
     rows1.append(("H2", t))
     rows1 += [("U", r) for _, r in b.iterrows()]
-assert sum(1 for k, _ in rows1 if k == "U") == len(ucall)
+assert sum(1 for k, _ in rows1 if k == "U") == len(ucall) - 1  # all units but NATL2A darkness
 
 ROW = 0.152
 n_slots = len(rows1)
 ax_h = n_slots * ROW
-TOP, LEG = 0.30, 0.74           # space for legend, column headers
+TOP, LEG = 0.30, 0.52           # space for legend, column headers
 B_ROWH = 0.24                   # panel b: inches per bar slot
 B_SLOTS = 5                     # target stress, target not-stress, gap, MED4 stress, MED4 not-stress
 B_H = B_SLOTS * B_ROWH
@@ -323,14 +339,12 @@ leg = [Patch(color=UP, label="up, called (corrected p < 0.05)"), Patch(color=DOW
        Patch(color=NC, label="not called")]
 fig.legend(handles=leg, loc="upper right", bbox_to_anchor=(1 - fx(0.05), 1 - 0.04 / fig_h), ncol=3,
            frameon=False, handlelength=1.2, columnspacing=1.2, borderaxespad=0)
-fig.text(fx(0.12), 1 - 0.42 / fig_h, "† compared with controls in their light period (Biller et al. 2018); "
-         "not interpretable as a stress response", ha="left", va="top", fontsize=FS, color=MUTED)
 fig.text(fx(0.12), 1 - 0.26 / fig_h, "n.t. = not testable (too few genes changed, or experiment removed)", ha="left", va="top", fontsize=FS,
          color=MUTED)
 
 # panel b
 axb = axes_at(fig, AX_L, b_bot, AX_W * 0.62, B_H)
-slots_b = [(0, "target", "stress"), (1, "target", "not_stress"), (3, "MED4", "stress"), (4, "MED4", "not_stress")]
+slots_b = [(0, "target_nodark", "stress"), (1, "target_nodark", "not_stress"), (3, "MED4", "stress"), (4, "MED4", "not_stress")]
 y_b = lambda s: (b_bot + B_H * (1 - (s + 0.5) / B_SLOTS)) / fig_h  # noqa: E731
 for s, f, k in slots_b:
     upn, notn = counts[(f, k)]
@@ -344,13 +358,13 @@ fig.text(fx(0.12), y_b(2.3), "MED4 (reference)", ha="left", va="center", fontsiz
 fig.add_artist(Line2D([fx(0.12), fx(W - 0.05)], [y_b(1.75)] * 2, color=INK, lw=1.4))
 axb.set_ylim(B_SLOTS - 0.5, -0.5)
 axb.set_yticks([])
-nmax = max(sum(v) for v in counts.values())
+nmax = max(sum(counts[(f_, k_)]) for _, f_, k_ in slots_b)
 axb.set_xlim(0, nmax)
 axb.set_xticks(range(0, nmax + 1, 2))
 axb.set_xlabel("experiments testable for a rise")
 clean_spines(axb, keep=("bottom",))
 TXT_X = fx(AX_L + AX_W * 0.62 + 0.75)
-fig.text(TXT_X, y_b(0.5), f"one-sided Fisher's\nexact test\np = {fisher['p_one_sided']:.2f}", ha="left",
+fig.text(TXT_X, y_b(0.5), f"one-sided Fisher's\nexact test\np = {wo.p_one_sided:.2f}", ha="left",
          va="center", fontsize=FS, color=INK)
 fig.text(TXT_X, y_b(3.5), f"not tested:\n{n_med4_ns} not-stress experiments\n(fewer than {m4_threshold})", ha="left",
          va="center", fontsize=FS, color=INK)
@@ -358,16 +372,12 @@ fig.legend(handles=[Patch(color=UP, label=f"{HLI} up"), Patch(color=NC, label=f"
            loc="lower left", bbox_to_anchor=(fx(AX_L), (b_bot + B_H + 0.06) / fig_h), ncol=2, frameon=False,
            handlelength=1.2, borderaxespad=0)
 panel_letter(fig, 0.02, fig_h - (b_bot + B_H + 0.32), "b")
-wd = read(A / "evaluation/data/wd_fisher.csv").set_index("variant")
-wo = wd.loc["without NATL2A darkness"]
-assert sorted(wo.stress_units.split(";")) == sorted(set(fisher["stress_units"]) - SET_ASIDE)
-assert [int(wd.loc["original (check)", c]) for c in ("stress_up", "stress_not_up", "not_stress_up", "not_stress_not_up")] \
-    == [x for row_ in fisher["table"]["values"] for x in row_]
-fig.text(fx(0.12), 0.05 / fig_h, f"Planned count, including darkness; without it, {int(wo.stress_up)} of "
-         f"{int(wo.stress_up + wo.stress_not_up)} stress experiments, p = {wo.p_one_sided:.2f}", ha="left",
-         va="bottom", fontsize=FS, color=MUTED)
-checks.append(f"Fig 1b note from wd_fisher.csv: without darkness {int(wo.stress_up)}/{int(wo.stress_up + wo.stress_not_up)}, "
-              f"p = {wo.p_one_sided}")
+su_, sn_ = counts[("target", "stress")]
+fig.text(fx(0.12), 0.05 / fig_h, f"The rule set in advance also counted NATL2A extended darkness: {su_} of "
+         f"{su_ + sn_}, p = {fisher['p_one_sided']:.2f}", ha="left", va="bottom", fontsize=FS, color=MUTED)
+checks.append(f"Fig 1b without darkness (= wd_fisher.csv): {counts[('target_nodark', 'stress')]} vs "
+              f"{counts[('target_nodark', 'not_stress')]}, p = {wo.p_one_sided}; planned {su_}/{su_ + sn_}, "
+              f"p = {fisher['p_one_sided']}")
 save_paper_figure(fig, PF / "fig1")  # the test
 checks.append(f"Fig 1: {len(ucall)} unit rows ({len(uc)} target, {len(UNITS['MED4'])} MED4); bars clipped at "
               f"{CAP}: {clipped}")
@@ -386,16 +396,15 @@ tps = tp[tp["class"] == "stress"]
 
 def fig2_units(f):
     u = UNITS[f]
-    u = u[(u["class"] == "stress") & u.testable_either].copy()
+    u = u[(u["class"] == "stress") & u.testable_either & ~((u.family == "target") & (u.unit_id == DARK))].copy()
     u["grp"] = (~u.called_up).astype(int)
     u["k"] = u.stress_kind.map(kind_rank)
     return u.sort_values(["grp", "k", "strain", "unit_id"])
 
 
 units2 = {f: fig2_units(f) for f in FAMS}
-assert sorted(units2["target"].unit_id) == sorted(fisher["stress_units"])
-assert list(units2["target"][units2["target"].called_up].stress_kind) == ["salt", "darkness", "nitrogen", "plastic",
-                                                                          "plastic"]
+assert sorted(units2["target"].unit_id) == NODARK_STRESS
+assert list(units2["target"][units2["target"].called_up].stress_kind) == ["salt", "nitrogen", "plastic", "plastic"]
 for f in FAMS:
     assert set(units2[f].unit_id) <= set(kept_all.unit_id)
 
@@ -439,10 +448,8 @@ fig2_h = TOP2 + sum(HEAD2 + row_count[f] * PITCH for f in FAMS) + 0.04
 fig = figure(fig2_h)
 block_top = {"target": fig2_h - TOP2}
 block_top["MED4"] = block_top["target"] - HEAD2 - row_count["target"] * PITCH
-for f, rr, cc, u in grid:
-    x0 = LEFT + cc * (PW + GAP)
-    y0 = block_top[f] - HEAD2 - rr * PITCH - TITLE2 - PH
-    a = axes_at(fig, x0, y0, PW, PH)
+def draw_tp(a, f, u, cc):
+    """One time-point panel (Fig 2 and Fig S3a)."""
     k = kept_all[(kept_all.fam == f) & (kept_all.unit_id == u.unit_id)].sort_values(["order", "experiment_id"])
     ns_ = set()
     plats = {OMICS[e] for e in k.experiment_id}
@@ -500,6 +507,11 @@ for f, rr, cc, u in grid:
         call += ";\nrise not testable"
     a.set_title(textwrap.fill(f"{u.strain} · {CONDITION[u.unit_id]}", 21) + f"\n{call}", fontsize=FS,
                 color=INK, loc="left", linespacing=1.15, pad=4)
+for f, rr, cc, u in grid:
+    x0 = LEFT + cc * (PW + GAP)
+    y0 = block_top[f] - HEAD2 - rr * PITCH - TITLE2 - PH
+    a = axes_at(fig, x0, y0, PW, PH)
+    draw_tp(a, f, u, cc)
 for f, txt in (("target", "Strains other than MED4: stress experiments"), ("MED4", MED4_HEAD + ": stress experiments")):
     yh = block_top[f] - 0.04
     fig.text(0.07 / W, yh / fig2_h, txt, ha="left", va="top", fontsize=FS, fontweight="bold", color=INK)
@@ -554,8 +566,8 @@ assert len(cd) == gs_all[gs_all.fam == "MED4"].shape[0] and (cd.up_share == 0).a
 m4g = gs[gs.fam == "MED4"][["locus_tag", "breadth", "score"]]
 full = pu_m.groupby("locus_tag").up_share.mean()
 assert np.allclose(m4g.set_index("locus_tag").score, full.reindex(m4g.locus_tag).to_numpy())  # 07 score reproduced
-wo = pu_m[pu_m.unit_id != "MED4_constant_dark"].groupby("locus_tag").up_share.mean()
-m4g = m4g.assign(score_wo=m4g.locus_tag.map(wo))
+wo_m4 = pu_m[pu_m.unit_id != "MED4_constant_dark"].groupby("locus_tag").up_share.mean()
+m4g = m4g.assign(score_wo=m4g.locus_tag.map(wo_m4))
 M4_WO = {b: float(m4g[m4g.breadth == b].score_wo.mean()) for b in ("pro_only", "shared")}
 M4_WO["difference"] = M4_WO["pro_only"] - M4_WO["shared"]
 # values stated by the reviewer, checked against the recomputation (rounded to 3 decimals)
@@ -564,6 +576,80 @@ checks.append(f"MED4 means without constant dark (constant dark up-share 0 for a
 checks.append("Fig 3: per-strain means and n from gene_scores.csv = breadth_difference.csv (hli) for the 5 target "
               "strains and MED4; the file's average lists the 5 target strains only (MED4 excluded) and equals the "
               "mean of their differences, for hli and genome")
+
+# ---- target scores without NATL2A extended darkness (07's `scores`, units = testable target stress units - DARK)
+import ast  # noqa: E402
+src7 = (A / "analysis/scripts/07_scores_categories.py").read_text(encoding="utf-8")
+fn7 = next(n for n in ast.parse(src7).body if isinstance(n, ast.FunctionDef) and n.name == "scores")
+tu_all = read(MD / "testable_units.csv")
+tu_all["testable_either"] = truthy(tu_all.testable_either)
+st_units_t = tu_all[(tu_all.role == "target") & (tu_all["class"] == "stress") & tu_all.testable_either]
+ns_nd = {"pd": pd, "stress_units": st_units_t[st_units_t.unit_id != DARK]}
+exec(compile(ast.Module(body=[fn7], type_ignores=[]), "07_scores_categories.py:scores", "exec"), ns_nd)
+gcalls_all = read(D / "gene_calls.csv")
+gcalls_all["kept_gene_level"] = truthy(gcalls_all.kept_gene_level)
+sc_nd, _ = ns_nd["scores"](gcalls_all[gcalls_all.role == "target"])
+sc_nd = sc_nd.set_index("locus_tag")
+wdg = read(EV / "wd_gene_scores.csv").set_index("locus_tag")
+assert set(wdg.index) == set(sc_nd.index) and np.allclose(wdg.score, sc_nd.loc[wdg.index, "score"])
+tmask = gs_all.fam == "target"
+gs_all.loc[tmask, "score"] = gs_all.loc[tmask, "locus_tag"].map(sc_nd.score)
+gs_all.loc[tmask, "units_used"] = gs_all.loc[tmask, "locus_tag"].map(sc_nd.units_used)
+assert gs_all.loc[tmask, "score"].notna().all()
+gs = gs_all[gs_all.breadth.isin(["pro_only", "shared"])].copy()
+means = gs.groupby(["strain", "breadth"]).score.agg(["mean", "size"]).unstack()
+wsd = read(EV / "wd_scores_difference.csv")
+wsd = wsd[wsd.variant == "without darkness"].set_index("strain")
+
+# genome scores from genome_unit_cells.csv (same per-gene score: mean over stress units of n_up / n_measured);
+# breadth labels and the gene set (non-hli, non-kind-B, in a Cyanorak group) from qc_genome_scores.csv
+gcl = read(D / "genome_unit_cells.csv")
+gcl = gcl[(gcl["class"] == "stress") & (gcl.n_measured > 0)]
+gq = read(D / "qc_genome_scores.csv")
+gq = gq[~truthy(gq.is_hli_or_kindB) & gq.breadth.isin(["pro_only", "shared"]) & (gq.organism != "Prochlorococcus MED4")]
+
+
+def genome_scores(drop=None):
+    c_ = gcl if drop is None else gcl[gcl.unit_id != drop]
+    sh_ = (c_.n_up / c_.n_measured).groupby([c_.organism, c_.locus_tag]).mean().rename("score").reset_index()
+    return gq[["organism", "locus_tag", "breadth"]].merge(sh_, on=["organism", "locus_tag"], how="inner")
+
+
+g_with = genome_scores()
+chk_ = gq.merge(g_with, on=["organism", "locus_tag"], suffixes=("", "_new"))
+assert len(chk_) == len(gq) and np.allclose(chk_.score, chk_.score_new), "genome_unit_cells do not reproduce 07 scores"
+g_nd = genome_scores(DARK)
+for s_ in STRAINS:  # with darkness, the recomputed genome difference equals breadth_difference.csv
+    d_ = g_with[g_with.organism.map(strain_of) == s_]
+    assert np.isclose(d_[d_.breadth == "pro_only"].score.mean() - d_[d_.breadth == "shared"].score.mean(),
+                      read(D / "breadth_difference.csv").query("metric == 'score' and comparison == 'pro_only minus shared' "
+                                                               "and set.str.startswith('genome') and strain == @s_").difference.item()), s_
+rows_sd = []
+for set_, df_ in (("hli", gs[gs.fam == "target"]), ("genome", g_nd.assign(strain=g_nd.organism.map(strain_of)))):
+    for s_ in STRAINS:
+        d_ = df_[df_.strain == s_]
+        a_, b_ = d_[d_.breadth == "pro_only"].score, d_[d_.breadth == "shared"].score
+        rows_sd.append(dict(set=set_, strain=s_, n_pro=len(a_), mean_pro=a_.mean(), n_conserved=len(b_),
+                            mean_conserved=b_.mean(), difference=a_.mean() - b_.mean()))
+sd = pd.DataFrame(rows_sd)
+for set_ in ("hli", "genome"):
+    rows_sd.append(dict(set=set_, strain="average over 5 strains (equal weight)",
+                        difference=sd[sd.set == set_].difference.mean()))
+sd = pd.DataFrame(rows_sd)
+for _, r_ in sd[(sd.set == "hli") & sd.strain.isin(STRAINS)].iterrows():
+    w_ = wsd.loc[r_.strain]
+    assert (r_.n_pro, r_.n_conserved) == (int(w_.n_pro), int(w_.n_conserved)) and np.isclose(r_.difference, w_.difference)
+assert np.isclose(sd[(sd.set == "hli") & ~sd.strain.isin(STRAINS)].difference.item(),
+                  wsd.loc["average over 5 strains (equal weight)", "difference"])
+sd.to_csv(EV / "fig_nodark_scores_difference.csv", index=False, encoding="utf-8")
+sd = read(EV / "fig_nodark_scores_difference.csv")
+# replace the target values used by Fig S2a/b; MED4 stays from breadth_difference.csv
+for set_, tbl in (("hli", hli_bd), ("genome", gen_bd)):
+    for _, r_ in sd[sd.set == set_].iterrows():
+        key_ = AVG if r_.strain.startswith("average") else r_.strain
+        tbl.loc[key_, "difference"] = r_.difference
+checks.append("Fig S2 without darkness (fig_nodark_scores_difference.csv):\n  " + "\n  ".join(
+    f"{r_.set} {r_.strain}: {r_.difference:.4f}" for _, r_ in sd.iterrows()))
 
 ann = {}
 for s in STR3:
@@ -603,8 +689,9 @@ for t, (cl_, sc_) in expected.items():
 syn_genes = syn_cells.drop_duplicates("locus_tag")[["locus_tag", "organism", "group_id", "copies_in_strain"]]
 syn_out = syn_genes.merge(syn_sc[["locus_tag", "score", "units_used"]], on="locus_tag", how="left")
 syn_out = syn_out.rename(columns={"copies_in_strain": "copies"}).sort_values(["organism", "group_id", "locus_tag"])
-syn_out.to_csv(D / "synechococcus_reference_scores.csv", index=False, encoding="utf-8")
-syn = read(D / "synechococcus_reference_scores.csv")  # the figure reads the file
+syn = read(D / "synechococcus_reference_scores.csv")  # approved file, read only; the figure reads it
+assert syn[["locus_tag", "copies"]].equals(syn_out[["locus_tag", "copies"]].reset_index(drop=True)) and \
+    np.allclose(syn.score.fillna(-1), syn_out.score.fillna(-1).to_numpy())
 syn["strain"] = syn.organism.str.replace("Synechococcus ", "", regex=False)
 assert syn[syn.strain != "WH8102"].score.isna().all()
 checks.append(f"Synechococcus scores (07 `scores` on gene_calls, units {list(syn_units.unit_id)}): "
@@ -816,8 +903,9 @@ gu = gu[truthy(gu.unit_testable_either) & gu["class"].isin(["stress", "not_stres
 gu["gkey"] = gu.group_id.fillna("no group")
 gu["kind"] = np.where(gu["class"] == "stress", gu.stress_kind.astype(str), "not_stress")
 gu = gu[gu.cell.isin(CALLED)]
+gu = gu[~((gu.role == "target") & (gu.unit_id == DARK))]  # NATL2A extended darkness left out (Fig S3)
 BLOCKS = {  # block -> (row filter, column order)
-    "target": (gu.role == "target", ["salt", "darkness", "nitrogen", "iron", "phosphorus", "plastic", "not_stress"]),
+    "target": (gu.role == "target", ["salt", "nitrogen", "iron", "phosphorus", "plastic", "not_stress"]),
     "MED4": (gu.role == "reference_MED4", ["salt", "darkness", "nitrogen", "iron", "CO2_limitation", "more_light",
                                             "not_stress"]),
     "WH8102": ((gu.role == "synechococcus") & (gu.organism == "Synechococcus WH8102") & (gu["class"] == "stress"),
@@ -875,12 +963,20 @@ for g in GROUPS3:  # panel b stress n = sum of the stress-kind columns of panel 
             and sb.n_mixed.item() == st_cols.n_mixed.sum(), g
 # totals reconcile with gene_unit_cells.csv (testable stress + not-stress units, measured cells)
 src = read(D / "gene_unit_cells.csv")
-src = src[truthy(src.unit_testable_either) & src["class"].isin(["stress", "not_stress"]) & src.cell.isin(CALLED)]
+src = src[truthy(src.unit_testable_either) & src["class"].isin(["stress", "not_stress"]) & src.cell.isin(CALLED)
+          & ~((src.role == "target") & (src.unit_id == DARK))]
 n_src_target = int((src.role == "target").sum())
 assert og[(og.panel == "a") & (og.block == "target")].n_cells.sum() == n_src_target
 assert pb.n_cells.sum() == n_src_target
-og.to_csv(D / "og_stress_summary.csv", index=False, encoding="utf-8")
-og = read(D / "og_stress_summary.csv")  # the figure reads the file
+# group shares without darkness = evaluation/data/wd_group_shares.csv
+wgs = read(EV / "wd_group_shares.csv").set_index("group")
+for g in GROUPS3:
+    sb = pb[(pb.group == g) & (pb.column == "stress (all kinds)")]
+    w_ = wgs.loc[g]
+    assert (sb.n_cells.item(), sb.n_up.item(), sb.n_mixed.item()) == (int(w_.n_without), int(w_.up_without),
+                                                                      int(w_.mixed_without)), g
+og.to_csv(EV / "fig_nodark_og_summary.csv", index=False, encoding="utf-8")
+og = read(EV / "fig_nodark_og_summary.csv")  # the figure reads the file
 checks.append(f"og_stress_summary.csv: {len(og)} rows; target cells {n_src_target} reconcile with gene_unit_cells; "
               f"MED4 cells {int(og[(og.panel == 'a') & (og.block == 'MED4')].n_cells.sum())}, WH8102 cells "
               f"{int(og[(og.panel == 'a') & (og.block == 'WH8102')].n_cells.sum())}")
@@ -956,7 +1052,7 @@ for (b, col), xc in XPOS.items():
     axm.text(xc - 0.2, -0.75, COLNAME[col], ha="left", va="bottom", fontsize=FS, color=INK, rotation=45,
              rotation_mode="anchor")
 BLK_Y = -0.5 - 0.70 / ROW4
-axm.text(XPOS[("target", "salt")] - 0.4, BLK_Y, "Strains other than MED4", ha="left", va="bottom", fontsize=FS,
+axm.text(XPOS[("target", "salt")] - 0.4, BLK_Y, "Strains other\nthan MED4", ha="left", va="bottom", fontsize=FS,
          fontweight="bold", color=INK)
 axm.text(XPOS[("MED4", "salt")] - 0.4, BLK_Y, "MED4\n(reference)", ha="left", va="bottom", fontsize=FS,
          fontweight="bold", color=INK, linespacing=1.05)
@@ -966,11 +1062,23 @@ panel_letter(fig, 0.02, 0.05, "a")
 
 # panel b
 B_L = M_L + M_W + 0.30
-B_W = W - B_L - 0.22
+B_W = W - B_L - 0.30
 axq = axes_at(fig, B_L, BOT4, B_W, N4 * ROW4)
 no_overlap = []
-bl = read(D / "og_stress_baseline.csv")
-bl = bl[bl.scope == "pooled"].set_index("side").share_up
+# genome baseline without NATL2A darkness, from genome_unit_cells.csv (same cell rule)
+gbc = read(D / "genome_unit_cells.csv")
+gbc = gbc[(gbc.gene_set == "genome") & gbc.cell.isin(CALLED) & (gbc.unit_id != DARK)]
+gb_rows = []
+for side, cls in (("stress", "stress"), ("not stress", "not_stress")):
+    d_ = gbc[gbc["class"] == cls]
+    gb_rows.append(dict(scope="pooled", strain="all target strains", side=side, **tally(d_)))
+    for org_, e_ in d_.groupby("organism"):
+        gb_rows.append(dict(scope="per strain", strain=strain_of(org_), side=side, **tally(e_)))
+gbl = pd.DataFrame(gb_rows).drop(columns=["strains"])
+assert np.isclose(gbl[(gbl.scope == "pooled") & (gbl.side == "stress")].share_up.item(), wgs.genome_rate_without.iloc[0])
+gbl.to_csv(EV / "fig_nodark_genome_baseline.csv", index=False, encoding="utf-8")
+gbl = read(EV / "fig_nodark_genome_baseline.csv")
+bl = gbl[gbl.scope == "pooled"].set_index("side").share_up
 for side, ls in (("stress", "-"), ("not stress", (0, (3, 2)))):
     axq.axvline(bl[side], color=MUTED, lw=0.8, ls=ls, zorder=0.5)
 axq.set_ylim(N4 - 0.5, -0.5)
@@ -1073,8 +1181,16 @@ for (br_, sub_), g_ in bs[bs.scope.str.startswith("MED4 per unit")].groupby(["br
     assert g_.n_cells.sum() == med_pool.loc[(br_, sub_, "not stress"), "n_cells"]
 assert bs[(bs.scope == "pooled") & (bs.block == "MED4") & (bs.subset == "all")].n_cells.sum() == \
     og[(og.panel == "a") & (og.block == "MED4")].n_cells.sum()
-bs.to_csv(D / "breadth_stress_summary.csv", index=False, encoding="utf-8")
-bs = read(D / "breadth_stress_summary.csv")
+w3c = read(EV / "wd_fig3c_rows.csv")
+w3c = w3c[w3c.variant == "without darkness"].set_index("row")
+for row_, (br_, sub_) in {"Prochlorococcus-specific": ("pro_only", "all"), "Prochlorococcus core": ("pro_only", "core"),
+                          "Prochlorococcus accessory": ("pro_only", "accessory"), "conserved": ("shared", "all")}.items():
+    r_ = bs[(bs.scope == "pooled") & (bs.block == "target") & (bs.breadth == br_) & (bs.subset == sub_) &
+            (bs.side == "stress")].iloc[0]
+    assert (r_.n_cells, r_.n_up, r_.n_mixed) == (int(w3c.loc[row_, "n_cells"]), int(w3c.loc[row_, "n_up"]),
+                                                 int(w3c.loc[row_, "n_mixed"])), row_
+bs.to_csv(EV / "fig_nodark_breadth_stress.csv", index=False, encoding="utf-8")
+bs = read(EV / "fig_nodark_breadth_stress.csv")
 bs["subset"] = bs.subset.fillna("all")
 
 
@@ -1086,7 +1202,7 @@ def bs_get(block, br_, sub_):
     return q_[(q_.breadth == br_) & (q_.subset == (sub_ or "all"))].set_index("side")
 
 
-blf = read(D / "og_stress_baseline.csv")
+blf = gbl
 GLINE = {"target": blf[blf.scope == "pooled"].set_index("side").share_up,
          "MIT9313": blf[(blf.scope == "per strain") & (blf.strain == "MIT9313")].set_index("side").share_up}
 C4_L, C4_W = B_L, B_W  # same x scale and width as panel b
@@ -1139,7 +1255,7 @@ axs.set_xlabel("share of genes up\n(gene–experiment pairs)", linespacing=1.1)
 clean_spines(axs, keep=("bottom",))
 panel_letter(fig, 0.02, fig4_h - hy4 * fig4_h - 0.42, "c")
 save_paper_figure(fig, PF / "fig3")  # ortholog groups and breadth
-checks.append("breadth_stress_summary.csv:\n  " + "\n  ".join(
+checks.append("fig_nodark_breadth_stress.csv:\n  " + "\n  ".join(
     f"{r.scope} | {r.block} {r.strain} {r.breadth} {r.subset} {r.side}: "
     + (f"{r.share_up:.3f} ({r.n_up + r.n_mixed}/{r.n_cells})" if r.n_cells else "no cells") for _, r in bs.iterrows()))
 cmp_rows = []
@@ -1175,7 +1291,7 @@ n_cond = len(COND_ORDER)
 mk = read(MD / "marker_checks.csv")
 mgc = read(MD / "marker_gene_calls.csv")
 mk_rows = mk[((mk.role == "target") & (mk["class"] == "stress")) | (mk.marker_status.isin(["pass", "fail_removed_from_unit"]) & (mk.role == "synechococcus"))].copy()
-mk_rows = mk_rows[mk_rows.unit_id.notna()]  # NATL2A axenic darkness is no unit (sensitivity only)
+mk_rows = mk_rows[mk_rows.unit_id.notna() & (mk_rows.unit_id != DARK)]  # no unit: NATL2A axenic darkness; DARK: Fig S3
 
 
 def marker_calls(exp, kept_tps):
@@ -1232,7 +1348,7 @@ c_units = list(units2["target"].sort_values(["k", "strain"]).unit_id) if False e
 # panel c columns: the 8 testable target stress units in the test figure's order, then the 6 not-stress units
 st_rows = [o for k_, o in rows1 if k_ == "U" and o.family == "target" and o["class"] == "stress" and o.testable_either]
 ns_rows = [o for k_, o in rows1 if k_ == "U" and o.family == "target" and o["class"] == "not_stress"]
-assert len(st_rows) == len(fisher["stress_units"]) and len(ns_rows) == len(fisher["not_stress_units"])
+assert sorted(o.unit_id for o in st_rows) == NODARK_STRESS and len(ns_rows) == len(fisher["not_stress_units"])
 C_COLS = [o.unit_id for o in st_rows] + [o.unit_id for o in ns_rows]
 C_SETS = [("hli", f"{HLI} (the test)"), ("ribosomal_proteins", "ribosomal proteins\n(negative control)"),
           ("chaperones", "chaperones"), ("oxidative_stress", "oxidative stress"), ("photosystem_II", "photosystem II")]
@@ -1401,6 +1517,63 @@ checks.append(f"Fig 1 (controls, {fig_h1:.2f} in tall): positive control testabl
               f"hli {int(up_rows.loc['MED4_light_red', 'k_hli_changed'])}; markers "
               + "; ".join(f"{mk_label(d)}: {d['status']} {d.get('k', '')}/{d.get('n', '')} {d['calls']}" for d in MK)
               + f"; comparison-set calls {calls_c}")
+
+# ================================================================= Fig. S3: NATL2A extended darkness, set aside
+ud = UNITS["target"].set_index("unit_id").loc[DARK]
+ud = ud.copy()
+ud["unit_id"] = DARK
+sens = read(D / "sensitivity_checks.csv")
+sens = sens[(sens.unit_id == DARK) & sens.check.str.startswith("e:")].set_index("direction")
+assert np.isclose(sens.loc["up", "main_q"], ud.bh_q_up) and np.isclose(sens.loc["down", "main_q"], ud.bh_q_down)
+S3_NOTE = ("Controls on a 13:11 light:dark cycle were sampled in their light period (1, 5 and 13 h after expected "
+           "sunrise);\n" f"{HLI} genes in the controls follow a daily rhythm (Biller et al. 2018).")
+s3_h = 0.50 + 0.66 + 1.30 + 0.52
+fig = figure(s3_h)
+fig.text(0.10 / W, 1 - 0.06 / s3_h, S3_NOTE, ha="left", va="top", fontsize=FS, color=INK, linespacing=1.2)
+ya = 0.52
+a = axes_at(fig, 0.62, ya, 1.75, 1.30)
+draw_tp(a, "target", ud, 0)
+panel_letter(fig, 0.02, 0.52, "a")
+# panel b: the hli set call, coculture experiment (planned) and the axenic re-read (sensitivity check)
+B3_L, B3_W = 4.45, 2.55
+ab = axes_at(fig, B3_L, ya + 0.35, B3_W, 0.80)
+rows_s3 = [("coculture (planned)", ud.bh_q_up, ud.called_up, ud.bh_q_down, ud.called_down),
+           ("axenic (re-read)", sens.loc["up", "check_q"], truthy(pd.Series([sens.loc["up", "check_called"]]))[0],
+            sens.loc["down", "check_q"], truthy(pd.Series([sens.loc["down", "check_called"]]))[0])]
+for i, (lab, qu, cu, qd, cdn) in enumerate(rows_s3):
+    for q, called, sign, colr in ((qu, cu, 1, UP), (qd, cdn, -1, DOWN)):
+        v = -math.log10(q)
+        if v > 0:
+            ab.barh(i, sign * min(v, CAP), height=0.55, color=colr if called else NC, lw=0)
+        if v > 6:  # long bar: value inside, at its end
+            ab.text(sign * (min(v, CAP) - 0.4), i, f"p = {sci(q)}", ha="right" if sign > 0 else "left", va="center",
+                    fontsize=FS, color="white")
+        else:
+            ab.text(sign * (max(min(v, CAP), Q_LINE) + 0.4), i, f"p = {sci(q)}", ha="left" if sign > 0 else "right",
+                    va="center", fontsize=FS, color=INK)
+    fig.text((B3_L - 0.05) / W, (ya + 0.35 + 0.80 * (1 - (i + 0.5) / 2)) / s3_h, lab, ha="right", va="center",
+             fontsize=FS, color=INK)
+for xv in (Q_LINE, -Q_LINE):
+    ab.axvline(xv, color=INK, lw=0.6, ls=(0, (3, 2)))
+ab.axvline(0, color=INK, lw=0.6)
+ab.set_ylim(1.5, -0.5)
+ab.set_xlim(-CAP - 1.0, CAP + 1.0)
+ab.set_xticks([-15, -10, -5, 0, 5, 10, 15])
+ab.set_xticklabels([f"≥{abs(t)}" if abs(t) == CAP else str(abs(t)) for t in [-15, -10, -5, 0, 5, 10, 15]])
+ab.set_yticks([])
+clean_spines(ab, keep=("bottom",))
+ab.set_xlabel("−log₁₀ corrected p (down ← | → up)")
+fig.text((B3_L - 1.15) / W, (ya + 0.35 + 0.80 + 0.12) / s3_h, f"{HLI} genes as a set, NATL2A extended darkness",
+         ha="left", va="bottom", fontsize=FS, fontweight="bold", color=INK)
+panel_letter(fig, B3_L - 1.40, s3_h - (ya + 0.35 + 0.80 + 0.30), "b")
+fig.legend(handles=[Patch(color=UP, label="up"), Patch(color=DOWN, label="down"), Patch(color=NC, label="not called"),
+                    Line2D([], [], marker="$*$", color=INK, lw=0, ms=7, label="time point p < 0.05 (uncorrected)")],
+           loc="lower right", bbox_to_anchor=(1 - 0.05 / W, 0.04 / s3_h), ncol=2, frameon=False,
+           handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
+save_paper_figure(fig, PF / "figS3")  # NATL2A extended darkness, set aside
+checks.append(f"Fig S3: coculture up {ud.bh_q_up:.3g}, down {ud.bh_q_down:.3g}; axenic up "
+              f"{sens.loc['up', 'check_q']:.3g} ({sens.loc['up', 'check_called']}), down "
+              f"{sens.loc['down', 'check_q']:.3g} ({sens.loc['down', 'check_called']})")
 
 for c in checks:
     print("CHECK:", c)
