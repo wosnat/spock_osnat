@@ -73,3 +73,17 @@ A fresh critic (data-integrity + interpretation) checked the new prose against `
 | 7 | Note | The overview's fragility figure was not labelled exploratory; "decides" in Surprises was too strong | **Fixed** |
 | 8 | Note | The word "weak" was missing | **Fixed** |
 | 9 | Note | 5 genes without a Cyanorak group were left out silently | **Fixed** (Methods) |
+
+## Delta pass (paper figures 1–3 and their captions), 2026-12-07
+
+A fresh critic (data-integrity + interpretation) checked `10_paper_figures.py`, the three figures, `captions.md` and the paper sentences that cite them. Every value drawn matched the data files: all 20 Fig. 1 units, the ribosomal column, the Fig. 1b table and p, all 15 Fig. 2 time points, and the Fig. 3 means, n and differences. No values are typed into the script. There were no Blockers, 1 Concern and 6 Notes.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | Fig. 2: a testable time point with zero hli changed draws no bar (MIT9313 phosphate starvation panel empty), so it reads as missing data | **Fixed:** grey tick at zero; caption sentence |
+| 2 | Note | Fig. 2 legend asterisk lacks "uncorrected" | **Fixed** |
+| 3 | Note | Fig. 2 shares rest on different n (9 microarray vs 41), so heights are not comparable across panels | **Fixed:** caption names 1/n and platforms |
+| 4 | Note | Fig. 3b "−0.014" label crossed by the zero line | **Fixed** |
+| 5 | Note | Fig. 3a NATL1A means overlap; stacked genes cannot be counted | **Fixed:** caption |
+| 6 | Note | Fig. 3a axis label "share of time points up" is exact only for one-unit strains | Recorded: the caption defines the averaged score |
+| 7 | Note | hli / Prochlorococcus upright in figure text | Fixed if clean in mathtext (see commit) |

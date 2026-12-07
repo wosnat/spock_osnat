@@ -153,4 +153,5 @@ AS9601 (salt-acclimated, 5% vs 3.8%) and NATL1A (low-salinity acclimation) each 
     - description: `gene_calls`, `gene_unit_cells`, `gene_scores`, `breadth_difference`, `gene_categories`;
   - `analysis/figures/` (23 heatmaps, PNG + SVG);
   - reports `test.html`, `description.html`;
+  - paper figures (researcher's request, 2026-12-07): `analysis/figures/paper/fig1–3` (PNG + SVG, print-checked) from `scripts/10_paper_figures.py`, captions in `captions.md`, embedded in `paper.md`; delta critic pass on the figures: 0 Blockers, 1 Concern fixed (`critical_review.md`);
   - paper Methods (sensitivity checks, gene-level description) and Results.

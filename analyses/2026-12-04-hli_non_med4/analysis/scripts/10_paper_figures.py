@@ -222,7 +222,7 @@ ax.text(Q_LINE + 0.3, -0.62, "q = 0.05", ha="left", va="bottom", fontsize=FS, co
 hy = (ax_b0 + ax_h + 0.22) / fig_h
 fig.text(fx(KIND_X), hy, "stress kind", ha="left", va="bottom", fontsize=FS, color=INK)
 fig.text(fx(RIB_X), hy, "ribosomal\nproteins", ha="left", va="bottom", fontsize=FS, color=INK, linespacing=1.0)
-fig.text(fx(AX_L + AX_W / 2), hy, "hli set, unit call", ha="center", va="bottom", fontsize=FS, color=INK)
+fig.text(fx(AX_L + AX_W / 2), hy, r"$\it{hli}$ set, unit call", ha="center", va="bottom", fontsize=FS, color=INK)
 panel_letter(fig, 0.02, 0.05, "a")
 leg = [Patch(color=UP, label="up, called (q < 0.05)"), Patch(color=DOWN, label="down, called"),
        Patch(color=NC, label="not called"), ]
@@ -252,7 +252,7 @@ clean_spines(axb, keep=("bottom",))
 fig.text(fx(AX_L + AX_W * 0.62 + 0.75), (b_bot + B_H / 2) / fig_h,
          f"one-sided Fisher's\nexact test\np = {fisher['p_one_sided']:.2f}", ha="left", va="center",
          fontsize=FS, color=INK)
-fig.legend(handles=[Patch(color=UP, label="hli up"), Patch(color=NC, label="hli not up")],
+fig.legend(handles=[Patch(color=UP, label=r"$\it{hli}$ up"), Patch(color=NC, label=r"$\it{hli}$ not up")],
            loc="lower left", bbox_to_anchor=(fx(AX_L), (b_bot + B_H + 0.06) / fig_h), ncol=2, frameon=False,
            handlelength=1.2, borderaxespad=0)
 panel_letter(fig, 0.02, fig_h - (b_bot + B_H + 0.32), "b")
@@ -286,6 +286,9 @@ def short_tp(exp, t):
 
 
 n_by_unit = {}
+n_zero_ticks = []
+ZERO = "#8e8d88"
+platform = {}
 PW, PH, GAP, LEFT = 1.45, 1.30, 0.20, 0.62
 TOP2, TITLE2, XLAB2 = 0.28, 0.58, 0.40   # legend strip, panel-title space, tick-label space
 PITCH = TITLE2 + PH + XLAB2
@@ -298,6 +301,9 @@ for i, (_, u) in enumerate(units2.iterrows()):
     a = axes_at(fig, x0, y0, PW, PH)
     k = kept[kept.unit_id == u.unit_id].sort_values(["order", "experiment_id"])
     ns_ = set()
+    plats = {"microarray" if "microarray" in e else "RNA-seq" if "rnaseq" in e else "?" for e in k.experiment_id}
+    assert "?" not in plats, u.unit_id
+    platform[u.unit_id] = "/".join(sorted(plats))
     for j, (_, kk) in enumerate(k.iterrows()):
         rows = tp[(tp.unit_id == u.unit_id) & (tp.experiment_id == kk.experiment_id) & (tp.timepoint == kk.timepoint)]
         for d, sign, colr in (("up", 1, UP), ("down", -1, DOWN)):
@@ -311,7 +317,11 @@ for i, (_, u) in enumerate(units2.iterrows()):
             n = int(r.n_hli_in_background)
             ns_.add(n)
             f = r.k_hli_changed / n
-            a.bar(j, sign * f, width=0.55, color=colr, lw=0)
+            if r.k_hli_changed == 0:  # testable, nothing changed: a grey tick at zero, not an empty slot
+                a.bar(j, sign * 0.03, width=0.55, color=ZERO, lw=0)
+                n_zero_ticks.append((u.unit_id, kk.timepoint, d))
+            else:
+                a.bar(j, sign * f, width=0.55, color=colr, lw=0)
             if r.pvalue < ALPHA:
                 a.text(j, sign * (f + 0.03), "*", ha="center", va="bottom" if sign > 0 else "top",
                        fontsize=11, color=INK, fontweight="bold")
@@ -331,7 +341,7 @@ for i, (_, u) in enumerate(units2.iterrows()):
         a.axhline(yv, color=RULE, lw=0.5, zorder=0)
     if cc == 0:
         a.set_yticklabels(["1", "0.5", "0", "0.5", "1"])
-        a.set_ylabel("share of hli genes\n← down | up →", linespacing=1.1)
+        a.set_ylabel(r"share of $\it{hli}$ genes" + "\n← down | up →", linespacing=1.1)
     else:
         a.set_yticklabels([])
     clean_spines(a, keep=("left",))
@@ -347,13 +357,14 @@ for i, (_, u) in enumerate(units2.iterrows()):
                  else f"{u.strain} · {CONDITION[u.unit_id].replace(' ', chr(10), 1)}") + f"\n{call}", fontsize=FS,
                 color=INK, loc="left", linespacing=1.15, pad=4)
 fig.legend(handles=[Patch(color=UP, label="up"), Patch(color=DOWN, label="down"),
-                    Line2D([], [], marker="$*$", color=INK, lw=0, ms=7, label="time point p < 0.05")],
+                    Line2D([], [], marker="$*$", color=INK, lw=0, ms=7, label="time point p < 0.05 (uncorrected)")],
            loc="upper right", bbox_to_anchor=(1 - 0.05 / PAGE_W, 1 - 0.04 / fig2_h), ncol=3, frameon=False,
            handlelength=1.2, columnspacing=1.2, borderaxespad=0)
 save_paper_figure(fig, PF / "fig2")
 checks.append(f"Fig 2: {len(units2)} units, {len(kept)} kept time points; n per unit {n_by_unit}; "
               f"time points dropped (neither direction testable): "
-              f"{[(r.unit_id, r.timepoint) for _, r in dropped.iterrows()]}")
+              f"{[(r.unit_id, r.timepoint) for _, r in dropped.iterrows()]}; zero ticks {n_zero_ticks}; "
+              f"platform per unit {platform}")
 
 # ================================================================= Fig. 3
 gs = read(D / "gene_scores.csv")
@@ -388,7 +399,7 @@ for s in STRAINS:
     ann[s] = (", ".join(k.replace("_", " ") for k in kinds), nkept)
 
 ROW3 = 0.50
-BOT3 = 0.50
+BOT3 = 0.54
 TOP_AX = BOT3 + ROW3 * 6          # both panels share this top; strain rows line up
 fig3_h = TOP_AX + 0.42
 LEG_Y = (TOP_AX + 0.10) / fig3_h    # legends: one row, above the plots, same height in both panels
@@ -418,7 +429,7 @@ axa.set_xlabel("gene score (share of time points up)")
 for xv in (0.25, 0.5, 0.75, 1):
     axa.axvline(xv, color=RULE, lw=0.5, zorder=0)
 clean_spines(axa, keep=("bottom",))
-axa.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label="Prochlorococcus-only mean"),
+axa.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=r"$\it{Prochlorococcus}$-only mean"),
                     Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=6,
                            label="shared mean"),
                     Line2D([], [], marker="o", color=MUTED, alpha=0.55, lw=0, ms=3, label="one gene")],
@@ -433,7 +444,7 @@ for i, s in enumerate(STRAINS + [AVG]):
     axb.scatter([g], [i], s=40, marker="^", facecolor="white", edgecolor=INK, lw=1.1, zorder=3)
     if s == AVG:
         axb.text(h, i + 0.22, f"{h:.2f}", ha="center", va="top", fontsize=FS, color=INK)
-        axb.text(g, i + 0.22, f"{g:.3f}".replace("-", "−"), ha="center", va="top", fontsize=FS, color=INK)
+        axb.text(g - 0.02, i + 0.22, f"{g:.3f}".replace("-", "−"), ha="right", va="top", fontsize=FS, color=INK)
 axb.axhline(len(STRAINS) - 0.5, color=MUTED, lw=0.6)
 axb.axvline(0, color=INK, lw=0.6)
 axb.set_ylim(len(labs) - 0.5, -0.5)
@@ -443,11 +454,11 @@ axb.tick_params(axis="y", length=0)
 axb.set_xlim(-0.2, 0.75)
 axb.set_xticks([-0.2, 0, 0.2, 0.4, 0.6])
 axb.set_xticklabels(["−0.2", "0", "0.2", "0.4", "0.6"])
-axb.set_xlabel("difference in mean score\n(Prochlorococcus-only − shared)", linespacing=1.1)
+axb.set_xlabel("difference in mean score\n" + r"($\it{Prochlorococcus}$-only − shared)", linespacing=1.1)
 clean_spines(axb, keep=("bottom",))
-axb.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label="hli genes"),
+axb.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=r"$\it{hli}$ genes"),
                     Line2D([], [], marker="^", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=6,
-                           label="genome (non-hli)")],
+                           label=r"genome (non-$\it{hli}$)")],
            loc="lower left", bbox_to_anchor=((LB - 0.90) / PAGE_W, LEG_Y), bbox_transform=fig.transFigure, ncol=2, frameon=False,
            handlelength=0.8, columnspacing=0.8, handletextpad=0.3, borderaxespad=0)
 panel_letter(fig, 0.02, 0.05, "a")
