@@ -1,6 +1,6 @@
 claim_id,short_claim,med4_short,non_med4_short,verdict,reason_short,independence_short,show_in_figure
-E06,hli rise under several stresses,4 of 5 stresses,4 of 6 kinds,extended,"seen in four other strains, adding salt, darkness and plastic","other strains, mostly other studies",True
-E27,the stress line is blurred,"urea, cyanate up",urea up; p = 0.12,strengthened,stress selectivity not shown here either,"other strain, same study",True
+E06,hli rise under several stresses,4 of 5 stresses,3 of 5 kinds,extended,"salt, nitrogen and plastic in other strains (darkness not interpretable)","other strains, mostly other studies",True
+E27,the stress line is blurred,"urea, cyanate up",urea up; p = 0.12-0.18,strengthened,"stress selectivity not shown, with or without darkness","other strain, same study",True
 E13,alternative N sources raise hli,"urea, cyanate",MIT9313 urea,strengthened,same rise in another strain,"other strain, same study",True
 E09,nitrogen limitation raises hli,3 experiments,MIT9313 up,strengthened,same rise in another strain,"other strain, same study",True
 E20,nitrogen response builds slowly,0 → 10 of 17,2 → 7 of 9,strengthened,same build-up over 48 h,"other strain, same study",True
@@ -8,12 +8,12 @@ E08,iron starvation raises hli,p 6e-5,MIT9313 not up,can't tell,"one low-light s
 E12,iron re-addition lowers hli,down,MIT9313 down,strengthened,"same fall; approximate test, outside the test","other strain, same study",True
 E07,no response to low salinity,none,NATL1A none,strengthened,same null in another strain; high salt raised hli in AS9601,"other strain, same study",True
 E26,every inducing stress was in the light,all in light,dark vs lit control,can't tell,darkness compared with lit controls whose hli cycle daily (Biller 2018),other strain and study,True
-E23,rise follows growth arrest,N: ribosomes first,2 of 4 kinds,extended,salt and plastic rises without a ribosomal fall,"other strains, mostly other studies",True
-E22,"brief if acute, slow if nutrient",timing pattern,up-down-up,can't tell,darkness reversed direction; other stresses 1-2 time points,other strains and studies,True
-E14,multi-copy Prochlorococcus-specific genes respond,15 responders,41% vs 16%,strengthened,Prochlorococcus-specific genes rose 2.6 times as often as conserved,"other strains, mostly other studies",True
-E15,copy number goes with response,14 of 15 multi-copy,single-copy 37%,extended,single-copy Prochlorococcus-specific genes still rose more than conserved (16%),other strains,True
-E16,conserved genes are quiet,4 conserved quiet,3 of 4 above genome,weakened,"conserved genes respond, but less often",other strains,True
-E17,conserved genes carry the falls,PMM1482 falls,same group falls,strengthened,CK_00001058 fell under darkness and nitrogen; Prochlorococcus-specific genes almost never fell outside darkness,"other strains, mostly other studies",True
+E23,rise follows growth arrest,N: ribosomes first,1 of 4 rises,extended,salt and plastic rises without a ribosomal fall; darkness not interpretable,"other strains, mostly other studies",True
+E22,"brief if acute, slow if nutrient",timing pattern,N builds; rest unclear,can't tell,darkness follows the lit controls' rhythm; other stresses 1-2 time points,other strains and studies,True
+E14,multi-copy Prochlorococcus-specific genes respond,15 responders,30% vs 11%,strengthened,without darkness; 41% vs 16% with it,"other strains, mostly other studies",True
+E15,copy number goes with response,14 of 15 multi-copy,"single 35%, multi 28%",weakened,"single-copy Prochlorococcus-specific rose as often as multi-copy, 3x conserved (pooled; NATL1A)",other strains,True
+E16,conserved genes are quiet,4 conserved quiet,3 of 28 up,can't tell,one rise in seven cases per group; twice the genome rate but too few,other strains,True
+E17,conserved genes carry the falls,PMM1482 falls,7.1% vs 0.8% fall,strengthened,"conserved fall at the genome rate, Prochlorococcus-specific almost never (without darkness); CK_00001058 fell under nitrogen","other strains, mostly other studies",True
 E18,PMM1390 group rises under nitrogen,Tolonen,MIT9313 up,strengthened,same group up in MIT9313,same study,False
 E19,PMM0064/0093 follow the light schedule,extended light/dark,1 of 2 up,can't tell,"one group rose in NATL2A darkness, the other not",other strain and study,False
 E21,iron response builds slowly,0 → 6 of 19,0 → 1 of 9,can't tell,too few genes changed in MIT9313,"other strain, same study",False
