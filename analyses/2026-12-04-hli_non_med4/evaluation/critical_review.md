@@ -28,3 +28,22 @@ It found no Blockers, 6 Concerns and 11 Notes.
 | N9 | Note | Notebook stale and its sections empty | **Fixed** |
 | N10 | Note | "17 of 22" can't be read from any figure (figures include darkness) | Recorded: stated in text; `wd_group_shares.csv` |
 | N11 | Note | Abstract and Discussion empty | Next step |
+
+## Pass 2 (NATL2A darkness taken out of the paper, commit cd4836c), 2026-12-07
+
+A fresh critic checked every number in the revised Results, Extended Methods and Supplementary Text against `fig_nodark_*`, `wd_*` and `wd_per_strain.csv`, and looked at all six figures. All numbers match. It found no Blockers, 4 Concerns and 8 Notes.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| C1 | Concern | "Five kinds that remained" and p = 0.18 given before the reader learns darkness was set aside; Methods has no pointer | **Fixed:** flagged at first use; Methods pointer |
+| C2 | Concern | Title, Question and Background still promise a light comparison outside MED4 | **Fixed in Results:** the light part cannot be answered outside MED4. Title / Question wording left for the researcher |
+| C3 | Concern | Table S5 cites the with-darkness files; `wd_per_strain.csv` and `fig_nodark_scores_difference.csv` unlisted | **Fixed** |
+| C4 | Concern | "Differ in timing" heading left over from darkness | **Fixed:** "differ in size and build-up" |
+| N1 | Note | Our inference attributed to the source study | **Fixed:** "the design of the source study showed" |
+| N2 | Note | Wrong "therefore" (darkness left out because of the falls) | **Fixed** |
+| N3 | Note | Corrected p values come from the planned correction, which includes darkness | **Fixed:** stated in Extended Methods |
+| N4 | Note | Fig. S1 caption mentions darkness | **Fixed** |
+| N5 | Note | Fig. S3: "axenic (re-read)" label, grey slivers unexplained, p not said to be corrected | **Fixed:** figure labels and caption |
+| N6 | Note | "(11 in extended darkness)" unclear | **Fixed** |
+| N7 | Note | MED4 darkness columns may confuse | **Fixed:** caption clause |
+| N8 | Note | "Genes in each strain" lacks a lead-in | **Fixed** |

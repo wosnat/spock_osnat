@@ -164,10 +164,10 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 A note at the top gives the reason it is set aside: controls on a 13:11 light:dark cycle were sampled in their light period (1, 5 and 13 h after expected sunrise), and *hli* genes in the controls follow a daily rhythm (Biller et al. 2018). A response to darkness can therefore not be told apart from the controls' daily cycle.
 
 **(a) Time points**, drawn as in Fig. 2.
-- Coculture experiment, 1, 5 and 13 h into extended darkness (n = 41 *hli* genes in the background).
-- Each bar is the share of *hli* genes up (orange, above zero) or down (blue, below zero). An asterisk marks p < 0.05 at that time point (uncorrected).
+- With the heterotroph (coculture experiment), 1, 5 and 13 h into extended darkness (n = 41 *hli* genes in the background).
+- Each bar is the share of *hli* genes up (orange, above zero) or down (blue, below zero). A grey tick at zero means the direction was tested and no *hli* gene changed. An asterisk marks p < 0.05 at that time point (uncorrected). The p values in the panel header are corrected p.
 
 **(b) The *hli* set call**, drawn as in Fig. 1a: −log10 corrected p for up (right) and down (left), with dashed lines at p = 0.05.
-- **Coculture experiment (the planned one):** up 1.2 × 10⁻¹³, down 1.6 × 10⁻⁹.
-- **Axenic experiment (re-read, a sensitivity check):** up 4.2 × 10⁻¹⁴; down not called (p = 1).
+- **With the heterotroph (planned; coculture experiment):** up 1.2 × 10⁻¹³, down 1.6 × 10⁻⁹.
+- **Without the heterotroph (axenic experiment, re-read as a sensitivity check):** up 4.2 × 10⁻¹⁴; down not called (p = 1).
 - **Source:** `analysis/data/hli_unit_calls.csv` and `analysis/data/sensitivity_checks.csv`.

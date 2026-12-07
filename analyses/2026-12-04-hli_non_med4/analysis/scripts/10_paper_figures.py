@@ -1526,19 +1526,20 @@ sens = read(D / "sensitivity_checks.csv")
 sens = sens[(sens.unit_id == DARK) & sens.check.str.startswith("e:")].set_index("direction")
 assert np.isclose(sens.loc["up", "main_q"], ud.bh_q_up) and np.isclose(sens.loc["down", "main_q"], ud.bh_q_down)
 S3_NOTE = ("Controls on a 13:11 light:dark cycle were sampled in their light period (1, 5 and 13 h after expected "
-           "sunrise);\n" f"{HLI} genes in the controls follow a daily rhythm (Biller et al. 2018).")
-s3_h = 0.50 + 0.66 + 1.30 + 0.52
+           "sunrise);\n" f"{HLI} genes in the controls follow a daily rhythm (Biller et al. 2018).\n"
+           "p in the panel a header and in panel b is the corrected p.")
+s3_h = 0.64 + 0.66 + 1.30 + 0.86
 fig = figure(s3_h)
 fig.text(0.10 / W, 1 - 0.06 / s3_h, S3_NOTE, ha="left", va="top", fontsize=FS, color=INK, linespacing=1.2)
-ya = 0.52
+ya = 0.80
 a = axes_at(fig, 0.62, ya, 1.75, 1.30)
 draw_tp(a, "target", ud, 0)
 panel_letter(fig, 0.02, 0.52, "a")
 # panel b: the hli set call, coculture experiment (planned) and the axenic re-read (sensitivity check)
 B3_L, B3_W = 4.45, 2.55
 ab = axes_at(fig, B3_L, ya + 0.35, B3_W, 0.80)
-rows_s3 = [("coculture (planned)", ud.bh_q_up, ud.called_up, ud.bh_q_down, ud.called_down),
-           ("axenic (re-read)", sens.loc["up", "check_q"], truthy(pd.Series([sens.loc["up", "check_called"]]))[0],
+rows_s3 = [("with the heterotroph (planned)", ud.bh_q_up, ud.called_up, ud.bh_q_down, ud.called_down),
+           ("without the heterotroph", sens.loc["up", "check_q"], truthy(pd.Series([sens.loc["up", "check_called"]]))[0],
             sens.loc["down", "check_q"], truthy(pd.Series([sens.loc["down", "check_called"]]))[0])]
 for i, (lab, qu, cu, qd, cdn) in enumerate(rows_s3):
     for q, called, sign, colr in ((qu, cu, 1, UP), (qd, cdn, -1, DOWN)):
@@ -1567,8 +1568,9 @@ fig.text((B3_L - 1.15) / W, (ya + 0.35 + 0.80 + 0.12) / s3_h, f"{HLI} genes as a
          ha="left", va="bottom", fontsize=FS, fontweight="bold", color=INK)
 panel_letter(fig, B3_L - 1.40, s3_h - (ya + 0.35 + 0.80 + 0.30), "b")
 fig.legend(handles=[Patch(color=UP, label="up"), Patch(color=DOWN, label="down"), Patch(color=NC, label="not called"),
-                    Line2D([], [], marker="$*$", color=INK, lw=0, ms=7, label="time point p < 0.05 (uncorrected)")],
-           loc="lower right", bbox_to_anchor=(1 - 0.05 / W, 0.04 / s3_h), ncol=2, frameon=False,
+                    Line2D([], [], marker="$*$", color=INK, lw=0, ms=7, label="time point p < 0.05 (uncorrected)"),
+                    Line2D([], [], color=ZERO, lw=2.5, label=f"grey tick = tested, no {HLI} gene changed")],
+           loc="lower right", bbox_to_anchor=(1 - 0.05 / W, 0.04 / s3_h), ncol=3, frameon=False,
            handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
 save_paper_figure(fig, PF / "figS3")  # NATL2A extended darkness, set aside
 checks.append(f"Fig S3: coculture up {ud.bh_q_up:.3g}, down {ud.bh_q_down:.3g}; axenic up "
