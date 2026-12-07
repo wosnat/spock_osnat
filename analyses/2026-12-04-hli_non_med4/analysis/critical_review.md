@@ -163,3 +163,21 @@ A fresh critic, using the interpretation and reader lens, checked every number i
 | 13 | Note | MED4 "9 of 13" ambiguous | **Fixed:** "9 of the 11 rises" |
 | 14 | Note | MED4 paragraph omits the fall under extended light | **Fixed:** added (q 4.3 × 10⁻⁹) |
 | 15 | Note | Reader items: S1c "mixed"; Fig. 1 n.t. legend; "Other comparisons" header ambiguous; "dirty" commit; uncited references; "without the urea experiment" is actually the call reversed (0.028; removal gives 0.044) | **Fixed:** figure labels; commit hash dropped; references header added; wording changed to "had hli not risen in the urea dataset" |
+
+## Delta pass (plain-language rewrite of the paper), 2026-12-07
+
+A fresh critic compared every number in the old and new text. The only changes are proportions now written as percentages, and every qualifier survived. It checked the new explanatory sentences against the data, the proposal and the decisions log. It found no Blockers, 2 Concerns and 9 Notes.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | "To separate the two, we looked at ribosomal-protein genes, which fall when growth slows" overclaims: stress itself slows growth; "often" dropped | **Fixed:** "to look for a sign of slower growth … often fall … cannot separate the two" |
+| 2 | Concern | Methods gave coculture as a not-stress example, but MIT9313 high-density and NATL2A coculture are in the neither class | **Fixed:** examples per class matched to experiments.csv |
+| 3 | Note | MIT0604 "did not show markers rising" inexact (1 of 4 each) | **Fixed:** "fewer than half" |
+| 4 | Note | Short Methods dropped combining over datasets | **Fixed** |
+| 5 | Note | "fewer than three not-stress experiments" lost "testable" | **Fixed** |
+| 6 | Note | "as many" should be "at least as many" | **Fixed** |
+| 7 | Note | Fourth light condition not explained in Results | **Fixed:** red light named |
+| 8 | Note | "often co-regulated" stronger than the plan | **Fixed:** "may be switched on together" |
+| 9 | Note | "minimum-power rule" named but not linked | **Fixed** |
+| 10 | Note | HDPE / PVC undefined | **Fixed** |
+| 11 | Note | Commit hashes for explorer and template dropped | **Fixed:** restored |
