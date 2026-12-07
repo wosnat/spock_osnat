@@ -61,14 +61,16 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
   - the 6 testable stress kinds (salt, darkness, nitrogen, iron, phosphorus, plastic leachate), pooling the target stress units of each kind;
   - after a divider, one column pooling the 6 not-stress units (MIT9301 free-living vs biofilm; MIT9303 chitosan; MIT9313 alternative N sources, chitosan, low-density coculture and viral lysis products).
 - **Columns, reference only:** after a heavy divider, the MED4 reference with its stress kinds (salt, darkness, nitrogen, iron, CO₂ limitation, more light) and its 2 not-stress units pooled. MED4 darkness includes constant dark, which was testable down only. After a second heavy divider, *Synechococcus* WH8102 phosphorus stress, which has genes only in the shared groups.
-- **Cell glyph:** an orange bar above a thin grey line gives the share of the cells in that row and column called up; a blue bar below it gives the share called down. Mixed cells count toward both. A share of 1 fills the half-row.
+- **Cell glyph:** an orange bar above a grey line gives the share of the cells in that row and column called up; a blue bar below it gives the share called down. Mixed cells count toward both. A share of 1 fills the half-row.
   - A grey line with no bar means cells were measured and none was called.
   - A blank cell means no gene of the group was measured there.
 - **n:** each cell rests on 1 to 10 gene × unit cells in the target block (257 in total), 1 to 9 in MED4 (212) and 1 in WH8102 (4). The counts per cell (n_cells, n_up, n_down, n_mixed, n_not_changed) are in `analysis/data/og_stress_summary.csv`; they are too small to print at 8 pt.
 
-**(b)** Target strains only, on the same rows: the share of the group's gene × unit cells called up in testable stress units (filled circle, all six kinds pooled) and in testable not-stress units (open circle). Mixed counts as up here, as in the gene score.
-- A row with only a filled circle has no gene of the group in a not-stress unit.
-- n per marker is in `analysis/data/og_stress_summary.csv` (panel b rows). Not-stress n is 1 or 2 for 7 of the 9 accessory groups that have a not-stress value.
+**(b)** Target strains only, on the same rows: the share of the group's gene × unit cells called up in testable stress units (small filled dot, all six kinds pooled) and in testable not-stress units (larger open ring, drawn behind the dot). A mixed cell counts as up in panel b (it has at least one up time point).
+- Where the two shares are equal, the dot sits inside the ring (CK_00001058, CK_00002103, CK_00003573). A row with a dot and no ring has no gene of the group in a not-stress unit.
+- "≠" marks rows where the stress and not-stress values come from different strains: the group's not-stress cells are all from MIT9301, and its stress cells from other strains (7 groups).
+- **Genome baseline:** two vertical lines give the same share for all non-*hli* genes of the target strains in the same units: solid for stress units (0.078; 18,328 gene × unit cells) and dashed for not-stress units (0.037; 15,273 cells). These cells were built with the same call rule as the *hli* cells; kind-B genes are left out. Per-strain values are in `analysis/data/og_stress_baseline.csv`.
+- n per marker is in `analysis/data/og_stress_summary.csv` (panel b rows), with a `strains_overlap` column. Not-stress n is 1 or 2 for 7 of the 9 accessory groups that have a not-stress value.
 - No p-values were computed for this figure; it is descriptive.
 
 **Kinds and strains.** Kinds are largely tied to single strains. Of the 6 kinds shown for the target strains, 4 come from one strain each: darkness from NATL2A; nitrogen, iron and phosphorus from MIT9313. Salt (AS9601, NATL1A) and plastic leachate (MIT9312, NATL2A) each come from two strains. A column therefore mostly reflects one strain's experiment, and a group present in only some strains can have no gene in a column.

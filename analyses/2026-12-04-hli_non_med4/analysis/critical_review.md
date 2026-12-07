@@ -102,3 +102,17 @@ A fresh critic checked the additions between b3e5d51 and 82a90d7. It confirmed e
 | 6 | Note | Paper drops that WH8102's 0.5 gene is up early, down late; "phosphate" vs "phosphorus" | **Fixed** (paper, captions) |
 | 7 | Note | Scores 0 and ~0.1 hard to tell apart in violet | Recorded: caption gives the scale; the outline keeps 0 visible |
 | 8 | Note | Vacuous assert at `10_paper_figures.py:552` (the real check is at 576) | **Fixed:** removed |
+
+## Delta pass (Fig. 3 redesigned: each ortholog group vs stress), 2026-12-07
+
+A fresh critic recomputed `og_stress_summary.csv` from `gene_unit_cells.csv` (240 rows, 0 differences) and checked every number in the new paragraph and caption, the glyphs, and the S1 references. It found no Blockers, 3 Concerns and 4 Notes.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | Fig. 3b: on tied rows (CK_00001058, CK_00002103, CK_00003573) the filled dot hides the open one, so they look like "no not-stress gene" and the caption is false for them | **Fixed:** ties made visible; caption revised |
+| 2 | Concern | For 6 groups (7 on recount: CK_00003510 too) the stress and not-stress sides come from different strains (not-stress = MIT9301 only); 4 of the "11 up more often under stress" are among them | **Fixed:** rows marked in Fig. 3b, `strains_overlap` column, paragraph states it |
+| 3 | Concern | No background rate: if stress units simply carry more calls, most groups would look "higher under stress" | **Fixed:** genome (non-hli) stress / not-stress shares drawn as reference lines; per-strain baselines in `og_stress_baseline.csv`; paragraph reads against them |
+| 4 | Note | "Seven groups" counts the ungrouped row as a group | **Fixed:** "six groups, and the ungrouped genes" |
+| 5 | Note | CK_00002661 "1.00" is 1 of 1 cell, n not given | **Fixed:** n added |
+| 6 | Note | "mixed counts as up, as in the gene score" is loose | **Fixed:** caption wording |
+| 7 | Note | thin grey "measured, no call" line may fade in print | **Fixed:** heavier line |

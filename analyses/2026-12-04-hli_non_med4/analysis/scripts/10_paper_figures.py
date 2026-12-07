@@ -824,6 +824,13 @@ for g in GROUPS3:
         if len(d):
             rows_og.append(dict(panel="b", block="target", group=g, tag=TAG[g], column=col, **tally(d)))
 og = pd.DataFrame(rows_og)
+# panel b: do the strains behind the stress and the not-stress side overlap?
+og["strains_overlap"] = pd.Series(pd.NA, index=og.index, dtype="boolean")
+for g in GROUPS3:
+    sb_ = og[(og.panel == "b") & (og.group == g)]
+    if set(sb_.column) == {"stress (all kinds)", "not stress"}:
+        ss = [set(sb_.loc[sb_.column == c, "strains"].item().split(";")) for c in ("stress (all kinds)", "not stress")]
+        og.loc[sb_.index, "strains_overlap"] = bool(ss[0] & ss[1])
 pa_t = og[(og.panel == "a") & (og.block == "target")]
 pb = og[og.panel == "b"]
 for g in GROUPS3:  # panel b stress n = sum of the stress-kind columns of panel a; not stress = the panel-a column
@@ -865,7 +872,7 @@ XMAX = max(XPOS.values())
 ROW4 = 0.235
 rows4 = rows_c
 N4 = len(rows4)
-TOP4 = 0.30 + 0.98            # legend strip + block labels + rotated column labels
+TOP4 = 0.46 + 0.98            # legend strip + block labels + rotated column labels
 BOT4 = 0.55
 fig4_h = TOP4 + N4 * ROW4 + BOT4
 fig = figure(fig4_h)
@@ -889,7 +896,7 @@ for slot, (kd, obj) in enumerate(rows4):
              color=INK if TAG[obj] != "–" else MUTED)
     for _, r in og[(og.panel == "a") & (og.group == obj)].iterrows():
         xc = XPOS[(r.block, r.column)]
-        axm.plot([xc - 0.4, xc + 0.4], [slot, slot], color=MUTED, lw=0.5, zorder=1)
+        axm.plot([xc - 0.4, xc + 0.4], [slot, slot], color=MUTED, lw=0.8, zorder=1)
         if r.share_up > 0:
             axm.bar(xc, -r.share_up * HALF, bottom=slot, width=BW, color=UP, lw=0, zorder=2)
         if r.share_down > 0:
@@ -916,10 +923,15 @@ panel_letter(fig, 0.02, 0.05, "a")
 
 # panel b
 B_L = M_L + M_W + 0.30
-B_W = W - B_L - 0.12
+B_W = W - B_L - 0.22
 axq = axes_at(fig, B_L, BOT4, B_W, N4 * ROW4)
+no_overlap = []
+bl = read(D / "og_stress_baseline.csv")
+bl = bl[bl.scope == "pooled"].set_index("side").share_up
+for side, ls in (("stress", "-"), ("not stress", (0, (3, 2)))):
+    axq.axvline(bl[side], color=MUTED, lw=0.8, ls=ls, zorder=0.5)
 axq.set_ylim(N4 - 0.5, -0.5)
-axq.set_xlim(-0.04, 1.04)
+axq.set_xlim(-0.08, 1.07)  # room for the larger not-stress ring at 0 and 1
 for slot, (kd, obj) in enumerate(rows4):
     if kd == "H":
         if slot > 0:
@@ -931,9 +943,12 @@ for slot, (kd, obj) in enumerate(rows4):
     if len(xs_) == 2:
         axq.plot(xs_, [slot, slot], color=RULE, lw=1.0, zorder=1)
     if len(ns_):
-        axq.scatter([ns_.share_up.item()], [slot], s=28, facecolor="white", edgecolor=INK, lw=1.0, zorder=3)
-    if len(st_):
-        axq.scatter([st_.share_up.item()], [slot], s=28, color=INK, lw=0, zorder=4)
+        axq.scatter([ns_.share_up.item()], [slot], s=62, facecolor="white", edgecolor=INK, lw=1.0, zorder=3)
+    if len(st_):  # smaller filled dot in front: a tie shows as a dot inside the ring
+        axq.scatter([st_.share_up.item()], [slot], s=16, color=INK, lw=0, zorder=4)
+    if len(ns_) and not bool(ns_.strains_overlap.item()):
+        axq.text(1.11, slot, "≠", ha="left", va="center", fontsize=FS, color=INK, clip_on=False)
+        no_overlap.append(obj.replace("cyanorak:", ""))
 for xv in (0.25, 0.5, 0.75, 1):
     axq.axvline(xv, color=RULE, lw=0.5, zorder=0)
 axq.set_yticks([])
@@ -945,10 +960,12 @@ fig.text((B_L + 0.16) / W, (BOT4 + N4 * ROW4 + 0.06) / fig4_h, "stress vs\nnot s
          fontsize=FS, fontweight="bold", color=INK, linespacing=1.05)
 panel_letter(fig, B_L - 0.08, TOP4 - 0.30, "b")
 fig.legend(handles=[Patch(color=UP, label="share up (a)"), Patch(color=DOWN, label="share down (a)"),
-                    Line2D([], [], marker="o", color=INK, lw=0, ms=5, label="stress (b)"),
-                    Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=5,
-                           label="not stress (b)")],
-           loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig4_h), ncol=4, frameon=False,
+                    Line2D([], [], marker="o", color=INK, lw=0, ms=3.5, label=f"{HLI}, stress (b)"),
+                    Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=7,
+                           label=f"{HLI}, not stress (b)"),
+                    Line2D([], [], color=MUTED, lw=0.8, label=f"all non-{HLI} genes, stress (b)"),
+                    Line2D([], [], color=MUTED, lw=0.8, ls=(0, (3, 2)), label=f"all non-{HLI} genes, not stress (b)")],
+           loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig4_h), ncol=3, frameon=False,
            handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
 save_paper_figure(fig, PF / "fig3")
 cmp_rows = []
@@ -960,6 +977,7 @@ for g in GROUPS3:
                      f"{ns_.share_up.item():.2f} (n={int(ns_.n_cells.item())})" if len(ns_) else "–",
                      ("higher under stress" if len(st_) and len(ns_) and st_.share_up.item() > ns_.share_up.item()
                       else "not higher" if len(st_) and len(ns_) else "no comparison")))
+checks.append(f"Fig 3 panel b: genome baseline (pooled) {bl.to_dict()}; rows marked as no strain overlap: {no_overlap}")
 checks.append(f"Fig 3 (new, {fig4_h:.2f} in tall) panel b, group: stress up share vs not-stress up share:\n  "
               + "\n  ".join(" | ".join(r) for r in cmp_rows))
 
