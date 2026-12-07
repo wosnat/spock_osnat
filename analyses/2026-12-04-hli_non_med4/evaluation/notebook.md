@@ -85,3 +85,7 @@ A10–A14, in `decisions_log.md`.
   - the narrative Discussion and Fig. 4;
   - the title.
 - **External source:** Biller et al. 2018 (paper and Table S4A), used at the researcher's direction and labelled as from the paper.
+
+## Approval
+
+Evaluation approved by the researcher 2026-12-07. The analysis is complete.
