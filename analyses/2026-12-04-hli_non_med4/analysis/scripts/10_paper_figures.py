@@ -55,7 +55,7 @@ CAP = 15.0  # -log10 q axis clipped here; bars beyond it carry their value as te
 ALPHA = 0.05
 W = PAGE_W
 HLI, PRO = r"$\it{hli}$", r"$\it{Prochlorococcus}$"
-MED4_HEAD = "MED4 reference (analysed before; own correction family; counts toward nothing)"
+MED4_HEAD = "MED4 (reference)"
 
 
 def read(path):
@@ -198,18 +198,18 @@ def unit_block(u):
     n_t, n_nt = int(st.testable_either.sum()), int((~st.testable_either).sum())
     n_tu = int(st.testable_up.sum())
     if n_nt:
-        st_t = f"Stress units ({n_t} testable, {n_nt} not testable)"
+        st_t = f"Stress experiments ({n_t} testable, {n_nt} not testable)"
     elif n_tu < n_t:
-        st_t = f"Stress units ({n_t}; {n_tu} testable up)"
+        st_t = f"Stress experiments ({n_t}; {n_tu} testable for a rise)"
     else:
-        st_t = f"Stress units ({n_t} testable)"
-    return [(st_t, st), (f"Not-stress units ({len(ns)})", ns), (f"Unclear units ({len(un)})", un)]
+        st_t = f"Stress experiments ({n_t} testable)"
+    return [(st_t, st), (f"Not-stress experiments ({len(ns)})", ns), (f"Other comparisons ({len(un)}; not classed as stress)", un)]
 
 
 # row list: ("H1", text) family heading, ("H2", text) class heading, ("U", row) unit
 rows1 = []
 tb = unit_block(UNITS["target"])
-tb[2] = (tb[2][0].replace(")", "; corrected with the rest, enter no reading)"), tb[2][1])
+tb[2] = (tb[2][0], tb[2][1])
 for t, b in tb:
     rows1.append(("H2", t))
     rows1 += [("U", r) for _, r in b.iterrows()]
@@ -270,7 +270,7 @@ for slot, (kind, obj) in enumerate(rows1):
         ax.barh(slot, sign * min(v, CAP), height=0.66, color=colr if r[f"called_{d}"] else NC, lw=0)
         if v > CAP:
             clipped.append((r.unit_id, d, q))
-            ax.text(sign * (CAP - 0.4), slot, f"q = {sci(q)}", ha="left" if sign < 0 else "right",
+            ax.text(sign * (CAP - 0.4), slot, f"p = {sci(q)}", ha="left" if sign < 0 else "right",
                     va="center", fontsize=FS, color="white")
     key = (r.family, r.unit_id)
     rr = rib.loc[key] if key in rib.index else None  # untestable unit: no set call row
@@ -292,19 +292,19 @@ ax.set_xticks(ticks)
 ax.set_xticklabels([f"≥{abs(t)}" if abs(t) == CAP else str(abs(t)) for t in ticks])
 ax.set_yticks([])
 clean_spines(ax, keep=("bottom",))
-ax.set_xlabel("−log₁₀ BH-corrected q (down ← | → up)")
-ax.text(Q_LINE + 0.3, -0.62, "q = 0.05", ha="left", va="bottom", fontsize=FS, color=MUTED)
+ax.set_xlabel("−log₁₀ corrected p (down ← | → up)")
+ax.text(Q_LINE + 0.3, -0.62, "p = 0.05", ha="left", va="bottom", fontsize=FS, color=MUTED)
 hy = (ax_b0 + ax_h + 0.22) / fig_h
-fig.text(fx(KIND_X), hy, "stress kind", ha="left", va="bottom", fontsize=FS, color=INK)
+fig.text(fx(KIND_X), hy, "kind of stress", ha="left", va="bottom", fontsize=FS, color=INK)
 fig.text(fx(RIB_X), hy, "ribosomal\nproteins", ha="left", va="bottom", fontsize=FS, color=INK, linespacing=1.0)
-fig.text(fx(AX_L + AX_W / 2), hy, f"{HLI} set, unit call", ha="center", va="bottom", fontsize=FS, color=INK)
-fig.text(fx(0.12), hy, "Target strains", ha="left", va="bottom", fontsize=FS, fontweight="bold", color=INK)
+fig.text(fx(AX_L + AX_W / 2), hy, f"{HLI} genes as a set", ha="center", va="bottom", fontsize=FS, color=INK)
+fig.text(fx(0.12), hy, "Strains other than MED4", ha="left", va="bottom", fontsize=FS, fontweight="bold", color=INK)
 panel_letter(fig, 0.02, 0.05, "a")
-leg = [Patch(color=UP, label="up, called (q < 0.05)"), Patch(color=DOWN, label="down, called"),
+leg = [Patch(color=UP, label="up, called (corrected p < 0.05)"), Patch(color=DOWN, label="down, called"),
        Patch(color=NC, label="not called")]
 fig.legend(handles=leg, loc="upper right", bbox_to_anchor=(1 - fx(0.05), 1 - 0.04 / fig_h), ncol=3,
            frameon=False, handlelength=1.2, columnspacing=1.2, borderaxespad=0)
-fig.text(fx(0.30), 1 - 0.06 / fig_h, "n.t. = direction not testable", ha="left", va="top", fontsize=FS,
+fig.text(fx(0.30), 1 - 0.06 / fig_h, "n.t. = not testable (too few genes changed)", ha="left", va="top", fontsize=FS,
          color=MUTED)
 
 # panel b
@@ -316,28 +316,28 @@ for s, f, k in slots_b:
     axb.barh(s, upn, height=0.62, color=UP, lw=0)
     axb.barh(s, notn, left=upn, height=0.62, color=NC, lw=0)
     axb.text(upn + notn + 0.15, s, f"{upn} of {upn + notn} up", ha="left", va="center", fontsize=FS, color=INK)
-    lab = ("Stress units" if k == "stress" else "Not-stress units") + " (testable up)"
+    lab = "Stress experiments" if k == "stress" else "Not-stress experiments"
     fig.text(fx(LBL_R), y_b(s), lab, ha="right", va="center", fontsize=FS, color=INK)
-fig.text(fx(0.12), y_b(-0.75), "Target strains", ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
-fig.text(fx(0.12), y_b(2.3), "MED4 reference", ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+fig.text(fx(0.12), y_b(-0.75), "Strains other than MED4", ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
+fig.text(fx(0.12), y_b(2.3), "MED4 (reference)", ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
 fig.add_artist(Line2D([fx(0.12), fx(W - 0.05)], [y_b(1.75)] * 2, color=INK, lw=1.4))
 axb.set_ylim(B_SLOTS - 0.5, -0.5)
 axb.set_yticks([])
 nmax = max(sum(v) for v in counts.values())
 axb.set_xlim(0, nmax)
 axb.set_xticks(range(0, nmax + 1, 2))
-axb.set_xlabel("units")
+axb.set_xlabel("experiments testable for a rise")
 clean_spines(axb, keep=("bottom",))
 TXT_X = fx(AX_L + AX_W * 0.62 + 0.75)
 fig.text(TXT_X, y_b(0.5), f"one-sided Fisher's\nexact test\np = {fisher['p_one_sided']:.2f}", ha="left",
          va="center", fontsize=FS, color=INK)
-fig.text(TXT_X, y_b(3.5), f"not tested:\n{n_med4_ns} not-stress units\n(fewer than {m4_threshold})", ha="left",
+fig.text(TXT_X, y_b(3.5), f"not tested:\n{n_med4_ns} not-stress experiments\n(fewer than {m4_threshold})", ha="left",
          va="center", fontsize=FS, color=INK)
 fig.legend(handles=[Patch(color=UP, label=f"{HLI} up"), Patch(color=NC, label=f"{HLI} not up")],
            loc="lower left", bbox_to_anchor=(fx(AX_L), (b_bot + B_H + 0.06) / fig_h), ncol=2, frameon=False,
            handlelength=1.2, borderaxespad=0)
 panel_letter(fig, 0.02, fig_h - (b_bot + B_H + 0.32), "b")
-save_paper_figure(fig, PF / "fig2")  # the test
+save_paper_figure(fig, PF / "fig1")  # the test
 checks.append(f"Fig 1: {len(ucall)} unit rows ({len(uc)} target, {len(UNITS['MED4'])} MED4); bars clipped at "
               f"{CAP}: {clipped}")
 
@@ -458,27 +458,29 @@ for f, rr, cc, u in grid:
         a.set_yticklabels([])
     clean_spines(a, keep=("left",))
     if u.mixed:
-        call = f"up, q = {sci(u.bh_q_up)}\ndown, q = {sci(u.bh_q_down)}"
+        call = f"up, p = {sci(u.bh_q_up)}\ndown, p = {sci(u.bh_q_down)}"
     elif u.called_up:
-        call = f"up, q = {sci(u.bh_q_up)}"
+        call = f"up, p = {sci(u.bh_q_up)}"
     elif u.called_down:
-        call = f"down, q = {sci(u.bh_q_down)}"
+        call = f"down, p = {sci(u.bh_q_down)}"
     else:
         call = "not called"
     if not u.testable_up:
-        call += "; up n.t."
+        call += ";\nrise not testable"
     a.set_title(textwrap.fill(f"{u.strain} · {CONDITION[u.unit_id]}", 21) + f"\n{call}", fontsize=FS,
                 color=INK, loc="left", linespacing=1.15, pad=4)
-for f, txt in (("target", "Target strains: stress units"), ("MED4", MED4_HEAD)):
+for f, txt in (("target", "Strains other than MED4: stress experiments"), ("MED4", MED4_HEAD + ": stress experiments")):
     yh = block_top[f] - 0.04
     fig.text(0.07 / W, yh / fig2_h, txt, ha="left", va="top", fontsize=FS, fontweight="bold", color=INK)
     if f == "MED4":
         fig.add_artist(Line2D([0.07 / W, 1 - 0.05 / W], [(block_top[f] + 0.02) / fig2_h] * 2, color=INK, lw=1.4))
+fig.text(0.07 / W, 1 - 0.04 / fig2_h, "n.t. = not testable (too few genes changed)", ha="left", va="top",
+         fontsize=FS, color=MUTED)
 fig.legend(handles=[Patch(color=UP, label="up"), Patch(color=DOWN, label="down"),
                     Line2D([], [], marker="$*$", color=INK, lw=0, ms=7, label="time point p < 0.05 (uncorrected)")],
            loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig2_h), ncol=3, frameon=False,
            handlelength=1.2, columnspacing=1.2, borderaxespad=0)
-save_paper_figure(fig, PF / "fig3")  # time points
+save_paper_figure(fig, PF / "fig2")  # time points
 kept2 = kept_all[kept_all.unit_id.isin(pd.concat([units2[f] for f in FAMS]).unit_id)]
 drop2 = dropped_all[dropped_all.unit_id.isin(pd.concat([units2[f] for f in FAMS]).unit_id)]
 checks.append(f"Fig 2 ({fig2_h:.2f} in tall): units {[list(units2[f].unit_id) for f in FAMS]}; {len(kept2)} kept "
@@ -629,7 +631,7 @@ for s in STR3:
     axa.scatter([po], [i], s=40, color=INK, zorder=3, lw=0)
     axa.scatter([sh], [i], s=40, facecolor="white", edgecolor=INK, lw=1.2, zorder=3)
     nk = ann[s][1]
-    kinds = ann[s][0] if s != "MED4" else f"{ann[s][2]} stress units, {len(ann[s][0].split(', '))} kinds"
+    kinds = ann[s][0] if s != "MED4" else f"{ann[s][2]} stress experiments,\n{len(ann[s][0].split(', '))} kinds of stress"
     name = "MED4 (reference)" if s == "MED4" else s
     axa.text(-0.06, i, f"{name}\n{kinds}\n{nk} time point{'s' if nk != 1 else ''}",
              transform=axa.get_yaxis_transform(), ha="right", va="center", fontsize=FS, color=INK, linespacing=1.1)
@@ -739,11 +741,11 @@ for s, x in COLX.items():
              rotation_mode="anchor")
 axc.axvline((COLX["MED4"] + len(STRAINS) - 1) / 2, color=INK, lw=1.4, ymax=1.02, clip_on=False)
 axc.axvline((COLX["MED4"] + COLX[SYN[0]]) / 2, color=INK, lw=1.4, ymax=1.02, clip_on=False)
-axc.text(COLX[SYN[0]] + 0.25, -4.4, r"$\it{Synechococcus}$" + "\n(reference only;\ncounts toward nothing)", ha="left", va="bottom",
+axc.text(COLX[SYN[0]] + 0.55, -4.4, r"$\it{Synechococcus}$" + "\n(reference)", ha="left", va="bottom",
          fontsize=FS, color=INK, linespacing=1.1)
-axc.text(COLX["MED4"] - 0.4, -4.4, "MED4\nreference", ha="left", va="bottom", fontsize=FS, color=INK,
+axc.text(COLX["MED4"] - 0.4, -4.4, "MED4\n(reference)", ha="left", va="bottom", fontsize=FS, color=INK,
          linespacing=1.1)
-axc.text(-0.4, -4.4, "target strains", ha="left", va="bottom", fontsize=FS, color=INK)
+axc.text(-0.4, -4.4, "strains other than MED4", ha="left", va="bottom", fontsize=FS, color=INK)
 fig.text(ANN_X1 / W, (C_TOP + 0.05) / fig3_h, PRO + f"\nstrains (of {N_PRO})", ha="left", va="bottom", fontsize=FS,
          color=INK, linespacing=1.0)
 fig.text(ANN_X2 / W, (C_TOP + 0.05) / fig3_h, "core /\naccessory", ha="left", va="bottom", fontsize=FS,
@@ -768,7 +770,7 @@ for j, v in enumerate(size_vals):
 sk.scatter([0.15], [len(size_vals) + 0.6], s=SIZE, facecolor="white", edgecolor=INK, lw=0.8, clip_on=False)
 sk.text(0.35, len(size_vals) + 0.6, "no stress\nexperiment", ha="left", va="center", fontsize=FS, color=INK,
         linespacing=1.0)
-save_paper_figure(fig, PF / "figS1")  # former Fig 3, now supplementary
+save_paper_figure(fig, PF / "figS2")  # gene scores (supplementary)
 lightest = to_hex(cmap(0.0))
 checks.append(f"Fig S1 ({fig3_h:.2f} in tall) annotations (kinds, kept time points, units): {ann}; panel c rows "
               f"{[o for k, o in rows_c if k == 'G']}; lightest violet (score 0) {lightest}; max copies {cmax}")
@@ -876,10 +878,10 @@ N4 = len(rows4)
 TOP4 = 0.46 + 0.98            # legend strip + block labels + rotated column labels
 # panel c (breadth x stress summary) sits under panels a and b
 # rows: ("H", heading) or (block, breadth, subset); blocks: target pooled, MIT9313 alone, MED4 pooled
-BS_ROWS = [("H", "Target strains, pooled"), ("target", "pro_only", None), ("target", "pro_only", "core"),
+BS_ROWS = [("H", "Strains other than MED4, pooled"), ("target", "pro_only", None), ("target", "pro_only", "core"),
            ("target", "pro_only", "accessory"), ("target", "shared", None),
-           ("H", "MIT9313 only (both kinds of unit)"), ("MIT9313", "pro_only", None), ("MIT9313", "shared", None),
-           ("H", "MED4 reference"), ("MED4", "pro_only", None), ("MED4", "shared", None)]
+           ("H", "MIT9313 only (stress and not-stress experiments)"), ("MIT9313", "pro_only", None), ("MIT9313", "shared", None),
+           ("H", "MED4 (reference)"), ("MED4", "pro_only", None), ("MED4", "shared", None)]
 C4_ROW = 0.16
 C4_H = len(BS_ROWS) * C4_ROW + 0.34
 C4_BOT = 0.55
@@ -923,11 +925,11 @@ for (b, col), xc in XPOS.items():
     axm.text(xc - 0.2, -0.75, COLNAME[col], ha="left", va="bottom", fontsize=FS, color=INK, rotation=45,
              rotation_mode="anchor")
 BLK_Y = -0.5 - 0.70 / ROW4
-axm.text(XPOS[("target", "salt")] - 0.4, BLK_Y, "Target strains", ha="left", va="bottom", fontsize=FS,
+axm.text(XPOS[("target", "salt")] - 0.4, BLK_Y, "Strains other than MED4", ha="left", va="bottom", fontsize=FS,
          fontweight="bold", color=INK)
-axm.text(XPOS[("MED4", "salt")] - 0.4, BLK_Y, "MED4\n(reference only)", ha="left", va="bottom", fontsize=FS,
+axm.text(XPOS[("MED4", "salt")] - 0.4, BLK_Y, "MED4\n(reference)", ha="left", va="bottom", fontsize=FS,
          fontweight="bold", color=INK, linespacing=1.05)
-axm.text(XPOS[("WH8102", "phosphorus")] - 0.4, BLK_Y, r"$\it{Syn.}$ WH8102" + "\n(reference only)", ha="left",
+axm.text(XPOS[("WH8102", "phosphorus")] - 0.4, BLK_Y, r"$\it{Syn.}$ WH8102" + "\n(reference)", ha="left",
          va="bottom", fontsize=FS, fontweight="bold", color=INK, linespacing=1.05)
 panel_letter(fig, 0.02, 0.05, "a")
 
@@ -964,17 +966,17 @@ for xv in (0.25, 0.5, 0.75, 1):
 axq.set_yticks([])
 axq.set_xticks([0, 0.5, 1])
 axq.set_xticklabels(["0", "0.5", "1"])
-axq.set_xlabel("share of gene × unit\ncells up (target)", linespacing=1.1)
+axq.set_xlabel("share of genes up\n(gene–experiment pairs)", linespacing=1.1)
 clean_spines(axq, keep=("bottom",))
 fig.text((B_L + 0.16) / W, (BOT4 + N4 * ROW4 + 0.06) / fig4_h, "stress vs\nnot stress", ha="left", va="bottom",
          fontsize=FS, fontweight="bold", color=INK, linespacing=1.05)
 panel_letter(fig, B_L - 0.08, TOP4 - 0.30, "b")
-fig.legend(handles=[Patch(color=UP, label="share up (a)"), Patch(color=DOWN, label="share down (a)"),
-                    Line2D([], [], marker="o", color=INK, lw=0, ms=3.5, label=f"{HLI}, stress (b)"),
+fig.legend(handles=[Patch(color=UP, label="share up"), Patch(color=DOWN, label="share down"),
+                    Line2D([], [], marker="o", color=INK, lw=0, ms=3.5, label=f"{HLI}, stress"),
                     Line2D([], [], marker="o", markerfacecolor="white", markeredgecolor=INK, lw=0, ms=7,
-                           label=f"{HLI}, not stress (b)"),
-                    Line2D([], [], color=MUTED, lw=0.8, label=f"all non-{HLI} genes, stress (b)"),
-                    Line2D([], [], color=MUTED, lw=0.8, ls=(0, (3, 2)), label=f"all non-{HLI} genes, not stress (b)")],
+                           label=f"{HLI}, not stress"),
+                    Line2D([], [], color=MUTED, lw=0.8, label=f"all non-{HLI} genes, stress"),
+                    Line2D([], [], color=MUTED, lw=0.8, ls=(0, (3, 2)), label=f"all non-{HLI} genes, not stress")],
            loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig4_h), ncol=3, frameon=False,
            handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
 # ---- panel c: Prochlorococcus-only vs shared, stress vs not stress (same cell rule as panel b)
@@ -1102,10 +1104,10 @@ fig.text(0.30 / W, hy4 + 0.30 / fig4_h, f"{PRO}-only vs shared {HLI} genes, stre
 axs.set_yticks([])
 axs.set_xticks([0, 0.5, 1])
 axs.set_xticklabels(["0", "0.5", "1"])
-axs.set_xlabel("share of gene × unit\ncells up", linespacing=1.1)
+axs.set_xlabel("share of genes up\n(gene–experiment pairs)", linespacing=1.1)
 clean_spines(axs, keep=("bottom",))
 panel_letter(fig, 0.02, fig4_h - hy4 * fig4_h - 0.42, "c")
-save_paper_figure(fig, PF / "fig4")  # ortholog groups
+save_paper_figure(fig, PF / "fig3")  # ortholog groups and breadth
 checks.append("breadth_stress_summary.csv:\n  " + "\n  ".join(
     f"{r.scope} | {r.block} {r.strain} {r.breadth} {r.subset} {r.side}: "
     + (f"{r.share_up:.3f} ({r.n_up + r.n_mixed}/{r.n_cells})" if r.n_cells else "no cells") for _, r in bs.iterrows()))
@@ -1248,7 +1250,7 @@ for j, uid in enumerate(COND_ORDER):
         else:
             axc_.bar(j, sign * f, width=0.5, color=colr, lw=0)
     ru = up_rows.loc[uid]
-    sub = (f"q = {sci(ru.bh_q)}" if ru.testable else
+    sub = (f"p = {sci(ru.bh_q)}" if ru.testable else
            f"not testable\n({int(ru.n_changed)} genes up,\n{int(ru.k_hli_changed)} {HLI})")
     axc_.text(j, -1.22, f"{COND_LABEL[uid]}\n{sub}", ha="center", va="top", fontsize=FS, color=INK, linespacing=1.05)
 n_med4 = int(ctl.n_hli_in_background.unique()[0])
@@ -1289,7 +1291,7 @@ for d in MK:
         y -= 0.06
     prev = grp
     yy = (y - B_ROW / 2) / fig_h1
-    lab = mk_label(d) + (" — reference" if d["role"] == "synechococcus" else "")
+    lab = mk_label(d) + (" (reference)" if d["role"] == "synechococcus" else "")
     fig.text(LB_R / W, yy, lab, ha="right", va="center", fontsize=FS, color=INK)
     if d["calls"]:
         fig.text(KX / W, yy, f"{d['k']} of {d['n']}", ha="left", va="center", fontsize=FS, color=INK)
@@ -1317,7 +1319,7 @@ for d in MK:
 y -= 0.25
 # panel c
 panel_letter(fig, 0.02, fig_h1 - y - 0.05, "c")
-fig.text(0.30 / W, y / fig_h1, "Comparison sets in the target units (unit calls)", ha="left", va="bottom",
+fig.text(0.30 / W, y / fig_h1, "Comparison gene sets in strains other than MED4 (call per experiment)", ha="left", va="bottom",
          fontsize=FS, fontweight="bold", color=INK)
 y -= 0.15
 CC_L, CC_STEP = 1.75, 0.37
@@ -1330,10 +1332,10 @@ for u, xi in XC.items():
 for xd, lw_ in ((CC_L + (len(st_rows) + 0.3) * CC_STEP, 1.4),):
     fig.add_artist(Line2D([xd / W] * 2, [(top_c - len(C_SETS) * C_ROW) / fig_h1, (top_c + 0.02) / fig_h1],
                           color=INK, lw=lw_))
-fig.text((CC_L + len(st_rows) * CC_STEP / 2) / W, (y - 0.02) / fig_h1, "testable stress units", ha="center",
+fig.text((CC_L + len(st_rows) * CC_STEP / 2) / W, (y - 0.02) / fig_h1, "testable stress experiments", ha="center",
          va="top", fontsize=FS, color=MUTED)
 fig.text((CC_L + (len(st_rows) + 0.6 + len(ns_rows) / 2) * CC_STEP) / W, (y - 0.02) / fig_h1,
-         "not-stress units", ha="center", va="top", fontsize=FS, color=MUTED)
+         "not-stress experiments", ha="center", va="top", fontsize=FS, color=MUTED)
 calls_c = {}
 for i, (sname, slab) in enumerate(C_SETS):
     yc = top_c - (i + 0.5) * C_ROW
@@ -1357,12 +1359,12 @@ for i, (sname, slab) in enumerate(C_SETS):
             fig.add_artist(Rectangle(((xc - bw / 2) / W, by), bw / W, bh / fig_h1, color=UP if w_ == "up" else DOWN,
                                      lw=0))
 fig.legend(handles=[Patch(color=UP, label="up"), Patch(color=DOWN, label="down"),
-                    Patch(color=NC, label="not changed (b)"),
-                    Patch(facecolor="white", edgecolor=INK, lw=0.6, label="not measured (b)"),
-                    Patch(facecolor="white", edgecolor=INK, lw=0.6, hatch="////", label="not testable (a)")],
+                    Patch(color=NC, label="not changed"),
+                    Patch(facecolor="white", edgecolor=INK, lw=0.6, label="not measured"),
+                    Patch(facecolor="white", edgecolor=INK, lw=0.6, hatch="////", label="not testable")],
            loc="upper right", bbox_to_anchor=(1 - 0.05 / W, 1 - 0.04 / fig_h1), ncol=5, frameon=False,
            handlelength=1.0, columnspacing=1.0, handletextpad=0.4, borderaxespad=0)
-save_paper_figure(fig, PF / "fig1")  # the methods checks
+save_paper_figure(fig, PF / "figS1")  # the methods checks (supplementary)
 checks.append(f"Fig 1 (controls, {fig_h1:.2f} in tall): positive control testable {v_test} of {n_cond}, up {v_up}, "
               f"verdict {verdict}; up q {up_rows.bh_q.to_dict()}; red up n_changed {int(up_rows.loc['MED4_light_red', 'n_changed'])}, "
               f"hli {int(up_rows.loc['MED4_light_red', 'k_hli_changed'])}; markers "

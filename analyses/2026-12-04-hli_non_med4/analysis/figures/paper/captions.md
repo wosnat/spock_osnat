@@ -2,34 +2,9 @@
 
 Figures made by `analysis/scripts/10_paper_figures.py` from `analysis/data/` (and `methods/data/comparison_set_calls.csv` for the ribosomal-protein calls, `methods/data/experiments.csv` for the platform). In every figure the target strains come first; MED4, the reference analysed before, is a separate labelled block below them. MED4 has its own correction family and counts toward nothing.
 
+In-figure wording: an experiment = a unit in the analysis files (experiments sharing a control count as one); "p" in figure labels is the Benjamini–Hochberg corrected p (the q value in the data files); "other comparisons" = units classed unclear; "strains other than MED4" = the target strains; "gene–experiment pairs" = gene × unit cells.
+
 ## Figure 1
-
-**The three methods checks: the positive control, the stress-marker checks, and the comparison gene sets in the target units.**
-
-**(a) Positive control.** MED4, 45 min of light after dark (microarray), four conditions: blue light, white light at 13 µmol photons m⁻² s⁻¹, white light at 55 µmol photons m⁻² s⁻¹ and red light.
-- **Bars:** the share of the 23 MED4 *hli* genes in the background that were changed. Up is orange above zero, down is blue below zero. A grey tick at zero is a testable direction with no *hli* gene changed. Testability is read per direction: a direction that is not testable and has no change is left blank (white 13 down, red down).
-- **Labels:** each condition carries its corrected q value for the up direction (Benjamini–Hochberg over the testable conditions).
-- **Red light:** not testable, because only 7 genes were induced in total, 2 of them *hli*. Its up bar is drawn as a hatched outline, labelled not testable.
-- **Rule and result:** the pre-specified rule required at least 3 testable conditions and at least 3 of them up. 3 of the 4 conditions were testable and all 3 were up, so the control passed.
-- **Not shown:** DCMU and green light were reported beside the check and are not part of it.
-- **Source:** `methods/data/control_med4_light_onset.csv`.
-
-**(b) Stress markers.** One row per experiment of the target stress units, plus WH8102 phosphorus stress below a divider as a reference.
-- **Markers:** each marker gene is counted by name. A coloured square before the name gives its call over the kept time points: up (orange), down (blue), not changed (grey) or not measured (open).
-- **"up":** the number of names called up, out of those measured. "result" is the check's pass or fail.
-- **Pass thresholds** (from the file): nitrogen 4 names, iron 1, phosphate 3, DNA repair 2, WH8102 phosphate 4.
-- **MIT0604:** both experiments (UV and mitomycin C) failed and were removed from the unit.
-- **No marker set:** the salt, darkness and plastic-leachate experiments had none planned.
-- **Not shown:** NATL2A axenic darkness, which is in no unit.
-- **Source:** `methods/data/marker_checks.csv` and `marker_gene_calls.csv`.
-
-**(c) Comparison sets.** The unit call of each comparison gene set in the 8 testable target stress units (grouped by kind, labelled strain · condition) and, after a divider, the 6 not-stress units.
-- **Rows:** *hli* (the test, from `analysis/data/hli_unit_calls.csv`) first for reference, then ribosomal proteins (the negative control), chaperones, oxidative-stress genes and photosystem II genes.
-- **Calls:** each cell gives one word with a coloured bar: up (orange), down (blue) or mixed (called both up and down, half orange and half blue). "–" means not called in either direction; "n.t." means not testable in either direction.
-- **Correction:** calls are at a corrected q < 0.05, with the same Simes and Benjamini–Hochberg chain as the *hli* test, run separately for each set.
-- **Source:** `methods/data/comparison_set_calls.csv`.
-
-## Figure 2
 
 **Calls for the *hli* gene set in every target unit and every MED4 unit, and how many stress and not-stress units had *hli* called up.**
 
@@ -49,7 +24,7 @@ The right-hand column gives the call for the ribosomal-protein set in the same u
 - **Target strains:** stress 5 of 8, not stress 1 of 6. The one-sided Fisher's exact test on this 2 × 2 table gave p = 0.12.
 - **MED4 reference:** stress 5 of 8, not stress 2 of 2. No test was made, because fewer than 3 not-stress units were testable up; by the pre-specified rule the MED4 reading is "broad response, stress selectivity not testable".
 
-## Figure 3
+## Figure 2
 
 **The time points under each stress-unit call: the share of *hli* genes changed at each kept time point, in the 8 testable target stress units and the 9 MED4 stress units with a testable direction.**
 
@@ -76,14 +51,14 @@ The right-hand column gives the call for the ribosomal-protein set in the same u
 - Time points at which neither direction was testable are not shown: MIT9313 iron starvation 28 h; MIT9313 nitrogen deprivation 3 h; MED4 nitrogen deprivation 3 h; MED4 constant dark 1.5, 2.5 and 4.5 h.
 - In total 34 time points are shown (15 target, 19 MED4).
 
-## Figure 4
+## Figure 3
 
 **For each *hli* ortholog group, how often its genes went up or down under each kind of stress and under not-stress conditions, and the same summarised by breadth class.**
 
 The unit of counting is one gene × unit cell: one *hli* gene in one experimental unit, called up, down, mixed (up at one kept time point and down at another) or not changed over the unit's kept time points. Only units testable in at least one direction are used. Cells not measured or not testable are left out. Unclear units are not shown.
 
 **(a)** Groups by condition, one row per *hli* Cyanorak group (22 groups) plus one row for *hli* genes without a group.
-- **Rows:** in the order of Fig. S1c, first the 4 groups shared with *Synechococcus*/*Cyanobium*, then the *Prochlorococcus*-only groups (core, then accessory, by the number of *Prochlorococcus* strains carrying the group). Each row is tagged shared, core or accessory.
+- **Rows:** in the order of Fig. S2c, first the 4 groups shared with *Synechococcus*/*Cyanobium*, then the *Prochlorococcus*-only groups (core, then accessory, by the number of *Prochlorococcus* strains carrying the group). Each row is tagged shared, core or accessory.
 - **Columns, target strains:**
   - the 6 testable stress kinds (salt, darkness, nitrogen, iron, phosphorus, plastic leachate), pooling the target stress units of each kind;
   - after a divider, one column pooling the 6 not-stress units (MIT9301 free-living vs biofilm; MIT9303 chitosan; MIT9313 alternative N sources, chitosan, low-density coculture and viral lysis products).
@@ -117,6 +92,33 @@ The unit of counting is one gene × unit cell: one *hli* gene in one experimenta
 **Reference only.** MED4 and *Synechococcus* WH8102 are shown as references only and count toward nothing.
 
 ## Figure S1
+
+**The three methods checks: the positive control, the stress-marker checks, and the comparison gene sets in the target units.**
+
+**(a) Positive control.** MED4, 45 min of light after dark (microarray), four conditions: blue light, white light at 13 µmol photons m⁻² s⁻¹, white light at 55 µmol photons m⁻² s⁻¹ and red light.
+- **Bars:** the share of the 23 MED4 *hli* genes in the background that were changed. Up is orange above zero, down is blue below zero. A grey tick at zero is a testable direction with no *hli* gene changed. Testability is read per direction: a direction that is not testable and has no change is left blank (white 13 down, red down).
+- **Labels:** each condition carries its corrected q value for the up direction (Benjamini–Hochberg over the testable conditions).
+- **Red light:** not testable, because only 7 genes were induced in total, 2 of them *hli*. Its up bar is drawn as a hatched outline, labelled not testable.
+- **Rule and result:** the pre-specified rule required at least 3 testable conditions and at least 3 of them up. 3 of the 4 conditions were testable and all 3 were up, so the control passed.
+- **Not shown:** DCMU and green light were reported beside the check and are not part of it.
+- **Source:** `methods/data/control_med4_light_onset.csv`.
+
+**(b) Stress markers.** One row per experiment of the target stress units, plus WH8102 phosphorus stress below a divider as a reference.
+- **Markers:** each marker gene is counted by name. A coloured square before the name gives its call over the kept time points: up (orange), down (blue), not changed (grey) or not measured (open).
+- **"up":** the number of names called up, out of those measured. "result" is the check's pass or fail.
+- **Pass thresholds** (from the file): nitrogen 4 names, iron 1, phosphate 3, DNA repair 2, WH8102 phosphate 4.
+- **MIT0604:** both experiments (UV and mitomycin C) failed and were removed from the unit.
+- **No marker set:** the salt, darkness and plastic-leachate experiments had none planned.
+- **Not shown:** NATL2A axenic darkness, which is in no unit.
+- **Source:** `methods/data/marker_checks.csv` and `marker_gene_calls.csv`.
+
+**(c) Comparison sets.** The unit call of each comparison gene set in the 8 testable target stress units (grouped by kind, labelled strain · condition) and, after a divider, the 6 not-stress units.
+- **Rows:** *hli* (the test, from `analysis/data/hli_unit_calls.csv`) first for reference, then ribosomal proteins (the negative control), chaperones, oxidative-stress genes and photosystem II genes.
+- **Calls:** each cell gives one word with a coloured bar: up (orange), down (blue) or mixed (called both up and down, half orange and half blue). "–" means not called in either direction; "n.t." means not testable in either direction.
+- **Correction:** calls are at a corrected q < 0.05, with the same Simes and Benjamini–Hochberg chain as the *hli* test, run separately for each set.
+- **Source:** `methods/data/comparison_set_calls.csv`.
+
+## Figure S2
 
 **Gene scores of *Prochlorococcus*-only and shared *hli* genes in each strain, the difference between them set against the same difference for the rest of the genome, and the *hli* ortholog groups strain by strain.**
 
