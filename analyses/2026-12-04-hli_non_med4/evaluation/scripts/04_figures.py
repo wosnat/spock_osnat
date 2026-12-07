@@ -1,5 +1,5 @@
 """Evaluation figures. figE1: the Task C exploration (both directions, core vs accessory, copy number, MED4).
-(figE2, the MED4-claims figure, is added once evaluation/data/med4_verdicts.csv exists.)
+figE2: the earlier MED4 conclusions against this study (from evaluation/data/med4_verdicts.csv).
 
 All values from evaluation/data/explore_*.csv (written by 03_explore_both_directions.py).
 Colours: orange #eb6834 = up, blue #2a78d6 = down; the lighter tint of each marks gene-experiment pairs that
@@ -186,3 +186,76 @@ TXT(3.9, 3.9, "MIT9313 has no multi-copy genes\n(15 single-copy pairs, not shown
 
 save_paper_figure(fig, FIG / "figE1")
 print("wrote", FIG / "figE1.png", FIG / "figE1.svg")
+
+# ================================================================ figE2: the earlier MED4 conclusions
+# Rows: med4_verdicts.csv rows with show_in_figure == True, in file order, grouped into sections.
+# Verdict chips: dataviz reference categorical hues that are not orange or blue (green, violet, magenta),
+# validated with dataviz scripts/validate_palette.js --pairs all (all checks pass; magenta < 3:1 contrast,
+# relieved by the visible word); "can't tell" is a neutral grey (#5e5e5e; CVD and normal-vision separation pass,
+# chroma floor fails by design).
+import textwrap  # noqa: E402
+
+from matplotlib.patches import FancyBboxPatch  # noqa: E402
+
+VERDICT_COL = {"strengthened": ("#008a17", "white"), "extended": ("#6a4ce2", "white"),
+               "weakened": ("#ee7fac", INK), "can't tell": ("#5e5e5e", "white")}
+SECTIONS = [("breadth and stress specificity", ["E06", "E27", "E13"]),
+            ("single conditions", ["E09", "E20", "E08", "E12", "E07"]),
+            ("light and growth", ["E26", "E23", "E22"]),
+            ("which genes respond", ["E14", "E15", "E16", "E17"])]
+
+ver = pd.read_csv(DATA / "med4_verdicts.csv", encoding="utf-8")
+show = ver[ver.show_in_figure.astype(str).str.lower() == "true"].reset_index(drop=True)
+order = [c for _, ids in SECTIONS for c in ids]
+assert list(show.claim_id) == order, (list(show.claim_id), order)
+assert set(show.verdict) <= set(VERDICT_COL), set(show.verdict)
+show = show.set_index("claim_id")
+
+# column x positions (inches from the left) and wrap widths (characters)
+X_CLAIM, X_MED4, X_NON, X_VER, X_IND = 0.1, 2.2, 3.4, 4.7, 5.75
+W_CLAIM, W_IND = 30, 21
+ROW_H, SEC_H, HEAD_H = 0.36, 0.3, 0.45
+n_rows = len(show)
+H2 = HEAD_H + n_rows * ROW_H + len(SECTIONS) * SEC_H + 0.12
+fig2 = figure(H2)
+
+
+def T(x, y, s, **kw):
+    """Text at (x, y) inches, y from the top."""
+    kw.setdefault("fontsize", 8)
+    kw.setdefault("va", "center")
+    return fig2.text(x / 7.2, 1 - y / H2, s, **kw)
+
+
+def hline(y, color=GRID, lw=0.6):
+    fig2.add_artist(Line2D([0.1 / 7.2, 7.1 / 7.2], [1 - y / H2] * 2, color=color, lw=lw))
+
+
+y = 0.22
+for x, lab in [(X_CLAIM, "earlier MED4 conclusion"), (X_MED4, "MED4 (earlier)"),
+               (X_NON, "other strains\n(this study)"), (X_VER, "verdict"), (X_IND, "independence")]:
+    T(x, y, lab, fontweight="bold", color=INK)
+y = HEAD_H
+hline(y, color=INK2, lw=0.8)
+for sec, ids in SECTIONS:
+    T(X_CLAIM, y + SEC_H * 0.55, sec, color=INK2, fontstyle="italic")
+    y += SEC_H
+    for cid in ids:
+        r = show.loc[cid]
+        yc = y + ROW_H / 2
+        claim = "\n".join(textwrap.wrap(r.short_claim, W_CLAIM)).replace("Prochlorococcus", "$Prochlorococcus$")
+        T(X_CLAIM + 0.12, yc, claim, color=INK)
+        T(X_MED4, yc, r.med4_short, color=INK)
+        T(X_NON, yc, r.non_med4_short, color=INK)
+        fc, tc = VERDICT_COL[r.verdict]
+        chip_w, chip_h = 0.95, 0.2
+        fig2.add_artist(FancyBboxPatch(((X_VER) / 7.2, (1 - (yc + chip_h / 2) / H2)), chip_w / 7.2, chip_h / H2,
+                                       boxstyle="round,pad=0,rounding_size=0.012", transform=fig2.transFigure,
+                                       fc=fc, ec="none", mutation_aspect=7.2 / H2))
+        T(X_VER + chip_w / 2, yc, r.verdict, color=tc, ha="center", fontweight="bold")
+        T(X_IND, yc, "\n".join(textwrap.wrap(r.independence_short, W_IND)), color=INK2)
+        y += ROW_H
+    hline(y)
+
+save_paper_figure(fig2, FIG / "figE2")
+print("wrote", FIG / "figE2.png", FIG / "figE2.svg")
