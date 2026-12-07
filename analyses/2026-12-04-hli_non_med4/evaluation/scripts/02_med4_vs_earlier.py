@@ -23,7 +23,12 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 early_paper = (EARLY / "paper.md").read_text(encoding="utf-8")
 early_nb = (EARLY / "evaluation" / "notebook.md").read_text(encoding="utf-8")
-our_paper = (ROOT / "paper.md").read_text(encoding="utf-8")
+# quotes from this analysis's paper are checked against the approved analysis-milestone version (commit b0c8bca),
+# since paper.md is being rewritten during evaluation
+import subprocess  # noqa: E402
+APPROVED = "b0c8bca"
+our_paper = subprocess.run(["git", "show", f"{APPROVED}:{(ROOT / 'paper.md').as_posix()}"], capture_output=True,
+                           text=True, encoding="utf-8", check=True).stdout
 SRC = {"paper.md": early_paper, "evaluation/notebook.md": early_nb}
 
 uc = pd.read_csv(ANA / "hli_unit_calls.csv", encoding="utf-8")
@@ -77,9 +82,27 @@ def rib_row(unit):
         else f"{unit}: ribosomal {r.ribosomal_unit_call}"
 
 
+def wd_copy_evidence():
+    """Copy-number evidence without NATL2A darkness, from evaluation/data/wd_per_strain.csv (rose = up or mixed)."""
+    w = pd.read_csv(OUT / "wd_per_strain.csv", encoding="utf-8")
+    w = w[w.split == "copy"]
+    order = ["Pro-specific, single-copy", "Pro-specific, multi-copy", "conserved"]
+    pooled = w.groupby("cls")[["rose", "n"]].sum()
+    parts = [f"{c.replace('Pro-specific, ', '')} {pooled.loc[c, 'rose'] / pooled.loc[c, 'n']:.0%} of {pooled.loc[c, 'n']}"
+             for c in order]
+    per = []
+    for st, g in w.groupby("strain"):
+        g = g.set_index("cls")
+        per.append(st + ": " + ", ".join(f"{c.replace('Pro-specific, ', '')} {g.loc[c, 'rose']}/{g.loc[c, 'n']}"
+                                          for c in order if c in g.index))
+    return ("Rises under stress without NATL2A darkness (exploratory), pooled: " + ", ".join(parts)
+            + ". Per strain: " + "; ".join(per) + ". Copy number and breadth remain confounded on the conserved side "
+            "(all conserved genes are single-copy).")
+
+
 def check_our(s):
     assert s in our_paper, s
-    return f'paper.md: "{s}"'
+    return f'paper.md (approved, {APPROVED}): "{s}"'
 
 
 base_stress = base[(base.scope == "pooled") & (base.side == "stress")].iloc[0]
@@ -128,9 +151,9 @@ add("E04", "paper.md", "Results: The hli genes are the light-onset responders",
 add("E05", "paper.md", "Results: The hli genes are the light-onset responders",
     "Constant darkness compared with constant light, with or without phage, produced no set-level *hli* change.",
     ANALYSIS_LABEL, "light specificity",
-    "NATL2A extended darkness vs diel control: " + u("NATL2A_darkness") + ". Control light state at sampling not recorded "
-    + "(" + check_our("The data do not say whether the control cells were in light or in darkness at each sampling time.") + ")",
-    "analysis/data/hli_unit_calls.csv; paper.md",
+    "NATL2A extended darkness vs diel control: " + u("NATL2A_darkness") + ". Controls sampled in their light period "
+    "on a 13:11 cycle, hli rhythmic (Biller 2018, from the paper).",
+    "analysis/data/hli_unit_calls.csv; Biller et al. 2018 (paper text, via the coordinator)",
     "independent: different strain and study; different design (extended darkness vs diel cycle, not constant dark vs constant light)",
     u("MED4_constant_dark") + "; " + u("MED4_extended_darkness") + "; " + u("MED4_extended_light"))
 
@@ -220,9 +243,10 @@ add("E14", "paper.md", "Results: Which genes carry the response: responders and 
 add("E15", "paper.md", "Results: Which genes carry the response (genomic feature)",
     "Fourteen of the 15 responders are multi-copy in MED4; none of the quiet genes is.",
     "exploratory, added after the set-level results had been seen", "which genes respond (copy number)",
-    "no matching evidence separating copy number from breadth: "
-    + check_our("so we cannot tell whether a difference comes from how widespread a group is or from how many copies it has"),
-    "paper.md (Results)", "n/a", "")
+    wd_copy_evidence(),
+    "evaluation/data/wd_per_strain.csv (08_per_strain_without_darkness.py)",
+    "independent: different strains; studies partly shared with MED4",
+    "MED4 reference under stress: single-copy up 13/43 (30%), multi-copy 42/101 (42%) (explore_c4_copy_number.csv)")
 
 add("E16", "paper.md", "Results: Which genes carry the response (genomic feature)",
     "All responders belong to ortholog groups found only in *Prochlorococcus*, while the quiet genes include the four whose groups extend to *Synechococcus* and *Cyanobium*.",

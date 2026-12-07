@@ -75,7 +75,7 @@ def diverging(ax, rows, xmax, bar_h=0.62):
     clean_spines(ax, keep=("bottom",))
 
 
-H = 9.0
+H = 9.3
 fig = figure(H)
 
 
@@ -123,81 +123,104 @@ handles = [Patch(color=UP, label="rose"), Patch(color=UP_L, label="rose and fell
 fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(4.65 / 7.2, 1 - 2.6 / H), frameon=False,
            fontsize=8, handlelength=1.2, borderaxespad=0)
 
-# ---------------------------------------------------------------- (b) core vs accessory within strain
-axb = AX(1.5, 4.65, 1.6, 3.25)
-strains = ["AS9601", "MIT9312", "MIT9313", "NATL1A", "NATL2A"]
-t = c3[c3.family == "target"]
-row_names = strains + ["pooled, each strain\nweighs the same", "pooled, all pairs"]
-row_keys = strains + ["equal strain weight (5 strains with n>0)", "pooled (all cells)"]
-groups = [("Pro core", dict(marker="o", color=UP, mfc=UP, ms=6.5), -0.22),
-          ("Pro accessory", dict(marker="o", color=UP, mfc="white", mew=1.4, ms=6.5), 0.0),
-          ("conserved", dict(marker="D", color=GREY, mfc=GREY, ms=5), 0.22)]
-for i, (nm, key) in enumerate(zip(row_names, row_keys)):
-    y = -i if i < 5 else -i - 0.5
-    ns = []
-    for g, style, dy in groups:
-        r = t[(t.strain == key) & (t.group == g)]
-        if len(r) and r.n.iloc[0] > 0:
-            axb.plot([r.up_share.iloc[0]], [y + dy], ls="none", **style)
-            ns.append(str(int(r.n.iloc[0])))
-        else:
-            ns.append("–")
-    axb.text(1.04, y, " / ".join(ns), va="center", ha="left", fontsize=8, color=INK2)
-yt = [-i if i < 5 else -i - 0.5 for i in range(len(row_names))]
-axb.set_yticks(yt, row_names)
-axb.tick_params(axis="y", length=0)
-axb.axhline(-5.0, color=GRID, lw=0.8)
-axb.set_xlim(-0.03, 1.0)
-axb.set_ylim(min(yt) - 0.6, 0.6)
-axb.set_xticks([0, 0.25, 0.5, 0.75, 1], ["0", "25%", "50%", "75%", "100%"])
-axb.xaxis.grid(True, color=GRID, lw=0.6)
-axb.set_axisbelow(True)
-clean_spines(axb, keep=("bottom",))
-axb.set_xlabel("share of gene–experiment pairs\nthat rose under stress")
-axb.text(1.04, 0.75, "n (core / accessory /\nconserved)", fontsize=8, color=INK2, va="bottom", ha="left")
+# ---------------------------------------------------------------- (b), (c): without NATL2A darkness
+# Source: evaluation/data/wd_per_strain.csv (08_per_strain_without_darkness.py): per strain and class, pairs that rose
+# (up or mixed) and measured pairs n, in the testable target stress experiments minus NATL2A darkness; genes in a
+# Cyanorak group. Rises only: without darkness falls are rare (see the note under panel c, from wd_fig3c_rows.csv).
+wps = pd.read_csv(DATA / "wd_per_strain.csv", encoding="utf-8")
+f3w = pd.read_csv(DATA / "wd_fig3c_rows.csv", encoding="utf-8")
+f3w = f3w[f3w.variant == "without darkness"].set_index("row")
+STRAINS_B = ["AS9601", "MIT9312", "MIT9313", "NATL1A", "NATL2A"]
+ROW_LAB = {s: s for s in STRAINS_B}
+ROW_LAB["NATL2A"] = "NATL2A\n(plastic only)"
+
+
+def dot_panel(ax, split, groups, n_head):
+    """groups: list of (cls in wd_per_strain, marker style, y offset). Rows: strains, then two pooled rows."""
+    w = wps[wps.split == split]
+    rows = [(ROW_LAB[s], w[w.strain == s]) for s in STRAINS_B]
+    yt, names = [], []
+    for i, (nm, d) in enumerate(rows + [("pooled, each strain\nweighs the same", None), ("pooled, all pairs", None)]):
+        y = -i if i < len(rows) else -i - 0.5
+        yt.append(y)
+        names.append(nm)
+        ns = []
+        for cls, style, dy in groups:
+            if d is not None:
+                r = d[d.cls == cls]
+                share, n = (r.rose.item() / r.n.item(), int(r.n.item())) if len(r) and r.n.item() > 0 else (None, None)
+            elif i == len(rows):  # equal strain weight: mean of per-strain shares over strains with n > 0
+                g = w[(w.cls == cls) & (w.n > 0)]
+                share, n = (g.rose / g.n).mean(), int(g.n.sum())
+            else:  # all pairs
+                g = w[w.cls == cls]
+                share, n = g.rose.sum() / g.n.sum(), int(g.n.sum())
+            if share is None:
+                ns.append("–")
+                continue
+            ax.plot([share], [y + dy], ls="none", **style)
+            ns.append(str(n))
+        ax.text(1.1, y, " / ".join(ns), va="center", ha="left", fontsize=8, color=INK2)
+    ax.set_yticks(yt, names)
+    ax.tick_params(axis="y", length=0)
+    ax.axhline(-len(rows), color=GRID, lw=0.8)
+    ax.set_xlim(-0.04, 1.04)
+    ax.set_ylim(min(yt) - 0.6, 0.6)
+    ax.set_xticks([0, 0.5, 1], ["0", "50%", "100%"])
+    ax.set_xticks([0.25, 0.75], minor=True)
+    ax.xaxis.grid(True, which="minor", color=GRID, lw=0.6)
+    ax.xaxis.grid(True, color=GRID, lw=0.6)
+    ax.set_axisbelow(True)
+    clean_spines(ax, keep=("bottom",))
+    ax.set_xlabel("share of gene–experiment pairs\nthat rose under stress")
+    ax.text(1.1, 0.75, n_head, fontsize=8, color=INK2, va="bottom", ha="left")
+
+
+CONS = ("conserved", dict(marker="D", color=GREY, mfc=GREY, ms=5), 0.22)
+GB = [("Pro core", dict(marker="o", color=UP, mfc=UP, ms=6.5), -0.22),
+      ("Pro accessory", dict(marker="o", color=UP, mfc="white", mew=1.4, ms=6.5), 0.0), CONS]
+GC = [("Pro-specific, single-copy", dict(marker="s", color=UP, mfc=UP, ms=6), -0.22),
+      ("Pro-specific, multi-copy", dict(marker="s", color=UP, mfc="white", mew=1.4, ms=6), 0.0), CONS]
+assert set(wps.loc[wps.split == "core", "cls"]) == {g[0] for g in GB}
+assert set(wps.loc[wps.split == "copy", "cls"]) == {g[0] for g in GC}
+
+axb = AX(1.45, 4.65, 1.35, 3.25)
+dot_panel(axb, "core", GB, "n (core / accessory /\nconserved)")
+panel_letter(fig, 0.05, 3.6, "b")
+TXT(0.3, 3.63, "Core vs accessory, without NATL2A darkness", fontsize=9, color=INK)
+
+axc = AX(4.8, 4.65, 1.15, 3.25)
+dot_panel(axc, "copy", GC, "n (single /\nmulti / conserved)")
+panel_letter(fig, 3.65, 3.6, "c")
+TXT(3.9, 3.63, "Copy number, without NATL2A darkness", fontsize=9, color=INK)
+ps, cs = f3w.loc["Prochlorococcus-specific"], f3w.loc["conserved"]
+TXT(3.9, 3.88, f"Rises only. Without darkness, {int(ps.n_down + ps.n_mixed)} of {int(ps.n_cells)}\n{PRO}-specific "
+              f"and {int(cs.n_down + cs.n_mixed)} of {int(cs.n_cells)} conserved\npairs fell. "
+              "MIT9313 has no multi-copy genes.", fontsize=8, color=INK2)
+
 leg = [Line2D([], [], ls="none", marker="o", color=UP, mfc=UP, ms=6.5, label=f"{PRO} core"),
        Line2D([], [], ls="none", marker="o", color=UP, mfc="white", mew=1.4, ms=6.5, label=f"{PRO} accessory"),
+       Line2D([], [], ls="none", marker="s", color=UP, mfc=UP, ms=6, label=f"{PRO}-specific, single-copy"),
+       Line2D([], [], ls="none", marker="s", color=UP, mfc="white", mew=1.4, ms=6, label=f"{PRO}-specific, multi-copy"),
        Line2D([], [], ls="none", marker="D", color=GREY, mfc=GREY, ms=5, label="conserved")]
-fig.legend(handles=leg, loc="lower left", bbox_to_anchor=(0.3 / 7.2, 0.05 / H), frameon=False, fontsize=8, ncol=3,
+fig.legend(handles=leg, loc="lower left", bbox_to_anchor=(0.3 / 7.2, 0.05 / H), frameon=False, fontsize=8, ncol=2,
            handletextpad=0.3, borderaxespad=0, columnspacing=0.8)
-panel_letter(fig, 0.05, 3.6, "b")
-TXT(0.3, 3.63, "Core vs accessory, strain by strain", fontsize=9, color=INK)
-
-# ---------------------------------------------------------------- (c) copy number, Prochlorococcus-specific
-axc = AX(5.3, 4.65, 1.1, 3.25)
-t4 = c4[c4.family == "target"]
-rows = []
-for key, lab in [("pooled (all cells)", "pooled"), ("AS9601", "AS9601"), ("MIT9312", "MIT9312"),
-                 ("NATL1A", "NATL1A"), ("NATL2A", "NATL2A")]:
-    for cc, short in [("single-copy", "single"), ("multi-copy", "multi")]:
-        r = t4[(t4.strain == key) & (t4.group == cc)].iloc[0]
-        if r.n > 0:
-            rows.append((f"{lab}, {short}-copy", *counts_from(r)))
-    rows.append(None)
-rows = rows[:-1]
-diverging(axc, rows, 1.0)
-axc.set_xticks([-1, 0, 1], ["100%", "0", "100%"])
-axc.set_xticks([-0.5, 0.5], minor=True)
-axc.xaxis.grid(True, which="minor", color=GRID, lw=0.6)
-axc.set_xlabel("fell (left) or rose (right)")
-panel_letter(fig, 3.65, 3.6, "c")
-TXT(3.9, 3.63, f"Copy number, {PRO}-specific hli", fontsize=9, color=INK)
-TXT(3.9, 3.9, "MIT9313 has no multi-copy genes\n(15 single-copy pairs, not shown)", fontsize=8, color=INK2)
 
 save_paper_figure(fig, FIG / "figE1")
 print("wrote", FIG / "figE1.png", FIG / "figE1.svg")
 
 # ================================================================ figE2: the earlier MED4 conclusions
 # Rows: med4_verdicts.csv rows with show_in_figure == True, in file order, grouped into sections.
-# Verdict chips: dataviz reference categorical hues that are not orange or blue (green, violet, magenta),
-# validated with dataviz scripts/validate_palette.js --pairs all (all checks pass; magenta < 3:1 contrast,
-# relieved by the visible word); "can't tell" is a neutral grey (#5e5e5e; CVD and normal-vision separation pass,
-# chroma floor fails by design).
+# Verdict chips: dataviz reference categorical hues that are not orange or blue (green, yellow, violet, magenta),
+# validated with dataviz scripts/validate_palette.js "#008a17,#f2a600,#6a4ce2,#ee7fac" --pairs all (all checks pass;
+# yellow and magenta < 3:1 contrast, relieved by the visible word, dark text on both). Rejected: red #ec4647
+# (ΔE 6.9 from the up-orange #eb6834), aqua #00b894 (CVD ΔE 4.4 from magenta). "can't tell" is a neutral grey
+# (#5e5e5e; with the four hues, CVD ΔE >= 12.0 and normal-vision ΔE >= 19.2 pass; chroma floor fails by design).
 import textwrap  # noqa: E402
 
 from matplotlib.patches import FancyBboxPatch  # noqa: E402
 
-VERDICT_COL = {"strengthened": ("#008a17", "white"), "extended": ("#6a4ce2", "white"),
+VERDICT_COL = {"strengthened": ("#008a17", "white"), "consistent": ("#f2a600", INK), "extended": ("#6a4ce2", "white"),
                "weakened": ("#ee7fac", INK), "can't tell": ("#5e5e5e", "white")}
 SECTIONS = [("breadth and stress specificity", ["E06", "E27", "E13"]),
             ("single conditions", ["E09", "E20", "E08", "E12", "E07"]),
@@ -212,7 +235,7 @@ assert set(show.verdict) <= set(VERDICT_COL), set(show.verdict)
 show = show.set_index("claim_id")
 
 # column x positions (inches from the left) and wrap widths (characters)
-X_CLAIM, X_MED4, X_NON, X_VER, X_IND = 0.1, 2.2, 3.4, 4.7, 5.75
+X_CLAIM, X_MED4, X_NON, X_VER, X_IND = 0.1, 2.2, 3.4, 4.78, 5.82
 W_CLAIM, W_IND = 30, 21
 ROW_H, SEC_H, HEAD_H = 0.36, 0.3, 0.45
 n_rows = len(show)

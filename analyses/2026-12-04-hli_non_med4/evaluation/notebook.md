@@ -12,16 +12,54 @@ Analysis approved 2026-12-07 (commit b0c8bca). Test reading: broad response, str
 
 ## What I did
 
+- **Task A** (`scripts/01_literature.py`): KG publications that discuss hli, against each finding. **[KG]**
+- **Task B** (`scripts/02_med4_vs_earlier.py`): the earlier MED4 conclusions (31 claims, quoted) with the matching evidence here, and the earlier responder / quiet split re-labelled. **[KG]**
+- **Task C** (`scripts/03`): exploratory breakdown of "both directions", core vs accessory, and copy number. Researcher request (A12).
+- **A13**: Biller et al. 2018 PDF and Table S4A, from the paper, not the KG, used at the researcher's direction. The darkness controls were sampled in their light period, and hli is rhythmic in the controls.
+- **Task D** (`scripts/06`, `07`, `08`): key results recomputed without NATL2A darkness (A14).
+- **Verdicts** (`scripts/05`, main thread): `data/med4_verdicts.csv`. Figures E1 and E2 are made by `scripts/04_figures.py`.
+- **Critic**: one pass after A14. Findings and dispositions are in `critical_review.md`.
+
 ## Results
+
+**Test (tested as planned).** Broad response, stress selectivity not shown (4 of 6 kinds; Fisher p = 0.12). **[KG]** Re-read without darkness after the result: 3 of 5 kinds, p = 0.18; same answer. **[KG + paper]**
+
+**Description (planned as description; breakdowns exploratory), without darkness:**
+
+| Gene set | Share rose under stress |
+|---|---|
+| Pro-specific | 30% (37/122) |
+| conserved | 11% (3/28) |
+| all other genes | 5.8% |
+| Pro core | 44% |
+| Pro accessory | 24% |
+
+- The core/accessory gap comes mostly from the two NATL strains; strain by strain it is not consistent.
+- Single-copy Pro-specific genes rose at least as often as conserved genes in all 5 strains (4–15 cases each).
+- Multi-copy vs single-copy differs by strain.
+
+**What these strains add to the earlier MED4 conclusions** (`med4_verdicts.csv`, Fig. E2):
+- Counts: 1 strengthened, 6 consistent (same study, other strain), 2 extended, 1 weakened, 21 can't tell.
+- Strengthened: the responders are Prochlorococcus-specific.
+- Extended:
+  - breadth: salt and plastic leachate added;
+  - not every rise follows a ribosomal fall.
+- Weakened: copy number goes with response.
+
+**Literature:**
+- Most findings have no KG statement about hli.
+- The statements that do exist come from the source studies of our data, so they show consistency, not independent support.
 
 ## Surprises
 
+- The "both directions" pattern was the darkness experiment: 26 of 27 Pro-specific falls.
+- The darkness comparison was against controls sampled in their light period, with hli rhythmic in those controls (Biller 2018). The KG does not record this.
+- Without darkness, single-copy Pro-specific genes rose as often as multi-copy ones, pooled.
+
 ## Decisions
+
+A10–A14, in `decisions_log.md`.
 
 ## Decide-gate checklist
 
-### Working notes (not yet reviewed)
-- **External source used (A13):** Biller et al. 2018 PDF and Table S4A, at `multiomics_biocypher_kg/data/Prochlorococcus/papers_and_supp/Biller 2018` (researcher-provided; from the paper, not the KG). Controls were lit at 36, 40 and 48 h (expected sunrise at 35 h; 13:11 cycle with simulated dawn and dusk). 37 of 38 hli genes are periodic in cocultured L:D controls; 11 in co-cultured extended darkness.
-- **Exploration C1–C5:** `evaluation/data/explore_*.csv`, Fig. E1.
-- **MED4 verdicts:** `evaluation/data/med4_verdicts.csv` (main thread), Fig. E2. After A13: 10 strengthened, 3 extended, 1 weakened, 17 can't tell.
-- **Literature (Task A):** `evaluation/data/literature_comparison.csv`. Most findings have no KG statement. Where one exists, it comes from the source study (consistency, not independent support).
+(to be filled at decide)
