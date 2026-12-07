@@ -8,7 +8,7 @@ Figures made by `analysis/scripts/10_paper_figures.py` from `analysis/data/` (an
 
 **(a)** One row per unit, labelled strain · condition.
 - **Target strains:** 20 units in six strains. They are grouped into stress units (8 testable, 1 not testable), not-stress units (6) and unclear units (5). Unclear units were corrected together with the others but enter no reading.
-- **MED4 reference:** below a heavy divider, 13 units: stress (9, all testable), not stress (2) and unclear (2). MED4 q values come from MED4's own Benjamini–Hochberg family (12 units testable up, 11 testable down), not from the target family.
+- **MED4 reference:** below a heavy divider, 13 units: stress (9; 8 testable up, constant dark testable down only), not stress (2) and unclear (2). MED4 q values come from MED4's own Benjamini–Hochberg family (12 units testable up, 11 testable down), not from the target family.
 - For stress units, the stress kind is given.
 
 Bars show −log10 of the Benjamini–Hochberg corrected unit q value for the *hli* set, signed by direction: up to the right, down to the left.
@@ -59,6 +59,7 @@ The right-hand column gives the call for the ribosomal-protein set in the same u
 - **Genes (*Prochlorococcus*-only, shared):** AS9601 17, 4; MIT9312 20, 4; MIT9313 5, 4; NATL1A 37, 4; NATL2A 33, 4; MED4 19, 4. Genes without a Cyanorak group are left out.
 - **Annotation:** under each strain name, the stress kinds of its units and the number of kept time points. MED4 has 9 stress units of 6 kinds (salt, darkness, nitrogen, iron, CO₂ limitation, more light) and 19 time points.
 - **Overlaps:** in NATL1A the two means overlap (0.027 and 0); single genes with the same score overlap.
+- **MED4 constant dark:** MED4 constant dark is included under the either-direction rule although up was not testable there; it contributes an up-share of 0 to every MED4 gene (without it the MED4 means are 0.289 and 0.117, difference 0.172).
 
 **(b) Difference in mean score.** The difference (*Prochlorococcus*-only − shared) for *hli* genes (filled circle) and for all other genes in a Cyanorak group in the same strain (genome, open triangle).
 - Shown per target strain, as the average over the five target strains with equal weight, and for MED4 below a divider.
@@ -80,6 +81,7 @@ The right-hand column gives the call for the ribosomal-protein set in the same u
   - **Fill:** the mean gene score of those copies, on a sequential violet scale from 0 (lightest) to 1. Every dot is outlined so that a score of 0 stays visible.
   - **Blank:** the strain has no gene in the group.
 - **Right-hand columns:** the number of the 9 *Prochlorococcus* strains in this analysis carrying the group (including MIT0604, MIT9301 and MIT9303, which have no scores), and the core or accessory label where the data give one ("–" where they give none).
+- **"no group" row:** dot size is the number of ungrouped *hli* genes in the strain. Its *Prochlorococcus* strains count (3 of 9) includes MIT0604, which has no score.
 - ***Synechococcus* (reference):** shown as a reference that counts toward nothing, and only for the 4 shared groups, the only ones in which its genes are in the data. Its *Synechococcus*/*Cyanobium*-only *hli* groups were not followed in this analysis.
   - **WH8102:** scored with the same score definition on its one stress unit, phosphorus stress (one microarray experiment, 2 time points): 0.5 for its CK_00000050 gene (up at one time point, down at the other) and 0 for its other three genes. The scores are in `analysis/data/synechococcus_reference_scores.csv`.
   - **CC9311:** has no stress experiment (only elevated CO₂, an unclear unit), so its dots are drawn as open outlines sized by copy number, with no score: 5 copies in CK_00000050 and 1 in each other shared group.

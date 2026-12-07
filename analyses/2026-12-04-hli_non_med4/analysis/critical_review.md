@@ -87,3 +87,18 @@ A fresh critic (data-integrity + interpretation) checked `10_paper_figures.py`, 
 | 5 | Note | Fig. 3a NATL1A means overlap; stacked genes cannot be counted | **Fixed:** caption |
 | 6 | Note | Fig. 3a axis label "share of time points up" is exact only for one-unit strains | Recorded: the caption defines the averaged score |
 | 7 | Note | hli / Prochlorococcus upright in figure text | Fixed if clean in mathtext (see commit) |
+
+## Delta pass (MED4 in the paper figures, Fig. 3c ortholog groups, Synechococcus reference), 2026-12-07
+
+A fresh critic checked the additions between b3e5d51 and 82a90d7. It confirmed every MED4 value in Figs 1–3 and the Fig. 3c dot sizes, fills, strain counts, labels and row order. It also recomputed the WH8102 scores independently and verified that the exec approach runs 07's `scores` function unchanged. It found no Blockers, 1 Concern and 7 Notes.
+
+| # | Severity | Finding | Disposition |
+|---|---|---|---|
+| 1 | Concern | MED4 constant dark (testable down only) enters every MED4 score as a forced up-share 0; label accurate but hides it (MED4 means 0.252/0.104 → 0.289/0.117 without it; difference 0.148 → 0.172). Rule-conformant; target strains unaffected (no down-only unit) | **Fixed:** caption clause with computed values |
+| 2 | Note | Fig. 1a MED4 "9 testable" vs Fig. 1b "of 8" | **Fixed:** "9; 8 testable up" |
+| 3 | Note | Fig. 3c "no group" row: size is ungrouped genes, count includes MIT0604 | **Fixed:** caption |
+| 4 | Note | "strains (of 9)" beside Synechococcus columns | **Fixed:** "*Prochlorococcus* strains (of 9)" |
+| 5 | Note | Synechococcus header lacks "counts toward nothing" | **Fixed** |
+| 6 | Note | Paper drops that WH8102's 0.5 gene is up early, down late; "phosphate" vs "phosphorus" | **Fixed** (paper, captions) |
+| 7 | Note | Scores 0 and ~0.1 hard to tell apart in violet | Recorded: caption gives the scale; the outline keeps 0 visible |
+| 8 | Note | Vacuous assert at `10_paper_figures.py:552` (the real check is at 576) | **Fixed:** removed |

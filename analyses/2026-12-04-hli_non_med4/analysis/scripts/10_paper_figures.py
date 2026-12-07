@@ -194,7 +194,13 @@ def unit_block(u):
     un = u[u["class"] == "unclear"].sort_values(["strain", "unit_id"])
     assert len(st) + len(ns) + len(un) == len(u)
     n_t, n_nt = int(st.testable_either.sum()), int((~st.testable_either).sum())
-    st_t = f"Stress units ({n_t} testable" + (f", {n_nt} not testable)" if n_nt else ")")
+    n_tu = int(st.testable_up.sum())
+    if n_nt:
+        st_t = f"Stress units ({n_t} testable, {n_nt} not testable)"
+    elif n_tu < n_t:
+        st_t = f"Stress units ({n_t}; {n_tu} testable up)"
+    else:
+        st_t = f"Stress units ({n_t} testable)"
     return [(st_t, st), (f"Not-stress units ({len(ns)})", ns), (f"Unclear units ({len(un)})", un)]
 
 
@@ -503,6 +509,23 @@ for s in STR3:
     assert np.isclose(h.mean_a - h.mean_b, h.difference), s
 assert np.isclose(hli_bd.loc[STRAINS, "difference"].mean(), hli_bd.loc[AVG, "difference"])
 assert np.isclose(gen_bd.loc[STRAINS, "difference"].mean(), gen_bd.loc[AVG, "difference"])
+# MED4 constant dark enters the score under the either-direction rule although up is not testable there.
+# Recompute the MED4 means without it from the per-unit shares written by 07 (qc_gene_scores_per_unit.csv).
+pu = read(D / "qc_gene_scores_per_unit.csv")
+pu_m = pu[pu.organism == "Prochlorococcus MED4"]
+assert not UIDX.loc["MED4_constant_dark", "testable_up"]
+cd = pu_m[pu_m.unit_id == "MED4_constant_dark"]
+assert len(cd) == gs_all[gs_all.fam == "MED4"].shape[0] and (cd.up_share == 0).all()
+m4g = gs[gs.fam == "MED4"][["locus_tag", "breadth", "score"]]
+full = pu_m.groupby("locus_tag").up_share.mean()
+assert np.allclose(m4g.set_index("locus_tag").score, full.reindex(m4g.locus_tag).to_numpy())  # 07 score reproduced
+wo = pu_m[pu_m.unit_id != "MED4_constant_dark"].groupby("locus_tag").up_share.mean()
+m4g = m4g.assign(score_wo=m4g.locus_tag.map(wo))
+M4_WO = {b: float(m4g[m4g.breadth == b].score_wo.mean()) for b in ("pro_only", "shared")}
+M4_WO["difference"] = M4_WO["pro_only"] - M4_WO["shared"]
+# values stated by the reviewer, checked against the recomputation (rounded to 3 decimals)
+assert {k: round(v, 3) for k, v in M4_WO.items()} == {"pro_only": 0.289, "shared": 0.117, "difference": 0.172}, M4_WO
+checks.append(f"MED4 means without constant dark (constant dark up-share 0 for all {len(cd)} MED4 genes): {M4_WO}")
 checks.append("Fig 3: per-strain means and n from gene_scores.csv = breadth_difference.csv (hli) for the 5 target "
               "strains and MED4; the file's average lists the 5 target strains only (MED4 excluded) and equals the "
               "mean of their differences, for hli and genome")
@@ -549,7 +572,6 @@ syn_out.to_csv(D / "synechococcus_reference_scores.csv", index=False, encoding="
 syn = read(D / "synechococcus_reference_scores.csv")  # the figure reads the file
 syn["strain"] = syn.organism.str.replace("Synechococcus ", "", regex=False)
 assert syn[syn.strain != "WH8102"].score.isna().all()
-assert set(syn.group_id) <= set(groups_sh.index) if "groups_sh" in globals() else True
 checks.append(f"Synechococcus scores (07 `scores` on gene_calls, units {list(syn_units.unit_id)}): "
               f"{syn[['locus_tag', 'strain', 'group_id', 'copies', 'score']].to_dict('records')}; calls match "
               f"gene_unit_cells; expected WH8102 cells and scores confirmed")
@@ -585,7 +607,7 @@ ROWC = 0.150
 C_H = len(rows_c) * ROWC
 C_BOT = 0.12
 C_TOP = C_BOT + C_H
-AB_BOT = C_TOP + 1.42          # a/b axes bottom (room for c's column headers and a/b x-labels)
+AB_BOT = C_TOP + 1.58          # a/b axes bottom (room for c's column headers and a/b x-labels)
 AB_TOP = AB_BOT + ROW3 * N3
 fig3_h = AB_TOP + 0.42
 LEG_Y = (AB_TOP + 0.10) / fig3_h
@@ -673,7 +695,7 @@ COLX = {s: i for i, s in enumerate(STRAINS)}
 COLX["MED4"] = len(STRAINS) + 0.6
 for j, s_ in enumerate(SYN):
     COLX[s_] = COLX["MED4"] + 1.2 + j
-CM_L, CM_STEP = 1.55, 0.36
+CM_L, CM_STEP = 1.55, 0.33
 CM_W = CM_STEP * (max(COLX.values()) + 1)
 axc = axes_at(fig, CM_L, C_BOT, CM_W, C_H)
 axc.set_xlim(-0.5, max(COLX.values()) + 0.5)
@@ -683,13 +705,13 @@ cmap = LinearSegmentedColormap.from_list("purples_from_025", plt.get_cmap("Purpl
 norm = Normalize(0, 1)
 SIZE = 11.0  # marker area (pt^2) per copy
 cy = lambda slot: C_BOT + C_H * (1 - (slot + 0.5) / len(rows_c))  # noqa: E731
-ANN_X1, ANN_X2 = CM_L + CM_W + 0.05, CM_L + CM_W + 0.50
+ANN_X1, ANN_X2 = CM_L + CM_W + 0.05, CM_L + CM_W + 1.05
 for slot, (kd, obj) in enumerate(rows_c):
     yy = cy(slot) / fig3_h
     if kd == "H":
         fig.text(0.12 / W, yy, obj, ha="left", va="center", fontsize=FS, fontweight="bold", color=INK)
         if slot > 0:
-            fig.add_artist(Line2D([0.12 / W, (ANN_X2 + 0.75) / W], [(cy(slot) + ROWC / 2) / fig3_h] * 2,
+            fig.add_artist(Line2D([0.12 / W, (ANN_X2 + 0.58) / W], [(cy(slot) + ROWC / 2) / fig3_h] * 2,
                                   color=MUTED, lw=0.6))
         continue
     fig.text((CM_L - 0.05) / W, yy, obj.replace("cyanorak:", ""), ha="right", va="center", fontsize=FS, color=INK)
@@ -715,18 +737,18 @@ for s, x in COLX.items():
              rotation_mode="anchor")
 axc.axvline((COLX["MED4"] + len(STRAINS) - 1) / 2, color=INK, lw=1.4, ymax=1.02, clip_on=False)
 axc.axvline((COLX["MED4"] + COLX[SYN[0]]) / 2, color=INK, lw=1.4, ymax=1.02, clip_on=False)
-axc.text(COLX[SYN[0]] + 0.25, -3.9, r"$\it{Synechococcus}$" + "\n(reference, described)", ha="left", va="bottom",
+axc.text(COLX[SYN[0]] + 0.25, -4.4, r"$\it{Synechococcus}$" + "\n(reference only;\ncounts toward nothing)", ha="left", va="bottom",
          fontsize=FS, color=INK, linespacing=1.1)
-axc.text(COLX["MED4"] - 0.4, -3.9, "MED4\nreference", ha="left", va="bottom", fontsize=FS, color=INK,
+axc.text(COLX["MED4"] - 0.4, -4.4, "MED4\nreference", ha="left", va="bottom", fontsize=FS, color=INK,
          linespacing=1.1)
-axc.text(-0.4, -3.9, "target strains", ha="left", va="bottom", fontsize=FS, color=INK)
-fig.text(ANN_X1 / W, (C_TOP + 0.05) / fig3_h, f"strains\n(of {N_PRO})", ha="left", va="bottom", fontsize=FS,
+axc.text(-0.4, -4.4, "target strains", ha="left", va="bottom", fontsize=FS, color=INK)
+fig.text(ANN_X1 / W, (C_TOP + 0.05) / fig3_h, PRO + f"\nstrains (of {N_PRO})", ha="left", va="bottom", fontsize=FS,
          color=INK, linespacing=1.0)
 fig.text(ANN_X2 / W, (C_TOP + 0.05) / fig3_h, "core /\naccessory", ha="left", va="bottom", fontsize=FS,
          color=INK, linespacing=1.0)
 panel_letter(fig, 0.02, fig3_h - C_TOP - 0.40, "c")
 # colour bar and size key, right of the annotations
-cax = axes_at(fig, ANN_X2 + 0.75, C_BOT + C_H - 1.75, 0.12, 1.5)
+cax = axes_at(fig, ANN_X2 + 0.66, C_BOT + C_H - 1.75, 0.12, 1.5)
 cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), cax=cax)
 cb.set_ticks([0, 0.5, 1])
 cb.outline.set_linewidth(0.5)
