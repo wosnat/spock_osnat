@@ -1,0 +1,15 @@
+metric,family,strain,set,comparison,n_a,mean_a,n_b,mean_b,difference,n_strains,strains
+score,target,AS9601,genome (non-hli genes in a Cyanorak group),pro_only minus shared,348.0,0.0833333333333333,1528.0,0.1649214659685864,-0.081588132635253,,
+score,"MED4 (reference, already seen)",MED4,genome (non-hli genes in a Cyanorak group),pro_only minus shared,398.0,0.1166252060567387,1541.0,0.0975582748781969,0.0190669311785417,,
+score,target,MIT9312,genome (non-hli genes in a Cyanorak group),pro_only minus shared,378.0,0.0965608465608465,1559.0,0.127325208466966,-0.0307643619061194,,
+score,target,MIT9313,genome (non-hli genes in a Cyanorak group),pro_only minus shared,722.0,0.0126962142197599,2102.0,0.0121973781583676,0.0004988360613922,,
+score,target,NATL1A,genome (non-hli genes in a Cyanorak group),pro_only minus shared,514.0,0.0428015564202334,1634.0,0.02203182374541,0.0207697326748234,,
+score,target,NATL2A,genome (non-hli genes in a Cyanorak group),pro_only minus shared,505.0,0.0846534653465346,1617.0,0.0657596371882086,0.018893828158326,,
+down_share,target,AS9601,genome (non-hli genes in a Cyanorak group),pro_only minus shared,348.0,0.2011494252873563,1528.0,0.1544502617801047,0.0466991635072516,,
+down_share,"MED4 (reference, already seen)",MED4,genome (non-hli genes in a Cyanorak group),pro_only minus shared,398.0,0.06978385645157,1541.0,0.1260352825245752,-0.0562514260730051,,
+down_share,target,MIT9312,genome (non-hli genes in a Cyanorak group),pro_only minus shared,378.0,0.0608465608465608,1559.0,0.1395125080179602,-0.0786659471713993,,
+down_share,target,MIT9313,genome (non-hli genes in a Cyanorak group),pro_only minus shared,722.0,0.0302016004924592,2102.0,0.0316365366317792,-0.00143493613932,,
+down_share,target,NATL1A,genome (non-hli genes in a Cyanorak group),pro_only minus shared,514.0,0.0077821011673151,1634.0,0.011015911872705,-0.0032338107053898,,
+down_share,target,NATL2A,genome (non-hli genes in a Cyanorak group),pro_only minus shared,505.0,0.0958745874587458,1617.0,0.1284271284271284,-0.0325525409683825,,
+down_share,target,average over target strains with scores (each strain weighs the same),genome (non-hli genes in a Cyanorak group),pro_only minus shared,,,,,-0.013837614295448,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),genome (non-hli genes in a Cyanorak group),pro_only minus shared,,,,,-0.0144380195293661,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A

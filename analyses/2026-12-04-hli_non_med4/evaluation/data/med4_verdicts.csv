@@ -1,0 +1,32 @@
+claim_id,short_claim,med4_short,non_med4_short,verdict,reason_short,independence_short,show_in_figure
+E06,hli rise under several stresses,4 of 5 stresses,4 of 6 kinds,extended,"seen in four other strains, adding salt, darkness and plastic","other strains, mostly other studies",True
+E27,the stress line is blurred,"urea, cyanate up",urea up; p = 0.12,strengthened,stress selectivity not shown here either,"other strain, same study",True
+E13,alternative N sources raise hli,"urea, cyanate",MIT9313 urea,strengthened,same rise in another strain,"other strain, same study",True
+E09,nitrogen limitation raises hli,3 experiments,MIT9313 up,strengthened,same rise in another strain,"other strain, same study",True
+E20,nitrogen response builds slowly,0 → 10 of 17,2 → 7 of 9,strengthened,same build-up over 48 h,"other strain, same study",True
+E08,iron starvation raises hli,p 6e-5,MIT9313 not up,can't tell,"one low-light strain, approximate test, 9 genes","other strain, same study",True
+E12,iron re-addition lowers hli,down,MIT9313 down,strengthened,"same fall; approximate test, outside the test","other strain, same study",True
+E07,no response to low salinity,none,NATL1A none,strengthened,same null in another strain; high salt raised hli in AS9601,"other strain, same study",True
+E26,every inducing stress was in the light,all in light,darkness up,extended,hli rose in extended darkness (NATL2A); control light phase unknown,other strain and study,True
+E23,rise follows growth arrest,N: ribosomes first,2 of 4 kinds,extended,salt and plastic rises without a ribosomal fall,"other strains, mostly other studies",True
+E22,"brief if acute, slow if nutrient",timing pattern,up-down-up,can't tell,darkness reversed direction; other stresses 1-2 time points,other strains and studies,True
+E14,multi-copy Prochlorococcus-specific genes respond,15 responders,41% vs 16%,strengthened,Prochlorococcus-specific genes rose 2.6 times as often as conserved,"other strains, mostly other studies",True
+E15,copy number goes with response,14 of 15 multi-copy,single-copy 37%,extended,single-copy Prochlorococcus-specific genes still rose more than conserved (16%),other strains,True
+E16,conserved genes are quiet,4 conserved quiet,3 of 4 above genome,weakened,"conserved genes respond, but less often",other strains,True
+E17,conserved genes carry the falls,PMM1482 falls,same group falls,strengthened,CK_00001058 fell under darkness and nitrogen; Prochlorococcus-specific genes almost never fell outside darkness,"other strains, mostly other studies",True
+E18,PMM1390 group rises under nitrogen,Tolonen,MIT9313 up,strengthened,same group up in MIT9313,same study,False
+E19,PMM0064/0093 follow the light schedule,extended light/dark,1 of 2 up,can't tell,"one group rose in NATL2A darkness, the other not",other strain and study,False
+E21,iron response builds slowly,0 → 6 of 19,0 → 1 of 9,can't tell,too few genes changed in MIT9313,"other strain, same study",False
+E05,constant darkness: no change,no change,extended darkness up,can't tell,different design (extended darkness vs day-night control),other strain and study,False
+E02,hli rise at light onset,4 of 4,no experiment,can't tell,no light-onset experiment outside MED4,,False
+E25,response to a shift into light,clear,no experiment,can't tell,no light-shift experiment outside MED4,,False
+E03,no reference set at light onset,none induced,no experiment,can't tell,not examined here,,False
+E04,DCMU lowers three hli,3 down,no experiment,can't tell,not examined here,,False
+E10,CO2 limitation raises hli,2 experiments,no experiment,can't tell,only elevated CO2 outside MED4 (hli down),,False
+E11,phage infection raises hli,p 8e-12,no experiment,can't tell,phage experiments not used,,False
+E24,background light not a driver,Fig. 5,not examined,can't tell,not examined here,,False
+E28,CO2 contrasts not simple,design point,not examined,can't tell,not examined here,,False
+E29,multi-copy Prochlorococcus-only genes carry the response,responders,see E14-E16,strengthened,"duplicate of E14, refined by E15-E16",,False
+E30,Steglich constitutive genes are quiet,4 genes,no statement,can't tell,no KG statement outside MED4,,False
+E31,"broad, but all in the light",see E26,see E26,extended,duplicate of E26,,False
+E01,earlier analysis exploratory,design,this one tested,can't tell,"design statement, not a finding",,False
