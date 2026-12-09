@@ -1,0 +1,76 @@
+locus_tag,gene_name,product,gene_category,derived_metric_id,value,metric_type,status
+PMN2A_0417,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0418,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0419,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0507,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0508,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0509,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0551,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0552,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0553,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0577,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0578,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0602,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0603,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0940,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0945,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_0946,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1013,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1404,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1427,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1459,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1715,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1716,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1803,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1925,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_1983,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_2022,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_2061,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_2077,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_2108,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_2155,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,core
+PMN2A_RS05980,,chlorophyll a/b-binding protein,Unknown,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_LD,flagged,periodic_in_axenic_LD,candidate
+PMN2A_0602,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_axenic:periodic_in_axenic_extended_darkness,flagged,periodic_in_axenic_extended_darkness,core
+PMN2A_0417,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0418,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0419,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0507,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0508,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0509,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0551,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0552,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0553,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0577,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0578,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0602,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0603,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0604,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0886,hli6,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0940,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0941,PMN2A_RS07920,hypothetical protein,Unknown,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,candidate
+PMN2A_0945,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_0946,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1013,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1404,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1427,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1715,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1716,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1803,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1925,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_1983,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_2022,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_2061,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_2077,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_2108,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_2155,hli,possible high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,core
+PMN2A_RS05980,,chlorophyll a/b-binding protein,Unknown,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_LD,flagged,periodic_in_coculture_LD,candidate
+PMN2A_0507,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_0508,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_0509,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_0553,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_0578,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_0602,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_0603,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_0946,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_1404,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core
+PMN2A_1715,hli,high light inducible protein,Stress response and adaptation,derived_metric:mSystems.00040-18:s4a_natl2a_coculture:periodic_in_coculture_extended_darkness,flagged,periodic_in_coculture_extended_darkness,core

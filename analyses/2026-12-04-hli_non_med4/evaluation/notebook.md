@@ -89,3 +89,7 @@ A10–A14, in `decisions_log.md`.
 ## Approval
 
 Evaluation approved by the researcher 2026-12-07. The analysis is complete.
+
+## After approval (2026-12-09)
+
+Write-up corrections, recorded as A20; no result changed. The MIT0604 DNA-damage experiments were removed on marker values the KG had attached to the wrong genes (KG bug; markers rise under mitomycin C in the corrected data), so DNA damage may become a sixth kind of stress when the analysis is rerun on the corrected KG. The daily-rhythm count is now from the KG (`data/periodicity_natl2a_hli_summary.csv`): 33 of 43 NATL2A hli genes rhythmic in the cocultured light–dark controls (31 of 37 core), 10 in extended darkness.
