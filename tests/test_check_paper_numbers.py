@@ -61,3 +61,21 @@ def test_old_text_from_git(tmp_path):
     (a / "paper.md").write_text("## Results\n\nNothing.\n", encoding="utf-8")
     removed, added = cpn.check(a, "HEAD")
     assert [c.text for c in removed] == ["0.049"] and added == []
+
+
+def test_reports_the_changed_line_not_another_occurrence():
+    old = ("## Supplementary\n\nOnly 11 of them still did.\n\n"
+           "Controls on a 13 h light : 11 h dark cycle.\n")
+    new = ("## Supplementary\n\nOnly 10 still were.\n\n"
+           "Controls on a 13 h light : 11 h dark cycle.\n")
+    removed, added = cpn.diff(old, new)
+    assert [(c.text, c.context) for c in removed] == [("11", "Only 11 of them still did.")]
+    assert [(c.text, c.context) for c in added] == [("10", "Only 10 still were.")]
+
+
+def test_unchanged_lines_never_reported():
+    old = "## Results\n\nNew text.\n\nAS9601 5/6, MIT9312 8/10.\n"
+    new = "## Results\n\nNew text with 10 genes.\n\nAS9601 5/6, MIT9312 8/10.\n"
+    removed, added = cpn.diff(old, new)
+    assert removed == [] and [(c.text, c.context) for c in added] == [("10", "New text with 10 genes.")]
+

@@ -10,8 +10,8 @@ Numbers read: decimals (0.18, −1.34), percentages (30%), scientific notation
 names (MIT9313, PMT_2832), figure and table numbers (Fig. 3, Table S4A), years
 (1900–2100), version strings. The References section is skipped.
 
-A number that only moved, or whose sentence was reworded, is not listed; the
-comparison counts how often each number appears in the paper.
+Only changed lines are compared. A number that only moved, or whose sentence
+was reworded, cancels out between the removed and the added side.
 
 Usage (from the repo root):
     uv run python scripts/check_paper_numbers.py analyses/<slug> --since <commit>
@@ -25,6 +25,7 @@ percentage found a match (200 of 200 random values), so it caught nothing.
 from __future__ import annotations
 
 import argparse
+import difflib
 import re
 import subprocess
 import sys
@@ -79,7 +80,8 @@ def extract_numbers(text: str) -> list[Number]:
     return sorted(found, key=lambda n: n.start)
 
 
-def _numbers_by_section(md: str) -> list[Change]:
+def _lines(md: str) -> list[tuple[str, str]]:
+    """(section, line) for every body line outside References."""
     out, section = [], ""
     for line in md.splitlines():
         h = re.match(r"^##\s+(.*)", line)
@@ -88,6 +90,13 @@ def _numbers_by_section(md: str) -> list[Change]:
             continue
         if section.lower().startswith("references") or line.startswith("#"):
             continue
+        out.append((section, line))
+    return out
+
+
+def _numbers(lines: list[tuple[str, str]]) -> list[Change]:
+    out = []
+    for section, line in lines:
         for n in extract_numbers(line):
             a = max(0, n.start - 50)
             out.append(Change(n.text, section, line[a:n.start + len(n.text) + 30].strip()))
@@ -95,21 +104,30 @@ def _numbers_by_section(md: str) -> list[Change]:
 
 
 def diff(old_md: str, new_md: str) -> tuple[list[Change], list[Change]]:
-    """(removed, added): numbers whose count in the paper went down or up."""
-    old, new = _numbers_by_section(old_md), _numbers_by_section(new_md)
-    co, cn = Counter(c.text for c in old), Counter(c.text for c in new)
-    removed, added = [], []
-    left = {t: co[t] - cn[t] for t in co if co[t] > cn[t]}
-    for c in reversed(old):
-        if left.get(c.text, 0) > 0:
-            removed.append(c)
-            left[c.text] -= 1
-    right = {t: cn[t] - co[t] for t in cn if cn[t] > co[t]}
-    for c in reversed(new):
-        if right.get(c.text, 0) > 0:
-            added.append(c)
-            right[c.text] -= 1
-    return removed[::-1], added[::-1]
+    """(removed, added): numbers on changed lines that did not reappear on another changed line.
+
+    Unchanged lines are never reported. A number that only moved, or whose sentence
+    was reworded, cancels out between the removed and the added side.
+    """
+    old, new = _lines(old_md), _lines(new_md)
+    sm = difflib.SequenceMatcher(a=[l for _, l in old], b=[l for _, l in new], autojunk=False)
+    gone, came = [], []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag != "equal":
+            gone += _numbers(old[i1:i2])
+            came += _numbers(new[j1:j2])
+    cg, cc = Counter(c.text for c in gone), Counter(c.text for c in came)
+    keep_gone = {t: cg[t] - cc[t] for t in cg if cg[t] > cc[t]}
+    keep_came = {t: cc[t] - cg[t] for t in cc if cc[t] > cg[t]}
+
+    def pick(items, keep):
+        out = []
+        for c in items:
+            if keep.get(c.text, 0) > 0:
+                out.append(c)
+                keep[c.text] -= 1
+        return out
+    return pick(gone, keep_gone), pick(came, keep_came)
 
 
 def check(analysis: Path, since: str) -> tuple[list[Change], list[Change]]:
