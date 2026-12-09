@@ -11,6 +11,31 @@ explorer pin lives in `pyproject.toml` and the KG version comes from
 
 ## [Unreleased]
 
+### Changed — Plan checks, write-up step, release checks
+
+From the hli non-MED4 release test run (open issues S1–S6, R1).
+
+- **Plan step 2** lists what the KG attaches to each experiment
+  (`list_derived_metrics(experiment_ids=…)`) and, for experiments that change
+  light or run over hours, the controls' light schedule at each sampling time.
+- **Plan step 4:** a missing gene is read by the table's `table_scope`
+  (`all_detected_genes` / `filtered_subset` / `top_n`: not known;
+  significant-only: "not reported as changed"), checked against
+  `response_matrix` on the control genes.
+- **Write-up step** after the evaluation: the evaluation approves the
+  conclusions; paper polishing continues as `write-up` iterations with the cold
+  reader, a delta pass for any changed claim, number or label, and its own
+  approval commit. The push request follows the last approval.
+- **`scripts/check_paper_numbers.py`** (new, tested): the numbers added to or
+  removed from `paper.md` since a given commit, for tracing before each review.
+- **`kg-coder`** changes only what the task names; its run-manifest lists every
+  label or text change as `old → new`.
+- **Python guide:** enrichment tools return all rows from Python but only
+  significant rows over MCP; pass `include_nonsignificant` explicitly when
+  comparing the two.
+- **`preflight.sh --release`:** RED unless the explorer is pinned to a tag and
+  the KG is a committed production release. The everyday check is unchanged.
+
 ### Changed — paper.md is written for its reader
 
 From the hli non-MED4 release test run (about ten rounds of researcher

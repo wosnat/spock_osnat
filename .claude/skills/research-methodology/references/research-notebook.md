@@ -63,7 +63,7 @@ final rewrite.
 
 | Section | Written at |
 |---|---|
-| Abstract | evaluation, last — 150–200 words: question, approach, findings, meaning |
+| Abstract | evaluation or write-up, last — 150–200 words: question, approach, findings, meaning |
 | Question, Background | Plan |
 | Methods | methods milestone (the proposal's framing + the implementation); updated at analysis for anything added, and at evaluation for the statement of what was specified in advance and seen first |
 | Results | analysis, after its storyline is agreed |

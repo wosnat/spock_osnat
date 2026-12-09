@@ -45,6 +45,12 @@ what you returned.
   assert; if a count must be pinned, assert against a named list with the
   reason in a comment (a dropped experiment broke `assert n == 17`).
 
+**Change only what the task names.** Labels, condition names, captions, axis
+text and category names stay exactly as they are unless the task says to change
+them; a better wording you notice goes in the manifest as a suggestion. *(hli
+non-MED4: a figure's condition label was renamed unasked and had to be
+reverted.)*
+
 **Return a run-manifest**, factual only:
 1. What ran — each script with its command line.
 2. KG calls — tool, key arguments, `total_matching` / `returned` (for a
@@ -55,6 +61,9 @@ what you returned.
    Include every `warnings` line a KG call returned (caveat and
    provenance), verbatim.
 5. Anything you could not do, and why.
+   Then **text and label changes** — every label, condition name, caption or
+   column name that differs from before this run, as `old → new` with the file;
+   "none" if none. Suggested rewordings you did not apply, listed separately.
 6. Versions — run `uv run python scripts/versions.py --out
    analyses/<slug>/<milestone>/versions.json` once per milestone run (KG build,
    explorer and template, each with its commit when it isn't a release) and

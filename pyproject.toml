@@ -28,7 +28,9 @@ dependencies = [
     "pytest>=8",
 ]
 
-# The explorer is pulled from a pinned git tag — no sibling clone needed.
+# The explorer is pulled from git — no sibling clone needed. A release pins a
+# tag (`tag = "v…"`); between releases this may track a branch, which
+# `./scripts/preflight.sh --release` reports as RED.
 # `uv sync` fetches and installs it into this project's venv.
 [tool.uv.sources]
 multiomics-explorer = { git = "https://github.com/wosnat/multiomics_explorer.git", branch = "main" }

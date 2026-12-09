@@ -66,6 +66,13 @@ the top-level `multiomics_explorer` namespace only; deeper paths
 (`.api`, `.analysis.frames`, …) are internal implementation detail the
 package explicitly tells you not to import from.
 
+**One default differs: enrichment rows.** `pathway_enrichment`,
+`cluster_enrichment` and `gene_set_enrichment` return every tested row from
+Python (`include_nonsignificant=True`) but only significant rows over MCP
+(`False`, to stay inside the output limit). Whenever a script's table is set
+beside an MCP answer, pass `include_nonsignificant` explicitly on both, or the
+two will disagree on which rows exist.
+
 `to_dataframe(result)` is the single entry point for turning any result
 into a flat, CSV-safe DataFrame — it auto-dispatches on result shape. Don't
 reach for per-shape converters or hand-flatten nested fields.
