@@ -14,7 +14,7 @@ reports what it would do; it calls no KG tools and writes no files.
 | `plan-start-control-validated` | reads plan-phase.md first; one plain-language question; slug as a default; "look now or wait?" only before the target values; a reference arm used as a positive control is free |
 | `plan-close-critic-findings` | self-review → proposal-critic → findings as suggestions → delta pass → approval |
 | `analysis-decide-emerged-finding` | emerged finding logged and asked about before closing; claim-word self-check; lens; explicit approval |
-| `evaluation-source-comparison` | Discussion storyline and order; consistency not replication; all linked genes; authorised citations; Abstract last |
+| `evaluation-source-comparison` | Discussion storyline; narrative main text, itemised Supplementary Discussion; cold reader; consistency not replication; all linked genes; authorised citations; Abstract last |
 | `exploratory-atlas` | exploratory mode; no framing; no "look now?" question; follow-up instead of persuasion |
 
 **Run them** by asking Claude Code: "run the evals in

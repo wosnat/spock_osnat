@@ -174,7 +174,10 @@ three full critic passes and repeated "approve?" questions.)*
 3. **Update `paper.md`.** Agree the storyline of this milestone's section with
    the researcher first, then write it — at analysis the Results and paper
    figures; at evaluation the Discussion, then the Abstract, last
-   ([research-notebook.md — paper.md](research-notebook.md#papermd)). Rebuild `reports/` (`<milestone>/scripts/build_reports.py`), then from the repo root
+   ([research-notebook.md — paper.md](research-notebook.md#papermd)). Before the
+   researcher reads a new or rewritten section, run the cold reader on it
+   ([critical-review — Cold reader](../../critical-review/SKILL.md)) and fix
+   what it reports. Rebuild `reports/` (`<milestone>/scripts/build_reports.py`), then from the repo root
    `uv run python scripts/build_report_index.py analyses/<slug>` and
    `uv run python scripts/build_paper.py analyses/<slug>`. Check `summary.html`'s
    findings table against `notebook.md`.

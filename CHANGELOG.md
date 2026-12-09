@@ -11,6 +11,25 @@ explorer pin lives in `pyproject.toml` and the KG version comes from
 
 ## [Unreleased]
 
+### Changed — paper.md is written for its reader
+
+From the hli non-MED4 release test run (about ten rounds of researcher
+rewrites; the same friction in hli light stress).
+
+- **Results paragraphs have four parts:** why → what was done → what it showed
+  → a closing bottom line. One idea per sentence; sections of two to four
+  paragraphs, detail in the Supplementary Text.
+- **The Discussion is a narrative argument** (the answer → what each finding
+  means → what stays open → what would settle it) with one conceptual figure.
+  The findings table with labels, the comparison with other studies and the
+  caveats move to a **Supplementary Discussion**.
+- **Cold reader** (`critical-review/cold-reader.md`): a fresh agent reads only
+  `paper.md` as a biologist and reports each paragraph's bottom line, hard
+  sentences, unknown terms, and whether the Discussion is an argument or a
+  report; run before the researcher reads a new or rewritten section.
+- Eval `evaluation-source-comparison` updated to the new Discussion order, with
+  a cold-reader check.
+
 ### Changed — the Plan phase is a conversation
 
 From the first workshop (participant reflections, three workshop analyses) and
