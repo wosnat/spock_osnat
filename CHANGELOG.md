@@ -11,6 +11,17 @@ explorer pin lives in `pyproject.toml` and the KG version comes from
 
 ## [Unreleased]
 
+### Added — database and tool citations
+
+- `scripts/build_references.py --source <id>` (repeatable) cites the databases
+  and annotation tools the results drew on, by KG source id, with the version
+  and references from `kg_release_info` → `data_sources`; writes
+  `data_sources.csv` and a second list in `references.md`. An unknown id stops
+  the run and lists the valid ids.
+- `scripts/versions.py` records each source's version in `versions.json`.
+- `research-notebook.md` (Citations): Methods cite each database and tool, with
+  its version.
+
 ### Changed — Plan checks, write-up step, release checks
 
 From the hli non-MED4 release test run (open issues S1–S6, R1).

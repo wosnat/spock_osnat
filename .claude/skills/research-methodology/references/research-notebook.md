@@ -203,6 +203,13 @@ type, use). Two sources only:
   and full reference lines in `references.md`, ready for paper.md. DOIs match
   case-insensitively (a `https://doi.org/` prefix is fine); it stops if one is
   not in the KG. A name it splits wrongly gets `--cite-override DOI=NAME`.
+- **Databases and annotation tools** the results drew on: gene families, the
+  annotations behind a gene set, ontologies used for enrichment. Cite each in
+  Methods with its version, by its KG source id (`kg_release_info` →
+  `data_sources`; on rows, homolog groups' `source` and genes'
+  `contributing_sources`): add `--source cyanorak --source eggnog …` to the same
+  `build_references.py` run. Versions and references come from the KG; a source
+  with no version in the KG is cited without one, and the Methods say so.
 - **Literature outside the KG** — only through a web search the researcher
   authorised, for citations only, never data. Record the authorisation in
   `decisions_log.md`, check each record, and list these after the KG sources,

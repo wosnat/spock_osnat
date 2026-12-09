@@ -73,3 +73,19 @@ def test_cli_writes_json_and_prints_the_sentence(tmp_path, monkeypatch, capsys):
     assert vs.main(["--out", str(out)]) == 0
     assert json.loads(out.read_text(encoding="utf-8")) == DEV
     assert "development build" in capsys.readouterr().out
+
+
+# ---- data sources (database and tool versions, kept beside the KG version)
+def test_data_sources_keep_id_name_and_version_only():
+    report = {"data_sources": [
+        {"source": "cyanorak", "name": "Cyanorak", "version": "2.1", "scope": "x", "url": "u", "dois": ["d"]},
+        {"source": "kegg", "name": "KEGG", "version": None, "dois": []},
+    ]}
+    assert vs.data_sources_from_release_info(report) == [
+        {"source": "cyanorak", "name": "Cyanorak", "version": "2.1"},
+        {"source": "kegg", "name": "KEGG", "version": None},
+    ]
+
+
+def test_data_sources_absent_on_an_older_explorer():
+    assert vs.data_sources_from_release_info({"kg": {}}) == []

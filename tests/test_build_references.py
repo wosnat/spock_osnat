@@ -217,3 +217,69 @@ def test_cli_rejects_a_cite_override_for_a_doi_not_in_the_run(tmp_path, monkeypa
 def test_match_found_refuses_kg_dois_differing_only_in_case():
     with pytest.raises(ValueError, match="differ only in case"):
         br._match_found(["10.1/a"], [pub("10.1/A", ["A B"]), pub("10.1/a", ["C D"])])
+
+
+# ---- databases and tools (DataSource entries from kg_release_info)
+CYANORAK = {"source": "cyanorak", "name": "Cyanorak", "version": "2.1", "url": "https://c.org",
+            "dois": ["10.1093/nar/gkaa958"],
+            "citations": ["Garczarek L et al. 2021. Cyanorak v2.1: a system. Nucleic Acids Research 49:D667-D676."]}
+EGGNOG = {"source": "eggnog", "name": "EggNOG-mapper", "version": "eggNOG 5.0.2 (eggNOG-mapper 2.1.13)",
+          "url": "https://e.org", "dois": ["10.1093/molbev/msab293", "10.1093/nar/gky1085"],
+          "citations": ["Cantalapiedra CP et al. 2021. eggNOG-mapper v2. MBE 38:5825-5829.",
+                        "Huerta-Cepas J et al. 2019. eggNOG 5.0. NAR 47:D309-D314."]}
+KEGG = {"source": "kegg", "name": "KEGG", "version": None, "url": "https://k.jp", "dois": ["10.1093/nar/28.1.27"]}
+SOURCES = [CYANORAK, EGGNOG, KEGG]
+
+
+def test_pick_sources_accepts_prefixed_and_any_case_ids():
+    picked, unknown = br.pick_sources(SOURCES, ["data_source:Cyanorak", "eggnog"])
+    assert [s["source"] for s in picked] == ["cyanorak", "eggnog"] and unknown == []
+
+
+def test_pick_sources_reports_unknown_ids():
+    picked, unknown = br.pick_sources(SOURCES, ["cyanorak", "egnog"])
+    assert unknown == ["egnog"]
+
+
+def test_source_line_pairs_each_citation_with_its_doi():
+    line = br.format_source(EGGNOG)
+    assert line.startswith("EggNOG-mapper, eggNOG 5.0.2 (eggNOG-mapper 2.1.13): ")
+    assert "Cantalapiedra CP et al. 2021. eggNOG-mapper v2. MBE 38:5825-5829. https://doi.org/10.1093/molbev/msab293" in line
+    assert line.endswith("Huerta-Cepas J et al. 2019. eggNOG 5.0. NAR 47:D309-D314. https://doi.org/10.1093/nar/gky1085")
+
+
+def test_source_line_without_citations_or_version_says_so_and_gives_dois():
+    line = br.format_source(KEGG)
+    assert line == "KEGG, version not recorded in the knowledge graph: https://doi.org/10.1093/nar/28.1.27"
+
+
+def test_source_line_escapes_markdown_in_text_not_in_urls():
+    s = dict(CYANORAK, name="My_DB", citations=["A_B 2020. T*x."], dois=["10.1/a_b"])
+    assert br.format_source(s) == r"My\_DB, 2.1: A\_B 2020. T\*x. https://doi.org/10.1/a_b"
+
+
+def test_cli_sources_only_writes_the_databases_section(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(br, "fetch_data_sources", lambda: SOURCES)
+    assert br.main([str(tmp_path), "--source", "eggnog", "--source", "cyanorak"]) == 0
+    md = (tmp_path / "references.md").read_text(encoding="utf-8")
+    assert "Databases and annotation tools" in md
+    assert md.index("Cyanorak, 2.1") < md.index("EggNOG-mapper")  # sorted by name
+    t = pd.read_csv(tmp_path / "data_sources.csv", encoding="utf-8")
+    assert list(t.source) == ["cyanorak", "eggnog"] and list(t.columns) == ["source", "name", "version", "reference"]
+
+
+def test_cli_unknown_source_writes_nothing(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(br, "fetch_data_sources", lambda: SOURCES)
+    assert br.main([str(tmp_path), "--source", "egnog"]) == 1
+    assert not (tmp_path / "references.md").exists()
+    err = capsys.readouterr().err
+    assert "egnog" in err and "cyanorak" in err  # names the valid ids
+
+
+def test_cli_publications_and_sources_together(tmp_path, monkeypatch):
+    monkeypatch.setattr(br, "fetch_data_sources", lambda: SOURCES)
+    monkeypatch.setattr(br, "fetch_publications",
+                        lambda dois: ([pub("10.1/x", ["Ann Smith"])], []))
+    assert br.main([str(tmp_path), "--doi", "10.1/x", "--source", "kegg"]) == 0
+    md = (tmp_path / "references.md").read_text(encoding="utf-8")
+    assert md.index("Smith") < md.index("Databases and annotation tools") < md.index("KEGG")

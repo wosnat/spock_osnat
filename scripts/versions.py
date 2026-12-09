@@ -42,6 +42,16 @@ def kg_from_release_info(report: dict) -> dict:
             "deployment_role": role, "released": released}
 
 
+def data_sources_from_release_info(report: dict) -> list[dict]:
+    """Database and tool versions (id, name, version) from kg_release_info's data_sources.
+
+    Citations are not kept here: scripts/build_references.py fetches them for the
+    sources the analysis names. An explorer without data_sources gives [].
+    """
+    return [{"source": s.get("source"), "name": s.get("name"), "version": s.get("version")}
+            for s in report.get("data_sources") or []]
+
+
 def _git(*args: str) -> str | None:
     try:
         return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True,
@@ -68,7 +78,8 @@ def collect() -> dict:
     direct = dist.read_text("direct_url.json")
     explorer = explorer_from_direct_url(json.loads(direct) if direct else None,
                                         report.get("explorer_version") or dist.version)
-    return {"template": template_info(), "explorer": explorer, "kg": kg_from_release_info(report)}
+    return {"template": template_info(), "explorer": explorer, "kg": kg_from_release_info(report),
+            "data_sources": data_sources_from_release_info(report)}
 
 
 def methods_sentence(v: dict) -> str:

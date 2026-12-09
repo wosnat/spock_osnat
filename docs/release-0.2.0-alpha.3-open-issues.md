@@ -26,6 +26,7 @@ readiness — reflection"), read alongside the pre-release QA record
 | L3 | Apostrophes in Publication text: an encoding the MCP can undo | KG, explorer | no | done (KG main; explorer 853f201: ' → ’ in search_text) |
 | A1 | Rerun the test run's analysis after L2 | template | yes (result may change) | caveat in paper; rerun waits on KG alpha.10 (markers now rise, so the result may change) |
 | T1 | Not tested in the run | template | — | open |
+| C1 | Methods can't cite the databases and tools behind a result | explorer, template | before the explorer cut | template done (branch `template/db-citations`); explorer: E1 needed, E2–E3 asked |
 
 ---
 
@@ -497,3 +498,39 @@ hli light stress analysis.
 
 **Decision.**
 - Template (2026-12-09): skills regression evals on the template branch: **32 of 32 checks** (5 dry-run cases; was 30 of 30 before the two new checks). The exploratory-case agent peeked at its answer key, so that case's 5 of 5 counts for less. Gaps the runs reported, not yet acted on: the Supplementary Discussion comparison doesn't say what to write when the KG lacks the source's magnitudes ("magnitude not in KG"); no rule for mapping a paper's "strongly" onto KG thresholds; whether a deferred (untested) emerged finding still gets the emerged-finding check; whether a proposal Concern can be deferred without the researcher; when an "overview" becomes a catalogue (mode choice).
+
+## C1 — Database and tool citations
+
+**Problem.** `references.md` cites only the experiment papers. The test run used
+Cyanorak groups, eggNOG and KEGG and cites none of them, with no versions.
+Explorer 0.1.0-alpha.7 (main) adds `data_sources` to `kg_release_info`: 17
+sources with id, name, version, url and DOIs. The 9 ids that appear in genes'
+`contributing_sources` are all among them.
+
+**Template (2026-12-09): done** (branch `template/db-citations`).
+`build_references.py --source <id>` adds a "Databases and annotation tools" list
+to `references.md` (and `data_sources.csv`); `versions.py` records each source's
+version in `versions.json`; `research-notebook.md` (Citations) tells the Methods
+to cite each source with its version. It reads only `kg_release_info`, no
+`run_cypher`. Run live on KG alpha.10, it gives lines such as
+"Cyanorak, 2.1: https://doi.org/10.1093/nar/gkaa958": DOIs only, because the
+reference text isn't returned.
+
+**Explorer asks, before the alpha.7 cut:**
+- **E1 (needed): return `citations`.** The KG's `DataSource` node already holds
+  the full reference text, one per DOI in the same order ("Garczarek L et al.
+  2021. Cyanorak v2.1: … Nucleic Acids Research 49:D667-D676."). `data_sources`
+  drops it, so a paper gets bare DOIs. Add `citations: list[str]` beside `dois`
+  (same order, same length). The template already reads it and falls back to
+  DOIs when it is absent.
+- **E2: KEGG version.** `data_sources` gives KEGG `version: null`, but the same
+  `kg_release_info` carries `kg.kegg_release` ("pathway 2026-11-18, … ko
+  2026-11-18"). Fill the KEGG entry from it, or have the KG set it (KG ask V1
+  covers the other six null versions).
+- **E3: from an ontology to its source.** The ontology names an analysis uses
+  (`go_bp`, `ec`, `kegg`, `cog_category`, `cyanorak_role`, `tigr_role`, `pfam`,
+  `brite`, `tcdb`) are not source ids (`expasy_enzyme`, `tcdb_diamond`, …), and
+  the gene-to-term edges come from other sources again (KEGG KOs on genes via
+  eggNOG). A table in `docs://guide/conventions` or the enrichment doc, ontology
+  → the source of the terms + the sources that annotate genes, would let an
+  analysis pick the right ids. Docs only; no code change needed for the cut.
