@@ -26,7 +26,7 @@ readiness — reflection"), read alongside the pre-release QA record
 | L3 | Apostrophes in Publication text: an encoding the MCP can undo | KG, explorer | no | done (KG main; explorer 853f201: ' → ’ in search_text) |
 | A1 | Rerun the test run's analysis after L2 | template | yes (result may change) | caveat in paper; rerun waits on KG alpha.10 (markers now rise, so the result may change) |
 | T1 | Not tested in the run | template | — | open |
-| C1 | Methods can't cite the databases and tools behind a result | explorer, template | before the explorer cut | template done (branch `template/db-citations`); explorer: E1 needed, E2–E3 asked |
+| C1 | Methods can't cite the databases and tools behind a result | explorer, template | before the explorer cut | template done (branch `template/db-citations`); explorer E1–E3 done (main, before the alpha.7 cut) |
 
 ---
 
@@ -534,3 +534,18 @@ reference text isn't returned.
   eggNOG). A table in `docs://guide/conventions` or the enrichment doc, ontology
   → the source of the terms + the sources that annotate genes, would let an
   analysis pick the right ids. Docs only; no code change needed for the cut.
+
+- Explorer feedback (2026-12-09): all three done on explorer main, before the alpha.7 cut.
+  - **E1:** each `data_sources` entry has `citations: list[str]`, one per DOI in the
+    same order. On KG alpha.10 all 17 sources have exactly as many citations as DOIs (a
+    live test checks it). The list is `[]` when the KG records none, so the template's
+    DOI fallback still applies.
+  - **E2:** KEGG's `version` is now `kg.kegg_release` ("pathway 2026-11-18, …") when the
+    KG stamps no version; a version the KG sets later wins. The other six nulls stay
+    with KG ask V1.
+  - **E3:** a table "Which sources to cite for an ontology" in
+    `docs://analysis/annotation_evidence`. For each ontology it gives the source of the
+    terms (`ec` → `expasy_enzyme`, `tcdb` → `tcdb_diamond`, `kegg` / `brite` /
+    `kegg_module` → `kegg`, …) and the sources on its gene edges (KEGG KOs → `eggnog`).
+    The `kg_release_info` doc points there. To cite only what a result used, read the
+    edge `sources` (verbose) or `by_sources`.

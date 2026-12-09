@@ -207,7 +207,9 @@ type, use). Two sources only:
   annotations behind a gene set, ontologies used for enrichment. Cite each in
   Methods with its version, by its KG source id (`kg_release_info` →
   `data_sources`; on rows, homolog groups' `source` and genes'
-  `contributing_sources`): add `--source cyanorak --source eggnog …` to the same
+  `contributing_sources`; for an ontology, the table "Which sources to cite for
+  an ontology" in `docs://analysis/annotation_evidence` — `kegg` terms on genes
+  cite both `kegg` and `eggnog`): add `--source cyanorak --source eggnog …` to the same
   `build_references.py` run. Versions and references come from the KG; a source
   with no version in the KG is cited without one, and the Methods say so.
 - **Literature outside the KG** — only through a web search the researcher
