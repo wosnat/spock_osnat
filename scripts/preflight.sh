@@ -12,14 +12,26 @@
 #                    and the reverse: the KG is at least [tool.spock] kg_min_version
 #                    from pyproject.toml (RED if older; a local dev KG only warns);
 #                    and the build stamp (warns on a '-dirty' build).
+#   2.5 Release    — with --release only: RED unless the explorer is pinned to a tag
+#                    and the KG is a committed, production release build.
 #   3. API smoke   — GraphConnection() + gene_overview([...]): import + Neo4j auth
 #                    + a real round-trip.
 #
 # RED means: don't proceed to an analysis chat; fix what's reported. The three
 # common failures (env unset, off-subnet, version mismatch) each get a distinct hint.
 #
-# Usage:  ./scripts/preflight.sh
+# Usage:  ./scripts/preflight.sh            # everyday check
+#         ./scripts/preflight.sh --release  # release QA: dev builds and branch pins are RED
 set -uo pipefail
+
+SPOCK_RELEASE_CHECK=0
+for arg in "$@"; do
+  case "$arg" in
+    --release) SPOCK_RELEASE_CHECK=1 ;;
+    *) echo "unknown argument: $arg (use --release or nothing)"; exit 2 ;;
+  esac
+done
+export SPOCK_RELEASE_CHECK
 
 # Run from the repo root regardless of where invoked (so `.env`, VERSION, and
 # pyproject.toml resolve, and the MCP/explorer sees CWD = repo root).
@@ -100,7 +112,7 @@ fi
 
 # ── 1–3. Version triple + KG contract + API smoke (Python, via the synced venv) ──
 # Exit codes from the Python block: 0 = green, 2 = env unset, 3 = cannot connect,
-# 4 = version mismatch, 5 = other red.
+# 4 = version mismatch, 5 = other red, 6 = not a release (with --release).
 # Force UTF-8 stdout so the ✓/⚠ glyphs don't crash on Windows consoles (cp1252).
 PYTHONUTF8=1 PYTHONIOENCODING=utf-8 uv run python - <<'PY'
 import sys
@@ -286,6 +298,24 @@ if kg_role != expected_role:
 if kg_sha.endswith("-dirty"):
     yellow(f"⚠ KG build {kg_sha} was made from uncommitted files; its commit doesn't identify its data.")
     yellow("   Fine for development; re-run anything you will share on a KG release.")
+
+# --- release check (--release): what a release is tested on must itself be released ---
+if os.environ.get("SPOCK_RELEASE_CHECK") == "1":
+    problems = []
+    if not explorer_pin or explorer_pin.startswith("branch") or explorer_pin in ("?", "unknown"):
+        problems.append(f"explorer pinned to '{explorer_pin}', not a tag (pyproject.toml [tool.uv.sources])")
+    if "dev" in kg_version or kg_version == "unknown":
+        problems.append(f"KG version {kg_version} is not a release")
+    if kg_role != "production":
+        problems.append(f"KG deployment_role '{kg_role}', not 'production'")
+    if kg_sha.endswith("-dirty"):
+        problems.append(f"KG build {kg_sha} was made from uncommitted files")
+    if problems:
+        for pr in problems:
+            red(f"✗ release check: {pr}")
+        conn.close()
+        sys.exit(6)
+    green("✓ Release check — explorer pinned to a tag; KG is a committed production release.")
 
 # --- API smoke: a real round-trip ---
 try:

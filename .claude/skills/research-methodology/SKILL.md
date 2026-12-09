@@ -121,7 +121,8 @@ step 1.**
 **Run** — `methods/` → `analysis/` → `evaluation/`, each going **co-define → do
 → show → explore → decide**: the researcher agrees the scope before the work
 and approves after it. Commit every iteration; an `approved` commit closes each
-milestone; ask before pushing. **Read
+milestone; paper polishing after the evaluation is a separate `write-up` step;
+ask before pushing. **Read
 [step-protocol.md](references/step-protocol.md) before the first milestone.**
 - **Delegate execution, keep judgment.** The `kg-coder` agent writes and runs
   scripts and returns files plus a factual run-manifest; the main thread reads

@@ -197,7 +197,8 @@ analyses/<slug>/
   line">`.** The index is built from these two tags.
 - The evaluation `summary.html` is the analysis's conclusion page: its findings
   table is the conclusion's findings table, followed by the numbered meanings
-  (see [research-notebook.md — paper.md](research-notebook.md#papermd)).
+  (as in the evaluation `notebook.md`; the paper's Supplementary Discussion
+  carries the same table, see [research-notebook.md — Discussion](research-notebook.md#discussion)).
 
 **Iterate in place.** Reports change many times inside a milestone, as the
 researcher asks for follow-ups. Rebuild the page; don't keep `_v2` copies or
