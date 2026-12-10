@@ -73,6 +73,10 @@ Prochlorococcus NATL2A,,10.1128/mSystems.00040-18_darkness_extended_darkness_nat
 Prochlorococcus NATL2A,,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,13h extended darkness (48h),up,30,30,41,True
 Prochlorococcus AS9601,AS9601_salt,10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq,acclimated,down,2,2,21,True
 Prochlorococcus AS9601,AS9601_salt,10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq,acclimated,up,11,11,21,True
+Prochlorococcus MIT0604,MIT0604_DNA_damage,10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604,2h,down,5,5,16,True
+Prochlorococcus MIT0604,MIT0604_DNA_damage,10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604,2h,up,10,10,16,True
+Prochlorococcus MIT0604,MIT0604_DNA_damage,10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604,1h post-shock,down,2,2,16,True
+Prochlorococcus MIT0604,MIT0604_DNA_damage,10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604,1h post-shock,up,1,1,16,True
 Prochlorococcus MIT9312,MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq,120 min,down,0,0,25,True
 Prochlorococcus MIT9312,MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq,120 min,up,14,14,25,True
 Prochlorococcus MIT9312,MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,90 min,down,0,0,25,True

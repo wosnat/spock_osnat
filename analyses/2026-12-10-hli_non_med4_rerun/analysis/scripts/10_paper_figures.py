@@ -123,7 +123,7 @@ EXP_LABEL = {"_plastic_hdpe_": "HDPE", "_plastic_pvc_": "PVC",
 # Stress kinds in the order the paper reads them (up kinds, then not up, then not testable).
 KIND_ORDER = ["salt", "darkness", "nitrogen", "plastic", "iron", "phosphorus", "CO2_limitation", "more_light",
               "DNA_damage"]
-STRAINS = ["AS9601", "MIT9312", "MIT9313", "NATL1A", "NATL2A"]
+STRAINS = ["AS9601", "MIT0604", "MIT9312", "MIT9313", "NATL1A", "NATL2A"]  # target strains with a gene score (a testable stress unit); MIT0604 added on KG alpha.10 (its DNA-damage unit passes the marker check)
 FAMS = ("target", "MED4")
 
 
@@ -633,14 +633,14 @@ for set_, df_ in (("hli", gs[gs.fam == "target"]), ("genome", g_nd.assign(strain
                             mean_conserved=b_.mean(), difference=a_.mean() - b_.mean()))
 sd = pd.DataFrame(rows_sd)
 for set_ in ("hli", "genome"):
-    rows_sd.append(dict(set=set_, strain="average over 5 strains (equal weight)",
+    rows_sd.append(dict(set=set_, strain=f"average over {len(STRAINS)} strains (equal weight)",
                         difference=sd[sd.set == set_].difference.mean()))
 sd = pd.DataFrame(rows_sd)
 for _, r_ in sd[(sd.set == "hli") & sd.strain.isin(STRAINS)].iterrows():
     w_ = wsd.loc[r_.strain]
     assert (r_.n_pro, r_.n_conserved) == (int(w_.n_pro), int(w_.n_conserved)) and np.isclose(r_.difference, w_.difference)
 assert np.isclose(sd[(sd.set == "hli") & ~sd.strain.isin(STRAINS)].difference.item(),
-                  wsd.loc["average over 5 strains (equal weight)", "difference"])
+                  wsd.loc[f"average over {len(STRAINS)} strains (equal weight)", "difference"])
 sd.to_csv(EV / "fig_nodark_scores_difference.csv", index=False, encoding="utf-8")
 sd = read(EV / "fig_nodark_scores_difference.csv")
 # replace the target values used by Fig S2a/b; MED4 stays from breadth_difference.csv
@@ -818,6 +818,7 @@ COLX["MED4"] = len(STRAINS) + 0.6
 for j, s_ in enumerate(SYN):
     COLX[s_] = COLX["MED4"] + 1.2 + j
 CM_L, CM_STEP = 1.55, 0.33
+CM_STEP = CM_STEP * (max(COLX.values()) + 1 - (len(STRAINS) - 5)) / (max(COLX.values()) + 1)  # rerun: keep panel c at its approved (5-strain) width when STRAINS grows
 CM_W = CM_STEP * (max(COLX.values()) + 1)
 axc = axes_at(fig, CM_L, C_BOT, CM_W, C_H)
 axc.set_xlim(-0.5, max(COLX.values()) + 0.5)
@@ -905,7 +906,7 @@ gu["kind"] = np.where(gu["class"] == "stress", gu.stress_kind.astype(str), "not_
 gu = gu[gu.cell.isin(CALLED)]
 gu = gu[~((gu.role == "target") & (gu.unit_id == DARK))]  # NATL2A extended darkness left out (Fig S3)
 BLOCKS = {  # block -> (row filter, column order)
-    "target": (gu.role == "target", ["salt", "nitrogen", "iron", "phosphorus", "plastic", "not_stress"]),
+    "target": (gu.role == "target", ["salt", "nitrogen", "iron", "phosphorus", "plastic", "DNA_damage", "not_stress"]),
     "MED4": (gu.role == "reference_MED4", ["salt", "darkness", "nitrogen", "iron", "CO2_limitation", "more_light",
                                             "not_stress"]),
     "WH8102": ((gu.role == "synechococcus") & (gu.organism == "Synechococcus WH8102") & (gu["class"] == "stress"),
@@ -988,7 +989,7 @@ checks.append(f"target stress kinds and their strains: {kind_strains}")
 # ---- layout
 COLNAME = {"salt": "salt", "darkness": "darkness", "nitrogen": "nitrogen", "iron": "iron",
            "phosphorus": "phosphorus", "plastic": "plastic", "not_stress": "not stress",
-           "CO2_limitation": "CO₂ limitation", "more_light": "more light"}
+           "CO2_limitation": "CO₂ limitation", "more_light": "more light", "DNA_damage": "DNA damage"}  # DNA damage: column added on the KG alpha.10 rerun
 XPOS = {}
 x = 0.0
 for b, (m, cols) in BLOCKS.items():

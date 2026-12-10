@@ -2,6 +2,9 @@ split,strain,cls,rose,n
 copy,AS9601,"Pro-specific, multi-copy",9,9
 copy,AS9601,"Pro-specific, single-copy",2,8
 copy,AS9601,conserved,0,4
+copy,MIT0604,"Pro-specific, multi-copy",2,2
+copy,MIT0604,"Pro-specific, single-copy",5,9
+copy,MIT0604,conserved,2,4
 copy,MIT9312,"Pro-specific, multi-copy",12,15
 copy,MIT9312,"Pro-specific, single-copy",4,5
 copy,MIT9312,conserved,1,4
@@ -16,6 +19,9 @@ copy,NATL2A,conserved,0,4
 core,AS9601,Pro accessory,6,11
 core,AS9601,Pro core,5,6
 core,AS9601,conserved,0,4
+core,MIT0604,Pro accessory,4,7
+core,MIT0604,Pro core,3,4
+core,MIT0604,conserved,2,4
 core,MIT9312,Pro accessory,8,10
 core,MIT9312,Pro core,8,10
 core,MIT9312,conserved,1,4

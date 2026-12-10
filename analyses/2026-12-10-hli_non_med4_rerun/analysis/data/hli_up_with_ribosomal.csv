@@ -6,11 +6,11 @@ MED4,"reference, already seen",MED4_iron,Prochlorococcus MED4,stress,iron,up,Fal
 MED4,"reference, already seen",MED4_lowN_axenic,Prochlorococcus MED4,stress,nitrogen,up,False,0.006670809638628,True,4.193938216081235e-15,False,down,True
 MED4,"reference, already seen",MED4_lowN_coculture,Prochlorococcus MED4,stress,nitrogen,up,False,0.00173712164124864,False,1.0,False,not_up,True
 MED4,"reference, already seen",MED4_nitrogen,Prochlorococcus MED4,stress,nitrogen,up,False,1.105881044757169e-12,True,1.285530232616196e-29,False,down,True
-target,target,MIT9313_N_source,Prochlorococcus MIT9313,not_stress,,up,False,1.5889582891576434e-09,False,1.0,False,not_up,True
-target,target,AS9601_salt,Prochlorococcus AS9601,stress,salt,up,False,0.0002873396496874691,False,0.3654566326295108,False,not_up,True
-target,target,MIT9312_plastic,Prochlorococcus MIT9312,stress,plastic,up,False,2.879480513720684e-09,False,0.07736033481638135,False,not_up,True
-target,target,MIT9313_nitrogen,Prochlorococcus MIT9313,stress,nitrogen,up,False,3.119861591786263e-08,True,9.041534172165383e-25,False,down,True
-target,target,NATL2A_darkness,Prochlorococcus NATL2A,stress,darkness,up,True,1.1899891577601014e-13,True,1.3223748266035717e-06,False,down,True
-target,target,NATL2A_plastic,Prochlorococcus NATL2A,stress,plastic,up,False,0.0012260857878246857,False,1.0,False,not_up,True
-target,target,MIT9313_coculture_high_density,Prochlorococcus MIT9313,unclear,,up,False,0.0009684174884265002,False,,False,not_up,False
-target,target,NATL2A_dark_tolerant_line,Prochlorococcus NATL2A,unclear,,up,True,0.0035198641730258997,True,1.4455842019009204e-15,False,down,True
+target,target,MIT9313_N_source,Prochlorococcus MIT9313,not_stress,,up,False,1.6772337496664015e-09,False,1.0,False,not_up,True
+target,target,AS9601_salt,Prochlorococcus AS9601,stress,salt,up,False,0.00030330296355899516,False,0.34289758123262737,False,not_up,True
+target,target,MIT9312_plastic,Prochlorococcus MIT9312,stress,plastic,up,False,3.0394516533718334e-09,False,0.07145086479568555,False,not_up,True
+target,target,MIT9313_nitrogen,Prochlorococcus MIT9313,stress,nitrogen,up,False,3.293187235774389e-08,True,9.54384162617457e-25,False,down,True
+target,target,NATL2A_darkness,Prochlorococcus NATL2A,stress,darkness,up,True,1.2560996665245514e-13,True,1.3958400947482147e-06,False,down,True
+target,target,NATL2A_plastic,Prochlorococcus NATL2A,stress,plastic,up,False,0.0012942016649260572,False,1.0,False,not_up,True
+target,target,MIT9313_coculture_high_density,Prochlorococcus MIT9313,unclear,,up,False,0.00102221846000575,False,,False,not_up,False
+target,target,NATL2A_dark_tolerant_line,Prochlorococcus NATL2A,unclear,,up,True,0.00371541218263845,True,1.5258944353398606e-15,False,down,True

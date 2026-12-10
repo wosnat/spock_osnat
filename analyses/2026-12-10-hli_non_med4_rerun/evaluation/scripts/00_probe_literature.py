@@ -41,7 +41,7 @@ disc = me.discussed_by_publication(publication_dois=dois, verbose=True, limit=No
 calls.append(dict(tool="discussed_by_publication", args=f"publication_dois=all {len(dois)} DOIs, verbose=True, limit=None",
                   total_matching=disc["total_matching"], returned=len(disc["results"]),
                   truncated=disc.get("truncated"), warnings=" | ".join(disc.get("warnings") or [])))
-D = pd.DataFrame(disc["results"])
+D = pd.DataFrame(disc["results"]).rename(columns={"organism_name": "organism"})  # explorer 0.1.0-alpha.7 renamed the field organism -> organism_name
 print("discusses rows:", len(D), "not_found:", disc["not_found"], "not_matched:", disc["not_matched"])
 D["is_hli_tag"] = D.entity_id.isin(hli_tags)
 D["text_match"] = D.evidence.fillna("").str.contains(HLI_RE) | D.entity_name.fillna("").str.contains(HLI_RE)

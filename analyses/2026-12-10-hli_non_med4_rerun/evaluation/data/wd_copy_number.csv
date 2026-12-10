@@ -1,7 +1,7 @@
 variant,set,n,up_share,down_share
-all stress experiments,"Prochlorococcus-specific, multi-copy",109,0.43119266055045874,0.21100917431192662
-all stress experiments,"Prochlorococcus-specific, single-copy",46,0.3695652173913043,0.08695652173913043
-all stress experiments,conserved (all single-copy),32,0.15625,
-without NATL2A darkness,"Prochlorococcus-specific, multi-copy",82,0.2804878048780488,0.0
-without NATL2A darkness,"Prochlorococcus-specific, single-copy",40,0.35,0.025
-without NATL2A darkness,conserved (all single-copy),28,0.10714285714285714,
+all stress experiments,"Prochlorococcus-specific, multi-copy",111,0.44144144144144143,0.2072072072072072
+all stress experiments,"Prochlorococcus-specific, single-copy",55,0.4,0.12727272727272726
+all stress experiments,conserved (all single-copy),36,0.19444444444444445,
+without NATL2A darkness,"Prochlorococcus-specific, multi-copy",84,0.2976190476190476,0.0
+without NATL2A darkness,"Prochlorococcus-specific, single-copy",49,0.3877551020408163,0.08163265306122448
+without NATL2A darkness,conserved (all single-copy),32,0.15625,

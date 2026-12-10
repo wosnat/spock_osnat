@@ -343,22 +343,22 @@ A9601_15951,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker
 A9601_15961,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,2,core,AS9601_B13
 A9601_15981,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,AS9601_B13
 A9601_16861,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,AS9601_B14
-EW14_0083,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,1,1,hli,cyanorak:CK_00001313,shared,1,,MIT0604_B01
-EW14_0116,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,2,0,hli,cyanorak:CK_00000050,shared,1,,MIT0604_B02
-EW14_0514,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00001414,shared,1,,MIT0604_B03
-EW14_0777,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MIT0604_B04
-EW14_1146,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00002103,pro_only,1,accessory,MIT0604_B05
-EW14_1319,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MIT0604_B07
-EW14_1360,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT0604_B08
-EW14_1361,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B08
-EW14_1362,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00043616,pro_only,1,accessory,MIT0604_B08
-EW14_1363,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00002332,pro_only,1,accessory,MIT0604_B08
-EW14_1619,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,0,0,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,MIT0604_B09
-EW14_1697,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,0,hli,cyanorak:CK_00002168,pro_only,1,accessory,MIT0604_B10
-EW14_1698,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT0604_B10
-EW14_1700,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B10
-EW14_1823,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,1,0,hli,cyanorak:CK_00001058,shared,1,,MIT0604_B11
-EW14_RS05945,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,0,0,0,,,no_group,,,MIT0604_B06
+EW14_0083,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00001313,shared,1,,MIT0604_B01
+EW14_0116,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,2,0,hli,cyanorak:CK_00000050,shared,1,,MIT0604_B02
+EW14_0514,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,down,2,2,0,1,hli,cyanorak:CK_00001414,shared,1,,MIT0604_B03
+EW14_0777,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MIT0604_B04
+EW14_1146,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,down,2,2,0,2,hli,cyanorak:CK_00002103,pro_only,1,accessory,MIT0604_B05
+EW14_1319,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,not_changed,2,2,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MIT0604_B07
+EW14_1360,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,down,2,2,0,1,hli,cyanorak:CK_00003573,pro_only,1,core,MIT0604_B08
+EW14_1361,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B08
+EW14_1362,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00043616,pro_only,1,accessory,MIT0604_B08
+EW14_1363,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00002332,pro_only,1,accessory,MIT0604_B08
+EW14_1619,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,down,2,2,0,1,hli6,cyanorak:CK_00002661,pro_only,1,accessory,MIT0604_B09
+EW14_1697,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00002168,pro_only,1,accessory,MIT0604_B10
+EW14_1698,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT0604_B10
+EW14_1700,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B10
+EW14_1823,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,down,2,2,0,2,hli,cyanorak:CK_00001058,shared,1,,MIT0604_B11
+EW14_RS05945,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,True,pass,up,2,2,1,0,,,no_group,,,MIT0604_B06
 P9301_00751,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9301_B01
 P9301_01081,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00000050,shared,1,,MIT9301_B02
 P9301_04961,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00001414,shared,1,,MIT9301_B03

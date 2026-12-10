@@ -15,6 +15,14 @@ score,"MED4 (reference, already seen)",MED4,hli,pro_only minus shared group cyan
 score,"MED4 (reference, already seen)",MED4,hli,pro_only minus shared group cyanorak:CK_00001313,19.0,0.25240009746588693,1.0,0.16666666666666666,0.08573343079922027,,
 score,"MED4 (reference, already seen)",MED4,hli,pro_only minus shared group cyanorak:CK_00001414,19.0,0.25240009746588693,1.0,0.05555555555555555,0.19684454191033138,,
 score,"MED4 (reference, already seen)",MED4,genome (non-hli genes in a Cyanorak group),pro_only minus shared,398.0,0.11662520605673872,1541.0,0.09755827487819699,0.019066931178541732,,
+score,target,MIT0604,hli,pro_only minus shared,11.0,0.3181818181818182,4.0,0.375,-0.05681818181818182,,
+score,target,MIT0604,hli,pro_only core minus shared,4.0,0.375,4.0,0.375,0.0,,
+score,target,MIT0604,hli,pro_only accessory minus shared,7.0,0.2857142857142857,4.0,0.375,-0.0892857142857143,,
+score,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00000050,11.0,0.3181818181818182,1.0,1.0,-0.6818181818181819,,
+score,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00001058,11.0,0.3181818181818182,1.0,0.0,0.3181818181818182,,
+score,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00001313,11.0,0.3181818181818182,1.0,0.5,-0.18181818181818182,,
+score,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00001414,11.0,0.3181818181818182,1.0,0.0,0.3181818181818182,,
+score,target,MIT0604,genome (non-hli genes in a Cyanorak group),pro_only minus shared,412.0,0.27548543689320387,1558.0,0.3363286264441592,-0.0608431895509553,,
 score,target,MIT9312,hli,pro_only minus shared,20.0,0.725,4.0,0.125,0.6,,
 score,target,MIT9312,hli,pro_only core minus shared,10.0,0.7,4.0,0.125,0.575,,
 score,target,MIT9312,hli,pro_only accessory minus shared,10.0,0.75,4.0,0.125,0.625,,
@@ -63,6 +71,14 @@ down_share,"MED4 (reference, already seen)",MED4,hli,pro_only minus shared group
 down_share,"MED4 (reference, already seen)",MED4,hli,pro_only minus shared group cyanorak:CK_00001313,19.0,0.09346282372598162,1.0,0.1111111111111111,-0.017648287385129482,,
 down_share,"MED4 (reference, already seen)",MED4,hli,pro_only minus shared group cyanorak:CK_00001414,19.0,0.09346282372598162,1.0,0.1111111111111111,-0.017648287385129482,,
 down_share,"MED4 (reference, already seen)",MED4,genome (non-hli genes in a Cyanorak group),pro_only minus shared,398.0,0.06978385645157002,1541.0,0.1260352825245752,-0.056251426073005165,,
+down_share,target,MIT0604,hli,pro_only minus shared,11.0,0.18181818181818182,4.0,0.375,-0.19318181818181818,,
+down_share,target,MIT0604,hli,pro_only core minus shared,4.0,0.125,4.0,0.375,-0.25,,
+down_share,target,MIT0604,hli,pro_only accessory minus shared,7.0,0.21428571428571427,4.0,0.375,-0.16071428571428573,,
+down_share,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00000050,11.0,0.18181818181818182,1.0,0.0,0.18181818181818182,,
+down_share,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00001058,11.0,0.18181818181818182,1.0,1.0,-0.8181818181818181,,
+down_share,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00001313,11.0,0.18181818181818182,1.0,0.0,0.18181818181818182,,
+down_share,target,MIT0604,hli,pro_only minus shared group cyanorak:CK_00001414,11.0,0.18181818181818182,1.0,0.5,-0.3181818181818182,,
+down_share,target,MIT0604,genome (non-hli genes in a Cyanorak group),pro_only minus shared,412.0,0.32281553398058255,1558.0,0.32926829268292684,-0.006452758702344297,,
 down_share,target,MIT9312,hli,pro_only minus shared,20.0,0.0,4.0,0.0,0.0,,
 down_share,target,MIT9312,hli,pro_only core minus shared,10.0,0.0,4.0,0.0,0.0,,
 down_share,target,MIT9312,hli,pro_only accessory minus shared,10.0,0.0,4.0,0.0,0.0,,
@@ -95,19 +111,19 @@ down_share,target,NATL2A,hli,pro_only minus shared group cyanorak:CK_00001058,33
 down_share,target,NATL2A,hli,pro_only minus shared group cyanorak:CK_00001313,33.0,0.1313131313131313,1.0,0.0,0.1313131313131313,,
 down_share,target,NATL2A,hli,pro_only minus shared group cyanorak:CK_00001414,33.0,0.1313131313131313,1.0,0.0,0.1313131313131313,,
 down_share,target,NATL2A,genome (non-hli genes in a Cyanorak group),pro_only minus shared,505.0,0.09587458745874587,1617.0,0.12842712842712842,-0.032552540968382546,,
-down_share,target,average over target strains with scores (each strain weighs the same),genome (non-hli genes in a Cyanorak group),pro_only minus shared,,,,,-0.013837614295448039,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only accessory minus shared,,,,,-0.025835275835275832,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only core minus shared,,,,,-0.05317460317460317,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared,,,,,-0.034194890077243016,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00000050,,,,,0.0380273321449792,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001058,,,,,-0.050861556743909686,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001313,,,,,0.0380273321449792,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001414,,,,,-0.1619726678550208,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),genome (non-hli genes in a Cyanorak group),pro_only minus shared,,,,,-0.014438019529366164,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),hli,pro_only accessory minus shared,,,,,0.2941763791763792,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),hli,pro_only core minus shared,,,,,0.3345767195767196,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared,,,,,0.3095646448587625,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00000050,,,,,0.34567575596987365,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001058,,,,,0.3678979781920958,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001313,,,,,0.23456464485876252,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
-score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001414,,,,,0.2901202004143181,5.0,AS9601;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),genome (non-hli genes in a Cyanorak group),pro_only minus shared,,,,,-0.01260680502993075,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only accessory minus shared,,,,,-0.048315110815110814,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only core minus shared,,,,,-0.08597883597883597,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared,,,,,-0.06069271142800555,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00000050,,,,,0.061992473757179645,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001058,,,,,-0.17874826698356108,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001313,,,,,0.061992473757179645,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+down_share,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001414,,,,,-0.18800752624282036,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),genome (non-hli genes in a Cyanorak group),pro_only minus shared,,,,,-0.022172214532964352,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),hli,pro_only accessory minus shared,,,,,0.23026603026603024,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),hli,pro_only core minus shared,,,,,0.27881393298059964,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared,,,,,0.24850084041260512,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00000050,,,,,0.17442676633853105,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001058,,,,,0.3596119515237162,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001313,,,,,0.16516750707927177,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A
+score,target,average over target strains with scores (each strain weighs the same),hli,pro_only minus shared group cyanorak:CK_00001414,,,,,0.2947971367089014,6.0,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A

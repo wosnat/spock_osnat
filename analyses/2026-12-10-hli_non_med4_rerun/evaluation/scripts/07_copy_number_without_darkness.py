@@ -33,6 +33,9 @@ print(out.round(3).to_string(index=False))
 
 # check against the earlier exploration (with darkness)
 ref = out[out.variant == "all stress experiments"].set_index("set")
-assert ref.loc["Prochlorococcus-specific, single-copy", "n"] == 46, ref
-assert ref.loc["Prochlorococcus-specific, multi-copy", "n"] == 109, ref
+# expected n read from explore_c4_copy_number.csv (target, pooled (all cells)); was hard-coded 46 / 109 on KG alpha.9
+c4 = pd.read_csv(A / "evaluation/data/explore_c4_copy_number.csv", encoding="utf-8")
+c4 = c4[(c4.family == "target") & (c4.strain == "pooled (all cells)")].set_index("group")["n"]
+assert ref.loc["Prochlorococcus-specific, single-copy", "n"] == int(c4["single-copy"]), ref
+assert ref.loc["Prochlorococcus-specific, multi-copy", "n"] == int(c4["multi-copy"]), ref
 out.to_csv(A / "evaluation/data/wd_copy_number.csv", index=False, encoding="utf-8")

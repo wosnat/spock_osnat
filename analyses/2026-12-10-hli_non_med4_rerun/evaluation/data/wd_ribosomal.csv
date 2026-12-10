@@ -1,5 +1,5 @@
 unit_id,stress_kind,hli_unit_call,hli_q_up,ribosomal_unit_call,ribosomal_called_down,ribosomal_q_down
-AS9601_salt,salt,up,0.0002873396496874,not_up,False,0.3654566326295108
-MIT9312_plastic,plastic,up,2.879480513720684e-09,not_up,False,0.0773603348163813
-MIT9313_nitrogen,nitrogen,up,3.119861591786263e-08,down,True,9.041534172165385e-25
-NATL2A_plastic,plastic,up,0.0012260857878246,not_up,False,1.0
+AS9601_salt,salt,up,0.0003033029635589,not_up,False,0.3428975812326273
+MIT9312_plastic,plastic,up,3.039451653371833e-09,not_up,False,0.0714508647956855
+MIT9313_nitrogen,nitrogen,up,3.2931872357743894e-08,down,True,9.54384162617457e-25
+NATL2A_plastic,plastic,up,0.001294201664926,not_up,False,1.0

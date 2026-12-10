@@ -133,7 +133,7 @@ fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(4.65 / 7.2, 1 - 2.
 wps = pd.read_csv(DATA / "wd_per_strain.csv", encoding="utf-8")
 f3w = pd.read_csv(DATA / "wd_fig3c_rows.csv", encoding="utf-8")
 f3w = f3w[f3w.variant == "without darkness"].set_index("row")
-STRAINS_B = ["AS9601", "MIT9312", "MIT9313", "NATL1A", "NATL2A"]
+STRAINS_B = ["AS9601", "MIT0604", "MIT9312", "MIT9313", "NATL1A", "NATL2A"]  # MIT0604 added on the KG alpha.10 rerun (its DNA-damage unit is now a testable stress unit)
 ROW_LAB = {s: s for s in STRAINS_B}
 ROW_LAB["NATL2A"] = "NATL2A\n(plastic only)"
 

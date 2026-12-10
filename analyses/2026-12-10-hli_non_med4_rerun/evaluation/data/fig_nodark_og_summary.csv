@@ -4,63 +4,77 @@ a,target,cyanorak:CK_00000050,shared,nitrogen,1,1,0,0,0,1.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00000050,shared,iron,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00000050,shared,phosphorus,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00000050,shared,plastic,2,0,0,0,2,0.0,0.0,2,2,MIT9312;NATL2A,
+a,target,cyanorak:CK_00000050,shared,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00000050,shared,not_stress,6,2,0,0,4,0.3333333333333333,0.0,6,3,MIT9301;MIT9303;MIT9313,
 a,target,cyanorak:CK_00001058,shared,salt,2,0,0,0,2,0.0,0.0,2,2,AS9601;NATL1A,
 a,target,cyanorak:CK_00001058,shared,nitrogen,1,0,1,0,0,0.0,1.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001058,shared,iron,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001058,shared,phosphorus,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001058,shared,plastic,2,0,0,0,2,0.0,0.0,2,2,MIT9312;NATL2A,
+a,target,cyanorak:CK_00001058,shared,DNA_damage,1,0,1,0,0,0.0,1.0,1,1,MIT0604,
 a,target,cyanorak:CK_00001058,shared,not_stress,6,0,0,0,6,0.0,0.0,6,3,MIT9301;MIT9303;MIT9313,
 a,target,cyanorak:CK_00001313,shared,salt,2,0,0,0,2,0.0,0.0,2,2,AS9601;NATL1A,
 a,target,cyanorak:CK_00001313,shared,nitrogen,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001313,shared,iron,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001313,shared,phosphorus,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001313,shared,plastic,2,1,0,0,1,0.5,0.0,2,2,MIT9312;NATL2A,
+a,target,cyanorak:CK_00001313,shared,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00001313,shared,not_stress,6,0,1,0,5,0.0,0.16666666666666666,6,3,MIT9301;MIT9303;MIT9313,
 a,target,cyanorak:CK_00001414,shared,salt,2,0,1,0,1,0.0,0.5,2,2,AS9601;NATL1A,
 a,target,cyanorak:CK_00001414,shared,nitrogen,1,1,0,0,0,1.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001414,shared,iron,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001414,shared,phosphorus,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00001414,shared,plastic,2,0,0,0,2,0.0,0.0,2,2,MIT9312;NATL2A,
+a,target,cyanorak:CK_00001414,shared,DNA_damage,1,0,1,0,0,0.0,1.0,1,1,MIT0604,
 a,target,cyanorak:CK_00001414,shared,not_stress,6,1,0,0,5,0.16666666666666666,0.0,6,3,MIT9301;MIT9303;MIT9313,
 a,target,cyanorak:CK_00002025,core,salt,7,2,0,0,5,0.2857142857142857,0.0,2,7,AS9601;NATL1A,
 a,target,cyanorak:CK_00002025,core,nitrogen,1,1,0,0,0,1.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00002025,core,iron,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00002025,core,phosphorus,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00002025,core,plastic,10,4,0,0,6,0.4,0.0,2,10,MIT9312;NATL2A,
+a,target,cyanorak:CK_00002025,core,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00002025,core,not_stress,6,1,0,0,5,0.16666666666666666,0.0,6,3,MIT9301;MIT9303;MIT9313,
 a,target,cyanorak:CK_00002026,core,salt,4,3,0,0,1,0.75,0.0,2,4,AS9601;NATL1A,
 a,target,cyanorak:CK_00002026,core,nitrogen,1,1,0,0,0,1.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00002026,core,iron,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00002026,core,phosphorus,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00002026,core,plastic,4,3,0,0,1,0.75,0.0,2,4,MIT9312;NATL2A,
+a,target,cyanorak:CK_00002026,core,DNA_damage,2,2,0,0,0,1.0,0.0,1,2,MIT0604,
 a,target,cyanorak:CK_00002026,core,not_stress,7,1,1,0,5,0.14285714285714285,0.14285714285714285,6,4,MIT9301;MIT9303;MIT9313,
 a,target,cyanorak:CK_00003573,core,salt,2,0,0,0,2,0.0,0.0,2,2,AS9601;NATL1A,
 a,target,cyanorak:CK_00003573,core,nitrogen,1,1,0,0,0,1.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00003573,core,iron,1,1,0,0,0,1.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00003573,core,phosphorus,1,0,0,0,1,0.0,0.0,1,1,MIT9313,
 a,target,cyanorak:CK_00003573,core,plastic,3,1,0,0,2,0.3333333333333333,0.0,2,3,MIT9312;NATL2A,
+a,target,cyanorak:CK_00003573,core,DNA_damage,1,0,1,0,0,0.0,1.0,1,1,MIT0604,
 a,target,cyanorak:CK_00003573,core,not_stress,6,2,1,0,3,0.3333333333333333,0.16666666666666666,6,3,MIT9301;MIT9303;MIT9313,
 a,target,cyanorak:CK_00002332,accessory,salt,7,1,0,0,6,0.14285714285714285,0.0,2,7,AS9601;NATL1A,
 a,target,cyanorak:CK_00002332,accessory,plastic,8,3,0,0,5,0.375,0.0,2,8,MIT9312;NATL2A,
+a,target,cyanorak:CK_00002332,accessory,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00002332,accessory,not_stress,1,0,1,0,0,0.0,1.0,1,1,MIT9301,
 a,target,cyanorak:CK_00002168,accessory,salt,7,2,0,0,5,0.2857142857142857,0.0,2,7,AS9601;NATL1A,
 a,target,cyanorak:CK_00002168,accessory,plastic,4,2,0,0,2,0.5,0.0,2,4,MIT9312;NATL2A,
+a,target,cyanorak:CK_00002168,accessory,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00002168,accessory,not_stress,2,0,0,0,2,0.0,0.0,1,2,MIT9301,
 a,target,cyanorak:CK_00002661,accessory,salt,2,0,0,0,2,0.0,0.0,2,2,AS9601;NATL1A,
 a,target,cyanorak:CK_00002661,accessory,plastic,2,1,0,0,1,0.5,0.0,2,2,MIT9312;NATL2A,
+a,target,cyanorak:CK_00002661,accessory,DNA_damage,1,0,1,0,0,0.0,1.0,1,1,MIT0604,
 a,target,cyanorak:CK_00002661,accessory,not_stress,1,1,0,0,0,1.0,0.0,1,1,MIT9301,
 a,target,cyanorak:CK_00043616,accessory,salt,2,2,0,0,0,1.0,0.0,1,2,AS9601,
 a,target,cyanorak:CK_00043616,accessory,plastic,1,1,0,0,0,1.0,0.0,1,1,MIT9312,
+a,target,cyanorak:CK_00043616,accessory,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00043616,accessory,not_stress,1,0,1,0,0,0.0,1.0,1,1,MIT9301,
 a,target,cyanorak:CK_00002103,accessory,salt,1,0,1,0,0,0.0,1.0,1,1,AS9601,
 a,target,cyanorak:CK_00002103,accessory,plastic,1,0,0,0,1,0.0,0.0,1,1,MIT9312,
+a,target,cyanorak:CK_00002103,accessory,DNA_damage,1,0,1,0,0,0.0,1.0,1,1,MIT0604,
 a,target,cyanorak:CK_00002103,accessory,not_stress,1,0,0,0,1,0.0,0.0,1,1,MIT9301,
 a,target,cyanorak:CK_00003421,accessory,salt,1,1,0,0,0,1.0,0.0,1,1,AS9601,
 a,target,cyanorak:CK_00003421,accessory,plastic,1,1,0,0,0,1.0,0.0,1,1,MIT9312,
+a,target,cyanorak:CK_00003421,accessory,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00003421,accessory,not_stress,1,0,0,0,1,0.0,0.0,1,1,MIT9301,
 a,target,cyanorak:CK_00003510,accessory,salt,1,0,0,0,1,0.0,0.0,1,1,AS9601,
 a,target,cyanorak:CK_00003510,accessory,plastic,1,1,0,0,0,1.0,0.0,1,1,MIT9312,
+a,target,cyanorak:CK_00003510,accessory,DNA_damage,1,0,0,0,1,0.0,0.0,1,1,MIT0604,
 a,target,cyanorak:CK_00003510,accessory,not_stress,1,0,0,0,1,0.0,0.0,1,1,MIT9301,
 a,target,cyanorak:CK_00004195,accessory,salt,8,0,0,0,8,0.0,0.0,2,8,AS9601;NATL1A,
 a,target,cyanorak:CK_00004195,accessory,plastic,7,0,0,0,7,0.0,0.0,1,7,NATL2A,
@@ -83,6 +97,7 @@ a,target,cyanorak:CK_00050791,accessory,plastic,1,0,0,0,1,0.0,0.0,1,1,NATL2A,
 a,target,cyanorak:CK_00057173,accessory,salt,1,0,0,0,1,0.0,0.0,1,1,NATL1A,
 a,target,cyanorak:CK_00057173,accessory,plastic,1,1,0,0,0,1.0,0.0,1,1,NATL2A,
 a,target,no group,–,plastic,5,3,0,0,2,0.6,0.0,2,5,MIT9312;NATL2A,
+a,target,no group,–,DNA_damage,1,1,0,0,0,1.0,0.0,1,1,MIT0604,
 a,MED4,cyanorak:CK_00000050,shared,salt,1,0,0,0,1,0.0,0.0,1,1,MED4,
 a,MED4,cyanorak:CK_00000050,shared,darkness,2,1,0,0,1,0.5,0.0,2,1,MED4,
 a,MED4,cyanorak:CK_00000050,shared,nitrogen,3,1,0,0,2,0.3333333333333333,0.0,3,1,MED4,
@@ -183,33 +198,33 @@ a,WH8102,cyanorak:CK_00000050,shared,phosphorus,1,0,0,1,0,1.0,1.0,1,1,WH8102,
 a,WH8102,cyanorak:CK_00001058,shared,phosphorus,1,0,1,0,0,0.0,1.0,1,1,WH8102,
 a,WH8102,cyanorak:CK_00001313,shared,phosphorus,1,0,0,0,1,0.0,0.0,1,1,WH8102,
 a,WH8102,cyanorak:CK_00001414,shared,phosphorus,1,0,0,0,1,0.0,0.0,1,1,WH8102,
-b,target,cyanorak:CK_00000050,shared,stress (all kinds),7,1,0,0,6,0.14285714285714285,0.0,7,5,AS9601;MIT9312;MIT9313;NATL1A;NATL2A,True
+b,target,cyanorak:CK_00000050,shared,stress (all kinds),8,2,0,0,6,0.25,0.0,8,6,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A,True
 b,target,cyanorak:CK_00000050,shared,not stress,6,2,0,0,4,0.3333333333333333,0.0,6,3,MIT9301;MIT9303;MIT9313,True
-b,target,cyanorak:CK_00001058,shared,stress (all kinds),7,0,1,0,6,0.0,0.14285714285714285,7,5,AS9601;MIT9312;MIT9313;NATL1A;NATL2A,True
+b,target,cyanorak:CK_00001058,shared,stress (all kinds),8,0,2,0,6,0.0,0.25,8,6,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A,True
 b,target,cyanorak:CK_00001058,shared,not stress,6,0,0,0,6,0.0,0.0,6,3,MIT9301;MIT9303;MIT9313,True
-b,target,cyanorak:CK_00001313,shared,stress (all kinds),7,1,0,0,6,0.14285714285714285,0.0,7,5,AS9601;MIT9312;MIT9313;NATL1A;NATL2A,True
+b,target,cyanorak:CK_00001313,shared,stress (all kinds),8,2,0,0,6,0.25,0.0,8,6,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A,True
 b,target,cyanorak:CK_00001313,shared,not stress,6,0,1,0,5,0.0,0.16666666666666666,6,3,MIT9301;MIT9303;MIT9313,True
-b,target,cyanorak:CK_00001414,shared,stress (all kinds),7,1,1,0,5,0.14285714285714285,0.14285714285714285,7,5,AS9601;MIT9312;MIT9313;NATL1A;NATL2A,True
+b,target,cyanorak:CK_00001414,shared,stress (all kinds),8,1,2,0,5,0.125,0.25,8,6,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A,True
 b,target,cyanorak:CK_00001414,shared,not stress,6,1,0,0,5,0.16666666666666666,0.0,6,3,MIT9301;MIT9303;MIT9313,True
-b,target,cyanorak:CK_00002025,core,stress (all kinds),20,7,0,0,13,0.35,0.0,7,18,AS9601;MIT9312;MIT9313;NATL1A;NATL2A,True
+b,target,cyanorak:CK_00002025,core,stress (all kinds),21,8,0,0,13,0.38095238095238093,0.0,8,19,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A,True
 b,target,cyanorak:CK_00002025,core,not stress,6,1,0,0,5,0.16666666666666666,0.0,6,3,MIT9301;MIT9303;MIT9313,True
-b,target,cyanorak:CK_00002026,core,stress (all kinds),11,7,0,0,4,0.6363636363636364,0.0,7,9,AS9601;MIT9312;MIT9313;NATL1A;NATL2A,True
+b,target,cyanorak:CK_00002026,core,stress (all kinds),13,9,0,0,4,0.6923076923076923,0.0,8,11,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A,True
 b,target,cyanorak:CK_00002026,core,not stress,7,1,1,0,5,0.14285714285714285,0.14285714285714285,6,4,MIT9301;MIT9303;MIT9313,True
-b,target,cyanorak:CK_00003573,core,stress (all kinds),8,3,0,0,5,0.375,0.0,7,6,AS9601;MIT9312;MIT9313;NATL1A;NATL2A,True
+b,target,cyanorak:CK_00003573,core,stress (all kinds),9,3,1,0,5,0.3333333333333333,0.1111111111111111,8,7,AS9601;MIT0604;MIT9312;MIT9313;NATL1A;NATL2A,True
 b,target,cyanorak:CK_00003573,core,not stress,6,2,1,0,3,0.3333333333333333,0.16666666666666666,6,3,MIT9301;MIT9303;MIT9313,True
-b,target,cyanorak:CK_00002332,accessory,stress (all kinds),15,4,0,0,11,0.26666666666666666,0.0,4,15,AS9601;MIT9312;NATL1A;NATL2A,False
+b,target,cyanorak:CK_00002332,accessory,stress (all kinds),16,5,0,0,11,0.3125,0.0,5,16,AS9601;MIT0604;MIT9312;NATL1A;NATL2A,False
 b,target,cyanorak:CK_00002332,accessory,not stress,1,0,1,0,0,0.0,1.0,1,1,MIT9301,False
-b,target,cyanorak:CK_00002168,accessory,stress (all kinds),11,4,0,0,7,0.36363636363636365,0.0,4,11,AS9601;MIT9312;NATL1A;NATL2A,False
+b,target,cyanorak:CK_00002168,accessory,stress (all kinds),12,5,0,0,7,0.4166666666666667,0.0,5,12,AS9601;MIT0604;MIT9312;NATL1A;NATL2A,False
 b,target,cyanorak:CK_00002168,accessory,not stress,2,0,0,0,2,0.0,0.0,1,2,MIT9301,False
-b,target,cyanorak:CK_00002661,accessory,stress (all kinds),4,1,0,0,3,0.25,0.0,4,4,AS9601;MIT9312;NATL1A;NATL2A,False
+b,target,cyanorak:CK_00002661,accessory,stress (all kinds),5,1,1,0,3,0.2,0.2,5,5,AS9601;MIT0604;MIT9312;NATL1A;NATL2A,False
 b,target,cyanorak:CK_00002661,accessory,not stress,1,1,0,0,0,1.0,0.0,1,1,MIT9301,False
-b,target,cyanorak:CK_00043616,accessory,stress (all kinds),3,3,0,0,0,1.0,0.0,2,3,AS9601;MIT9312,False
+b,target,cyanorak:CK_00043616,accessory,stress (all kinds),4,4,0,0,0,1.0,0.0,3,4,AS9601;MIT0604;MIT9312,False
 b,target,cyanorak:CK_00043616,accessory,not stress,1,0,1,0,0,0.0,1.0,1,1,MIT9301,False
-b,target,cyanorak:CK_00002103,accessory,stress (all kinds),2,0,1,0,1,0.0,0.5,2,2,AS9601;MIT9312,False
+b,target,cyanorak:CK_00002103,accessory,stress (all kinds),3,0,2,0,1,0.0,0.6666666666666666,3,3,AS9601;MIT0604;MIT9312,False
 b,target,cyanorak:CK_00002103,accessory,not stress,1,0,0,0,1,0.0,0.0,1,1,MIT9301,False
-b,target,cyanorak:CK_00003421,accessory,stress (all kinds),2,2,0,0,0,1.0,0.0,2,2,AS9601;MIT9312,False
+b,target,cyanorak:CK_00003421,accessory,stress (all kinds),3,3,0,0,0,1.0,0.0,3,3,AS9601;MIT0604;MIT9312,False
 b,target,cyanorak:CK_00003421,accessory,not stress,1,0,0,0,1,0.0,0.0,1,1,MIT9301,False
-b,target,cyanorak:CK_00003510,accessory,stress (all kinds),2,1,0,0,1,0.5,0.0,2,2,AS9601;MIT9312,False
+b,target,cyanorak:CK_00003510,accessory,stress (all kinds),3,1,0,0,2,0.3333333333333333,0.0,3,3,AS9601;MIT0604;MIT9312,False
 b,target,cyanorak:CK_00003510,accessory,not stress,1,0,0,0,1,0.0,0.0,1,1,MIT9301,False
 b,target,cyanorak:CK_00004195,accessory,stress (all kinds),15,0,0,0,15,0.0,0.0,3,15,AS9601;NATL1A;NATL2A,
 b,target,cyanorak:CK_00051839,accessory,stress (all kinds),9,1,0,0,8,0.1111111111111111,0.0,3,9,AS9601;NATL1A;NATL2A,
@@ -221,4 +236,4 @@ b,target,cyanorak:CK_00003799,accessory,not stress,5,1,1,0,3,0.2,0.2,5,2,MIT9303
 b,target,cyanorak:CK_00048556,accessory,stress (all kinds),2,1,0,0,1,0.5,0.0,2,2,NATL1A;NATL2A,
 b,target,cyanorak:CK_00050791,accessory,stress (all kinds),2,0,0,0,2,0.0,0.0,2,2,NATL1A;NATL2A,
 b,target,cyanorak:CK_00057173,accessory,stress (all kinds),2,1,0,0,1,0.5,0.0,2,2,NATL1A;NATL2A,
-b,target,no group,–,stress (all kinds),5,3,0,0,2,0.6,0.0,2,5,MIT9312;NATL2A,
+b,target,no group,–,stress (all kinds),6,4,0,0,2,0.6666666666666666,0.0,3,6,MIT0604;MIT9312;NATL2A,

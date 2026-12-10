@@ -34,9 +34,6 @@ A9601_17161,1,1,0.0,0,0,Prochlorococcus AS9601
 A9601_17691,1,1,0.0,0,0,Prochlorococcus AS9601
 A9601_18661,1,1,0.0,0,0,Prochlorococcus AS9601
 A9601_19221,1,1,0.0,0,0,Prochlorococcus AS9601
-EW14_1561,2,0,0.0,0,0,Prochlorococcus MIT0604
-EW14_1851,2,0,0.0,0,0,Prochlorococcus MIT0604
-EW14_50003,2,0,0.0,0,0,Prochlorococcus MIT0604
 EW14_0016,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_0017,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_0035,2,2,0.0,0,0,Prochlorococcus MIT0604
@@ -63,13 +60,16 @@ EW14_0991,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_0995,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_1294,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_1420,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1561,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_1776,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_1777,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_1803,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1851,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_1920,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_2025,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_2074,2,2,0.0,0,0,Prochlorococcus MIT0604
 EW14_2082,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_50003,2,2,0.0,0,0,Prochlorococcus MIT0604
 P9301_07741,1,0,0.0,0,1,Prochlorococcus MIT9301
 P9301_00151,1,0,0.0,0,0,Prochlorococcus MIT9301
 P9301_00161,1,0,0.0,0,0,Prochlorococcus MIT9301

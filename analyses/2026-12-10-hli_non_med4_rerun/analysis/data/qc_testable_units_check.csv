@@ -13,7 +13,7 @@ MED4_salt,True,True,True,True,True
 MED4_air_vs_time0,True,True,True,True,True
 MED4_iron_readded,True,True,True,True,True
 AS9601_salt,True,True,True,True,True
-MIT0604_DNA_damage,False,False,False,False,True
+MIT0604_DNA_damage,True,True,True,True,True
 MIT9301_freeliving_vs_biofilm,True,True,True,True,True
 MIT9303_chitosan,True,True,True,True,True
 MIT9312_plastic,True,True,True,True,True

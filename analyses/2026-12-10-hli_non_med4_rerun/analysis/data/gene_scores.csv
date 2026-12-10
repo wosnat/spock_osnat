@@ -43,6 +43,22 @@ PMM1399,Prochlorococcus MED4,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_
 PMM1404,Prochlorococcus MED4,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14,0.35185185185185186,0.2222222222222222,9,MED4_CO2_limitation;MED4_constant_dark;MED4_extended_darkness;MED4_extended_light;MED4_iron;MED4_lowN_axenic;MED4_lowN_coculture;MED4_nitrogen;MED4_salt,0,9,"MED4 (reference, already seen)"
 PMM1482,Prochlorococcus MED4,hli,cyanorak:CK_00001058,shared,1,,MED4_B15,0.0,0.4074074074074074,9,MED4_CO2_limitation;MED4_constant_dark;MED4_extended_darkness;MED4_extended_light;MED4_iron;MED4_lowN_axenic;MED4_lowN_coculture;MED4_nitrogen;MED4_salt,0,9,"MED4 (reference, already seen)"
 TX50_RS09730,Prochlorococcus MED4,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06,0.21428571428571427,0.0,7,MED4_CO2_limitation;MED4_constant_dark;MED4_extended_darkness;MED4_extended_light;MED4_iron;MED4_lowN_axenic;MED4_lowN_coculture,0,9,"MED4 (reference, already seen)"
+EW14_0083,Prochlorococcus MIT0604,hli,cyanorak:CK_00001313,shared,1,,MIT0604_B01,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_0116,Prochlorococcus MIT0604,hli,cyanorak:CK_00000050,shared,1,,MIT0604_B02,1.0,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_0514,Prochlorococcus MIT0604,hli,cyanorak:CK_00001414,shared,1,,MIT0604_B03,0.0,0.5,1,MIT0604_DNA_damage,0,1,target
+EW14_0777,Prochlorococcus MIT0604,hli,cyanorak:CK_00003421,pro_only,1,accessory,MIT0604_B04,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1146,Prochlorococcus MIT0604,hli,cyanorak:CK_00002103,pro_only,1,accessory,MIT0604_B05,0.0,1.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1319,Prochlorococcus MIT0604,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MIT0604_B07,0.0,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1360,Prochlorococcus MIT0604,hli,cyanorak:CK_00003573,pro_only,1,core,MIT0604_B08,0.0,0.5,1,MIT0604_DNA_damage,0,1,target
+EW14_1361,Prochlorococcus MIT0604,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B08,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1362,Prochlorococcus MIT0604,hli,cyanorak:CK_00043616,pro_only,1,accessory,MIT0604_B08,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1363,Prochlorococcus MIT0604,hli,cyanorak:CK_00002332,pro_only,1,accessory,MIT0604_B08,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1619,Prochlorococcus MIT0604,hli6,cyanorak:CK_00002661,pro_only,1,accessory,MIT0604_B09,0.0,0.5,1,MIT0604_DNA_damage,0,1,target
+EW14_1697,Prochlorococcus MIT0604,hli,cyanorak:CK_00002168,pro_only,1,accessory,MIT0604_B10,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1698,Prochlorococcus MIT0604,hli,cyanorak:CK_00002025,pro_only,1,core,MIT0604_B10,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1700,Prochlorococcus MIT0604,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B10,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
+EW14_1823,Prochlorococcus MIT0604,hli,cyanorak:CK_00001058,shared,1,,MIT0604_B11,0.0,1.0,1,MIT0604_DNA_damage,0,1,target
+EW14_RS05945,Prochlorococcus MIT0604,,,no_group,,,MIT0604_B06,0.5,0.0,1,MIT0604_DNA_damage,0,1,target
 PMT9312_0066,Prochlorococcus MIT9312,hli,cyanorak:CK_00001313,shared,1,,MIT9312_B01,0.5,0.0,1,MIT9312_plastic,0,1,target
 PMT9312_0097,Prochlorococcus MIT9312,hli,cyanorak:CK_00000050,shared,1,,MIT9312_B02,0.0,0.0,1,MIT9312_plastic,0,1,target
 PMT9312_0471,Prochlorococcus MIT9312,hli,cyanorak:CK_00001414,shared,1,,MIT9312_B03,0.0,0.0,1,MIT9312_plastic,0,1,target

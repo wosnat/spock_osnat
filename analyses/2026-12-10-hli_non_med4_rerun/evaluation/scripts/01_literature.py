@@ -61,7 +61,7 @@ kg_calls.append(dict(tool="discussed_by_publication",
                      warnings=" | ".join(disc.get("warnings") or []) +
                      f" not_found={disc['not_found']} not_matched={disc['not_matched']}"))
 assert disc["total_matching"] == len(disc["results"]), "discussed_by_publication truncated"
-D = pd.DataFrame(disc["results"])
+D = pd.DataFrame(disc["results"]).rename(columns={"organism_name": "organism"})  # explorer 0.1.0-alpha.7 renamed the field organism -> organism_name
 D["doi_l"] = D.doi.str.lower()
 D["evidence"] = D.evidence.fillna("")
 D["is_hli_tag"] = D.entity_id.isin(set(hli.locus_tag))

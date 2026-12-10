@@ -27,7 +27,7 @@ early_nb = (EARLY / "evaluation" / "notebook.md").read_text(encoding="utf-8")
 # since paper.md is being rewritten during evaluation
 import subprocess  # noqa: E402
 APPROVED = "b0c8bca"
-our_paper = subprocess.run(["git", "show", f"{APPROVED}:{(ROOT / 'paper.md').as_posix()}"], capture_output=True,
+our_paper = subprocess.run(["git", "show", f"{APPROVED}:analyses/2026-12-04-hli_non_med4/paper.md"], capture_output=True,
                            text=True, encoding="utf-8", check=True).stdout
 SRC = {"paper.md": early_paper, "evaluation/notebook.md": early_nb}
 

@@ -1,298 +1,298 @@
 locus_tag,gene_name,product,organism_name,gene_category,annotation_quality,score,class,in_cyanorak_hli_group
-A9601_00761,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,81.9687271118164,hli_by_name_or_product,True
-A9601_16861,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,72.93582916259766,hli_by_name_or_product,True
-A9601_12241,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-A9601_13031,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-A9601_15951,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-A9601_13041,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-A9601_04211,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,70.93582916259766,hli_by_name_or_product,True
-A9601_15981,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,70.93582916259766,hli_by_name_or_product,True
-A9601_07501,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,68.62842559814453,hli_by_name_or_product,True
-A9601_13051,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-A9601_15161,hli6,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-A9601_13061,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,66.7579345703125,hli_by_name_or_product,True
-A9601_01091,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,66.16204833984375,hli_by_name_or_product,True
-A9601_05261,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,61.571746826171875,hli_by_name_or_product,True
-A9601_12401,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-A9601_04201,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-A9601_12601,hli15,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-A9601_15961,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-A9601_12511,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-A9601_12411,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-A9601_11131,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,49.126068115234375,hli_by_name_or_product,True
-A9601_13631,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus AS9601,Stress response and adaptation,3,26.74785804748535,other_hit,False
-A9601_06831,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus AS9601,Stress response and adaptation,3,26.400131225585938,other_hit,False
-A9601_05811,hemH,ferrochelatase,Prochlorococcus AS9601,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-EW14_1360,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-EW14_1697,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-EW14_1361,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-EW14_1700,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-EW14_1823,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,70.93582916259766,hli_by_name_or_product,True
-EW14_0083,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,70.79972839355469,hli_by_name_or_product,True
-EW14_0777,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-EW14_1362,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-EW14_1619,hli6,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-EW14_1363,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,66.7579345703125,hli_by_name_or_product,True
-EW14_0116,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,66.16204833984375,hli_by_name_or_product,True
-EW14_0514,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,2,61.571746826171875,hli_by_name_or_product,True
-EW14_1319,hli15,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-EW14_1698,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-EW14_RS05945,,high light inducible protein,Prochlorococcus MIT0604,Unknown,1,58.24559783935547,hli_by_name_or_product,False
-EW14_1146,hli,possible high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,2,49.126068115234375,hli_by_name_or_product,True
-EW14_0673,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT0604,Stress response and adaptation,3,26.74785804748535,other_hit,False
-EW14_1419,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT0604,Stress response and adaptation,3,26.74785804748535,other_hit,False
-EW14_0571,hemH,ferrochelatase,Prochlorococcus MIT0604,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-P9301_15821,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,72.93582916259766,hli_by_name_or_product,True
-P9301_16731,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,72.93582916259766,hli_by_name_or_product,True
-P9301_12251,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-P9301_13101,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-P9301_15791,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-P9301_13181,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-P9301_00751,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,70.79972839355469,hli_by_name_or_product,True
-P9301_07481,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-P9301_13191,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-P9301_15031,hli6,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-P9301_13201,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,66.7579345703125,hli_by_name_or_product,True
-P9301_01081,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,66.16204833984375,hli_by_name_or_product,True
-P9301_04961,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,2,61.571746826171875,hli_by_name_or_product,True
-P9301_12661,hli15,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-P9301_15801,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-P9301_11121,hli,possible high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,2,49.126068115234375,hli_by_name_or_product,True
-P9301_13721,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9301,Stress response and adaptation,3,26.74785804748535,other_hit,False
-P9301_06541,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9301,Stress response and adaptation,3,26.400131225585938,other_hit,False
-P9301_05511,hemH,ferrochelatase,Prochlorococcus MIT9301,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-P9303_11191,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,83.78268432617188,hli_by_name_or_product,True
-P9303_04401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,77.34734344482422,hli_by_name_or_product,True
-P9303_02401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,75.34734344482422,hli_by_name_or_product,True
-P9303_08761,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,72.52093505859375,hli_by_name_or_product,True
-P9303_11221,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-P9303_06721,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,71.10086822509766,hli_by_name_or_product,True
-P9303_08771,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,66.7579345703125,hli_by_name_or_product,True
-P9303_08751,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-P9303_03161,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,58.50068283081055,hli_by_name_or_product,True
-P9303_00521,psb34,high ligh-induced protein family,Prochlorococcus MIT9303,Stress response and adaptation,3,44.54119110107422,other_hit,False
-P9303_RS14740,,chlorophyll a/b-binding protein,Prochlorococcus MIT9303,Unknown,0,34.19549560546875,cab_family_candidate,False
-P9303_17721,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9303,Stress response and adaptation,3,26.74785804748535,other_hit,False
-P9303_10131,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9303,Stress response and adaptation,3,26.400131225585938,other_hit,False
-P9303_07661,hemH,ferrochelatase,Prochlorococcus MIT9303,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-PMT9312_RS10090,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,78.50106811523438,hli_by_name_or_product,True
-PMT9312_1230,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,78.0224609375,hli_by_name_or_product,True
-PMT9312_0688,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-PMT9312_1129,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-PMT9312_1480,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-PMT9312_1491,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-PMT9312_RS07805,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-PMT9312_1228,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-PMT9312_1481,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-PMT9312_1510,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-PMT9312_1509,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.30372619628906,hli_by_name_or_product,True
-PMT9312_1575,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,70.93582916259766,hli_by_name_or_product,True
-PMT9312_0066,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,70.79972839355469,hli_by_name_or_product,True
-PMT9312_0700,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-PMT9312_1229,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-PMT9312_1414,hli6,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-PMT9312_0686,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,66.7579345703125,hli_by_name_or_product,True
-PMT9312_0097,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,66.16204833984375,hli_by_name_or_product,True
-PMT9312_0471,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,2,61.571746826171875,hli_by_name_or_product,True
-PMT9312_0687,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-PMT9312_1173,hli15,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-PMT9312_1143,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-PMT9312_1239,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-PMT9312_1887,hli,possible high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,2,49.126068115234375,hli_by_name_or_product,True
-PMT9312_1479,,hypothetical protein,Prochlorococcus MIT9312,Unknown,1,29.24057388305664,other_hit,False
-PMT9312_1271,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9312,Stress response and adaptation,3,26.74785804748535,other_hit,False
-PMT9312_0627,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9312,Stress response and adaptation,3,26.400131225585938,other_hit,False
-PMT9312_0525,hemH,ferrochelatase,Prochlorococcus MIT9312,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-PMT0992,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,85.78268432617188,hli_by_name_or_product,True
-PMT1504,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,77.34734344482422,hli_by_name_or_product,True
-AKG35_RS13550,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,76.08267211914062,hli_by_name_or_product,True
-PMT_1640,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,75.34734344482422,hli_by_name_or_product,True
-PMT1153,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,74.52093505859375,hli_by_name_or_product,True
-PMT_0990,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,73.54975128173828,hli_by_name_or_product,True
-PMT1314,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,73.10086822509766,hli_by_name_or_product,True
-PMT1152,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,66.7579345703125,hli_by_name_or_product,True
-PMT_1154,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,61.57563400268555,hli_by_name_or_product,True
-PMT0051,psb34,high ligh-induced protein family,Prochlorococcus MIT9313,Stress response and adaptation,3,44.54119110107422,other_hit,False
-AKG35_RS13795,,chlorophyll a/b-binding protein,Prochlorococcus MIT9313,Unknown,0,34.19549560546875,cab_family_candidate,False
-PMT0496,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9313,Stress response and adaptation,3,26.74785804748535,other_hit,False
-PMT1046,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9313,Stress response and adaptation,3,26.74785804748535,other_hit,False
-PMT1240,hemH,ferrochelatase,Prochlorococcus MIT9313,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-NATL1_12381,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,84.21505737304688,hli_by_name_or_product,True
-NATL1_13191,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,84.21505737304688,hli_by_name_or_product,True
-NATL1_13581,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,84.21505737304688,hli_by_name_or_product,True
-NATL1_04321,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,79.20709991455078,hli_by_name_or_product,True
-NATL1_12351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.74688720703125,hli_by_name_or_product,True
-NATL1_14091,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.74688720703125,hli_by_name_or_product,True
-NATL1_01281,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.08267211914062,hli_by_name_or_product,True
-NATL1_04361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.0224609375,hli_by_name_or_product,True
-NATL1_13161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.0224609375,hli_by_name_or_product,True
-NATL1_13551,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.0224609375,hli_by_name_or_product,True
-NATL1_18831,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,77.34734344482422,hli_by_name_or_product,True
-NATL1_01611,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,77.10308837890625,hli_by_name_or_product,True
-NATL1_17411,hli6,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,76.7850570678711,hli_by_name_or_product,True
-NATL1_11181,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-NATL1_13541,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-NATL1_14121,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-NATL1_18001,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-NATL1_RS05380,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-NATL1_18061,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-NATL1_11141,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-NATL1_05261,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,68.12804412841797,hli_by_name_or_product,True
-NATL1_13111,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,65.8537826538086,hli_by_name_or_product,True
-NATL1_18051,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,65.56169128417969,hli_by_name_or_product,True
-NATL1_01031,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,60.05842208862305,hli_by_name_or_product,True
-NATL1_04351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-NATL1_11151,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-NATL1_14101,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-NATL1_17981,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-NATL1_RS10715,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-NATL1_04341,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-NATL1_11161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-NATL1_12361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-NATL1_13171,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-NATL1_13561,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-NATL1_04331,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-NATL1_11171,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-NATL1_12371,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-NATL1_13181,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-NATL1_13571,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-NATL1_14111,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-NATL1_17991,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-NATL1_RS10295,,chlorophyll a/b-binding protein,Prochlorococcus NATL1A,Unknown,0,34.19549560546875,cab_family_candidate,False
-NATL1_RS11140,,chlorophyll a/b-binding protein,Prochlorococcus NATL1A,Unknown,0,34.19549560546875,cab_family_candidate,False
-NATL1_15561,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,32.1937370300293,other_hit,False
-NATL1_15551,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,28.996381759643555,other_hit,False
-NATL1_15541,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,27.772640228271484,other_hit,False
-NATL1_15611,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,27.772640228271484,other_hit,False
-NATL1_08471,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,26.74785804748535,other_hit,False
-NATL1_06881,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,26.400131225585938,other_hit,False
-NATL1_15601,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,26.400131225585938,other_hit,False
-NATL1_05821,hemH,ferrochelatase,Prochlorococcus NATL1A,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-PMN2A_0509,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.21505737304688,hli_by_name_or_product,True
-PMN2A_0553,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.21505737304688,hli_by_name_or_product,True
-PMN2A_0578,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.21505737304688,hli_by_name_or_product,True
-PMN2A_1715,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.21505737304688,hli_by_name_or_product,True
-PMN2A_0507,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.74688720703125,hli_by_name_or_product,True
-PMN2A_0551,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.74688720703125,hli_by_name_or_product,True
-PMN2A_0602,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.0224609375,hli_by_name_or_product,True
-PMN2A_1718,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.0224609375,hli_by_name_or_product,True
-PMN2A_1459,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,77.10308837890625,hli_by_name_or_product,True
-PMN2A_0886,hli6,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,76.7850570678711,hli_by_name_or_product,True
-PMN2A_1427,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,76.08267211914062,hli_by_name_or_product,True
-PMN2A_1013,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,75.34734344482422,hli_by_name_or_product,True
-PMN2A_0434,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-PMN2A_0604,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,71.54975128173828,hli_by_name_or_product,True
-PMN2A_0946,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,71.50898742675781,hli_by_name_or_product,True
-PMN2A_0417,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,68.44782257080078,hli_by_name_or_product,True
-PMN2A_1803,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,68.12804412841797,hli_by_name_or_product,True
-PMN2A_0548,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,65.8537826538086,hli_by_name_or_product,True
-PMN2A_0945,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,65.56169128417969,hli_by_name_or_product,True
-PMN2A_0418,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-PMN2A_0603,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-PMN2A_0940,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-PMN2A_1404,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,60.05842208862305,hli_by_name_or_product,True
-PMN2A_1717,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.05842208862305,hli_by_name_or_product,True
-PMN2A_RS10545,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.57563400268555,hli_by_name_or_product,True
-PMN2A_0419,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-PMN2A_0508,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-PMN2A_0552,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-PMN2A_0577,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-PMN2A_1716,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41792297363281,hli_by_name_or_product,True
-PMN2A_1925,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-PMN2A_1983,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-PMN2A_2022,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-PMN2A_2061,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-PMN2A_2077,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-PMN2A_2108,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-PMN2A_2155,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.17809295654297,hli_by_name_or_product,True
-PMN2A_RS05980,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,2,38.620384216308594,cab_family_candidate,False
-PMN2A_RS11095,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,0,34.19549560546875,cab_family_candidate,False
-PMN2A_RS11105,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,0,34.19549560546875,cab_family_candidate,False
-PMN2A_0719,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,32.50410079956055,other_hit,False
-PMN2A_0718,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,29.36081886291504,other_hit,False
-PMN2A_0420,PMN2A_RS05105,hypothetical protein,Prochlorococcus NATL2A,Unknown,1,29.24057388305664,other_hit,False
-PMN2A_0576,PMN2A_RS05975,hypothetical protein,Prochlorococcus NATL2A,Unknown,1,29.24057388305664,other_hit,False
-PMN2A_0941,PMN2A_RS07920,hypothetical protein,Prochlorococcus NATL2A,Unknown,1,29.24057388305664,other_hit,False
-PMN2A_0717,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,27.952695846557617,other_hit,False
-PMN2A_0723,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,27.952695846557617,other_hit,False
-PMN2A_0066,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,26.74785804748535,other_hit,False
-PMN2A_0215,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,26.74785804748535,other_hit,False
-PMN2A_0722,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,26.74785804748535,other_hit,False
-PMN2A_1857,hemH,ferrochelatase,Prochlorococcus NATL2A,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-sync_1086,,possible high light inducible protein,Synechococcus CC9311,Unknown,2,88.10999298095703,hli_by_name_or_product,True
-sync_2074,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,87.02908325195312,hli_by_name_or_product,True
-sync_2184,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,85.80393981933594,hli_by_name_or_product,True
-sync_2839,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,85.21456146240234,hli_by_name_or_product,True
-sync_2304,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,83.8119125366211,hli_by_name_or_product,True
-sync_2355,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,82.57106018066406,hli_by_name_or_product,True
-sync_1851,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,82.33121490478516,hli_by_name_or_product,True
-sync_2465,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,81.9687271118164,hli_by_name_or_product,True
-sync_2227,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,81.34945678710938,hli_by_name_or_product,True
-sync_1238,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,80.98600769042969,hli_by_name_or_product,True
-sync_2528,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,80.98600769042969,hli_by_name_or_product,True
-sync_1818,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,78.74688720703125,hli_by_name_or_product,True
-sync_2439,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,77.01512145996094,hli_by_name_or_product,True
-sync_2075,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,74.64063262939453,hli_by_name_or_product,True
-sync_1223,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,74.34547424316406,hli_by_name_or_product,True
-sync_2157,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,71.10086822509766,hli_by_name_or_product,True
-sync_0054,psb34,high ligh-induced protein family,Synechococcus CC9311,Stress response and adaptation,3,45.02204132080078,other_hit,False
-sync_2306,isiA,iron stress-induced chlorophyll-binding protein,Synechococcus CC9311,Stress response and adaptation,3,13.883662223815918,other_hit,False
-sync_2000,hemH,ferrochelatase,Synechococcus CC9311,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-SYNPCC7002_A1476,hliA,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Unknown,2,88.40737915039062,hli_by_name_or_product,False
-SYNPCC7002_A0602,hliA,high light inducible protein,Synechococcus PCC 7002,Unknown,2,86.97464752197266,hli_by_name_or_product,False
-SYNPCC7002_RS02630,hliC,high light inducible protein,Synechococcus PCC 7002,Unknown,2,86.9139404296875,hli_by_name_or_product,False
-SYNPCC7002_A0186,,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Coenzyme metabolism,3,67.78144836425781,cab_family_candidate,False
-SYNPCC7002_A0858,hli3,hypothetical protein,Synechococcus PCC 7002,Unknown,2,63.86578369140625,hli_by_name_or_product,False
-SYNPCC7002_A1292,isiA,chlorophyll a/b binding light-harvesting protein,Synechococcus PCC 7002,Unknown,3,23.096698760986328,other_hit,False
-SYNPCC7002_A2589,hemH,ferrochelatase,Synechococcus PCC 7002,Coenzyme metabolism,3,11.674064636230469,other_hit,False
-SYNPCC7002_A1559,psbC,photosystem II reaction center protein CP43,Synechococcus PCC 7002,Energy production,3,8.14377498626709,other_hit,False
-SynWH7803_0931,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,85.44075012207031,hli_by_name_or_product,True
-SynWH7803_2191,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,83.8119125366211,hli_by_name_or_product,True
-SynWH7803_0823,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,83.78268432617188,hli_by_name_or_product,True
-SynWH7803_2134,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.79148864746094,hli_by_name_or_product,True
-SynWH7803_2059,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.57106018066406,hli_by_name_or_product,True
-SynWH7803_0797,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.33121490478516,hli_by_name_or_product,True
-SynWH7803_0937,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.33121490478516,hli_by_name_or_product,True
-SynWH7803_1441,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,74.34547424316406,hli_by_name_or_product,True
-SynWH7803_1842,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,68.12804412841797,hli_by_name_or_product,True
-SynWH7803_0054,psb34,high ligh-induced protein family,Synechococcus WH7803,Stress response and adaptation,3,45.65932846069336,other_hit,False
-SynWH7803_0644,hemH,ferrochelatase,Synechococcus WH7803,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-SYNW2180,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,85.53243255615234,hli_by_name_or_product,True
-SYNW0616,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,84.57106018066406,hli_by_name_or_product,True
-SYNW0330,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,83.9687271118164,hli_by_name_or_product,True
-SYNW1331,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,83.78268432617188,hli_by_name_or_product,True
-SYNW1449,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,79.01512145996094,hli_by_name_or_product,True
-SYNW0817,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,77.34734344482422,hli_by_name_or_product,True
-TX72_RS12145,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,77.01512145996094,hli_by_name_or_product,True
-SYNW1833,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,73.2774658203125,hli_by_name_or_product,True
-SYNW0053,psb34,high ligh-induced protein family,Synechococcus WH8102,Stress response and adaptation,3,44.54119110107422,other_hit,False
-SYNW1747,hemH,ferrochelatase,Synechococcus WH8102,Coenzyme metabolism,3,8.46370792388916,other_hit,False
-Syncc8109_0931,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,85.80393981933594,hli_by_name_or_product,True
-Syncc8109_2409,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,83.53243255615234,hli_by_name_or_product,True
-Syncc8109_2642,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,82.33121490478516,hli_by_name_or_product,True
-Syncc8109_2353,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,81.9687271118164,hli_by_name_or_product,True
-Syncc8109_2154,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,80.80900573730469,hli_by_name_or_product,True
-Syncc8109_1185,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,77.01512145996094,hli_by_name_or_product,True
-Syncc8109_0852,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,74.34547424316406,hli_by_name_or_product,True
-Syncc8109_0695,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,68.12804412841797,hli_by_name_or_product,True
-Syncc8109_0058,psb34,high ligh-induced protein family,Synechococcus WH8109,Stress response and adaptation,3,45.02204132080078,other_hit,False
-Syncc8109_1040,isiA,iron stress-induced chlorophyll-binding protein,Synechococcus WH8109,Stress response and adaptation,3,13.883662223815918,other_hit,False
-Syncc8109_1986,hemH,ferrochelatase,Synechococcus WH8109,Coenzyme metabolism,3,9.185416221618652,other_hit,False
-H6G84_02990,H6G84_RS02990,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,2,79.11532592773438,hli_by_name_or_product,False
-H6G84_09425,H6G84_RS09425,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,2,77.39879608154297,hli_by_name_or_product,False
-H6G84_06585,H6G84_RS06585,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,3,67.98394775390625,cab_family_candidate,False
-H6G84_08325,H6G84_RS08325,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,2,67.98394775390625,cab_family_candidate,False
-H6G84_08630,H6G84_RS08630,hypothetical protein,Synechococcus elongatus PCC 7942,Unknown,2,67.02693939208984,other_hit,False
-H6G84_04195,H6G84_RS04195,ferrochelatase,Synechococcus elongatus PCC 7942,Unknown,3,63.65858840942383,other_hit,False
-H6G84_11350,H6G84_RS11350,chlorophyll a/b binding light-harvesting protein,Synechococcus elongatus PCC 7942,Unknown,3,23.096698760986328,other_hit,False
-H6G84_07125,hemH,ferrochelatase,Synechococcus elongatus PCC 7942,Coenzyme metabolism,3,11.674064636230469,other_hit,False
-H6G84_13140,psbC,photosystem II reaction center protein CP43,Synechococcus elongatus PCC 7942,Energy production,3,8.14377498626709,other_hit,False
-M744_06430,hliA,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,2,80.11532592773438,hli_by_name_or_product,False
-M744_11065,hliC,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,2,78.39879608154297,hli_by_name_or_product,False
-M744_01810,hli6,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,3,68.98394775390625,hli_by_name_or_product,False
-M744_RS09485,hli2,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,2,68.98394775390625,hli_by_name_or_product,False
-M744_07685,hli3,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,2,68.35824584960938,hli_by_name_or_product,False
-M744_10280,hli8,hypothetical protein,Synechococcus elongatus UTEX 2973,Unknown,2,68.02693939208984,hli_by_name_or_product,False
-M744_08705,isiA,chlorophyll a/b binding light-harvesting protein,Synechococcus elongatus UTEX 2973,Unknown,3,23.096698760986328,other_hit,False
-M744_02380,hemH,ferrochelatase,Synechococcus elongatus UTEX 2973,Coenzyme metabolism,3,11.674064636230469,other_hit,False
-M744_13530,psbC,photosystem II reaction center protein CP43,Synechococcus elongatus UTEX 2973,Energy production,3,8.14377498626709,other_hit,False
+A9601_00761,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,81.96793365478516,hli_by_name_or_product,True
+A9601_16861,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,72.9353256225586,hli_by_name_or_product,True
+A9601_12241,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+A9601_13031,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+A9601_15951,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+A9601_13041,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+A9601_04211,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,70.9353256225586,hli_by_name_or_product,True
+A9601_15981,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,70.9353256225586,hli_by_name_or_product,True
+A9601_07501,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,68.6279525756836,hli_by_name_or_product,True
+A9601_13051,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+A9601_15161,hli6,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+A9601_13061,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,66.75748443603516,hli_by_name_or_product,True
+A9601_01091,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,66.1615219116211,hli_by_name_or_product,True
+A9601_05261,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,61.57134246826172,hli_by_name_or_product,True
+A9601_12401,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+A9601_04201,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+A9601_12601,hli15,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+A9601_15961,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+A9601_12511,hli,high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+A9601_12411,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+A9601_11131,hli,possible high light inducible protein,Prochlorococcus AS9601,Stress response and adaptation,2,49.12564468383789,hli_by_name_or_product,True
+A9601_13631,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus AS9601,Stress response and adaptation,3,26.747543334960938,other_hit,False
+A9601_06831,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus AS9601,Stress response and adaptation,3,26.399810791015625,other_hit,False
+A9601_05811,hemH,ferrochelatase,Prochlorococcus AS9601,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+EW14_1360,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+EW14_1697,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+EW14_1361,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+EW14_1700,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+EW14_1823,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,70.9353256225586,hli_by_name_or_product,True
+EW14_0083,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,70.79918670654297,hli_by_name_or_product,True
+EW14_0777,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+EW14_1362,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+EW14_1619,hli6,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+EW14_1363,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,66.75748443603516,hli_by_name_or_product,True
+EW14_0116,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,66.1615219116211,hli_by_name_or_product,True
+EW14_0514,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,2,61.57134246826172,hli_by_name_or_product,True
+EW14_1319,hli15,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+EW14_1698,hli,high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+EW14_RS05945,,high light inducible protein,Prochlorococcus MIT0604,Unknown,1,58.24538803100586,hli_by_name_or_product,False
+EW14_1146,hli,possible high light inducible protein,Prochlorococcus MIT0604,Stress response and adaptation,2,49.12564468383789,hli_by_name_or_product,True
+EW14_0673,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT0604,Stress response and adaptation,3,26.747543334960938,other_hit,False
+EW14_1419,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT0604,Stress response and adaptation,3,26.747543334960938,other_hit,False
+EW14_0571,hemH,ferrochelatase,Prochlorococcus MIT0604,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+P9301_15821,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,72.9353256225586,hli_by_name_or_product,True
+P9301_16731,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,72.9353256225586,hli_by_name_or_product,True
+P9301_12251,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+P9301_13101,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+P9301_15791,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+P9301_13181,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+P9301_00751,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,70.79918670654297,hli_by_name_or_product,True
+P9301_07481,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+P9301_13191,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+P9301_15031,hli6,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+P9301_13201,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,66.75748443603516,hli_by_name_or_product,True
+P9301_01081,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,66.1615219116211,hli_by_name_or_product,True
+P9301_04961,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,2,61.57134246826172,hli_by_name_or_product,True
+P9301_12661,hli15,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+P9301_15801,hli,high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+P9301_11121,hli,possible high light inducible protein,Prochlorococcus MIT9301,Stress response and adaptation,2,49.12564468383789,hli_by_name_or_product,True
+P9301_13721,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9301,Stress response and adaptation,3,26.747543334960938,other_hit,False
+P9301_06541,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9301,Stress response and adaptation,3,26.399810791015625,other_hit,False
+P9301_05511,hemH,ferrochelatase,Prochlorococcus MIT9301,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+P9303_11191,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,83.78199768066406,hli_by_name_or_product,True
+P9303_04401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,77.3468246459961,hli_by_name_or_product,True
+P9303_02401,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,75.3468246459961,hli_by_name_or_product,True
+P9303_08761,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,72.52041625976562,hli_by_name_or_product,True
+P9303_11221,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+P9303_06721,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,71.10031127929688,hli_by_name_or_product,True
+P9303_08771,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,66.75748443603516,hli_by_name_or_product,True
+P9303_08751,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+P9303_03161,hli,high light inducible protein,Prochlorococcus MIT9303,Stress response and adaptation,3,58.50011444091797,hli_by_name_or_product,True
+P9303_00521,psb34,high ligh-induced protein family,Prochlorococcus MIT9303,Stress response and adaptation,3,44.54071807861328,other_hit,False
+P9303_RS14740,,chlorophyll a/b-binding protein,Prochlorococcus MIT9303,Unknown,0,34.195343017578125,cab_family_candidate,False
+P9303_17721,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9303,Stress response and adaptation,3,26.747543334960938,other_hit,False
+P9303_10131,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9303,Stress response and adaptation,3,26.399810791015625,other_hit,False
+P9303_07661,hemH,ferrochelatase,Prochlorococcus MIT9303,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+PMT9312_RS10090,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,78.5006103515625,hli_by_name_or_product,True
+PMT9312_1230,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,78.02201080322266,hli_by_name_or_product,True
+PMT9312_0688,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+PMT9312_1129,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+PMT9312_1480,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+PMT9312_1491,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+PMT9312_RS07805,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+PMT9312_1228,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+PMT9312_1481,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+PMT9312_1510,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+PMT9312_1509,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,71.30327606201172,hli_by_name_or_product,True
+PMT9312_1575,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,70.9353256225586,hli_by_name_or_product,True
+PMT9312_0066,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,70.79918670654297,hli_by_name_or_product,True
+PMT9312_0700,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+PMT9312_1229,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+PMT9312_1414,hli6,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+PMT9312_0686,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,66.75748443603516,hli_by_name_or_product,True
+PMT9312_0097,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,66.1615219116211,hli_by_name_or_product,True
+PMT9312_0471,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,2,61.57134246826172,hli_by_name_or_product,True
+PMT9312_0687,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+PMT9312_1173,hli15,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+PMT9312_1143,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+PMT9312_1239,hli,high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+PMT9312_1887,hli,possible high light inducible protein,Prochlorococcus MIT9312,Stress response and adaptation,2,49.12564468383789,hli_by_name_or_product,True
+PMT9312_1479,,hypothetical protein,Prochlorococcus MIT9312,Unknown,1,29.240501403808594,other_hit,False
+PMT9312_1271,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9312,Stress response and adaptation,3,26.747543334960938,other_hit,False
+PMT9312_0627,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9312,Stress response and adaptation,3,26.399810791015625,other_hit,False
+PMT9312_0525,hemH,ferrochelatase,Prochlorococcus MIT9312,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+PMT0992,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,85.78199768066406,hli_by_name_or_product,True
+PMT1504,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,77.3468246459961,hli_by_name_or_product,True
+AKG35_RS13550,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,76.08211517333984,hli_by_name_or_product,True
+PMT_1640,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,75.3468246459961,hli_by_name_or_product,True
+PMT1153,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,74.52041625976562,hli_by_name_or_product,True
+PMT_0990,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,73.54931640625,hli_by_name_or_product,True
+PMT1314,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,73.10031127929688,hli_by_name_or_product,True
+PMT1152,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,66.75748443603516,hli_by_name_or_product,True
+PMT_1154,hli,high light inducible protein,Prochlorococcus MIT9313,Stress response and adaptation,3,61.5753288269043,hli_by_name_or_product,True
+PMT0051,psb34,high ligh-induced protein family,Prochlorococcus MIT9313,Stress response and adaptation,3,44.54071807861328,other_hit,False
+AKG35_RS13795,,chlorophyll a/b-binding protein,Prochlorococcus MIT9313,Unknown,0,34.195343017578125,cab_family_candidate,False
+PMT0496,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus MIT9313,Stress response and adaptation,3,26.747543334960938,other_hit,False
+PMT1046,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus MIT9313,Stress response and adaptation,3,26.747543334960938,other_hit,False
+PMT1240,hemH,ferrochelatase,Prochlorococcus MIT9313,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+NATL1_12381,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,84.2143783569336,hli_by_name_or_product,True
+NATL1_13191,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,84.2143783569336,hli_by_name_or_product,True
+NATL1_13581,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,84.2143783569336,hli_by_name_or_product,True
+NATL1_04321,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,79.2063980102539,hli_by_name_or_product,True
+NATL1_12351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.74617767333984,hli_by_name_or_product,True
+NATL1_14091,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.74617767333984,hli_by_name_or_product,True
+NATL1_01281,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.08211517333984,hli_by_name_or_product,True
+NATL1_04361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.02201080322266,hli_by_name_or_product,True
+NATL1_13161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.02201080322266,hli_by_name_or_product,True
+NATL1_13551,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,78.02201080322266,hli_by_name_or_product,True
+NATL1_18831,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,77.3468246459961,hli_by_name_or_product,True
+NATL1_01611,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,77.10255432128906,hli_by_name_or_product,True
+NATL1_17411,hli6,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,76.78459930419922,hli_by_name_or_product,True
+NATL1_11181,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+NATL1_13541,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+NATL1_14121,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+NATL1_18001,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+NATL1_RS05380,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+NATL1_18061,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+NATL1_11141,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+NATL1_05261,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,68.12745666503906,hli_by_name_or_product,True
+NATL1_13111,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,65.85330963134766,hli_by_name_or_product,True
+NATL1_18051,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,65.56121826171875,hli_by_name_or_product,True
+NATL1_01031,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,60.058128356933594,hli_by_name_or_product,True
+NATL1_04351,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+NATL1_11151,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+NATL1_14101,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+NATL1_17981,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+NATL1_RS10715,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+NATL1_04341,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+NATL1_11161,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+NATL1_12361,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+NATL1_13171,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+NATL1_13561,hli,high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+NATL1_04331,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+NATL1_11171,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+NATL1_12371,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+NATL1_13181,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+NATL1_13571,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+NATL1_14111,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+NATL1_17991,hli,possible high light inducible protein,Prochlorococcus NATL1A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+NATL1_RS10295,,chlorophyll a/b-binding protein,Prochlorococcus NATL1A,Unknown,0,34.195343017578125,cab_family_candidate,False
+NATL1_RS11140,,chlorophyll a/b-binding protein,Prochlorococcus NATL1A,Unknown,0,34.195343017578125,cab_family_candidate,False
+NATL1_15561,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,32.19342041015625,other_hit,False
+NATL1_15551,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,28.996074676513672,other_hit,False
+NATL1_15541,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,27.77232551574707,other_hit,False
+NATL1_15611,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,27.77232551574707,other_hit,False
+NATL1_08471,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,26.747543334960938,other_hit,False
+NATL1_06881,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,26.399810791015625,other_hit,False
+NATL1_15601,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL1A,Stress response and adaptation,3,26.399810791015625,other_hit,False
+NATL1_05821,hemH,ferrochelatase,Prochlorococcus NATL1A,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+PMN2A_0509,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.2143783569336,hli_by_name_or_product,True
+PMN2A_0553,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.2143783569336,hli_by_name_or_product,True
+PMN2A_0578,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.2143783569336,hli_by_name_or_product,True
+PMN2A_1715,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,84.2143783569336,hli_by_name_or_product,True
+PMN2A_0507,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.74617767333984,hli_by_name_or_product,True
+PMN2A_0551,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.74617767333984,hli_by_name_or_product,True
+PMN2A_0602,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.02201080322266,hli_by_name_or_product,True
+PMN2A_1718,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,78.02201080322266,hli_by_name_or_product,True
+PMN2A_1459,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,77.10255432128906,hli_by_name_or_product,True
+PMN2A_0886,hli6,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,76.78459930419922,hli_by_name_or_product,True
+PMN2A_1427,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,76.08211517333984,hli_by_name_or_product,True
+PMN2A_1013,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,75.3468246459961,hli_by_name_or_product,True
+PMN2A_0434,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+PMN2A_0604,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,71.54931640625,hli_by_name_or_product,True
+PMN2A_0946,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,71.50849151611328,hli_by_name_or_product,True
+PMN2A_0417,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,68.44735717773438,hli_by_name_or_product,True
+PMN2A_1803,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,68.12745666503906,hli_by_name_or_product,True
+PMN2A_0548,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,65.85330963134766,hli_by_name_or_product,True
+PMN2A_0945,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,65.56121826171875,hli_by_name_or_product,True
+PMN2A_0418,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+PMN2A_0603,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+PMN2A_0940,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+PMN2A_1404,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,60.058128356933594,hli_by_name_or_product,True
+PMN2A_1717,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,60.058128356933594,hli_by_name_or_product,True
+PMN2A_RS10545,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.5753288269043,hli_by_name_or_product,True
+PMN2A_0419,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+PMN2A_0508,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+PMN2A_0552,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+PMN2A_0577,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+PMN2A_1716,hli,high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,3,59.41761016845703,hli_by_name_or_product,True
+PMN2A_1925,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+PMN2A_1983,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+PMN2A_2022,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+PMN2A_2061,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+PMN2A_2077,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+PMN2A_2108,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+PMN2A_2155,hli,possible high light inducible protein,Prochlorococcus NATL2A,Stress response and adaptation,2,58.177757263183594,hli_by_name_or_product,True
+PMN2A_RS05980,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,2,38.62019348144531,cab_family_candidate,False
+PMN2A_RS11095,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,0,34.195343017578125,cab_family_candidate,False
+PMN2A_RS11105,,chlorophyll a/b-binding protein,Prochlorococcus NATL2A,Unknown,0,34.195343017578125,cab_family_candidate,False
+PMN2A_0719,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,32.503787994384766,other_hit,False
+PMN2A_0718,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,29.360519409179688,other_hit,False
+PMN2A_0420,PMN2A_RS05105,hypothetical protein,Prochlorococcus NATL2A,Unknown,1,29.240501403808594,other_hit,False
+PMN2A_0576,PMN2A_RS05975,hypothetical protein,Prochlorococcus NATL2A,Unknown,1,29.240501403808594,other_hit,False
+PMN2A_0941,PMN2A_RS07920,hypothetical protein,Prochlorococcus NATL2A,Unknown,1,29.240501403808594,other_hit,False
+PMN2A_0717,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,27.95238494873047,other_hit,False
+PMN2A_0723,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,27.95238494873047,other_hit,False
+PMN2A_0066,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,26.747543334960938,other_hit,False
+PMN2A_0215,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem I-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,26.747543334960938,other_hit,False
+PMN2A_0722,pcb,"divinyl-chlorophyll a/b binding light harvesting protein, photosystem II-associated",Prochlorococcus NATL2A,Stress response and adaptation,3,26.747543334960938,other_hit,False
+PMN2A_1857,hemH,ferrochelatase,Prochlorococcus NATL2A,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+sync_1086,,possible high light inducible protein,Synechococcus CC9311,Unknown,2,88.10934448242188,hli_by_name_or_product,True
+sync_2074,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,87.02838134765625,hli_by_name_or_product,True
+sync_2184,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,85.80321502685547,hli_by_name_or_product,True
+sync_2839,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,85.21382904052734,hli_by_name_or_product,True
+sync_2304,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,83.8111572265625,hli_by_name_or_product,True
+sync_2355,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,82.57029724121094,hli_by_name_or_product,True
+sync_1851,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,82.33049774169922,hli_by_name_or_product,True
+sync_2465,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,81.96793365478516,hli_by_name_or_product,True
+sync_2227,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,81.34866333007812,hli_by_name_or_product,True
+sync_1238,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,80.98519897460938,hli_by_name_or_product,True
+sync_2528,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,80.98519897460938,hli_by_name_or_product,True
+sync_1818,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,78.74617767333984,hli_by_name_or_product,True
+sync_2439,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,77.01438903808594,hli_by_name_or_product,True
+sync_2075,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,74.64005279541016,hli_by_name_or_product,True
+sync_1223,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,74.3449478149414,hli_by_name_or_product,True
+sync_2157,hli,high light inducible protein,Synechococcus CC9311,Stress response and adaptation,3,71.10031127929688,hli_by_name_or_product,True
+sync_0054,psb34,high ligh-induced protein family,Synechococcus CC9311,Stress response and adaptation,3,45.021575927734375,other_hit,False
+sync_2306,isiA,iron stress-induced chlorophyll-binding protein,Synechococcus CC9311,Stress response and adaptation,3,13.883529663085938,other_hit,False
+sync_2000,hemH,ferrochelatase,Synechococcus CC9311,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+SYNPCC7002_A1476,hliA,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Unknown,2,88.40673828125,hli_by_name_or_product,False
+SYNPCC7002_A0602,hliA,high light inducible protein,Synechococcus PCC 7002,Unknown,2,86.97399139404297,hli_by_name_or_product,False
+SYNPCC7002_RS02630,hliC,high light inducible protein,Synechococcus PCC 7002,Unknown,2,86.91326904296875,hli_by_name_or_product,False
+SYNPCC7002_A0186,,chlorophyll a/b-binding protein,Synechococcus PCC 7002,Coenzyme metabolism,3,67.78105163574219,cab_family_candidate,False
+SYNPCC7002_A0858,hli3,hypothetical protein,Synechococcus PCC 7002,Unknown,2,63.865379333496094,hli_by_name_or_product,False
+SYNPCC7002_A1292,isiA,chlorophyll a/b binding light-harvesting protein,Synechococcus PCC 7002,Unknown,3,23.096405029296875,other_hit,False
+SYNPCC7002_A2589,hemH,ferrochelatase,Synechococcus PCC 7002,Coenzyme metabolism,3,11.673938751220703,other_hit,False
+SYNPCC7002_A1559,psbC,photosystem II reaction center protein CP43,Synechococcus PCC 7002,Energy production,3,8.143633842468262,other_hit,False
+SynWH7803_0931,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,85.44003295898438,hli_by_name_or_product,True
+SynWH7803_2191,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,83.8111572265625,hli_by_name_or_product,True
+SynWH7803_0823,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,83.78199768066406,hli_by_name_or_product,True
+SynWH7803_2134,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.79071807861328,hli_by_name_or_product,True
+SynWH7803_2059,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.57029724121094,hli_by_name_or_product,True
+SynWH7803_0797,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.33049774169922,hli_by_name_or_product,True
+SynWH7803_0937,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,82.33049774169922,hli_by_name_or_product,True
+SynWH7803_1441,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,74.3449478149414,hli_by_name_or_product,True
+SynWH7803_1842,hli,high light inducible protein,Synechococcus WH7803,Stress response and adaptation,3,68.12745666503906,hli_by_name_or_product,True
+SynWH7803_0054,psb34,high ligh-induced protein family,Synechococcus WH7803,Stress response and adaptation,3,45.658870697021484,other_hit,False
+SynWH7803_0644,hemH,ferrochelatase,Synechococcus WH7803,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+SYNW2180,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,85.53166961669922,hli_by_name_or_product,True
+SYNW0616,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,84.57029724121094,hli_by_name_or_product,True
+SYNW0330,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,83.96793365478516,hli_by_name_or_product,True
+SYNW1331,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,83.78199768066406,hli_by_name_or_product,True
+SYNW1449,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,79.01438903808594,hli_by_name_or_product,True
+SYNW0817,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,77.3468246459961,hli_by_name_or_product,True
+TX72_RS12145,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,77.01438903808594,hli_by_name_or_product,True
+SYNW1833,hli,high light inducible protein,Synechococcus WH8102,Stress response and adaptation,3,73.27688598632812,hli_by_name_or_product,True
+SYNW0053,psb34,high ligh-induced protein family,Synechococcus WH8102,Stress response and adaptation,3,44.54071807861328,other_hit,False
+SYNW1747,hemH,ferrochelatase,Synechococcus WH8102,Coenzyme metabolism,3,8.463565826416016,other_hit,False
+Syncc8109_0931,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,85.80321502685547,hli_by_name_or_product,True
+Syncc8109_2409,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,83.53166961669922,hli_by_name_or_product,True
+Syncc8109_2642,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,82.33049774169922,hli_by_name_or_product,True
+Syncc8109_2353,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,81.96793365478516,hli_by_name_or_product,True
+Syncc8109_2154,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,80.80823516845703,hli_by_name_or_product,True
+Syncc8109_1185,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,77.01438903808594,hli_by_name_or_product,True
+Syncc8109_0852,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,74.3449478149414,hli_by_name_or_product,True
+Syncc8109_0695,hli,high light inducible protein,Synechococcus WH8109,Stress response and adaptation,3,68.12745666503906,hli_by_name_or_product,True
+Syncc8109_0058,psb34,high ligh-induced protein family,Synechococcus WH8109,Stress response and adaptation,3,45.021575927734375,other_hit,False
+Syncc8109_1040,isiA,iron stress-induced chlorophyll-binding protein,Synechococcus WH8109,Stress response and adaptation,3,13.883529663085938,other_hit,False
+Syncc8109_1986,hemH,ferrochelatase,Synechococcus WH8109,Coenzyme metabolism,3,9.185275077819824,other_hit,False
+H6G84_02990,H6G84_RS02990,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,2,79.11489868164062,hli_by_name_or_product,False
+H6G84_09425,H6G84_RS09425,high light inducible protein,Synechococcus elongatus PCC 7942,Unknown,2,77.39810180664062,hli_by_name_or_product,False
+H6G84_06585,H6G84_RS06585,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,3,67.98355102539062,cab_family_candidate,False
+H6G84_08325,H6G84_RS08325,chlorophyll a/b-binding protein,Synechococcus elongatus PCC 7942,Unknown,2,67.98355102539062,cab_family_candidate,False
+H6G84_08630,H6G84_RS08630,hypothetical protein,Synechococcus elongatus PCC 7942,Unknown,2,67.02652740478516,other_hit,False
+H6G84_04195,H6G84_RS04195,ferrochelatase,Synechococcus elongatus PCC 7942,Unknown,3,63.65819549560547,other_hit,False
+H6G84_11350,H6G84_RS11350,chlorophyll a/b binding light-harvesting protein,Synechococcus elongatus PCC 7942,Unknown,3,23.096405029296875,other_hit,False
+H6G84_07125,hemH,ferrochelatase,Synechococcus elongatus PCC 7942,Coenzyme metabolism,3,11.673938751220703,other_hit,False
+H6G84_13140,psbC,photosystem II reaction center protein CP43,Synechococcus elongatus PCC 7942,Energy production,3,8.143633842468262,other_hit,False
+M744_06430,hliA,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,2,80.11489868164062,hli_by_name_or_product,False
+M744_11065,hliC,high light inducible protein,Synechococcus elongatus UTEX 2973,Unknown,2,78.39810180664062,hli_by_name_or_product,False
+M744_01810,hli6,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,3,68.98355102539062,hli_by_name_or_product,False
+M744_RS09485,hli2,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,2,68.98355102539062,hli_by_name_or_product,False
+M744_07685,hli3,chlorophyll a/b-binding protein,Synechococcus elongatus UTEX 2973,Unknown,2,68.35784912109375,hli_by_name_or_product,False
+M744_10280,hli8,hypothetical protein,Synechococcus elongatus UTEX 2973,Unknown,2,68.02652740478516,hli_by_name_or_product,False
+M744_08705,isiA,chlorophyll a/b binding light-harvesting protein,Synechococcus elongatus UTEX 2973,Unknown,3,23.096405029296875,other_hit,False
+M744_02380,hemH,ferrochelatase,Synechococcus elongatus UTEX 2973,Coenzyme metabolism,3,11.673938751220703,other_hit,False
+M744_13530,psbC,photosystem II reaction center protein CP43,Synechococcus elongatus UTEX 2973,Energy production,3,8.143633842468262,other_hit,False

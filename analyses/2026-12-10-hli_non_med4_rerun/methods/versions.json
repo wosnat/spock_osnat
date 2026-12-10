@@ -1,20 +1,107 @@
 {
   "template": {
     "version": "0.2.0-alpha.2",
-    "commit": "82271c9",
+    "commit": "2fecc8d",
     "released": false
   },
   "explorer": {
-    "version": "0.1.0-alpha.6",
-    "commit": "ca3c032",
-    "revision": "main",
-    "released": false
+    "version": "0.1.0-alpha.7",
+    "commit": "83e9bfd",
+    "revision": "v0.1.0-alpha.7",
+    "released": true
   },
   "kg": {
-    "version": "0.0.0-dev",
-    "built_at": "2026-12-05T16:30:15.747Z",
-    "git_sha_short": "a44993e8-dirty",
-    "deployment_role": "local-dev",
-    "released": false
-  }
+    "version": "0.1.0-alpha.10",
+    "built_at": "2026-12-10T09:53:56.052Z",
+    "git_sha_short": "4c60274e",
+    "deployment_role": "production",
+    "released": true
+  },
+  "data_sources": [
+    {
+      "source": "cazy",
+      "name": "CAZy",
+      "version": null
+    },
+    {
+      "source": "chebi",
+      "name": "ChEBI",
+      "version": "257"
+    },
+    {
+      "source": "cyanorak",
+      "name": "Cyanorak",
+      "version": "2.1"
+    },
+    {
+      "source": "eggnog",
+      "name": "EggNOG-mapper",
+      "version": "eggNOG 5.0.2 (eggNOG-mapper 2.1.13)"
+    },
+    {
+      "source": "expasy_enzyme",
+      "name": "Expasy ENZYME",
+      "version": null
+    },
+    {
+      "source": "go",
+      "name": "Gene Ontology",
+      "version": "2026-07-26"
+    },
+    {
+      "source": "interproscan",
+      "name": "InterProScan",
+      "version": "111.0"
+    },
+    {
+      "source": "kegg",
+      "name": "KEGG",
+      "version": "pathway 2026-11-18, brite 2026-11-17, module 2026-11-09, ko 2026-11-18, compound 2026-11-18, reaction 2026-11-18, enzyme 2026-11-16"
+    },
+    {
+      "source": "merops_diamond",
+      "name": "MEROPS (diamond)",
+      "version": "12.5"
+    },
+    {
+      "source": "metanetx",
+      "name": "MetaNetX",
+      "version": "4.5"
+    },
+    {
+      "source": "ncbi",
+      "name": "NCBI RefSeq",
+      "version": null
+    },
+    {
+      "source": "ncbi_taxonomy",
+      "name": "NCBI Taxonomy",
+      "version": null
+    },
+    {
+      "source": "pfam",
+      "name": "Pfam",
+      "version": "39.0"
+    },
+    {
+      "source": "psortb",
+      "name": "PSORTb",
+      "version": "3.0.3"
+    },
+    {
+      "source": "signalp",
+      "name": "SignalP",
+      "version": "6.0"
+    },
+    {
+      "source": "tcdb_diamond",
+      "name": "TCDB (diamond)",
+      "version": null
+    },
+    {
+      "source": "uniprot",
+      "name": "UniProt",
+      "version": null
+    }
+  ]
 }

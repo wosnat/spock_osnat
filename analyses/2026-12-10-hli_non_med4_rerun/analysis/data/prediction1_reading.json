@@ -2,6 +2,7 @@
   "target": {
     "family": "target",
     "kinds_testable_grouped": [
+      "DNA_damage (MIT0604)",
       "darkness (NATL2A)",
       "iron (MIT9313)",
       "nitrogen (MIT9313)",
@@ -16,6 +17,7 @@
       "salt (AS9601)"
     ],
     "kinds_testable_not_up_grouped": [
+      "DNA_damage (MIT0604)",
       "iron (MIT9313)",
       "phosphorus (MIT9313)"
     ],
@@ -30,9 +32,10 @@
       "salt"
     ],
     "kinds_testable_definition": "kind testable = at least one unit testable in the up direction",
-    "n_kinds_testable_up": 6,
-    "n_kinds_testable_either": 6,
+    "n_kinds_testable_up": 7,
+    "n_kinds_testable_either": 7,
     "kinds_testable_named": [
+      "DNA_damage (MIT0604)",
       "darkness (NATL2A)",
       "iron (MIT9313)",
       "nitrogen (MIT9313)",
@@ -42,9 +45,7 @@
       "salt (AS9601)",
       "salt (NATL1A)"
     ],
-    "kinds_not_testable": [
-      "DNA_damage"
-    ],
+    "kinds_not_testable": [],
     "n_kinds_up": 4,
     "kinds_up_named": [
       "darkness (NATL2A)",
@@ -54,6 +55,7 @@
       "salt (AS9601)"
     ],
     "kinds_testable_not_up_named": [
+      "DNA_damage (MIT0604)",
       "iron (MIT9313)",
       "phosphorus (MIT9313)",
       "salt (NATL1A)"
@@ -77,7 +79,7 @@
         "values": [
           [
             5,
-            3
+            4
           ],
           [
             1,
@@ -87,6 +89,7 @@
       },
       "stress_units": [
         "AS9601_salt",
+        "MIT0604_DNA_damage",
         "MIT9312_plastic",
         "MIT9313_iron",
         "MIT9313_nitrogen",
@@ -103,19 +106,19 @@
         "MIT9313_coculture_low_density",
         "MIT9313_vDOM"
       ],
-      "odds_ratio": 8.333333333333334,
-      "p_one_sided": 0.12121212121212122,
+      "odds_ratio": 6.25,
+      "p_one_sided": 0.1678321678321678,
       "either_direction_table": [
         [
           5,
-          3
+          4
         ],
         [
           1,
           5
         ]
       ],
-      "either_direction_p": 0.12121212121212122,
+      "either_direction_p": 0.1678321678321678,
       "either_direction_differs": false,
       "n_not_stress_testable_either": 6,
       "fragility": {
@@ -123,7 +126,7 @@
         "not_stress_units_called_up": [
           {
             "unit_id": "MIT9313_N_source",
-            "q_up": 1.5889582891576434e-09,
+            "q_up": 1.6772337496664015e-09,
             "experiment_carrying_up": "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray",
             "experiment_p_up": "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray=1.77e-10"
           }
@@ -131,25 +134,25 @@
         "table_if_not_stress_up_units_set_not_up": [
           [
             5,
-            3
+            4
           ],
           [
             0,
             6
           ]
         ],
-        "p_if_not_stress_up_units_set_not_up": 0.027972027972027972,
+        "p_if_not_stress_up_units_set_not_up": 0.04195804195804196,
         "table_if_one_more_stress_unit_up": [
           [
             6,
-            2
+            3
           ],
           [
             1,
             5
           ]
         ],
-        "p_if_one_more_stress_unit_up": 0.05128205128205128
+        "p_if_one_more_stress_unit_up": 0.0839160839160839
       }
     },
     "step_reached": 4,
@@ -158,7 +161,7 @@
       {
         "step": 1,
         "test": "kinds testable < 4 (of 7)",
-        "value": 6,
+        "value": 7,
         "met": false,
         "reading_if_met": "too little data"
       },
@@ -171,7 +174,7 @@
       },
       {
         "step": 3,
-        "test": "kinds up < half of testable kinds (6/2 = 3.0)",
+        "test": "kinds up < half of testable kinds (7/2 = 3.5)",
         "value": 4,
         "met": false,
         "reading_if_met": "stress-specific"
@@ -186,7 +189,7 @@
       {
         "step": "4b",
         "test": "one-sided Fisher p < 0.05",
-        "value": 0.12121212121212122,
+        "value": 0.1678321678321678,
         "met": false,
         "reading_if_met": "general stress response"
       }

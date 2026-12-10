@@ -69,10 +69,10 @@ cluster,builder_n_changed,tool_n_changed,builder_n_background,tool_n_background,
 10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|1.5h post-inoculation|down,0,,1973,,skipped: empty_gene_set,organism,True,True,True
 10.1128/JB.01097-06_light_stress_green_light_13_umol_med4_microarray|45 min|up,0,,1973,,skipped: empty_gene_set,organism,True,True,True
 10.1128/JB.01097-06_light_stress_green_light_13_umol_med4_microarray|45 min|down,1,1.0,1973,1973.0,organism,organism,True,True,True
-10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604|2h|up,861,861.0,2003,2003.0,table_scope,table_scope,True,True,True
-10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604|2h|down,871,871.0,2003,2003.0,table_scope,table_scope,True,True,True
-10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604|1h post-shock|up,439,439.0,2003,2003.0,table_scope,table_scope,True,True,True
-10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604|1h post-shock|down,429,429.0,2003,2003.0,table_scope,table_scope,True,True,True
+10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604|2h|up,866,866.0,2015,2015.0,table_scope,table_scope,True,True,True
+10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604|2h|down,882,882.0,2015,2015.0,table_scope,table_scope,True,True,True
+10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604|1h post-shock|up,441,441.0,2015,2015.0,table_scope,table_scope,True,True,True
+10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604|1h post-shock|down,434,434.0,2015,2015.0,table_scope,table_scope,True,True,True
 10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq|mid-exponential|up,137,137.0,1926,1926.0,organism,organism,True,True,True
 10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq|mid-exponential|down,97,97.0,1926,1926.0,organism,organism,True,True,True
 10.1073/pnas.2213271120_chitosan_addition_mit9303_rnaseq|day 1|up,11,11.0,3091,3091.0,organism,organism,True,True,True
