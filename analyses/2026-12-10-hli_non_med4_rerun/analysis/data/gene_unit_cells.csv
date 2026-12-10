@@ -1,0 +1,722 @@
+locus_tag,organism,unit_id,role,class,stress_kind,unit_testable_either,marker_status,cell,n_kept_timepoints,n_measured,n_up,n_down,gene_name,group_id,breadth,copies_in_strain,core_or_accessory,block_id
+PMM0064,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_measured,2,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_measured,2,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_measured,2,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,2,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,1,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,2,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_measured,2,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_measured,2,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,up,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_N_source,reference_MED4,not_stress,,True,not applicable,not_measured,2,0,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_measured,1,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_coculture_2025,reference_MED4,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_CO2_limitation,reference_MED4,stress,CO2_limitation,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_constant_dark,reference_MED4,stress,darkness,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_measured,2,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_changed,2,2,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,down,2,2,0,1,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_measured,2,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_extended_darkness,reference_MED4,stress,darkness,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,up,3,3,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_iron,reference_MED4,stress,iron,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,1,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,not_measured,2,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,not_changed,2,2,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,1,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,up,2,2,1,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,1,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,1,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,not_measured,2,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,down,2,2,0,2,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_extended_light,reference_MED4,stress,more_light,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,down,1,1,0,1,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,down,1,1,0,1,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_changed,1,1,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,down,1,1,0,1,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_lowN_axenic,reference_MED4,stress,nitrogen,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_changed,4,4,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,1,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_changed,4,4,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,3,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,3,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,4,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_changed,4,4,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,2,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,2,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_changed,4,4,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_measured,4,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,up,4,4,2,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_changed,4,4,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_lowN_coculture,reference_MED4,stress,nitrogen,True,no marker check,not_changed,4,4,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,2,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,3,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_measured,3,0,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_measured,3,0,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_measured,3,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_changed,3,3,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_changed,3,3,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,3,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_measured,3,0,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_measured,3,0,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,down,3,3,0,2,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_nitrogen,reference_MED4,stress,nitrogen,True,no marker check,not_measured,3,0,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_salt,reference_MED4,stress,salt,True,no marker check,not_measured,1,0,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,up,1,1,1,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_air_vs_time0,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+PMM0064,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MED4_B01
+PMM0093,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MED4_B02
+PMM0471,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MED4_B03
+PMM0689,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MED4_B04
+PMM0690,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B04
+PMM0815,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B05
+PMM0816,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B05
+PMM0817,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B05
+PMM0818,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B05
+PMM1118,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B07
+PMM1128,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MED4_B08
+PMM1135,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B09
+PMM1317,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli13,cyanorak:CK_00002661,pro_only,1,accessory,MED4_B10
+PMM1384,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B11
+PMM1385,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B11
+PMM1390,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MED4_B12
+PMM1396,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002332,pro_only,2,accessory,MED4_B13
+PMM1397,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00043616,pro_only,2,accessory,MED4_B13
+PMM1398,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MED4_B13
+PMM1399,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,4,accessory,MED4_B13
+PMM1404,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002025,pro_only,3,core,MED4_B14
+PMM1482,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MED4_B15
+TX50_RS09730,Prochlorococcus MED4,MED4_iron_readded,reference_MED4,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MED4_B06
+sync_1238,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,5,,CC9311_B03
+sync_2075,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,5,,CC9311_B06
+sync_2157,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,CC9311_B07
+sync_2227,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,5,,CC9311_B09
+sync_2304,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00000050,shared,5,,CC9311_B10
+sync_2355,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,CC9311_B11
+sync_2465,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,CC9311_B13
+sync_2528,Synechococcus CC9311,CC9311_elevated_CO2,synechococcus,unclear,elevated_CO2,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,5,,CC9311_B14
+SYNW0330,Synechococcus WH8102,WH8102_vibrio_coculture,synechococcus,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,WH8102_B01
+SYNW0616,Synechococcus WH8102,WH8102_vibrio_coculture,synechococcus,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,WH8102_B02
+SYNW1833,Synechococcus WH8102,WH8102_vibrio_coculture,synechococcus,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,WH8102_B06
+SYNW2180,Synechococcus WH8102,WH8102_vibrio_coculture,synechococcus,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,WH8102_B07
+SYNW0330,Synechococcus WH8102,WH8102_phosphorus,synechococcus,stress,phosphorus,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00001313,shared,1,,WH8102_B01
+SYNW0616,Synechococcus WH8102,WH8102_phosphorus,synechococcus,stress,phosphorus,True,pass,down,2,2,0,1,hli,cyanorak:CK_00001058,shared,1,,WH8102_B02
+SYNW1833,Synechococcus WH8102,WH8102_phosphorus,synechococcus,stress,phosphorus,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,WH8102_B06
+SYNW2180,Synechococcus WH8102,WH8102_phosphorus,synechococcus,stress,phosphorus,True,pass,mixed,2,2,1,1,hli,cyanorak:CK_00000050,shared,1,,WH8102_B07
+SYNW0330,Synechococcus WH8102,WH8102_phoB_phoR_knockouts,synechococcus,unclear,,True,not applicable,down,2,2,0,1,hli,cyanorak:CK_00001313,shared,1,,WH8102_B01
+SYNW0616,Synechococcus WH8102,WH8102_phoB_phoR_knockouts,synechococcus,unclear,,True,not applicable,down,2,2,0,1,hli,cyanorak:CK_00001058,shared,1,,WH8102_B02
+SYNW1833,Synechococcus WH8102,WH8102_phoB_phoR_knockouts,synechococcus,unclear,,True,not applicable,up,2,2,2,0,hli,cyanorak:CK_00001414,shared,1,,WH8102_B06
+SYNW2180,Synechococcus WH8102,WH8102_phoB_phoR_knockouts,synechococcus,unclear,,True,not applicable,mixed,2,2,1,1,hli,cyanorak:CK_00000050,shared,1,,WH8102_B07
+SYNW0330,Synechococcus WH8102,WH8102_elevated_CO2,synechococcus,unclear,elevated_CO2,False,not applicable,not_testable,0,0,0,0,hli,cyanorak:CK_00001313,shared,1,,WH8102_B01
+SYNW0616,Synechococcus WH8102,WH8102_elevated_CO2,synechococcus,unclear,elevated_CO2,False,not applicable,not_testable,0,0,0,0,hli,cyanorak:CK_00001058,shared,1,,WH8102_B02
+SYNW1833,Synechococcus WH8102,WH8102_elevated_CO2,synechococcus,unclear,elevated_CO2,False,not applicable,not_testable,0,0,0,0,hli,cyanorak:CK_00001414,shared,1,,WH8102_B06
+SYNW2180,Synechococcus WH8102,WH8102_elevated_CO2,synechococcus,unclear,elevated_CO2,False,not applicable,not_testable,0,0,0,0,hli,cyanorak:CK_00000050,shared,1,,WH8102_B07
+A9601_00761,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,AS9601_B01
+A9601_01091,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,AS9601_B02
+A9601_04201,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,AS9601_B03
+A9601_04211,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,AS9601_B03
+A9601_05261,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,down,1,1,0,1,hli,cyanorak:CK_00001414,shared,1,,AS9601_B04
+A9601_07501,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,AS9601_B05
+A9601_11131,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,down,1,1,0,1,hli,cyanorak:CK_00002103,pro_only,1,accessory,AS9601_B06
+A9601_12241,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,AS9601_B07
+A9601_12401,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00051839,pro_only,1,accessory,AS9601_B08
+A9601_12411,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,1,accessory,AS9601_B08
+A9601_12511,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,2,core,AS9601_B09
+A9601_12601,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,AS9601_B10
+A9601_13031,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,AS9601_B11
+A9601_13041,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,AS9601_B11
+A9601_13051,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00043616,pro_only,2,accessory,AS9601_B11
+A9601_13061,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002332,pro_only,1,accessory,AS9601_B11
+A9601_15161,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,AS9601_B12
+A9601_15951,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,AS9601_B13
+A9601_15961,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,2,core,AS9601_B13
+A9601_15981,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00002026,pro_only,3,core,AS9601_B13
+A9601_16861,Prochlorococcus AS9601,AS9601_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,AS9601_B14
+EW14_0083,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,1,1,hli,cyanorak:CK_00001313,shared,1,,MIT0604_B01
+EW14_0116,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,2,0,hli,cyanorak:CK_00000050,shared,1,,MIT0604_B02
+EW14_0514,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00001414,shared,1,,MIT0604_B03
+EW14_0777,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MIT0604_B04
+EW14_1146,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00002103,pro_only,1,accessory,MIT0604_B05
+EW14_1319,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MIT0604_B07
+EW14_1360,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT0604_B08
+EW14_1361,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B08
+EW14_1362,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00043616,pro_only,1,accessory,MIT0604_B08
+EW14_1363,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00002332,pro_only,1,accessory,MIT0604_B08
+EW14_1619,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,0,0,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,MIT0604_B09
+EW14_1697,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,0,hli,cyanorak:CK_00002168,pro_only,1,accessory,MIT0604_B10
+EW14_1698,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT0604_B10
+EW14_1700,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,0,1,hli,cyanorak:CK_00002026,pro_only,2,core,MIT0604_B10
+EW14_1823,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,2,1,0,hli,cyanorak:CK_00001058,shared,1,,MIT0604_B11
+EW14_RS05945,Prochlorococcus MIT0604,MIT0604_DNA_damage,target,stress,DNA_damage,False,fail_removed_from_unit,not_testable,2,0,0,0,,,no_group,,,MIT0604_B06
+P9301_00751,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9301_B01
+P9301_01081,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00000050,shared,1,,MIT9301_B02
+P9301_04961,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00001414,shared,1,,MIT9301_B03
+P9301_07481,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MIT9301_B04
+P9301_11121,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MIT9301_B05
+P9301_12251,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,MIT9301_B06
+P9301_12661,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MIT9301_B07
+P9301_13101,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9301_B08
+P9301_13181,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002026,pro_only,2,core,MIT9301_B09
+P9301_13191,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00043616,pro_only,1,accessory,MIT9301_B09
+P9301_13201,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002332,pro_only,1,accessory,MIT9301_B09
+P9301_15031,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,up,1,1,1,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,MIT9301_B10
+P9301_15791,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,MIT9301_B11
+P9301_15801,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9301_B11
+P9301_15821,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,2,core,MIT9301_B11
+P9301_16731,Prochlorococcus MIT9301,MIT9301_freeliving_vs_biofilm,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9301_B12
+P9303_02401,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9303_B01
+P9303_03161,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9303_B02
+P9303_04401,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9303_B03
+P9303_06721,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9303_B04
+P9303_08751,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9303_B05
+P9303_08761,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9303_B05
+P9303_08771,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9303_B05
+P9303_11191,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9303_B06
+P9303_11221,Prochlorococcus MIT9303,MIT9303_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9303_B06
+PMT9312_0066,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00001313,shared,1,,MIT9312_B01
+PMT9312_0097,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9312_B02
+PMT9312_0471,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9312_B03
+PMT9312_0686,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002332,pro_only,3,accessory,MIT9312_B04
+PMT9312_0687,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B04
+PMT9312_0688,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00003573,pro_only,2,core,MIT9312_B04
+PMT9312_0700,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MIT9312_B05
+PMT9312_1129,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,MIT9312_B07
+PMT9312_1143,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B08
+PMT9312_1173,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MIT9312_B09
+PMT9312_1228,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MIT9312_B10
+PMT9312_1229,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00043616,pro_only,1,accessory,MIT9312_B10
+PMT9312_1230,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002332,pro_only,3,accessory,MIT9312_B10
+PMT9312_1239,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B11
+PMT9312_1414,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,MIT9312_B12
+PMT9312_1479,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,,,no_group,,,MIT9312_B13
+PMT9312_1480,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B13
+PMT9312_1481,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MIT9312_B13
+PMT9312_1491,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00003573,pro_only,2,core,MIT9312_B14
+PMT9312_1509,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B15
+PMT9312_1510,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002026,pro_only,3,core,MIT9312_B15
+PMT9312_1575,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9312_B16
+PMT9312_1887,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MIT9312_B06
+PMT9312_RS07805,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,MIT9312_B15
+PMT9312_RS10090,Prochlorococcus MIT9312,MIT9312_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,3,accessory,MIT9312_B15
+PMT9312_0066,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9312_B01
+PMT9312_0097,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9312_B02
+PMT9312_0471,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9312_B03
+PMT9312_0686,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,3,accessory,MIT9312_B04
+PMT9312_0687,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,2,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B04
+PMT9312_0688,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,2,hli,cyanorak:CK_00003573,pro_only,2,core,MIT9312_B04
+PMT9312_0700,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00003421,pro_only,1,accessory,MIT9312_B05
+PMT9312_1129,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,MIT9312_B07
+PMT9312_1143,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B08
+PMT9312_1173,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli15,cyanorak:CK_00003510,pro_only,1,accessory,MIT9312_B09
+PMT9312_1228,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,1,hli,cyanorak:CK_00002026,pro_only,3,core,MIT9312_B10
+PMT9312_1229,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00043616,pro_only,1,accessory,MIT9312_B10
+PMT9312_1230,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,1,hli,cyanorak:CK_00002332,pro_only,3,accessory,MIT9312_B10
+PMT9312_1239,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B11
+PMT9312_1414,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,MIT9312_B12
+PMT9312_1479,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,1,,,no_group,,,MIT9312_B13
+PMT9312_1480,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,1,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B13
+PMT9312_1481,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,3,core,MIT9312_B13
+PMT9312_1491,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00003573,pro_only,2,core,MIT9312_B14
+PMT9312_1509,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,1,hli,cyanorak:CK_00002025,pro_only,5,core,MIT9312_B15
+PMT9312_1510,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,2,hli,cyanorak:CK_00002026,pro_only,3,core,MIT9312_B15
+PMT9312_1575,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9312_B16
+PMT9312_1887,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002103,pro_only,1,accessory,MIT9312_B06
+PMT9312_RS07805,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,down,2,2,0,2,hli,cyanorak:CK_00002168,pro_only,2,accessory,MIT9312_B15
+PMT9312_RS10090,Prochlorococcus MIT9312,MIT9312_elevated_CO2,target,unclear,elevated_CO2,True,not applicable,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,3,accessory,MIT9312_B15
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_N_source,target,not_stress,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_chitosan,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_coculture_low_density,target,not_stress,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,up,8,8,7,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_vDOM,target,not_stress,,True,not applicable,not_changed,8,8,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,up,2,2,1,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_iron,target,stress,iron,True,pass,not_changed,2,2,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,not_changed,3,3,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,up,3,3,3,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,up,3,3,1,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,up,3,3,1,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,up,3,3,2,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,down,3,3,0,1,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,up,3,3,3,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,up,3,3,1,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_nitrogen,target,stress,nitrogen,True,pass,up,3,3,1,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_phosphorus,target,stress,phosphorus,True,pass,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_coculture_high_density,target,unclear,,True,not applicable,up,1,1,1,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+AKG35_RS13550,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,MIT9313_B05
+PMT0992,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00003573,pro_only,1,core,MIT9313_B01
+PMT1152,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00003799,pro_only,1,accessory,MIT9313_B02
+PMT1153,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,MIT9313_B02
+PMT1314,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,MIT9313_B03
+PMT1504,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,MIT9313_B04
+PMT_0990,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00003763,pro_only,1,accessory,MIT9313_B01
+PMT_1154,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,down,1,1,0,1,hli,cyanorak:CK_00002025,pro_only,1,core,MIT9313_B02
+PMT_1640,Prochlorococcus MIT9313,MIT9313_iron_readded,target,unclear,,True,not applicable,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,MIT9313_B06
+NATL1_01031,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,up,1,1,1,0,hli,cyanorak:CK_00048556,pro_only,1,accessory,NATL1A_B01
+NATL1_01281,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001313,shared,1,,NATL1A_B02
+NATL1_01611,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00000050,shared,1,,NATL1A_B03
+NATL1_04321,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL1A_B04
+NATL1_04331,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL1A_B04
+NATL1_04341,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL1A_B04
+NATL1_04351,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL1A_B04
+NATL1_04361,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,6,accessory,NATL1A_B04
+NATL1_05261,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001414,shared,1,,NATL1A_B05
+NATL1_11141,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,6,accessory,NATL1A_B06
+NATL1_11151,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL1A_B06
+NATL1_11161,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL1A_B06
+NATL1_11171,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL1A_B06
+NATL1_11181,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,5,accessory,NATL1A_B06
+NATL1_12351,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,6,accessory,NATL1A_B08
+NATL1_12361,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL1A_B08
+NATL1_12371,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL1A_B08
+NATL1_12381,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL1A_B08
+NATL1_13111,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,NATL1A_B09
+NATL1_13161,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,6,accessory,NATL1A_B10
+NATL1_13171,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL1A_B10
+NATL1_13181,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL1A_B10
+NATL1_13191,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL1A_B10
+NATL1_13541,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,5,accessory,NATL1A_B11
+NATL1_13551,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,6,accessory,NATL1A_B11
+NATL1_13561,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL1A_B11
+NATL1_13571,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL1A_B11
+NATL1_13581,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL1A_B11
+NATL1_14091,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002332,pro_only,6,accessory,NATL1A_B12
+NATL1_14101,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL1A_B12
+NATL1_14111,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL1A_B12
+NATL1_14121,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,5,accessory,NATL1A_B12
+NATL1_17411,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,NATL1A_B13
+NATL1_17981,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL1A_B14
+NATL1_17991,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL1A_B14
+NATL1_18001,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,5,accessory,NATL1A_B14
+NATL1_18051,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00050791,pro_only,1,accessory,NATL1A_B15
+NATL1_18061,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,NATL1A_B15
+NATL1_18831,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00001058,shared,1,,NATL1A_B16
+NATL1_RS05380,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00002168,pro_only,5,accessory,NATL1A_B07
+NATL1_RS10715,Prochlorococcus NATL1A,NATL1A_salt,target,stress,salt,True,no marker check,not_changed,1,1,0,0,hli,cyanorak:CK_00057173,pro_only,1,accessory,NATL1A_B07
+PMN2A_0417,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B06
+PMN2A_0418,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B06
+PMN2A_0419,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B06
+PMN2A_0420,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,not_changed,3,3,0,0,PMN2A_RS05105,,no_group,,,NATL2A_B06
+PMN2A_0434,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,down,3,3,0,1,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B07
+PMN2A_0507,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B08
+PMN2A_0508,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B08
+PMN2A_0509,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,2,1,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B08
+PMN2A_0548,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,down,3,3,0,1,hli,cyanorak:CK_00003573,pro_only,1,core,NATL2A_B09
+PMN2A_0551,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B09
+PMN2A_0552,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,2,1,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B09
+PMN2A_0553,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,2,1,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B09
+PMN2A_0576,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,not_changed,3,3,0,0,PMN2A_RS05975,,no_group,,,NATL2A_B10
+PMN2A_0577,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B10
+PMN2A_0578,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,2,1,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B10
+PMN2A_0602,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,down,3,3,0,1,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B11
+PMN2A_0603,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B11
+PMN2A_0604,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B11
+PMN2A_0886,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,not_changed,3,3,0,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,NATL2A_B12
+PMN2A_0940,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B13
+PMN2A_0941,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,PMN2A_RS07920,,no_group,,,NATL2A_B13
+PMN2A_0945,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,down,3,3,0,1,hli,cyanorak:CK_00050791,pro_only,1,accessory,NATL2A_B14
+PMN2A_0946,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,2,0,hli,cyanorak:CK_00002026,pro_only,1,core,NATL2A_B14
+PMN2A_1013,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,down,3,3,0,2,hli,cyanorak:CK_00001058,shared,1,,NATL2A_B15
+PMN2A_1404,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,2,0,hli,cyanorak:CK_00048556,pro_only,1,accessory,NATL2A_B01
+PMN2A_1427,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00001313,shared,1,,NATL2A_B02
+PMN2A_1459,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,not_changed,3,3,0,0,hli,cyanorak:CK_00000050,shared,1,,NATL2A_B03
+PMN2A_1715,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,2,1,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B04
+PMN2A_1716,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B04
+PMN2A_1717,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B04
+PMN2A_1718,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B04
+PMN2A_1803,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00001414,shared,1,,NATL2A_B05
+PMN2A_1925,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B04
+PMN2A_1983,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B06
+PMN2A_2022,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B08
+PMN2A_2061,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,2,1,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B09
+PMN2A_2077,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B10
+PMN2A_2108,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,down,3,3,0,1,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B11
+PMN2A_2155,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,up,3,3,1,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B13
+PMN2A_RS05980,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,2,1,,,no_group,,,NATL2A_B10
+PMN2A_RS10545,Prochlorococcus NATL2A,NATL2A_darkness,target,stress,darkness,True,no marker check,mixed,3,3,1,1,hli,cyanorak:CK_00057173,pro_only,1,accessory,NATL2A_B07
+PMN2A_0417,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B06
+PMN2A_0418,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B06
+PMN2A_0419,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B06
+PMN2A_0420,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,PMN2A_RS05105,,no_group,,,NATL2A_B06
+PMN2A_0434,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B07
+PMN2A_0507,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B08
+PMN2A_0508,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B08
+PMN2A_0509,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B08
+PMN2A_0548,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00003573,pro_only,1,core,NATL2A_B09
+PMN2A_0551,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B09
+PMN2A_0552,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B09
+PMN2A_0553,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B09
+PMN2A_0576,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,PMN2A_RS05975,,no_group,,,NATL2A_B10
+PMN2A_0577,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B10
+PMN2A_0578,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B10
+PMN2A_0602,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B11
+PMN2A_0603,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B11
+PMN2A_0604,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B11
+PMN2A_0886,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,NATL2A_B12
+PMN2A_0940,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,up,2,2,1,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B13
+PMN2A_0941,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,up,2,2,1,0,PMN2A_RS07920,,no_group,,,NATL2A_B13
+PMN2A_0945,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00050791,pro_only,1,accessory,NATL2A_B14
+PMN2A_0946,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002026,pro_only,1,core,NATL2A_B14
+PMN2A_1013,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001058,shared,1,,NATL2A_B15
+PMN2A_1404,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00048556,pro_only,1,accessory,NATL2A_B01
+PMN2A_1427,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001313,shared,1,,NATL2A_B02
+PMN2A_1459,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00000050,shared,1,,NATL2A_B03
+PMN2A_1715,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B04
+PMN2A_1716,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B04
+PMN2A_1717,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B04
+PMN2A_1718,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B04
+PMN2A_1803,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00001414,shared,1,,NATL2A_B05
+PMN2A_1925,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B04
+PMN2A_1983,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B06
+PMN2A_2022,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B08
+PMN2A_2061,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B09
+PMN2A_2077,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B10
+PMN2A_2108,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B11
+PMN2A_2155,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B13
+PMN2A_RS05980,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,not_changed,2,2,0,0,,,no_group,,,NATL2A_B10
+PMN2A_RS10545,Prochlorococcus NATL2A,NATL2A_plastic,target,stress,plastic,True,no marker check,up,2,2,2,0,hli,cyanorak:CK_00057173,pro_only,1,accessory,NATL2A_B07
+PMN2A_0417,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B06
+PMN2A_0418,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B06
+PMN2A_0419,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B06
+PMN2A_0420,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,PMN2A_RS05105,,no_group,,,NATL2A_B06
+PMN2A_0434,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,2,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B07
+PMN2A_0507,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B08
+PMN2A_0508,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B08
+PMN2A_0509,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B08
+PMN2A_0548,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,1,hli,cyanorak:CK_00003573,pro_only,1,core,NATL2A_B09
+PMN2A_0551,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B09
+PMN2A_0552,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B09
+PMN2A_0553,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B09
+PMN2A_0576,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,1,PMN2A_RS05975,,no_group,,,NATL2A_B10
+PMN2A_0577,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B10
+PMN2A_0578,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B10
+PMN2A_0602,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B11
+PMN2A_0603,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B11
+PMN2A_0604,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B11
+PMN2A_0886,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,up,4,4,2,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,NATL2A_B12
+PMN2A_0940,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B13
+PMN2A_0941,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,PMN2A_RS07920,,no_group,,,NATL2A_B13
+PMN2A_0945,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,1,hli,cyanorak:CK_00050791,pro_only,1,accessory,NATL2A_B14
+PMN2A_0946,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,1,hli,cyanorak:CK_00002026,pro_only,1,core,NATL2A_B14
+PMN2A_1013,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,not_changed,4,4,0,0,hli,cyanorak:CK_00001058,shared,1,,NATL2A_B15
+PMN2A_1404,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,not_changed,4,4,0,0,hli,cyanorak:CK_00048556,pro_only,1,accessory,NATL2A_B01
+PMN2A_1427,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,not_changed,4,4,0,0,hli,cyanorak:CK_00001313,shared,1,,NATL2A_B02
+PMN2A_1459,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,not_changed,4,4,0,0,hli,cyanorak:CK_00000050,shared,1,,NATL2A_B03
+PMN2A_1715,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B04
+PMN2A_1716,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B04
+PMN2A_1717,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B04
+PMN2A_1718,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B04
+PMN2A_1803,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,not_changed,4,4,0,0,hli,cyanorak:CK_00001414,shared,1,,NATL2A_B05
+PMN2A_1925,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B04
+PMN2A_1983,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B06
+PMN2A_2022,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B08
+PMN2A_2061,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B09
+PMN2A_2077,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,4,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B10
+PMN2A_2108,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B11
+PMN2A_2155,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B13
+PMN2A_RS05980,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,3,,,no_group,,,NATL2A_B10
+PMN2A_RS10545,Prochlorococcus NATL2A,NATL2A_coculture,target,unclear,,True,not applicable,down,4,4,0,2,hli,cyanorak:CK_00057173,pro_only,1,accessory,NATL2A_B07
+PMN2A_0417,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,1,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B06
+PMN2A_0418,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,1,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B06
+PMN2A_0419,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,2,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B06
+PMN2A_0420,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,PMN2A_RS05105,,no_group,,,NATL2A_B06
+PMN2A_0434,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,5,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B07
+PMN2A_0507,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,4,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B08
+PMN2A_0508,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,2,3,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B08
+PMN2A_0509,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B08
+PMN2A_0548,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,1,hli,cyanorak:CK_00003573,pro_only,1,core,NATL2A_B09
+PMN2A_0551,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B09
+PMN2A_0552,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B09
+PMN2A_0553,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B09
+PMN2A_0576,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,PMN2A_RS05975,,no_group,,,NATL2A_B10
+PMN2A_0577,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B10
+PMN2A_0578,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B10
+PMN2A_0602,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,2,4,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B11
+PMN2A_0603,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,2,4,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B11
+PMN2A_0604,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,2,3,hli,cyanorak:CK_00002168,pro_only,2,accessory,NATL2A_B11
+PMN2A_0886,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,up,7,7,2,0,hli6,cyanorak:CK_00002661,pro_only,1,accessory,NATL2A_B12
+PMN2A_0940,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,3,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B13
+PMN2A_0941,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,4,PMN2A_RS07920,,no_group,,,NATL2A_B13
+PMN2A_0945,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,3,3,hli,cyanorak:CK_00050791,pro_only,1,accessory,NATL2A_B14
+PMN2A_0946,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,3,3,hli,cyanorak:CK_00002026,pro_only,1,core,NATL2A_B14
+PMN2A_1013,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,3,2,hli,cyanorak:CK_00001058,shared,1,,NATL2A_B15
+PMN2A_1404,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,5,2,hli,cyanorak:CK_00048556,pro_only,1,accessory,NATL2A_B01
+PMN2A_1427,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,down,7,7,0,3,hli,cyanorak:CK_00001313,shared,1,,NATL2A_B02
+PMN2A_1459,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,up,7,7,3,0,hli,cyanorak:CK_00000050,shared,1,,NATL2A_B03
+PMN2A_1715,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00045762,pro_only,4,accessory,NATL2A_B04
+PMN2A_1716,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,down,7,7,0,4,hli,cyanorak:CK_00002025,pro_only,5,core,NATL2A_B04
+PMN2A_1717,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,6,hli,cyanorak:CK_00051839,pro_only,4,accessory,NATL2A_B04
+PMN2A_1718,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,6,hli,cyanorak:CK_00002332,pro_only,5,accessory,NATL2A_B04
+PMN2A_1803,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,down,7,7,0,3,hli,cyanorak:CK_00001414,shared,1,,NATL2A_B05
+PMN2A_1925,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,down,7,7,0,2,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B04
+PMN2A_1983,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,1,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B06
+PMN2A_2022,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,3,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B08
+PMN2A_2061,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B09
+PMN2A_2077,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B10
+PMN2A_2108,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,2,4,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B11
+PMN2A_2155,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,3,hli,cyanorak:CK_00004195,pro_only,7,accessory,NATL2A_B13
+PMN2A_RS05980,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,not_changed,7,7,0,0,,,no_group,,,NATL2A_B10
+PMN2A_RS10545,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,target,unclear,,True,not applicable,mixed,7,7,1,6,hli,cyanorak:CK_00057173,pro_only,1,accessory,NATL2A_B07

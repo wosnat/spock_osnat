@@ -1,0 +1,2 @@
+family,set_name,class,n_stress_units,n_testable_up,n_called_up,units_called_up,n_testable_down,n_called_down,units_called_down
+target,ribosomal_proteins,stress,8,8,0,,8,3,MIT9313_nitrogen;MIT9313_phosphorus;NATL2A_darkness

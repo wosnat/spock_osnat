@@ -1,0 +1,3 @@
+unit_id,timepoint,direction,k,M,K,N,p,p_main,power_floor_genome,power_floor_array,testable_genome,testable_array,N_genome,changed_not_on_array
+MIT9313_phosphorus,24h,up,0,9,34,2241,1.0,1.0,1.0,1,True,True,2906,0
+MIT9313_phosphorus,24h,down,0,9,142,2241,1.0,1.0,1.0,2,True,True,2906,0

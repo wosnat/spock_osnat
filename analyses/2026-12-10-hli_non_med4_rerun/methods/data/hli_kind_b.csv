@@ -1,0 +1,7 @@
+locus_tag,organism,role,group_id,breadth,copies_in_strain,core_or_accessory,kind_b,status,routes,gene_name,product,aa_length,pfam
+P9303_RS14740,Prochlorococcus MIT9303,target,,no_group,,,True,kind_B_sensitivity_only,bare_cab,,chlorophyll a/b-binding protein,37,
+AKG35_RS13795,Prochlorococcus MIT9313,target,,no_group,,,True,kind_B_sensitivity_only,bare_cab,,chlorophyll a/b-binding protein,37,
+NATL1_RS10295,Prochlorococcus NATL1A,target,,no_group,,,True,kind_B_sensitivity_only,bare_cab,,chlorophyll a/b-binding protein,36,
+NATL1_RS11140,Prochlorococcus NATL1A,target,,no_group,,,True,kind_B_sensitivity_only,bare_cab,,chlorophyll a/b-binding protein,33,
+PMN2A_RS11095,Prochlorococcus NATL2A,target,,no_group,,,True,kind_B_sensitivity_only,bare_cab,,chlorophyll a/b-binding protein,33,
+PMN2A_RS11105,Prochlorococcus NATL2A,target,,no_group,,,True,kind_B_sensitivity_only,bare_cab,,chlorophyll a/b-binding protein,36,

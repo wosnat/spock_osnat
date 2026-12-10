@@ -1,0 +1,20 @@
+{
+  "template": {
+    "version": "0.2.0-alpha.2",
+    "commit": "29874f8",
+    "released": false
+  },
+  "explorer": {
+    "version": "0.1.0-alpha.6",
+    "commit": "ca3c032",
+    "revision": "main",
+    "released": false
+  },
+  "kg": {
+    "version": "0.0.0-dev",
+    "built_at": "2026-12-05T16:30:15.747Z",
+    "git_sha_short": "a44993e8-dirty",
+    "deployment_role": "local-dev",
+    "released": false
+  }
+}

@@ -1,0 +1,9 @@
+stratum,locus_tag,organism,unit_id,cell_file,cell_hand,match,de_total_matching,raw_rows
+up,A9601_12241,Prochlorococcus AS9601,AS9601_salt,up,up,True,1,acclimated: significant_up log2fc=1.51 padj=0.0
+up,PMM0471,Prochlorococcus MED4,MED4_extended_light,up,up,True,2,14h: not_significant log2fc=-0.148914883684703 padj=0.923148346815199 | 16h: significant_up log2fc=1.53425666854312 padj=0.0023455939499502
+down,PMT9312_1480,Prochlorococcus MIT9312,MIT9312_elevated_CO2,down,down,True,1,acclimated: significant_down log2fc=-1.14 padj=0.0003 | mid-exponential: absent (significant_only)
+down,PMN2A_RS10545,Prochlorococcus NATL2A,NATL2A_coculture,down,down,True,7,12h: not_significant log2fc=-0.043 padj=None | 24h: significant_down log2fc=-0.705 padj=None | 48h: significant_down log2fc=-0.648 padj=None | 6h: not_significant log2fc=-0.003 padj=None
+mixed,PMN2A_0941,Prochlorococcus NATL2A,NATL2A_darkness,mixed,mixed,True,3,13h extended darkness (48h): significant_up log2fc=3.778 padj=None | 1h extended darkness (36h): not_significant log2fc=0.826 padj=None | 5h extended darkness (40h): significant_down log2fc=-2.364 padj=None
+mixed,PMN2A_1716,Prochlorococcus NATL2A,NATL2A_darkness,mixed,mixed,True,3,13h extended darkness (48h): significant_up log2fc=4.049 padj=None | 1h extended darkness (36h): not_significant log2fc=0.694 padj=None | 5h extended darkness (40h): significant_down log2fc=-2.89 padj=None
+not_changed,PMM0471,Prochlorococcus MED4,MED4_salt,not_changed,not_changed,True,1,acclimated: not_significant log2fc=-5.13e-15 padj=1.0
+not_changed,PMN2A_0578,Prochlorococcus NATL2A,NATL2A_dark_tolerant_line,not_changed,not_changed,True,0,0h: absent (significant_any_timepoint) | 13h: absent (significant_any_timepoint) | 16h: absent (significant_any_timepoint) | 20h: absent (significant_any_timepoint) | 24h: absent (significant_any_timepoint) | 4h: absent (significant_any_timepoint) | 8h: absent (significant_any_timepoint)

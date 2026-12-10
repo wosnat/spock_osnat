@@ -1,0 +1,72 @@
+use,organism,query,locus_tag,gene_name,product,exact_name_match
+chaperones_by_name,Synechococcus PCC 7002,dnaK,SYNPCC7002_A0694,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus PCC 7002,dnaK,SYNPCC7002_A2160,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus PCC 7002,dnaK,SYNPCC7002_A2418,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus PCC 7002,dnaJ,SYNPCC7002_A0693,dnaJ,molecular chaperone DnaJ,True
+chaperones_by_name,Synechococcus PCC 7002,groL,SYNPCC7002_A0147,groL,chaperonin GroEL,True
+chaperones_by_name,Synechococcus PCC 7002,groL,SYNPCC7002_A2458,groL,chaperonin GroEL,True
+chaperones_by_name,Synechococcus PCC 7002,groES,SYNPCC7002_A2457,groES,co-chaperone GroES,True
+chaperones_by_name,Synechococcus PCC 7002,clpB,SYNPCC7002_A0431,clpB,ATP-dependent chaperone ClpB,True
+chaperones_by_name,Synechococcus PCC 7002,clpB,SYNPCC7002_A2353,clpB,ATP-dependent chaperone ClpB,True
+chaperones_by_name,Synechococcus PCC 7002,htpG,SYNPCC7002_A1902,htpG,molecular chaperone HtpG,True
+chaperones_by_name,Synechococcus PCC 7002,grpE,SYNPCC7002_A0695,grpE,nucleotide exchange factor GrpE,True
+chaperones_by_name,Synechococcus PCC 7002,grpE,SYNPCC7002_A2635,grpE,nucleotide exchange factor GrpE,True
+chaperones_by_name,Synechococcus PCC 7002,hspA,SYNPCC7002_A0654,hspA,Hsp20/alpha crystallin family protein,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,dnaK,H6G84_00550,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,dnaK,H6G84_02600,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,dnaK,H6G84_08005,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,dnaJ,H6G84_02595,dnaJ,molecular chaperone DnaJ,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,groEL,H6G84_12995,groEL,chaperonin GroEL,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,groL,H6G84_01345,groL,chaperonin GroEL,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,groL,H6G84_12995,groEL,chaperonin GroEL,False
+chaperones_by_name,Synechococcus elongatus PCC 7942,groES,H6G84_01340,groES,co-chaperone GroES,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,clpB,H6G84_09580,clpB,ATP-dependent chaperone ClpB,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,clpB,H6G84_13410,clpB,ATP-dependent chaperone ClpB,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,htpG,H6G84_03925,htpG,molecular chaperone HtpG,True
+chaperones_by_name,Synechococcus elongatus PCC 7942,grpE,H6G84_02605,grpE,nucleotide exchange factor GrpE,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,dnaK,M744_03280,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,dnaK,M744_03880,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,dnaK,M744_06025,dnaK,molecular chaperone DnaK,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,dnaJ,M744_06020,dnaJ,molecular chaperone DnaJ,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,groL,M744_04725,groL,chaperonin GroEL,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,groL,M744_13370,groL,chaperonin GroEL,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,groES,M744_04720,groES,co-chaperone GroES,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,clpB,M744_11220,clpB,ATP-dependent chaperone ClpB,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,clpB,M744_13640,clpB,ATP-dependent chaperone ClpB,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,htpG,M744_07405,htpG,molecular chaperone HtpG,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,grpE,M744_06030,grpE,nucleotide exchange factor GrpE,True
+chaperones_by_name,Synechococcus elongatus UTEX 2973,hspA,M744_04255,hspA,Hsp20/alpha crystallin family protein,True
+marker_nitrogen,Prochlorococcus MIT9313,glnA,PMT0601,glnA,"glutamine synthetase, type I",True
+marker_nitrogen,Prochlorococcus MIT9313,glnB,PMT1481,glnB,nitrogen regulatory protein P-II,True
+marker_nitrogen,Prochlorococcus MIT9313,amt1,PMT1853,amt1,ammonium transporter,True
+marker_nitrogen,Prochlorococcus MIT9313,ntcA,PMT1831,ntcA,global nitrogen regulatory protein,True
+marker_nitrogen,Prochlorococcus MIT9313,glsF,PMT1777,glsF,ferredoxin-dependent glutamate synthase,True
+marker_nitrogen,Prochlorococcus MIT9313,pipX,PMT0205,pipX,PII interaction protein X,True
+marker_nitrogen,Prochlorococcus MIT9313,urtA,PMT2229,urtA,"ABC-type urea transporter, substrate binding component",True
+marker_iron,Prochlorococcus MIT9313,isiB,PMT0801,isiB,flavodoxin,True
+marker_iron,Prochlorococcus MIT9313,idiA,PMT0287,idiA2,iron deficiency-induced protein A,True
+marker_phosphate,Prochlorococcus MIT9313,pstS,PMT0508,pstS,"phosphate ABC transporter, phosphate-binding protein PstS",True
+marker_phosphate,Prochlorococcus MIT9313,pstS,PMT0993,pstS,"phosphate ABC transporter, phosphate-binding protein PstS",True
+marker_phosphate,Prochlorococcus MIT9313,pstC,PMT0702,pstC,ABC-type phosphate transport system permease component,True
+marker_phosphate,Prochlorococcus MIT9313,pstA,PMT0043,PSTA,3-phosphoserine transaminase,False
+marker_phosphate,Prochlorococcus MIT9313,pstA,PMT0701,pstA,ABC-type phosphate transport system permease component,True
+marker_phosphate,Prochlorococcus MIT9313,pstB,PMT0700,pstB,ABC-type phosphate transport system ATPase component,True
+marker_phosphate,Prochlorococcus MIT9313,phoB,PMT0994,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR,True
+marker_phosphate,Prochlorococcus MIT9313,phoR,PMT_0995,phoR,"two component sensor histidine kinase fragment, likely pseudogene",True
+marker_phosphate,Prochlorococcus MIT9313,phoR,PMT_0996,phoR,"two component sensor histidine kinase fragment, likely pseudogene",True
+marker_phosphate,Prochlorococcus MIT9313,phoR,PMT_0997,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR",True
+marker_phosphate,Synechococcus WH8102,pstS,SYNW1018,pstS,"phosphate ABC transporter, phosphate-binding protein PstS",True
+marker_phosphate,Synechococcus WH8102,pstS,SYNW1815,pstS,"phosphate ABC transporter, phosphate-binding protein PstS",True
+marker_phosphate,Synechococcus WH8102,pstS,SYNW2507,pstS2,"ABC transporter, substrate binding protein, phosphate",True
+marker_phosphate,Synechococcus WH8102,pstC,SYNW1270,pstC,ABC-type phosphate transport system permease component,True
+marker_phosphate,Synechococcus WH8102,pstA,SYNW0045,PSTA,3-phosphoserine transaminase,False
+marker_phosphate,Synechococcus WH8102,pstA,SYNW1271,pstA,ABC-type phosphate transport system permease component,True
+marker_phosphate,Synechococcus WH8102,pstB,SYNW1272,pstB,ABC-type phosphate transport system ATPase component,True
+marker_phosphate,Synechococcus WH8102,phoX,SYNW1799,phoX,alkaline phosphatase,True
+marker_phosphate,Synechococcus WH8102,phoB,SYNW0947,phoB,two-component system response regulator RR class II (RRII)-CheY-OmpR,True
+marker_phosphate,Synechococcus WH8102,phoR,SYNW0948,phoR,"two-component system sensor histidine kinase, phosphate sensing PhoR",True
+marker_DNA_repair,Prochlorococcus MIT0604,recA,EW14_1920,recA,recombinase A,True
+marker_DNA_repair,Prochlorococcus MIT0604,lexA,EW14_1561,lexA,SOS-response transcriptional repressor,True
+marker_DNA_repair,Prochlorococcus MIT0604,umuC,EW14_0953,umuC,"DNA polymerase V, subunit C",True
+marker_DNA_repair,Prochlorococcus MIT0604,umuD,EW14_0954,umuD,"DNA polymerase V, subunit D",True
+marker_DNA_repair,Prochlorococcus MIT0604,recN,EW14_2082,recN,ATP-dependent DNA repair protein RecN,True

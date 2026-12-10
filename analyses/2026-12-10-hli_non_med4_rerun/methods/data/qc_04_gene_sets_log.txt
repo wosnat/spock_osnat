@@ -1,0 +1,84 @@
+comparison set sizes:
+set_name                           chaperones  oxidative_stress  photosystem_II  ribosomal_proteins  hli_in_any_comparison_set
+organism                                                                                                                      
+Prochlorococcus AS9601                     13                25              33                  61                          0
+Prochlorococcus MED4                       13                25              31                  61                          0
+Prochlorococcus MIT0604                    13                25              31                  61                          0
+Prochlorococcus MIT9301                    13                25              31                  61                          0
+Prochlorococcus MIT9303                    14                29              35                  62                          0
+Prochlorococcus MIT9312                    13                25              32                  61                          0
+Prochlorococcus MIT9313                    14                29              35                  62                          0
+Prochlorococcus NATL1A                     14                24              32                  60                          0
+Prochlorococcus NATL2A                     14                24              31                  60                          0
+Synechococcus CC9311                       14                41              41                  62                          0
+Synechococcus PCC 7002                     13                 0               0                   0                          0
+Synechococcus WH7803                       10                34              40                  62                          0
+Synechococcus WH8102                       13                31              40                  62                          0
+Synechococcus WH8109                       14                32              40                  63                          0
+Synechococcus elongatus PCC 7942           11                 0               0                   0                          0
+Synechococcus elongatus UTEX 2973          12                 0               0                   0                          0
+
+marker sets:
+marker_set                organism locus_tag gene_name query_name
+  nitrogen Prochlorococcus MIT9313   PMT0601      glnA       glnA
+  nitrogen Prochlorococcus MIT9313   PMT1481      glnB       glnB
+  nitrogen Prochlorococcus MIT9313   PMT1853      amt1       amt1
+  nitrogen Prochlorococcus MIT9313   PMT1831      ntcA       ntcA
+  nitrogen Prochlorococcus MIT9313   PMT1777      glsF       glsF
+  nitrogen Prochlorococcus MIT9313   PMT0205      pipX       pipX
+  nitrogen Prochlorococcus MIT9313   PMT2229      urtA       urtA
+      iron Prochlorococcus MIT9313   PMT0801      isiB       isiB
+      iron Prochlorococcus MIT9313   PMT0287     idiA2       idiA
+ phosphate Prochlorococcus MIT9313   PMT0508      pstS       pstS
+ phosphate Prochlorococcus MIT9313   PMT0993      pstS       pstS
+ phosphate Prochlorococcus MIT9313   PMT0702      pstC       pstC
+ phosphate Prochlorococcus MIT9313   PMT0701      pstA       pstA
+ phosphate Prochlorococcus MIT9313   PMT0700      pstB       pstB
+ phosphate Prochlorococcus MIT9313   PMT0994      phoB       phoB
+ phosphate Prochlorococcus MIT9313  PMT_0995      phoR       phoR
+ phosphate Prochlorococcus MIT9313  PMT_0996      phoR       phoR
+ phosphate Prochlorococcus MIT9313  PMT_0997      phoR       phoR
+ phosphate    Synechococcus WH8102  SYNW1018      pstS       pstS
+ phosphate    Synechococcus WH8102  SYNW1815      pstS       pstS
+ phosphate    Synechococcus WH8102  SYNW2507     pstS2       pstS
+ phosphate    Synechococcus WH8102  SYNW1270      pstC       pstC
+ phosphate    Synechococcus WH8102  SYNW1271      pstA       pstA
+ phosphate    Synechococcus WH8102  SYNW1272      pstB       pstB
+ phosphate    Synechococcus WH8102  SYNW1799      phoX       phoX
+ phosphate    Synechococcus WH8102  SYNW0947      phoB       phoB
+ phosphate    Synechococcus WH8102  SYNW0948      phoR       phoR
+DNA_repair Prochlorococcus MIT0604 EW14_1920      recA       recA
+DNA_repair Prochlorococcus MIT0604 EW14_1561      lexA       lexA
+DNA_repair Prochlorococcus MIT0604 EW14_0953      umuC       umuC
+DNA_repair Prochlorococcus MIT0604 EW14_0954      umuD       umuD
+DNA_repair Prochlorococcus MIT0604 EW14_2082      recN       recN
+
+marker names not found (exact):
+  nitrogen Prochlorococcus MIT9313: missing ['amt', 'amtB']
+  iron Prochlorococcus MIT9313: missing []
+  phosphate Prochlorococcus MIT9313: missing ['phoA', 'phoU', 'phoX']
+  phosphate Synechococcus WH8102: missing ['phoA', 'phoU']
+  DNA_repair Prochlorococcus MIT0604: missing []
+
+oxidative-stress candidates (genes per strain):
+        candidate_id         route                                                                                                label  Prochlorococcus AS9601  Prochlorococcus MED4  Prochlorococcus MIT0604  Prochlorococcus MIT9301  Prochlorococcus MIT9303  Prochlorococcus MIT9312  Prochlorococcus MIT9313  Prochlorococcus NATL1A  Prochlorococcus NATL2A  Synechococcus CC9311  Synechococcus WH7803  Synechococcus WH8102  Synechococcus WH8109
+      cyanorak_D.1.4 cyanorak_role                                              Cyanorak: Adaptation/acclimation ... > Oxidative stress                    25.0                  25.0                     25.0                     25.0                     29.0                     25.0                     29.0                    24.0                    24.0                  41.0                  34.0                  31.0                  32.0
+          gene_names     gene_name                Gene names: katG, katE, sodA, sodB, sodN, ahpC, ahpF, bcp, prxQ, tpx, gpx, btuE, osmC                     6.0                   6.0                      6.0                      6.0                      6.0                      6.0                      6.0                     7.0                     7.0                   6.0                   7.0                   6.0                   6.0
+          go_0000302         go_bp                                         GO BP: response to reactive oxygen species (and descendants)                     3.0                   3.0                      3.0                      3.0                      2.0                      3.0                      2.0                     3.0                     3.0                   3.0                   2.0                   3.0                   3.0
+          go_0004601         go_mf                                                         GO MF: peroxidase activity (and descendants)                     6.0                   6.0                      6.0                      7.0                      8.0                      6.0                      8.0                     7.0                     7.0                   9.0                   3.0                   5.0                   5.0
+          go_0006979         go_bp                                                GO BP: response to oxidative stress (and descendants)                    18.0                  18.0                     15.0                     19.0                     20.0                     17.0                     20.0                    19.0                    19.0                  20.0                   9.0                  21.0                  18.0
+          go_0016209         go_mf                                                        GO MF: antioxidant activity (and descendants)                    13.0                  13.0                     13.0                     14.0                     14.0                     13.0                     14.0                    14.0                    14.0                  21.0                  13.0                  12.0                  14.0
+          go_0034599         go_bp                                       GO BP: cellular response to oxidative stress (and descendants)                    10.0                   9.0                      4.0                     11.0                      9.0                     10.0                      9.0                    11.0                    12.0                   7.0                   5.0                  12.0                   6.0
+kegg_antioxidant_KOs          kegg KEGG KOs: catalase(-peroxidase), superoxide dismutases, peroxiredoxins, glutathione/cyt c peroxidase                     6.0                   6.0                      6.0                      6.0                      6.0                      6.0                      6.0                     7.0                     7.0                   8.0                   8.0                   6.0                   6.0
+             tigr_96     tigr_role                                                       TIGR role: Cellular processes / Detoxification                    14.0                  18.0                     15.0                     19.0                     22.0                     17.0                     22.0                    19.0                    19.0                  26.0                  27.0                  23.0                  20.0
+
+hli genes inside a candidate (per strain, summed): candidate_id
+cyanorak_D.1.4          0
+gene_names              0
+go_0000302              0
+go_0004601              0
+go_0006979              0
+go_0016209              0
+go_0034599              0
+kegg_antioxidant_KOs    0
+tigr_96                 0

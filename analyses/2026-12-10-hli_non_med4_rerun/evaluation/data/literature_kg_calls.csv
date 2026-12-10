@@ -1,0 +1,4 @@
+tool,args,total_matching,returned,truncated,warnings
+list_publications,"verbose=True, limit=None",60,60,False,
+discussed_by_publication,"publication_dois=all 60 KG DOIs, verbose=True, limit=None",2864,2864,False, not_found=[] not_matched=['10.1126/science.1243457']
+list_experiments,"experiment_ids=31 target-strain experiments, verbose=True, limit=None",31,31,False, not_found=[]

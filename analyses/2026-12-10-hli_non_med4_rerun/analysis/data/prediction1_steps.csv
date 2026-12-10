@@ -1,0 +1,10 @@
+family,step,test,value,met,reading_if_met
+target,1,kinds testable < 4 (of 7),6.0,False,too little data
+target,2,no kind up,4.0,False,not induced
+target,3,kinds up < half of testable kinds (6/2 = 3.0),4.0,False,stress-specific
+target,4a,not-stress units testable (up) < 3,6.0,False,"broad response, stress selectivity not testable"
+target,4b,one-sided Fisher p < 0.05,0.12121212121212122,False,general stress response
+MED4_reference_already_seen,1,kinds testable < 4 (of 6),6.0,False,too little data
+MED4_reference_already_seen,2,no kind up,3.0,False,not induced
+MED4_reference_already_seen,3,kinds up < half of testable kinds (6/2 = 3.0),3.0,False,stress-specific
+MED4_reference_already_seen,4a,not-stress units testable (up) < 3,2.0,True,"broad response, stress selectivity not testable"

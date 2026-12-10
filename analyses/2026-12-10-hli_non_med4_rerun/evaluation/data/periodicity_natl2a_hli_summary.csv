@@ -1,0 +1,5 @@
+metric_type,hli_genes,core_genes,flagged_all,flagged_core
+periodic_in_axenic_LD,43,37,31,30
+periodic_in_axenic_extended_darkness,43,37,1,1
+periodic_in_coculture_LD,43,37,33,31
+periodic_in_coculture_extended_darkness,43,37,10,10

@@ -1,0 +1,76 @@
+doi,entity_id,entity_kind,entity_name,evidence,organism,prominence,is_hli_tag,text_match
+10.1038/ismej.2011.49,PMM1404,gene,hli,"“differentially expressed in both strains is the hli gene hli05/hli08 (PMM1404/PMT1154)” (Results and discussion, p. 1587)",Prochlorococcus MED4,central,True,True
+10.1038/ismej.2011.49,PMT_1154,gene,hli,"“differentially expressed in both strains is the hli gene hli05/hli08 (PMM1404/PMT1154)” (Results and discussion, p. 1587)",Prochlorococcus MIT9313,central,True,True
+10.1038/ismej.2014.57,PMM0627,gene,pcb,"“genes such as pcb or hli10 in MED4, which encode the single light harvesting protein and one of the high-light-inducible proteins” (Results and discussion, p. 2060)",Prochlorococcus MED4,peripheral,False,True
+10.1038/ismej.2014.57,PMM1390,gene,hli,"“genes such as pcb or hli10 in MED4” (Results and discussion, p. 2060)",Prochlorococcus MED4,peripheral,True,True
+10.1038/ismej.2015.36,PMM1482,gene,hli,"“but hli3 (PMM1482) was an intriguing exception” (Results and Discussion, p. 2236)",Prochlorococcus MED4,central,True,True
+10.1038/ismej.2016.82,PMN2A_0886,gene,hli6,"“12 encoded members of the high light inducible (hli) family of stress-responsive proteins” (Results and Discussion, p. 2834)",Prochlorococcus NATL2A,central,True,True
+10.1038/ismej.2016.82,MIT1002_00001,gene,dnaA,"“replication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ” (Results and Discussion, p. 2839)",Alteromonas macleodii MIT1002,peripheral,False,True
+10.1038/ismej.2016.82,MIT1002_01434,gene,scpB,"“replication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ” (Results and Discussion, p. 2839)",Alteromonas macleodii MIT1002,peripheral,False,True
+10.1038/ismej.2016.82,MIT1002_01739,gene,holB,"“replication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ” (Results and Discussion, p. 2839)",Alteromonas macleodii MIT1002,peripheral,False,True
+10.1038/ismej.2016.82,MIT1002_01864,gene,ftsJ,"“replication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ” (Results and Discussion, p. 2839)",Alteromonas macleodii MIT1002,peripheral,False,True
+10.1038/ismej.2016.82,MIT1002_01865,gene,hflB,"“replication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ” (Results and Discussion, p. 2839)",Alteromonas macleodii MIT1002,peripheral,False,True
+10.1038/ismej.2016.82,MIT1002_01923,gene,zipA,"“replication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ” (Results and Discussion, p. 2839)",Alteromonas macleodii MIT1002,peripheral,False,True
+10.1038/ismej.2016.82,kegg.pathway:ko03030,kegg_pathway,DNA replication,"“replication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ” (Results and Discussion, p. 2839)",,peripheral,False,True
+10.1038/msb4100087,PMM0689,gene,hli,"“MED4 hli10, hli21, hli22 and MIT9313 hli5, hli7, hli1” (Results and discussion, p. 7, hli genes)",Prochlorococcus MED4,central,True,True
+10.1038/msb4100087,PMM0690,gene,hli,"“MED4 hli10, hli21, hli22 and MIT9313 hli5, hli7, hli1” (Results and discussion, p. 7, hli genes)",Prochlorococcus MED4,central,True,True
+10.1038/msb4100087,PMM1390,gene,hli,"“MED4 hli10 was the first and most highly upregulated among the hli genes in this strain” (Results and discussion, p. 7; locus in Table I)",Prochlorococcus MED4,central,True,True
+10.1038/msb4100087,PMT0992,gene,hli,"“hli5 and hli7 were highly upregulated on nitrite and urea” (Results and discussion, p. 9; locus in Table I)",Prochlorococcus MIT9313,central,True,True
+10.1038/msb4100087,PMT1314,gene,hli,"“MIT9313 hli5, hli7, hli1) were among the most upregulated genes in the genome during N stress” (Results and discussion, p. 7)",Prochlorococcus MIT9313,central,True,True
+10.1038/msb4100087,PMT_0990,gene,hli,"“In MIT9313, hli5 and hli7 genes were by far the most upregulated of all genes in the genome” (Results and discussion, p. 7; locus in Table I)",Prochlorococcus MIT9313,central,True,True
+10.1038/nature06130,PMM1284,gene,phoH,"“homologues of a number of these host genes are found in phage genomes, including hli, phoH” (Discussion, p. 85)",Prochlorococcus MED4,central,False,True
+10.1038/nature06130,PMM1390,gene,hli,"“the nitrogen transcriptional regulator NtcA upstream of the nitrogen-regulated hli10 gene” (Discussion, p. 85)",Prochlorococcus MED4,central,True,True
+10.1038/nature06130,PMM0246,gene,ntcA,"“the presence of a binding site for the nitrogen transcriptional regulator NtcA upstream of the nitrogen-regulated hli10 gene” (Discussion, p. 85)",Prochlorococcus MED4,peripheral,False,True
+10.1038/s42003-024-06098-5,H6G84_02990,gene,H6G84_RS02990,"“transcripts encoding these proteins were also found to be up-regulated (Synpcc7942_1997 and Synpcc7942_1120)” (Results and discussion, p11; Fig. 9f labels hliA and Synpcc7942_1120)",Synechococcus elongatus PCC 7942,central,True,True
+10.1038/s42003-024-06098-5,H6G84_09425,gene,H6G84_RS09425,"“transcripts encoding these proteins were also found to be up-regulated (Synpcc7942_1997 and Synpcc7942_1120)” (Results and discussion, p11)",Synechococcus elongatus PCC 7942,central,True,False
+10.1042/BST20200244,EU98_0460,gene,phnD3,"A single Prochlorococcus HLII strain MIT9314 even possesses a third copy PhnD3, CK_56876 (Phosphorus section, p8)",Prochlorococcus MIT9314,central,False,True
+10.1128/JB.01097-06,PMM0064,gene,hli,"“hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0093,gene,hli,"“hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions” (Results and Discussion, p. 7802; locus in Fig. 1)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0471,gene,hli,"“hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0689,gene,hli,"“only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15” (Results and Discussion, p. 7802; locus in Table 3)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0690,gene,hli,"“The same expression pattern was apparent for hli4, hli5, hli14, and hli21” (Results and Discussion, p. 7802; locus in Table 3)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0815,gene,hli,"“has been duplicated (hli16, hli17, hli18, and hli19) in this strain” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0816,gene,hli,"“has been duplicated (hli16, hli17, hli18, and hli19) in this strain” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0817,gene,hli,"“has been duplicated (hli16, hli17, hli18, and hli19) in this strain” (Results and Discussion, p. 7802; locus in Table 3)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0818,gene,hli,"“has been duplicated (hli16, hli17, hli18, and hli19) in this strain” (Results and Discussion, p. 7802; locus in Table 3)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1118,gene,hli,"“The same expression pattern was apparent for hli4, hli5, hli14, and hli21” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1128,gene,hli15,"“only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1135,gene,hli,"“The same expression pattern was apparent for hli4, hli5, hli14, and hli21” (Results and Discussion, p. 7802; locus in Table 3)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1317,gene,hli13,"“hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1384,gene,hli,"“only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1385,gene,hli,"“only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1390,gene,hli,"“hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1396,gene,hli,"“Among these, hli6, hli7, hli8, and hli9 form an operon” (Results and Discussion, p. 7802; locus in Table 3)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1397,gene,hli,"“the expression levels of hli8 and pgk, which responded in blue and red light (probably regulated by redox signaling), were measured simultaneously” (Results and Discussion, p. 7805; locus in Fig. 5)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1398,gene,hli,"“Among these, hli6, hli7, hli8, and hli9 form an operon” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1399,gene,hli,"“Among these, hli6, hli7, hli8, and hli9 form an operon” (Results and Discussion, p. 7802)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1404,gene,hli,"“The same expression pattern was apparent for hli4, hli5, hli14, and hli21” (Results and Discussion, p. 7802; locus in Table 3)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM1482,gene,hli,"“only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15” (Results and Discussion, p. 7802; locus in Fig. 1)",Prochlorococcus MED4,central,True,True
+10.1128/JB.01097-06,PMM0195,gene,pgk,"“the expression levels of hli8 and pgk, which responded in blue and red light (probably regulated by redox signaling), were measured simultaneously” (Results and Discussion, p. 7805; locus in Fig. 5)",Prochlorococcus MED4,peripheral,False,True
+10.1128/mSystems.00008-17,Pro1395,gene,hli6,"“another photosynthesis-related protein was significantly upregulated, the high-light-inducible protein Hli6” (Results and Discussion, p. 10)",Prochlorococcus marinus subsp. marinus CCMP1375 (SS120),central,False,True
+10.1128/mSystems.00181-16,TLL_RS12660,gene,hli3,"“hliACD (tsl2208, tsr0446, and tsr1916)” (Discussion, p10)",Thermosynechococcus vestitus BP-1,central,False,True
+10.1128/mSystems.00181-16,tsl0063,gene,psb34,"“tsl0063, annotated as a member of the CAB/ELIP/HLIP protein family” (Discussion, p10)",Thermosynechococcus vestitus BP-1,central,False,True
+10.1128/mSystems.00181-16,tsl2208,gene,hliA,"“photosystem-stabilizing genes hliC and hliA (tsr0446 and tsl2208)” (Results, p4)",Thermosynechococcus vestitus BP-1,central,False,True
+10.1128/mSystems.00181-16,tsr0446,gene,hemH,"“photosystem-stabilizing genes hliC and hliA (tsr0446 and tsl2208)” (Results, p4)",Thermosynechococcus vestitus BP-1,central,False,True
+10.1186/1471-2180-14-11,PMM1384,gene,hli,"“PMM1384 and 1385 (hli12 and hli11), are highly expressed when cells are exposed to high light conditions” (Results, p. 5)",Prochlorococcus MED4,central,True,True
+10.1186/1471-2180-14-11,PMM1385,gene,hli,"“PMM1384 and 1385 (hli12 and hli11), are highly expressed when cells are exposed to high light conditions” (Results, p. 5)",Prochlorococcus MED4,central,True,True
+10.1186/1471-2180-14-11,PMM1390,gene,hli,"“PMM1390 (hli10) was slightly transcribed” (Results, p. 5)",Prochlorococcus MED4,central,True,True
+10.1186/s13068-022-02163-5,M744_01810,gene,hli6,"“including high light-inducible protein M744_11065 (Hli)” (Results and discussion, p5)",Synechococcus elongatus UTEX 2973,central,True,True
+10.1186/s13068-022-02163-5,M744_11065,gene,hliC,"“including high light-inducible protein M744_11065 (Hli)” (Results and discussion, p5)",Synechococcus elongatus UTEX 2973,central,True,True
+10.1371/journal.pone.0005135,PMM0064,gene,hli,"“and many even at night (e.g. hli2 and hli4)” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0005135,PMM0093,gene,hli,"“One of them (hli1) has the same expression pattern (Figure 4E) as psbH” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0005135,PMM0251,gene,psbH,"“One of them (hli1) has the same expression pattern (Figure 4E) as psbH” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,False,True
+10.1371/journal.pone.0005135,PMM0471,gene,hli,"“Expression of both single copy (hli20) and multi-copy (hli10) genes co-varied with Pcellmax” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0005135,PMM1118,gene,hli,"“and many even at night (e.g. hli2 and hli4)” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0005135,PMM1385,gene,hli,"“peaking at sunrise (hli1), sunset (hli3 and hli11)” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0005135,PMM1390,gene,hli,"“Expression of both single copy (hli20) and multi-copy (hli10) genes co-varied with Pcellmax” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0005135,PMM1482,gene,hli,"“peaking at sunrise (hli1), sunset (hli3 and hli11)” (Results and Discussion, p. 7)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM0689,gene,hli,"“Diminished transcripts included hli22 (not among the enriched hli transcripts in light infection)” (Results, p. 10)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM0815,gene,hli,"“high-light inducible genes (hli5,6,7,11,14,17,19)” (Results, p. 8)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM0817,gene,hli,"“high-light inducible genes (hli5,6,7,11,14,17,19)” (Results, p. 8)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM1135,gene,hli,"“high-light inducible genes (hli5,6,7,11,14,17,19)” (Results, p. 8)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM1385,gene,hli,"“high-light inducible genes (hli5,6,7,11,14,17,19)” (Results, p. 8)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM1398,gene,hli,"“high-light inducible genes (hli5,6,7,11,14,17,19)” (Results, p. 8)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM1399,gene,hli,"“high-light inducible genes (hli5,6,7,11,14,17,19)” (Results, p. 8)",Prochlorococcus MED4,central,True,True
+10.1371/journal.pone.0165375,PMM1404,gene,hli,"“high-light inducible genes (hli5,6,7,11,14,17,19)” (Results, p. 8)",Prochlorococcus MED4,central,True,True
+10.64898/2026.04.15.718746,kegg.pathway:ko00906,kegg_pathway,Carotenoid biosynthesis,"“The broader photoprotection program—including carotenoid metabolism, ROS defense, and PSII repair—is controlled by the iModulons RpaB ROS and HLI.” (Results, p. 19)",,central,False,True

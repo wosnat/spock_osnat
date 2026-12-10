@@ -1,0 +1,37 @@
+group_id,Cyanobium,Prochlorococcus,Synechococcus,breadth,n_stress6_strains,consensus_product
+cyanorak:CK_00000050,3,43,50,shared,6,high light inducible protein
+cyanorak:CK_00000067,3,0,50,syn_only,0,high light inducible protein
+cyanorak:CK_00000969,3,0,50,syn_only,0,high light inducible protein
+cyanorak:CK_00001058,3,43,50,shared,6,high light inducible protein
+cyanorak:CK_00001313,3,42,50,shared,6,high light inducible protein
+cyanorak:CK_00001414,3,43,50,shared,6,high light inducible protein
+cyanorak:CK_00001609,3,0,50,syn_only,0,high light inducible protein
+cyanorak:CK_00002025,0,43,0,pro_only,6,high light inducible protein
+cyanorak:CK_00002026,0,42,0,pro_only,6,high light inducible protein
+cyanorak:CK_00002103,0,23,0,pro_only,3,possible high light inducible protein
+cyanorak:CK_00002168,0,29,0,pro_only,5,high light inducible protein
+cyanorak:CK_00002332,0,30,0,pro_only,5,high light inducible protein
+cyanorak:CK_00002661,0,36,0,pro_only,5,high light inducible protein
+cyanorak:CK_00003421,0,21,0,pro_only,3,high light inducible protein
+cyanorak:CK_00003510,0,21,0,pro_only,3,high light inducible protein
+cyanorak:CK_00003573,0,23,0,pro_only,6,high light inducible protein
+cyanorak:CK_00003763,0,2,0,pro_only,1,high light inducible protein
+cyanorak:CK_00003799,0,2,0,pro_only,1,high light inducible protein
+cyanorak:CK_00004195,0,26,0,pro_only,3,possible high light inducible protein
+cyanorak:CK_00006937,2,0,1,syn_only,0,high light inducible protein
+cyanorak:CK_00008051,1,0,43,syn_only,0,high light inducible protein
+cyanorak:CK_00008659,0,0,6,syn_only,0,high light inducible protein
+cyanorak:CK_00009165,0,0,10,syn_only,0,high light inducible protein
+cyanorak:CK_00034613,0,0,3,syn_only,0,high light inducible protein
+cyanorak:CK_00035106,0,0,1,syn_only,0,high light inducible protein
+cyanorak:CK_00036717,0,9,0,pro_only,0,high light inducible protein
+cyanorak:CK_00043616,0,22,0,pro_only,3,high light inducible protein
+cyanorak:CK_00045762,0,3,0,pro_only,2,high light inducible protein
+cyanorak:CK_00046323,0,0,1,syn_only,0,putative high light inducible protein
+cyanorak:CK_00048556,0,4,0,pro_only,2,high light inducible protein
+cyanorak:CK_00048783,0,0,1,syn_only,0,possible high light inducible protein
+cyanorak:CK_00050791,0,4,0,pro_only,2,high light inducible protein
+cyanorak:CK_00051839,0,18,0,pro_only,3,high light inducible protein
+cyanorak:CK_00055177,0,0,4,syn_only,0,high light inducible protein
+cyanorak:CK_00057172,0,1,0,pro_only,0,high light inducible protein
+cyanorak:CK_00057173,0,4,0,pro_only,2,high light inducible protein

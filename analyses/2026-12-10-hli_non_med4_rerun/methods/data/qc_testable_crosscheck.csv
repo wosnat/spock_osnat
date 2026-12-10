@@ -1,0 +1,191 @@
+cluster,builder_n_changed,tool_n_changed,builder_n_background,tool_n_background,tool_background_mode,our_mode,changed_match,background_match,mode_match
+10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq|acclimated|up,292,292.0,1897,1897.0,table_scope,table_scope,True,True,True
+10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq|acclimated|down,308,308.0,1897,1897.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic|day 14|up,551,551.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic|day 14|down,572,572.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_darkness_med4|4h|up,633,633.0,1876,1876.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_darkness_med4|4h|down,619,619.0,1876,1876.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_darkness_med4|2h|up,487,487.0,1876,1876.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_darkness_med4|2h|down,482,482.0,1876,1876.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_light_med4|14h|up,73,73.0,1876,1876.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_light_med4|14h|down,62,62.0,1876,1876.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_light_med4|16h|up,579,579.0,1875,1875.0,table_scope,table_scope,True,True,True
+10.64898/2026.04.15.718746_extended_light_med4|16h|down,580,580.0,1875,1875.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|6h|up,81,81.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|6h|down,95,95.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 31|up,236,236.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 31|down,309,309.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1128/JB.01097-06_light_stress_high_white_light_55_med4_microarray|45 min|up,97,97.0,1973,1973.0,organism,organism,True,True,True
+10.1128/JB.01097-06_light_stress_high_white_light_55_med4_microarray|45 min|down,62,62.0,1973,1973.0,organism,organism,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 89|up,172,172.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 89|down,229,229.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 60|up,221,221.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 60|down,311,311.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1128/JB.01097-06_light_stress_blue_light_13_umol_med4_microarray|45 min|up,66,66.0,1973,1973.0,organism,organism,True,True,True
+10.1128/JB.01097-06_light_stress_blue_light_13_umol_med4_microarray|45 min|down,36,36.0,1973,1973.0,organism,organism,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|3h|up,6,6.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|3h|down,0,,1696,,skipped: empty_gene_set,table_scope,True,True,True
+10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray|max across 70min-24h|up,48,48.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray|max across 70min-24h|down,204,204.0,1973,1973.0,organism,organism,True,True,True
+10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_med4_rnaseq|acclimated|up,13,13.0,1953,1953.0,table_scope,table_scope,True,True,True
+10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_med4_rnaseq|acclimated|down,14,14.0,1953,1953.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|12h|up,92,92.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|12h|down,129,129.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray|max across 70min-24h|up,74,74.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray|max across 70min-24h|down,211,211.0,1973,1973.0,organism,organism,True,True,True
+10.1101/2025.11.24.690089_coculture_alteromonas_hot1a3_med4_rnaseq|day 11|up,30,30.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_coculture_alteromonas_hot1a3_med4_rnaseq|day 11|down,2,2.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|48h|up,35,35.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray|48h|down,32,32.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1128/JB.01097-06_light_stress_white_light_13_umol_med4_microarray|45 min|up,71,71.0,1973,1973.0,organism,organism,True,True,True
+10.1128/JB.01097-06_light_stress_white_light_13_umol_med4_microarray|45 min|down,2,2.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_rescue_med4_microarray|R (rescue: 70h vs 48h)|up,38,38.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_rescue_med4_microarray|R (rescue: 70h vs 48h)|down,60,60.0,1973,1973.0,organism,organism,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|8.5h post-inoculation|up,5,5.0,1973,1973.0,organism,organism,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|8.5h post-inoculation|down,26,26.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light|48h|up,44,44.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light|48h|down,12,12.0,1973,1973.0,organism,organism,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|2.5h post-inoculation|up,2,2.0,1973,1973.0,organism,organism,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|2.5h post-inoculation|down,1,1.0,1973,1973.0,organism,organism,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray|steady state|up,14,14.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray|steady state|down,5,5.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|4.5h post-inoculation|up,5,5.0,1973,1973.0,organism,organism,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|4.5h post-inoculation|down,9,9.0,1973,1973.0,organism,organism,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 18|up,22,22.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture|day 18|down,15,15.0,1849,1849.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray|steady state|up,14,14.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray|steady state|down,5,5.0,1696,1696.0,table_scope,table_scope,True,True,True
+10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray|max across 70min-24h|up,121,121.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray|max across 70min-24h|down,45,45.0,1973,1973.0,organism,organism,True,True,True
+10.1128/JB.01097-06_light_stress_red_light_13_umol_med4_microarray|45 min|up,7,7.0,1973,1973.0,organism,organism,True,True,True
+10.1128/JB.01097-06_light_stress_red_light_13_umol_med4_microarray|45 min|down,2,2.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light|24h|up,18,18.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light|24h|down,3,3.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light|12h|up,19,19.0,1973,1973.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light|12h|down,3,3.0,1973,1973.0,organism,organism,True,True,True
+10.1128/JB.01097-06_light_stress_dcmu_white_light_13_med4_microarray|45 min|up,1,1.0,1973,1973.0,organism,organism,True,True,True
+10.1128/JB.01097-06_light_stress_dcmu_white_light_13_med4_microarray|45 min|down,3,3.0,1973,1973.0,organism,organism,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|1.5h post-inoculation|up,1,1.0,1973,1973.0,organism,organism,True,True,True
+10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark|1.5h post-inoculation|down,0,,1973,,skipped: empty_gene_set,organism,True,True,True
+10.1128/JB.01097-06_light_stress_green_light_13_umol_med4_microarray|45 min|up,0,,1973,,skipped: empty_gene_set,organism,True,True,True
+10.1128/JB.01097-06_light_stress_green_light_13_umol_med4_microarray|45 min|down,1,1.0,1973,1973.0,organism,organism,True,True,True
+10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604|2h|up,861,861.0,2003,2003.0,table_scope,table_scope,True,True,True
+10.1016/j.cell.2022.12.006_mmc_dna_damage_mit0604|2h|down,871,871.0,2003,2003.0,table_scope,table_scope,True,True,True
+10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604|1h post-shock|up,439,439.0,2003,2003.0,table_scope,table_scope,True,True,True
+10.1016/j.cell.2022.12.006_uv_dna_damage_mit0604|1h post-shock|down,429,429.0,2003,2003.0,table_scope,table_scope,True,True,True
+10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq|mid-exponential|up,137,137.0,1926,1926.0,organism,organism,True,True,True
+10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq|mid-exponential|down,97,97.0,1926,1926.0,organism,organism,True,True,True
+10.1073/pnas.2213271120_chitosan_addition_mit9303_rnaseq|day 1|up,11,11.0,3091,3091.0,organism,organism,True,True,True
+10.1073/pnas.2213271120_chitosan_addition_mit9303_rnaseq|day 1|down,14,14.0,3091,3091.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq|90 min|up,302,302.0,1970,1970.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq|90 min|down,284,284.0,1970,1970.0,organism,organism,True,True,True
+10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_mit9312_rnaseq|mid-exponential|up,10,10.0,1970,1970.0,organism,organism,True,True,True
+10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_mit9312_rnaseq|mid-exponential|down,27,27.0,1970,1970.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq|120 min|up,204,204.0,1970,1970.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq|120 min|down,197,197.0,1970,1970.0,organism,organism,True,True,True
+10.1038/ismej.2017.189_carbon_stress_elevated_co2_800_ppm_mit9312_rnaseq|acclimated|up,12,12.0,1970,1970.0,organism,organism,True,True,True
+10.1038/ismej.2017.189_carbon_stress_elevated_co2_800_ppm_mit9312_rnaseq|acclimated|down,14,14.0,1970,1970.0,organism,organism,True,True,True
+10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_05e6|20h|up,153,153.0,2267,2267.0,table_scope,table_scope,True,True,True
+10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_05e6|20h|down,50,50.0,2267,2267.0,table_scope,table_scope,True,True,True
+10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_5e6|20h|up,96,96.0,2268,2268.0,table_scope,table_scope,True,True,True
+10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_5e6|20h|down,3,3.0,2268,2268.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|12h|up,19,19.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|12h|down,27,27.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray|steady state|up,28,28.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray|steady state|down,41,41.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1073/pnas.2213271120_chitosan_addition_mit9313_rnaseq|day 1|up,43,43.0,2906,2906.0,organism,organism,True,True,True
+10.1073/pnas.2213271120_chitosan_addition_mit9313_rnaseq|day 1|down,30,30.0,2906,2906.0,organism,organism,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|48h|up,82,82.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|48h|down,240,240.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/ismej.2011.49_iron_rescue_mit9313_microarray|R (rescue: 72h vs 53h)|up,6,6.0,2906,2906.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_rescue_mit9313_microarray|R (rescue: 72h vs 53h)|down,30,30.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|48h|up,100,100.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|48h|down,41,41.0,2906,2906.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray|53h|up,41,41.0,2906,2906.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray|53h|down,34,34.0,2906,2906.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray|16h|up,15,15.0,2906,2906.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray|16h|down,8,8.0,2906,2906.0,organism,organism,True,True,True
+10.1073/pnas.0601301103_phosphorus_phosphate_starvation_mit9313_microarray|24h|up,34,34.0,2906,2906.0,organism,organism,True,True,True
+10.1073/pnas.0601301103_phosphorus_phosphate_starvation_mit9313_microarray|24h|down,142,142.0,2906,2906.0,organism,organism,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_nitrite_as_mit9313_microarray|steady state|up,9,9.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_growth_medium_growth_on_nitrite_as_mit9313_microarray|steady state|down,5,5.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|6h|up,18,18.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|6h|down,21,21.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|24h|up,74,74.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|24h|down,105,105.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|4h|up,71,71.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|4h|down,106,106.0,2906,2906.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray|28h|up,9,9.0,2906,2906.0,organism,organism,True,True,True
+10.1038/ismej.2011.49_iron_iron_starvation_mit9313_mit9313_microarray|28h|down,3,3.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|8h|up,62,62.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|8h|down,17,17.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|72h|up,64,64.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|72h|down,25,25.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|2h|up,22,22.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|2h|down,9,9.0,2906,2906.0,organism,organism,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|3h|up,1,1.0,2241,2241.0,table_scope,table_scope,True,True,True
+10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray|3h|down,0,,2241,,skipped: empty_gene_set,table_scope,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|12h|up,46,46.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|12h|down,60,60.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|0.5h|up,14,14.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|0.5h|down,8,8.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|1h|up,8,8.0,2906,2906.0,organism,organism,True,True,True
+10.1111/1462-2920.14513_viral_viral_dom_vdom_addition_mit9313_rnaseq|1h|down,1,1.0,2906,2906.0,organism,organism,True,True,True
+10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_natl1a_rnaseq|acclimated|up,59,59.0,2190,2190.0,table_scope,table_scope,True,True,True
+10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_natl1a_rnaseq|acclimated|down,22,22.0,2190,2190.0,table_scope,table_scope,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic|5h extended darkness (40h)|up,473,473.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic|5h extended darkness (40h)|down,796,796.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture|13h extended darkness (48h)|up,416,416.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture|13h extended darkness (48h)|down,825,825.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic|13h extended darkness (48h)|up,573,573.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic|13h extended darkness (48h)|down,1114,1114.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture|5h extended darkness (40h)|up,273,273.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture|5h extended darkness (40h)|down,464,464.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture|1h extended darkness (36h)|up,109,109.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture|1h extended darkness (36h)|down,129,129.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic|1h extended darkness (36h)|up,136,136.0,2210,2210.0,organism,organism,True,True,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic|1h extended darkness (36h)|down,174,174.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|24h|up,726,726.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|24h|down,775,775.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|0h|up,664,664.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|0h|down,751,751.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|16h|up,681,681.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|16h|down,693,693.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|20h|up,808,808.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|20h|down,808,808.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|8h|up,265,265.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|8h|down,485,485.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|4h|up,424,424.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|4h|down,447,447.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|13h|up,325,325.0,2210,2210.0,organism,organism,True,True,True
+10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq|13h|down,292,292.0,2210,2210.0,organism,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|12h|up,8,8.0,2210,2210.0,organism,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|12h|down,80,80.0,2210,2210.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq|90 min|up,32,32.0,2210,2210.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq|90 min|down,33,33.0,2210,2210.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_natl2a_rnaseq|120 min|up,67,67.0,2210,2210.0,organism,organism,True,True,True
+10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_natl2a_rnaseq|120 min|down,68,68.0,2210,2210.0,organism,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|48h|up,97,97.0,2210,2210.0,organism,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|48h|down,125,125.0,2210,2210.0,organism,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|24h|up,117,117.0,2210,2210.0,organism,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|24h|down,145,145.0,2210,2210.0,organism,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|2h|up,0,,2210,,skipped: empty_gene_set,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|2h|down,0,,2210,,skipped: empty_gene_set,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|4h|up,0,,2210,,skipped: empty_gene_set,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|4h|down,0,,2210,,skipped: empty_gene_set,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|6h|up,0,,2210,,skipped: empty_gene_set,organism,True,True,True
+10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq|6h|down,12,12.0,2210,2210.0,organism,organism,True,True,True
+10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_cc9311_rnaseq|mid-exponential|up,2,2.0,3038,3038.0,organism,organism,True,True,True
+10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_cc9311_rnaseq|mid-exponential|down,25,25.0,3038,3038.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_p_stress_wh8102_microarray|early P stress|up,610,610.0,2830,2830.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_p_stress_wh8102_microarray|early P stress|down,643,643.0,2830,2830.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_phob_synw0947_knockout_wh8102_microarray|mid-log|up,819,819.0,2830,2830.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_phob_synw0947_knockout_wh8102_microarray|mid-log|down,959,959.0,2830,2830.0,organism,organism,True,True,True
+10.1111/j.1462-2920.2009.01997.x_vibrio_coculture_wh8102_microarray|mid-log phase|up,280,280.0,2830,2830.0,organism,organism,True,True,True
+10.1111/j.1462-2920.2009.01997.x_vibrio_coculture_wh8102_microarray|mid-log phase|down,294,294.0,2830,2830.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_p_stress_wh8102_microarray|late P stress|up,389,389.0,2830,2830.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_p_stress_wh8102_microarray|late P stress|down,324,324.0,2830,2830.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_phor_synw0948_knockout_wh8102_microarray|mid-log|up,487,487.0,2830,2830.0,organism,organism,True,True,True
+10.1038/ismej.2009.31_phor_synw0948_knockout_wh8102_microarray|mid-log|down,551,551.0,2830,2830.0,organism,organism,True,True,True
+10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_wh8102_rnaseq|mid-exponential|up,8,8.0,2830,2830.0,organism,organism,True,True,True
+10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_wh8102_rnaseq|mid-exponential|down,4,4.0,2830,2830.0,organism,organism,True,True,True

@@ -1,0 +1,10 @@
+candidate_id,route,label,term_ids,Prochlorococcus AS9601,Prochlorococcus MED4,Prochlorococcus MIT0604,Prochlorococcus MIT9301,Prochlorococcus MIT9303,Prochlorococcus MIT9312,Prochlorococcus MIT9313,Prochlorococcus NATL1A,Prochlorococcus NATL2A,Synechococcus CC9311,Synechococcus WH7803,Synechococcus WH8102,Synechococcus WH8109
+cyanorak_D.1.4,cyanorak_role,Cyanorak: Adaptation/acclimation ... > Oxidative stress,cyanorak.role:D.1.4,25.0,25.0,25.0,25.0,29.0,25.0,29.0,24.0,24.0,41.0,34.0,31.0,32.0
+gene_names,gene_name,"Gene names: katG, katE, sodA, sodB, sodN, ahpC, ahpF, bcp, prxQ, tpx, gpx, btuE, osmC",katG;katE;sodA;sodB;sodN;ahpC;ahpF;bcp;prxQ;tpx;gpx;btuE;osmC,6.0,6.0,6.0,6.0,6.0,6.0,6.0,7.0,7.0,6.0,7.0,6.0,6.0
+go_0000302,go_bp,GO BP: response to reactive oxygen species (and descendants),go:0000302,3.0,3.0,3.0,3.0,2.0,3.0,2.0,3.0,3.0,3.0,2.0,3.0,3.0
+go_0004601,go_mf,GO MF: peroxidase activity (and descendants),go:0004601,6.0,6.0,6.0,7.0,8.0,6.0,8.0,7.0,7.0,9.0,3.0,5.0,5.0
+go_0006979,go_bp,GO BP: response to oxidative stress (and descendants),go:0006979,18.0,18.0,15.0,19.0,20.0,17.0,20.0,19.0,19.0,20.0,9.0,21.0,18.0
+go_0016209,go_mf,GO MF: antioxidant activity (and descendants),go:0016209,13.0,13.0,13.0,14.0,14.0,13.0,14.0,14.0,14.0,21.0,13.0,12.0,14.0
+go_0034599,go_bp,GO BP: cellular response to oxidative stress (and descendants),go:0034599,10.0,9.0,4.0,11.0,9.0,10.0,9.0,11.0,12.0,7.0,5.0,12.0,6.0
+kegg_antioxidant_KOs,kegg,"KEGG KOs: catalase(-peroxidase), superoxide dismutases, peroxiredoxins, glutathione/cyt c peroxidase",kegg.orthology:K03782;kegg.orthology:K00518;kegg.orthology:K04564;kegg.orthology:K04565;kegg.orthology:K03781;kegg.orthology:K11065;kegg.orthology:K00432;kegg.orthology:K03386;kegg.orthology:K03564;kegg.orthology:K04063;kegg.orthology:K03387;kegg.orthology:K00428,6.0,6.0,6.0,6.0,6.0,6.0,6.0,7.0,7.0,8.0,8.0,6.0,6.0
+tigr_96,tigr_role,TIGR role: Cellular processes / Detoxification,tigr.role:96,14.0,18.0,15.0,19.0,22.0,17.0,22.0,19.0,19.0,26.0,27.0,23.0,20.0
