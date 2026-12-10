@@ -33,7 +33,7 @@ dependencies = [
 # `./scripts/preflight.sh --release` reports as RED.
 # `uv sync` fetches and installs it into this project's venv.
 [tool.uv.sources]
-multiomics-explorer = { git = "https://github.com/wosnat/multiomics_explorer.git", branch = "main" }
+multiomics-explorer = { git = "https://github.com/wosnat/multiomics_explorer.git", tag = "v0.1.0-alpha.7" }
 
 # The oldest KG release this template's skills work with. The KG only checks
 # the explorer's version (mcp_min_version); this is the reverse check, run by
