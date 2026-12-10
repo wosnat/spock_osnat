@@ -25,3 +25,20 @@
 - [x] Interpretation critic run, plus a delta pass: Blockers V1 and V2 fixed; delta W1–W6 fixed (critical_review.md).
 - [x] paper.html and index.html rebuilt; all code in the repo.
 - [x] **Researcher approval** (2026-11-18).
+
+
+## Frozen rerun on KG 0.1.0-alpha.10 (2026-12-10)
+
+Decision R.1 (`decisions_log.md`). Every script rerun unchanged (commit f873b25); two scripts adapted to new KG wording with QC against the approved values (da6bf58: `methods/scripts/08_qc_labels_vs_approved.py`, `analysis/scripts/26_qc_diel_peaks_vs_approved.py`); one field rename in `scripts/01_source_comparison.py`.
+
+| What | Approved (2812093) | Rerun | Source |
+|---|---|---|---|
+| Light-onset comparisons testable / hli up | 4 / 4 | 3 / 3 (red: 7 genes up genome-wide, below 10) | `analysis/data/experiment_calls.csv`, `methods/data/control_tests.csv` |
+| hli genes up of listed (blue, HW, white) | 10, 11, 9 of 11 | 13, 12, 11 of 13 | `analysis/data/hli_tests.csv` |
+| DCMU hli down | 3 | 0 | `analysis/data/hli_gene_calls.csv` |
+| Photosystem I down at light onset | 2 of 6 | 1 of 5 | `analysis/data/resemblance.csv` |
+| Twin-collapsed tests significant | 20 | 19 | `analysis/data/twin_collapsed_comparison.csv` |
+| Pro-wide tier median % up | 33 | 30 | `analysis/data/explore_D5_tier_medians.csv` |
+| Clusters, light-level ρ, responder/quiet split | — | unchanged | `analysis/data/explore_D_gene_clusters.csv`, `explore_light_level_spearman.csv` |
+
+Critic delta pass + cold reader: `critical_review.md` (Frozen rerun delta pass). Process note: the rerun ran methods → analysis → evaluation as one pass with one approval, at the researcher's choice (frozen method; waiver of per-milestone gates).
