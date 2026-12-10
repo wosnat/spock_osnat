@@ -1628,7 +1628,12 @@ def pct(x):
 
 _kinds_up_nd = set(uc[uc.unit_id.isin(RAISED)].stress_kind)
 _n_not_boxes = sum(UIDX.loc[u_, "stress_kind"] not in _kinds_up_nd for u_ in NOT_RAISED)
-F4_H = 4.70 + 0.24 * max(0, _n_not_boxes - 2)  # approved height held 2 "did not" boxes; one box height per extra box
+# note under a not-raised unit whose genome-wide share up (stress, per strain) is above 0.5
+_gbs = gbn[(gbn.scope == "per strain") & (gbn.side == "stress")].set_index("strain").share_up
+MOST_CHANGED = sorted(u_ for u_ in NOT_RAISED if _gbs[UIDX.loc[u_, "strain"]] > 0.5)
+assert MOST_CHANGED == ["MIT0604_DNA_damage"], MOST_CHANGED
+F4_H = 4.70 + 0.24 * max(0, _n_not_boxes - 2) + 0.30 * len(MOST_CHANGED)  # approved height held 2 "did not" boxes;
+# one box height per extra box, plus one note height per "most genes changed" note
 fig = figure(F4_H)
 ax4 = axes_at(fig, 0, 0, W, F4_H)
 ax4.set_xlim(0, W)
@@ -1720,10 +1725,17 @@ NOT_KIND_UNITS = sorted(NOT_KIND_UNITS.itertuples(), key=lambda r: (F4_NOT_ORDER
                                                                      if r.unit_id in F4_NOT_ORDER else 99, r.unit_id))
 assert sorted([r.unit_id for r in NOT_KIND_UNITS] + [u_ for u_ in NOT_RAISED if UIDX.loc[u_, "stress_kind"] in KINDS_UP]) \
     == sorted(NOT_RAISED)
-for lab in [f"{CONDITION[r.unit_id]} · {r.strain}" for r in NOT_KIND_UNITS]:
+drawn_most = []
+for r_, lab in [(r, f"{CONDITION[r.unit_id]} · {r.strain}") for r in NOT_KIND_UNITS]:
     y -= BH
     box(C1X, y, C1W, BH - 0.04, edge=NC, lw=0.9)
     txt(C1X + 0.08, y + (BH - 0.04) / 2, lab, color=MUTED)
+    if r_.unit_id in MOST_CHANGED:
+        drawn_most += [r_.unit_id]
+        y -= 0.30
+        txt(C1X + 0.16, y + 0.16, f"most genes changed; {HLI}\nnot over-represented", color=MUTED, style="italic",
+            linespacing=1.05)
+assert drawn_most == MOST_CHANGED
 y -= 0.30
 txt(C1X, y, "Light (MED4 only)", color=MUTED, va="bottom")
 y -= 0.06 + BH
@@ -1789,7 +1801,7 @@ txt(C1X + C1W + 0.02, y_urea + 0.24, "not stress", color=UP, ha="right", style="
 # ---- column 3: the reading
 C3X, C3W = 5.40, 1.72
 READ = [("Broad response to\nseveral stresses", ps_top),
-        (f"Specificity to stress\nnot shown (urea;\np = {P_ND:.2f})", ps_top - 0.75),
+        (f"Specificity to stress\nnot shown\n(p = {P_ND:.2f})", ps_top - 0.75),
         (f"Carried mainly by\n{PRO}-specific\ngenes; copy number alone\ndoes not explain it\n(descriptive)", cs_top - 0.10)]
 for t_, ytop in READ:
     nl = t_.count("\n") + 1
