@@ -87,3 +87,24 @@ def test_left_out_items_absent(deck):
     notes = " ".join(s.notes_slide.notes_text_frame.text for s in deck.slides)
     for banned in ("82%", "wrong genes", "DNA damage", "DNA-damage"):
         assert banned not in text + notes, banned
+
+
+def slide_text(deck, n):
+    s = deck.slides[n - 1]
+    return " ".join(sh.text_frame.text for sh in s.shapes if sh.has_text_frame)
+
+
+def slide_notes(deck, n):
+    return deck.slides[n - 1].notes_slide.notes_text_frame.text
+
+
+def test_review_wording(deck):
+    """Final-review findings: wording must match what the sources support."""
+    assert "Surface strains" not in slide_text(deck, 5)                 # Hess compares MED4 vs MIT9313 only
+    assert "MIT9313" in slide_text(deck, 5)
+    assert "Synechocystis" in slide_text(deck, 5)                       # He 2001 is Synechocystis
+    assert "most hli genes jump" not in slide_notes(deck, 5)
+    assert "Where marker genes exist" in slide_text(deck, 7)            # salt/plastic had no markers
+    assert "after the results" in slide_text(deck, 9)                   # set aside after results
+    assert "which is not a stress" not in slide_notes(deck, 8)          # urea: classed as not-stress
+    assert "just as often" in slide_notes(deck, 10)                     # MIT9313 6/15 vs 6/20

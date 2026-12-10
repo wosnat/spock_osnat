@@ -96,8 +96,8 @@ SLIDES = [
         "excess light energy and protect photosystem II as it is built (Komenda & Sobotka 2016). The family "
         "is expanded in Prochlorococcus: the surface strain MED4 has about twice as many as the deep strain "
         "MIT9313 (Hess et al. 2001), and they are induced far more strongly than in Synechococcus (Berg et al. 2011). "
-        "This chart is Steglich et al. 2006: most hli genes jump 10-40 fold in high light - and this very "
-        "experiment is one of the comparisons in the knowledge graph. In a model cyanobacterium they also "
+        "This chart is Steglich et al. 2006: about half of MED4's 22 hli genes rose 10-40 fold in high light - and this very "
+        "experiment is one of the comparisons in the knowledge graph. In Synechocystis they also "
         "respond to nitrogen or sulfur starvation and cold. So: light genes, or a general stress gauge?")),
     dict(title="Act 1 — MED4", badge="INTEGRATION", pending=True, notes=(
         f"One analysis brought together {N['med4_comparisons']} MED4 comparisons from {N['med4_papers']} papers. "
@@ -107,22 +107,24 @@ SLIDES = [
     dict(title="Act 2 — the real test", badge="DONE RIGHT", pending=True, notes=(
         f"Six other strains. Before looking at any hli result, the prediction, the controls and the decision "
         "rule were written down and frozen. Positive control: the method must find the known light response "
-        "in MED4 - it did. Marker genes confirm each stress really stressed the cells. Only then did we look.")),
+        "in MED4 - it did. Where marker genes exist (nitrogen, iron, phosphate) they confirm the cells were "
+        "stressed; salt and plastic leachate have none. Only then did we look.")),
     dict(title="Broad responder, not (yet) a stress sensor", badge="DONE RIGHT", pending=True, notes=(
         "As a set, hli rose under salt (in one of two strains), nitrogen deprivation and plastic leachate - "
-        "not under iron or phosphate starvation. It also rose on urea, which is not a stress, and stress versus "
+        "not under iron or phosphate starvation. It also rose on urea, classed in advance as not a stress, and stress versus "
         f"not-stress was not significant (p = {N['p_without_dark']}). So: a broad responder, not shown to be "
         "stress-specific. An honest answer beats a hyped one.")),
     dict(title="Caught: the day/night trap", badge="DONE RIGHT", pending=True, notes=(
         "To test extended darkness, the cells kept in the dark were compared with control cells that were in "
-        "their daytime - so the comparison mixed 'dark' with 'time of day'. Spock flagged it from the study "
-        "design, the experiment was set aside and disclosed, and the answer was the same with it "
+        "their daytime - so the comparison mixed 'dark' with 'time of day'. The critic flagged it after the "
+        "results; the study design confirmed it; the experiment was set aside and disclosed, and the answer was the same with it "
         f"(p = {N['p_with_dark']}) and without it (p = {N['p_without_dark']}).")),
     dict(title="The Prochlorococcus-specific copies carry it", badge="INTEGRATION", pending=True, notes=(
         "Descriptive. The rise comes mainly from the hli copies found only in Prochlorococcus: they rose in "
         f"{N['share_pro_specific']} of stress cases, against {N['share_conserved']} for the four copies shared "
-        f"with Synechococcus and {N['share_other']} for all other genes. Copy number alone does not explain it. "
-        "If there is a sensor in this family, this is where to look next.")),
+        f"with Synechococcus and {N['share_other']} for all other genes. Copy number alone does not seem to explain it. "
+        "But in MIT9313 they rose just as often without stress (6 of 15 vs 6 of 20 cases), so this is where "
+        "to look next for a sensor, not a finished answer.")),
     dict(title="With its helper: stress peaks, then eases", badge="INTEGRATION", pending=True, notes=(
         "Descriptive. Back to the test bed: in our months-long low-nitrogen coculture with Alteromonas "
         f"(Weissberg et al. 2025), hli induction peaks around day {N['cocult_peak_day']} and declines by day "
@@ -350,11 +352,11 @@ def body_5(s, i, W, H):
     tb(s, Inches(7.2), Inches(1.6), Inches(5.6), Inches(4.4), [
         [("Tiny relatives of plant light-harvesting proteins: dump excess light energy, guard photosystem II ",
           {}), ("(Komenda & Sobotka 2016)", {"size": 14, "color": MUTED})],
-        [("Surface strains carry ~2× more than deep strains ", {}),
+        [("High-light MED4 carries ~2× more than low-light MIT9313 ", {}),
          ("(Hess et al. 2001)", {"size": 14, "color": MUTED}),
-         ("; induced far more strongly than in ", {}), ("Synechococcus", I), (" ", {}),
+         ("; induced far more strongly than in ", {}), ("Synechococcus", I), (" WH8102 ", {}),
          ("(Berg et al. 2011)", {"size": 14, "color": MUTED})],
-        [("Hints beyond light: also induced by N or S starvation and cold ", {}),
+        [("Hints beyond light: in ", {}), ("Synechocystis", I), (", also up under N or S limitation and cold ", {}),
          ("(He et al. 2001)", {"size": 14, "color": MUTED})],
     ], size=20, after=16)
     b = box(s, Inches(0.6), Inches(6.35), Inches(12.1), Inches(0.75), UP_L)
@@ -402,7 +404,7 @@ def body_7(s, i, W, H):
          [[("The method must find the known light response in MED4 — ", {}), ("it did", {"bold": True})]],
          fill=PRO_L, head_color=PRO, size=20)
     card(s, Inches(6.8), Inches(3.9), Inches(5.9), Inches(2.5), "Stress markers ✓",
-         [[("Genes known to respond confirm each stress really stressed the cells", {})]],
+         [[("Where marker genes exist (N, Fe, P), they confirm the cells were stressed", {})]],
          fill=PRO_L, head_color=PRO, size=20)
 
 
@@ -418,7 +420,7 @@ def body_9(s, i, W, H):
     tb(s, Inches(7.6), Inches(1.7), Inches(5.2), Inches(4.6), [
         [("Extended darkness was tested against controls ", {}), ("in their daytime", {"bold": True})],
         [("“Dark” and “time of day” were mixed", {"color": MUTED})],
-        [("Flagged from the study design → set aside, disclosed", {})],
+        [("Caught after the results, from the study design → set aside, disclosed", {})],
         [("Same answer with it and without it ", {}),
          (f"(p = {N['p_with_dark']} / {N['p_without_dark']})", {"color": MUTED})],
     ], size=22, after=16)
@@ -442,7 +444,7 @@ def body_10(s, i, W, H):
         tb(s, Inches(4.7) + int(full * frac / 0.30 * 0.8) + Inches(0.2), y, Inches(1.5), Inches(0.9),
            [[(v, {"bold": True, "size": 28, "color": INK})]], anchor=MSO_ANCHOR.MIDDLE, after=0)
     tb(s, Inches(0.6), Inches(6.2), Inches(9), Inches(0.6),
-       "Copy number alone does not explain it — where to look next for a sensor", size=20, color=NAVY)
+       "Copy number alone does not seem to explain it — where to look next", size=20, color=NAVY)
     label(s, Inches(10.4), Inches(6.25), "descriptive", "label_descriptive")
 
 
