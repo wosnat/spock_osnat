@@ -1,0 +1,7 @@
+variant,set,rose,n,share_up
+all strains,Prochlorococcus-specific,44,133,0.3308270676691729
+all strains,conserved,5,32,0.15625
+all strains,all other genes,1991,18160,0.10963656387665198
+without MIT0604,Prochlorococcus-specific,37,122,0.30327868852459017
+without MIT0604,conserved,3,28,0.10714285714285714
+without MIT0604,all other genes,933,16161,0.05773157601633562
