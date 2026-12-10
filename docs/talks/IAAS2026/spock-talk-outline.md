@@ -100,9 +100,7 @@ or Plan→Run from `fig2_process_safeguards`.
 - So: a broad responder, not shown to be stress-specific. An honest answer
   beats a hyped one.
 
-**9. What it caught** (DONE RIGHT). Two items, about 45 s.
-- A coculture table in which 82% of fold changes were negative: excluded as
-  unreadable.
+**9. What it caught** (DONE RIGHT). One item, about 45 s.
 - **The day/night trap.** Visual: two clock faces, treated cells in the dark
   and control cells in daylight at the same moment.
   - Spoken in one sentence: "To test extended darkness, the cells kept in the
@@ -110,7 +108,9 @@ or Plan→Run from `fig2_process_safeguards`.
     comparison mixed 'dark' with 'time of day'."
   - Spock flagged it, the experiment was set aside, and the answer was the
     same with it and without it (p = 0.12 / 0.18).
-- (Left out on purpose: the DNA-damage values attached to the wrong genes.)
+- (Left out on purpose: the DNA-damage values attached to the wrong genes, and
+  the excluded MED4 table with 82% negative fold changes. Osnat: that table
+  reflects a strong phage response, not broken data.)
 
 **10. The twist** (INTEGRATION). Descriptive.
 - The rise comes mainly from the *Prochlorococcus*-specific copies.
