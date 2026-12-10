@@ -117,6 +117,17 @@ DESCRIPTIVE = {"10.1038/ismej.2017.88_nitrogen_stress_ndepleted_pro99_medium_med
 PHOSPHATE = "10.1073/pnas.0601301103_phosphorus_phosphate_starvation_med4_microarray"
 
 
+_LIGHT_PHASE = re.compile(r"[.;]?\s*Light phase at sampling.*$", re.I | re.S)  # with the full stop that ends the arm text
+
+
+def _drop_light_phase(text):
+    """KG 0.1.0-alpha.10 appends 'Light phase at sampling: ...' to arm texts; drop it (to the end of the
+    text) before labels and light levels are built, so both read the arm text as approved (decision R.1 fix)."""
+    if text is None:
+        return None
+    return _LIGHT_PHASE.sub("", str(text))
+
+
 def _strip(text) -> str:
     """Arm text without parentheticals or anything after a colon."""
     t = re.sub(r"\s*\([^)]*\)", "", str(text or "")).split(":")[0]
@@ -130,7 +141,7 @@ def _umol(v, raw="") -> str:
 def detailed_label(r: dict) -> str:
     """Both arms, their light level and which arm is lit (treatment vs control), built from experiments.csv
     columns; experiments outside the light readings keep the short label."""
-    g, tr, ct = r["light_reading_group"], r["treatment_text"], r["control_text"]
+    g, tr, ct = r["light_reading_group"], _drop_light_phase(r["treatment_text"]), _drop_light_phase(r["control_text"])
     T, C, raw = r["light_treatment_umol"], r["light_control_umol"], r["light_intensity_raw"]
     if g == "light_onset":
         m = re.search(r"after\s*(\d+\s*h)\s*dark", r["experimental_context"] or "", re.I)
@@ -205,7 +216,7 @@ def main():
     for e in meta["results"]:
         eid = e["experiment_id"]
         tps = e.get("timepoints") or []
-        light = hs.arm_light_levels(e.get("treatment"), e.get("control"),
+        light = hs.arm_light_levels(_drop_light_phase(e.get("treatment")), _drop_light_phase(e.get("control")),
                                     e.get("light_condition"), e.get("light_intensity"))
         if eid in DESCRIPTIVE:
             test_type = "descriptive"

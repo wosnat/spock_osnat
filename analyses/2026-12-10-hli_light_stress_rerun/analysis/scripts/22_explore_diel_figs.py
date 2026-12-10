@@ -5,9 +5,12 @@ explore_E_cluster_membership.csv (hli memberships), explore_E_derived_metrics.cs
 0 rows), explore_E_de_rows.csv (Zinser 2009 DE rows: 0 rows); plus D clusters (explore_D_gene_clusters.csv) and the
 conservation tiers (conservation.py).
 
-Peak phase: the KG states a phase only in each cluster's temporal_pattern text ("near X hours after onset of dark");
-X is parsed as stated_peak_h. Cluster 1 states "8.3 h in the paper's time scale" (a different scale): kept as text, not
-placed on the axis. No light/dark shading: the KG gives the 14:10 L:D cycle but the stated time origin ("onset of
+Peak phase: the KG states a phase only in each cluster's temporal_pattern text. KG 0.1.0-alpha.10 wording:
+"Mean peak expression at X h ... Table 1 times are clock hours ...: h = 0 is midnight, D h after the onset of dark".
+stated_peak_h keeps the approved unit, hours after onset of dark: (X + D) mod 24, with D read from the same text
+(parse_peak). Every text that states a mean peak must parse (asserted). The approved wording ("near X hours after
+onset of dark"; cluster 1 "8.3 h in the paper's time scale") no longer occurs in the KG and is asserted absent.
+No light/dark shading: the KG gives the 14:10 L:D cycle but the stated time origin ("onset of
 dark") does not agree with the clusters' own day-part labels, so light/dark periods cannot be placed from KG fields.
 
 Writes analysis/data/explore_E_diel_clusters_all.csv (18 clusters), explore_E_hli_diel.csv (23 genes),
@@ -40,6 +43,22 @@ plt.rcParams.update({"font.size": 8, "axes.labelsize": 9, "xtick.labelsize": 8, 
                      "svg.fonttype": "none", "axes.linewidth": 0.6})
 
 
+_PEAK = re.compile(r"Mean peak expression at ([\d.]+) h\b", re.I)
+_ORIGIN = re.compile(r"h\s*=\s*0 is midnight,\s*([\d.]+) h after the onset of dark", re.I)
+
+
+def parse_peak(text: str) -> float:
+    """Hours after onset of dark from the KG alpha.10 cluster wording: (X + D) mod 24, X = stated clock hour,
+    D = the hours from onset of dark to h = 0 as stated in the same text. NaN when no mean peak is stated;
+    raises when a peak is stated without its time origin."""
+    m = _PEAK.search(text or "")
+    if not m:
+        return np.nan
+    o = _ORIGIN.search(text)
+    assert o, f"peak stated without a time origin: {text!r}"
+    return round((float(m.group(1)) + float(o.group(1))) % 24, 6)
+
+
 def rd(n):
     return pd.read_csv(DATA / n, encoding="utf-8", keep_default_na=False, na_values=[""])
 
@@ -48,8 +67,14 @@ def main():
     an = rd("explore_E_cluster_analysis.csv").iloc[0]
     cl = pd.DataFrame(json.loads(an.clusters))
     cl["diel_cluster"] = cl.cluster_id.str.split(":").str[-1].astype(int)
-    cl["stated_peak_h"] = [float(m.group(1)) if isinstance(t, str) and (m := re.search(r"near ([\d.]+) hours after onset of dark", t))
-                           else np.nan for t in cl.temporal_pattern]
+    texts = [t if isinstance(t, str) else "" for t in cl.temporal_pattern]
+    assert not any(re.search(r"hours after onset of dark|paper.s time scale", t) for t in texts), \
+        "approved (KG alpha.9) peak wording found: parse_peak handles the alpha.10 wording only"
+    cl["stated_peak_h"] = [parse_peak(t) for t in texts]
+    n_with_text = sum(bool(_PEAK.search(t)) for t in texts)
+    n_matched = int(cl.stated_peak_h.notna().sum())
+    print(f"diel peaks: texts stating a mean peak {n_with_text}, parsed {n_matched}")
+    assert n_matched == n_with_text, (n_matched, n_with_text)
     cl = cl.sort_values("diel_cluster")
     cl[["diel_cluster", "cluster_id", "name", "member_count", "expression_dynamics", "temporal_pattern", "stated_peak_h",
         "functional_description"]].to_csv(DATA / "explore_E_diel_clusters_all.csv", index=False, encoding="utf-8")
