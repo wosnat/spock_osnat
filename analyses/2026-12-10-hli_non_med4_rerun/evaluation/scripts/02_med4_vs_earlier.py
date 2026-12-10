@@ -115,7 +115,7 @@ C = []
 
 def add(cid, src, section, quote, label, kind, evidence, ev_source, indep, med4=""):
     assert quote in SRC[src], f"quote not found in {src}: {quote[:60]}"
-    C.append(dict(claim_id=cid, claim_verbatim=quote, earlier_file=f"{EARLY}/{src}", earlier_section=section,
+    C.append(dict(claim_id=cid, claim_verbatim=quote, earlier_file=f"{EARLY.as_posix()}/{src}", earlier_section=section,
                   earlier_label=label, claim_kind=kind, evidence_non_med4=evidence, evidence_source=ev_source,
                   evidence_independence=indep, our_med4_reference=med4))
 
@@ -130,7 +130,7 @@ add("E01", "paper.md", "Question",
     "paper.md (Question)", "n/a (design statement)")
 
 add("E02", "paper.md", "Results: The hli genes are the light-onset responders",
-    "In all four light-onset comparisons that could be tested, *hli* genes were strongly over-represented among the induced genes",
+    "In all three light-onset comparisons that could be tested, *hli* genes were strongly over-represented among the induced genes",
     ANALYSIS_LABEL + "; light-onset results seen during planning (Discussion)", "light specificity",
     "No light-onset experiment outside MED4 in the KG (decisions_log step 1). Nearest: NATL2A extended darkness, "
     + u("NATL2A_darkness") + "; hli up per tp " + per_tp("NATL2A_darkness") + "; down per tp " + per_tp("NATL2A_darkness", "down")
@@ -143,10 +143,8 @@ add("E03", "paper.md", "Results: The hli genes are the light-onset responders",
     "None of the ten reference sets was induced at light onset.",
     ANALYSIS_LABEL, "light specificity", "no matching evidence (no non-MED4 light-onset experiment)", "", "n/a")
 
-add("E04", "paper.md", "Results: The hli genes are the light-onset responders",
-    "Adding DCMU to illuminated cells changed few genes, and only three *hli* genes, all of them down.",
-    ANALYSIS_LABEL, "other (redox signal)", "no matching evidence (no non-MED4 DCMU experiment)", "", "n/a",
-    "MED4 DCMU: not testable (1 gene up, 3 down genome-wide) — methods/data/control_med4_light_onset.csv")
+# E04 (DCMU lowers three hli) dropped on the KG alpha.10 rerun: the MED4 rerun paper no longer makes this claim
+# (it says DCMU changed no hli gene).
 
 add("E05", "paper.md", "Results: The hli genes are the light-onset responders",
     "Constant darkness compared with constant light, with or without phage, produced no set-level *hli* change.",
@@ -187,7 +185,7 @@ add("E08", "paper.md", "Results: The same genes respond to several stresses appl
     u("MED4_iron"))
 
 add("E09", "paper.md", "Results: The same genes respond to several stresses applied in the light",
-    "**Nitrogen limitation:** three experiments (p 5 × 10⁻¹² to 8 × 10⁻³);",
+    "**Nitrogen limitation:** three experiments (p 3 × 10⁻¹² to 9 × 10⁻³);",
     ANALYSIS_LABEL, "condition (nitrogen)",
     u("MIT9313_nitrogen") + "; hli up per tp " + per_tp("MIT9313_nitrogen") + ". Marker genes 4 of 7 up.",
     "analysis/data/hli_unit_calls.csv; gene_calls.csv; paper.md (Supplementary Text)",
@@ -195,7 +193,7 @@ add("E09", "paper.md", "Results: The same genes respond to several stresses appl
     u("MED4_nitrogen") + "; " + u("MED4_lowN_axenic") + "; " + u("MED4_lowN_coculture"))
 
 add("E10", "paper.md", "Results: The same genes respond to several stresses applied in the light",
-    "**CO2 limitation:** both testable experiments (corrected p 2 × 10⁻¹⁰ and 5 × 10⁻¹⁰);",
+    "**CO2 limitation:** both testable experiments (corrected p 2 × 10⁻¹⁰ and 4 × 10⁻¹⁰);",
     ANALYSIS_LABEL, "condition (CO2)",
     "no matching evidence for CO2 limitation. Nearest: elevated CO2 (800 ppm), class 'unclear': " + u("MIT9312_elevated_CO2"),
     "analysis/data/hli_unit_calls.csv",
@@ -203,7 +201,7 @@ add("E10", "paper.md", "Results: The same genes respond to several stresses appl
     u("MED4_CO2_limitation"))
 
 add("E11", "paper.md", "Results: The same genes respond to several stresses applied in the light",
-    "**Phage infection:** on the microarray (p 8 × 10⁻¹²).",
+    "**Phage infection:** on the microarray (p 6 × 10⁻¹²).",
     ANALYSIS_LABEL, "condition (phage)",
     "no matching evidence (phage experiments dropped in all strains, decision 4.4)", "decisions_log.md 4.4, 5.17", "n/a",
     "MED4 phage experiments dropped here (decision 5.17)")
@@ -217,7 +215,7 @@ add("E12", "paper.md", "Results: The same genes respond to several stresses appl
     u("MED4_iron_readded"))
 
 add("E13", "paper.md", "Results: The same genes respond to several stresses applied in the light",
-    "They were also induced when urea or cyanate replaced ammonium as the nitrogen source (p 8 × 10⁻¹¹ and 2 × 10⁻¹²).",
+    "They were also induced when urea or cyanate replaced ammonium as the nitrogen source (p 6 × 10⁻¹¹ and 8 × 10⁻¹³).",
     ANALYSIS_LABEL, "breadth of conditions (not-stress)",
     u("MIT9313_N_source") + "; the rise came from urea (nitrite dataset not testable). Without it the stress vs not-stress Fisher test "
     "would give p = 0.028 (computed after the result). " + check_our("Had *hli* not risen with urea, the stress comparison would have given p = 0.028"),

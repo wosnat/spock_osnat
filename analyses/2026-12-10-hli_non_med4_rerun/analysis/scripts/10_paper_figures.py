@@ -773,7 +773,7 @@ axa.legend(handles=[Line2D([], [], marker="o", color=INK, lw=0, ms=6, label=f"{S
            frameon=False, handlelength=0.8, columnspacing=0.5, handletextpad=0.3, borderaxespad=0)
 
 labs = {s: s for s in STRAINS}
-labs[AVG] = "5-strain average"
+labs[AVG] = f"{len(STRAINS)}-strain average"
 labs["MED4"] = "MED4 (reference)"
 for s in STRAINS + [AVG, "MED4"]:
     i = SLOT[s]
@@ -1330,7 +1330,7 @@ for _, r in mk_rows.iterrows():
 
 def mk_label(d):
     if d["unit"] == "MIT0604_DNA_damage":
-        return "MIT0604 · " + ("UV" if "_uv_" in d["exp"] else "mitomycin C") + " (removed)"
+        return "MIT0604 · " + ("UV" if "_uv_" in d["exp"] else "mitomycin C") + (" (removed)" if d["status"].startswith("fail") else "")  # "(removed)" only when the marker check failed
     tag = [v for k_, v in EXP_LABEL.items() if k_ in d["exp"]]
     base = f"{d['org']} · {CONDITION.get(d['unit'], d['unit'])}" if d["unit"] in CONDITION else \
         f"{d['org']} · phosphorus stress"
@@ -1594,17 +1594,21 @@ assert np.isclose(SH_SPEC, w3c_.loc[("Prochlorococcus-specific", "without darkne
 assert np.isclose(SH_CONS, w3c_.loc[("conserved", "without darkness"), "share_up"])
 # the grouping of conditions agrees with the unit calls; urea carries the not-stress rise; ribosomal down only
 # beside nitrogen deprivation among the rises; the MED4 light control passed
-RAISED = ["AS9601_salt", "MIT9313_nitrogen", "MIT9312_plastic", "NATL2A_plastic"]
-NOT_RAISED = ["MIT9313_iron", "MIT9313_phosphorus", "NATL1A_salt"]
+# Units and kinds are derived from the unit calls (KG alpha.10 rerun); the drawn labels are checked against them below.
 cu_ = uc.set_index("unit_id")
-assert all(cu_.loc[u_, "called_up"] for u_ in RAISED + ["MIT9313_N_source"])
-assert not any(cu_.loc[u_, "called_up"] for u_ in NOT_RAISED)
+RAISED = [u_ for u_ in NODARK_STRESS if cu_.loc[u_, "called_up"]]
+NOT_RAISED = [u_ for u_ in NODARK_STRESS if not cu_.loc[u_, "called_up"]]
+assert cu_.loc["MIT9313_N_source", "called_up"]
 assert sorted(RAISED + NOT_RAISED) == NODARK_STRESS
 assert [x["unit_id"] for x in fisher["fragility"]["not_stress_units_called_up"]] == ["MIT9313_N_source"]
 assert "urea" in fisher["fragility"]["not_stress_units_called_up"][0]["experiment_carrying_up"]
 rib_up = ribu[(ribu.family == "target") & ribu.unit_id.isin(RAISED)]
-assert sorted(rib_up[truthy(rib_up.ribosomal_called_down)].unit_id) == ["MIT9313_nitrogen"]
+RIB_DOWN = sorted(rib_up[truthy(rib_up.ribosomal_called_down)].unit_id)  # raised units with ribosomal genes down
 assert verdict == "pass"
+# the planned count (with NATL2A darkness), checked against the decision-rule file (not drawn)
+assert (reading["target"]["n_kinds_up"], reading["target"]["n_kinds_testable_up"]) == \
+    (len(uc[(uc["class"] == "stress") & uc.testable_up & uc.called_up].stress_kind.unique()),
+     len(uc[(uc["class"] == "stress") & uc.testable_up].stress_kind.unique()))
 cons_copies = gs_all[(gs_all.fam == "target") & (gs_all.breadth == "shared")].copies_in_strain
 assert (cons_copies == 1).all()
 n_cons_groups = gs_all[(gs_all.fam == "target") & (gs_all.breadth == "shared")].group_id.nunique()
@@ -1614,7 +1618,9 @@ def pct(x):
     return f"{x * 100:.0f}%" if x >= 0.095 else f"{x * 100:.1f}%"
 
 
-F4_H = 4.70
+_kinds_up_nd = set(uc[uc.unit_id.isin(RAISED)].stress_kind)
+_n_not_boxes = sum(UIDX.loc[u_, "stress_kind"] not in _kinds_up_nd for u_ in NOT_RAISED)
+F4_H = 4.70 + 0.24 * max(0, _n_not_boxes - 2)  # approved height held 2 "did not" boxes; one box height per extra box
 fig = figure(F4_H)
 ax4 = axes_at(fig, 0, 0, W, F4_H)
 ax4.set_xlim(0, W)
@@ -1651,23 +1657,45 @@ y = TOPY - 0.42
 st_nd = uc[uc.unit_id.isin(NODARK_STRESS)]
 KINDS_ALL = sorted(st_nd.stress_kind.unique())
 KINDS_UP = sorted(st_nd[st_nd.called_up].stress_kind.unique())
-assert (len(KINDS_UP), len(KINDS_ALL)) == (3, 5) and KINDS_UP == ["nitrogen", "plastic", "salt"]
+# condition boxes built from the unit calls (KG alpha.10 rerun); drawing order as before: salt, nitrogen, plastic,
+# then any other raised kind
+F4_KIND_ORDER = ["salt", "nitrogen", "plastic"]
+F4_NOT_SHORT = {"NATL1A_salt": "low salinity"}  # short wording kept from the approved figure
+
+
+def f4_raised_label(kind):
+    ku = st_nd[st_nd.stress_kind == kind]
+    up_, not_ = ku[ku.called_up], ku[~ku.called_up]
+    conds = set(up_.unit_id.map(CONDITION))
+    head = conds.pop() if len(conds) == 1 and not len(not_) else kind
+    lab_ = f"{head} · {', '.join(up_.strain)}"
+    if len(not_):
+        lab_ += " up;\n" + "; ".join(f"{r.strain} ({F4_NOT_SHORT.get(r.unit_id, CONDITION[r.unit_id])}) not"
+                                    for r in not_.itertuples())
+    return lab_, len(up_), len(ku), list(up_.unit_id)
+
+
+f4_kinds = sorted(KINDS_UP, key=lambda k: (F4_KIND_ORDER.index(k) if k in F4_KIND_ORDER else 99, k))
 txt(C1X, y, f"Stresses that raised {HLI} ({len(KINDS_UP)} of {len(KINDS_ALL)} kinds)", color=MUTED, va="bottom")
 y -= 0.06
-for lab in ("salt · AS9601 up;\nNATL1A (low salinity) not", "nitrogen deprivation · MIT9313",
-            "plastic leachate · MIT9312, NATL2A"):
+drawn_raised, drawn_rib = [], []
+for kind in f4_kinds:
+    lab, n_up_, n_k_, units_ = f4_raised_label(kind)
+    drawn_raised += units_
     hh_ = BH - 0.04 + (0.17 if "\n" in lab else 0)
     y -= hh_ + 0.04
     box(C1X, y, C1W, hh_, edge=UP, lw=1.2)
     txt(C1X + 0.08, y + hh_ / 2, lab, linespacing=1.05)
-    if lab.startswith("salt"):
-        txt(C1X + C1W - 0.06, y + hh_ / 2, "1 of 2\nstrains", ha="right", color=MUTED, style="italic",
+    if n_k_ > 1 and n_up_ < n_k_:
+        txt(C1X + C1W - 0.06, y + hh_ / 2, f"{n_up_} of {n_k_}\nstrains", ha="right", color=MUTED, style="italic",
             linespacing=1.0)
     rows_c1.append((y + hh_ / 2, "raised"))
-    if lab.startswith("nitrogen"):
+    if any(u_ in RIB_DOWN for u_ in units_):
+        drawn_rib += [u_ for u_ in units_ if u_ in RIB_DOWN]
         y -= 0.30
         txt(C1X + 0.16, y + 0.16, "with slower growth\n(ribosomal genes down)", color=MUTED, style="italic",
             linespacing=1.05)
+assert sorted(drawn_raised) == sorted(RAISED) and sorted(drawn_rib) == RIB_DOWN
 y -= 0.30
 txt(C1X, y, f"Not stress, also raised {HLI}", color=MUTED, va="bottom")
 y -= 0.06 + BH
@@ -1677,7 +1705,14 @@ y_urea = y + (BH - 0.04) / 2  # own dashed arrow (not stress), not merged into t
 y -= 0.30
 txt(C1X, y, "Stresses that did not", color=MUTED, va="bottom")
 y -= 0.06
-for lab in ("iron starvation · MIT9313", "phosphate starvation · MIT9313"):
+# kinds with no raised unit, one box per unit (salt's NATL1A sits in the salt box above)
+NOT_KIND_UNITS = st_nd[~st_nd.called_up & ~st_nd.stress_kind.isin(KINDS_UP)]
+F4_NOT_ORDER = ["MIT9313_iron", "MIT9313_phosphorus"]  # approved order first, then any other unit
+NOT_KIND_UNITS = sorted(NOT_KIND_UNITS.itertuples(), key=lambda r: (F4_NOT_ORDER.index(r.unit_id)
+                                                                     if r.unit_id in F4_NOT_ORDER else 99, r.unit_id))
+assert sorted([r.unit_id for r in NOT_KIND_UNITS] + [u_ for u_ in NOT_RAISED if UIDX.loc[u_, "stress_kind"] in KINDS_UP]) \
+    == sorted(NOT_RAISED)
+for lab in [f"{CONDITION[r.unit_id]} · {r.strain}" for r in NOT_KIND_UNITS]:
     y -= BH
     box(C1X, y, C1W, BH - 0.04, edge=NC, lw=0.9)
     txt(C1X + 0.08, y + (BH - 0.04) / 2, lab, color=MUTED)
@@ -1758,7 +1793,9 @@ txt(0.10, Y_FOOT, "Strains other than MED4; NATL2A extended darkness set aside a
     color=MUTED, va="bottom")
 save_paper_figure(fig, PF / "fig4")  # conceptual summary
 checks.append(f"Fig 4 schematic: Pro-specific {SH_SPEC:.4f}, conserved {SH_CONS:.4f}, genome {SH_GEN:.4f}, "
-              f"p (without darkness) {P_ND:.4f}; conserved groups {n_cons_groups}")
+              f"p (without darkness) {P_ND:.4f}; conserved groups {n_cons_groups}; "
+              f"kinds up {len(KINDS_UP)} of {len(KINDS_ALL)} ({', '.join(f4_kinds)}); raised units {sorted(RAISED)}; "
+              f"not-raised kind boxes {[r.unit_id for r in NOT_KIND_UNITS]}; ribosomal-down {RIB_DOWN}")
 
 for c in checks:
     print("CHECK:", c)

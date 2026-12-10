@@ -1,6 +1,7 @@
 """Review fix 4: what light state the control arm of the NATL2A extended-darkness experiments (coculture and
 axenic) was in at each sampled time point, as the KG states it. Nothing inferred: where the KG text does not
-state the control's light state at a time point, the row says "not stated in KG".
+state the control's light state, the script stops (assert). The KG control text (KG alpha.10) carries a
+"Light phase at sampling: ..." sentence; that sentence, quoted as written, fills control_light_state.
 
 KG calls: list_experiments(experiment_ids=[both], verbose=True, limit=None); list_publications(DOI).
 Every text field of the two experiments and their time points is dumped to qc_natl2a_dark_experiment_fields.json
@@ -12,6 +13,7 @@ Run from the repo root:
   uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/05_natl2a_dark_control_light.py
 """
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -40,8 +42,19 @@ for p in pub["results"]:
 
 # ---------------------------------------------------------------- per time point table (no inference)
 # Fields read: control, design_notes, experiment_name, timepoints[].timepoint / timepoint_hours / growth_phase,
-# data_notes, and the publication abstract/description. None of them states the control arm's light phase
-# at a sampled time point; the only per-arm wording is the axenic data_notes "light library" (quoted, not used).
+# data_notes, and the publication abstract/description. On KG alpha.10 the control field states the control's
+# light phase at sampling in one sentence ("Light phase at sampling: ..."); it is quoted as written, the same text
+# on every time point of the experiment (no per-time-point parsing). The axenic data_notes "light library" wording
+# is still quoted, not used.
+LIGHT_RE = re.compile(r"Light phase at sampling: ([^.]*\.)")
+LIGHT = {}
+for r in le["results"]:
+    m_ = LIGHT_RE.search(r["control"] or "")
+    assert m_, f"no 'Light phase at sampling:' sentence in the KG control text of {r['experiment_id']}"
+    LIGHT[r["experiment_id"]] = "Light phase at sampling: " + m_.group(1)
+assert sorted(LIGHT) == sorted(IDS), LIGHT.keys()
+for k_, v_ in LIGHT.items():
+    print("control_light_state", k_, "->", v_)
 tp = pd.read_csv(OUT / "hli_timepoints.csv", encoding="utf-8")
 SRC = ("list_experiments verbose: control, design_notes, experiment_name, timepoints, data_notes; "
        "list_publications verbose: abstract, description")
@@ -54,7 +67,7 @@ for r in le["results"]:
             "experiment_id": r["experiment_id"], "arm": arm, "timepoint": t["timepoint"],
             "timepoint_hours": t["timepoint_hours"], "growth_phase_field": t["growth_phase"],
             "control_field": r["control"], "design_notes": r["design_notes"],
-            "control_light_state": "not stated in KG", "source_fields_read": SRC,
+            "control_light_state": LIGHT[r["experiment_id"]], "source_fields_read": SRC,
             "related_text_not_used": ("axenic data_notes: '... reads per light library and 0 or 1 in every 40 h dark library'"
                                       if arm == "axenic" else ""),
             "hli_k_up": int(h.loc["up", "k_hli_changed"]), "hli_p_up": float(h.loc["up", "pvalue"]),

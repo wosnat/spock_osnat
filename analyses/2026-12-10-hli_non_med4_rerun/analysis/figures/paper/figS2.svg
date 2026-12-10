@@ -2334,9 +2334,9 @@ z
     <g id="ytick_7">
      <g id="line2d_40"/>
      <g id="text_29">
-      <!-- 5-strain average -->
+      <!-- 6-strain average -->
       <g transform="translate(291.88125 253.239375) scale(0.08 -0.08)">
-       <use xlink:href="#DejaVuSans-35"/>
+       <use xlink:href="#DejaVuSans-36"/>
        <use xlink:href="#DejaVuSans-2d" transform="translate(63.623047 0)"/>
        <use xlink:href="#DejaVuSans-73" transform="translate(99.707031 0)"/>
        <use xlink:href="#DejaVuSans-74" transform="translate(151.806641 0)"/>

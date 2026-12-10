@@ -21,7 +21,6 @@ E05,constant darkness: no change,no change,extended darkness up,can't tell,diffe
 E02,hli rise at light onset,4 of 4,no experiment,can't tell,no light-onset experiment outside MED4,,False
 E25,response to a shift into light,clear,no experiment,can't tell,no light-shift experiment outside MED4,,False
 E03,no reference set at light onset,none induced,no experiment,can't tell,not examined here,,False
-E04,DCMU lowers three hli,3 down,no experiment,can't tell,not examined here,,False
 E10,CO2 limitation raises hli,2 experiments,no experiment,can't tell,only elevated CO2 outside MED4 (hli down),,False
 E11,phage infection raises hli,p 8e-12,no experiment,can't tell,phage experiments not used,,False
 E24,background light not a driver,Fig. 5,not examined,can't tell,not examined here,,False
