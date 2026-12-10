@@ -30,7 +30,7 @@ FIGS = {
     "overview": PG / "figOV_overview.png",
     "kg_questions": PG / "figKG_questions.png",
     "med4_sets": MED4 / "analysis/figures/paper_fig1.png",
-    "med4_timing": MED4 / "analysis/figures/paper_fig4.png",
+    "hli_timecourse": ROOT / "analyses/2026-12-10-weissberg2025_hli_timecourse/figures/fig_hli_up_timecourse.png",
     "nm_summary": NM / "analysis/figures/paper/fig4.png",
     "daynight": HERE / "figs/daynight.png",
     "steglich_fig4": HERE / "figs/steglich2006_fig4.png",
@@ -40,7 +40,6 @@ CROPS = {
     "overview": (0.0, 0.10, 1.0, 1.0),        # drop the figure's own title
     "kg_band": (0.12, 0.06, 0.90, 0.145),     # phytoplankton <-> partner bacterium band
     "med4_sets": (0.0, 0.025, 0.384, 0.385),  # panel a, row labels + hli up/down (below the "a")
-    "med4_timing": (0.0, 0.435, 0.365, 0.885),  # panel d, lowN coculture
     "nm_summary": (0.0, 0.0, 1.0, 0.93),       # drop the footnote line
 }
 
@@ -453,8 +452,7 @@ def body_10(s, i, W, H):
 
 def body_11(s, i, W, H):
     title(s, SLIDES[i]["title"], W)
-    add_fig(s, FIGS["med4_timing"], Inches(0.6), Inches(1.45), Inches(6.6), Inches(5.0),
-            crop=CROPS["med4_timing"], name="fig_timing", blank=[(0.0, 0.0, 0.09, 0.09)])
+    add_fig(s, FIGS["hli_timecourse"], Inches(0.6), Inches(1.4), Inches(6.6), Inches(5.6), name="fig_timing")
     tb(s, Inches(7.6), Inches(1.6), Inches(5.2), Inches(4.4), [
         [("Months-long low-nitrogen coculture with ", {}), ("Alteromonas", I),
          (" (Weissberg et al. 2025)", {"size": 14, "color": MUTED})],

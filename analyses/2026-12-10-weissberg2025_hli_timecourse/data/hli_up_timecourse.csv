@@ -1,0 +1,16 @@
+condition,day,group,n_measured,n_up,pct_up
+axenic,14,Prochlorococcus-only hli,11,10,90.9090909090909
+axenic,14,conserved hli,4,0,0.0
+axenic,14,all genes,1849,551,29.79989183342347
+coculture,18,Prochlorococcus-only hli,11,2,18.181818181818183
+coculture,18,conserved hli,4,0,0.0
+coculture,18,all genes,1849,22,1.1898323418063819
+coculture,31,Prochlorococcus-only hli,11,8,72.72727272727273
+coculture,31,conserved hli,4,0,0.0
+coculture,31,all genes,1849,236,12.76365603028664
+coculture,60,Prochlorococcus-only hli,11,6,54.54545454545454
+coculture,60,conserved hli,4,1,25.0
+coculture,60,all genes,1849,221,11.952406706327745
+coculture,89,Prochlorococcus-only hli,11,2,18.181818181818183
+coculture,89,conserved hli,4,0,0.0
+coculture,89,all genes,1849,172,9.30232558139535

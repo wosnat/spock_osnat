@@ -1,0 +1,3 @@
+# 2.7 MB of raw KG rows; regenerate with scripts/01_extract_hli_up.py
+data/de_rows.csv
+__pycache__/

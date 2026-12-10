@@ -1,0 +1,27 @@
+columns: ['locus_tag', 'gene_name', 'product', 'experiment_id', 'treatment_type', 'timepoint', 'timepoint_hours', 'timepoint_order', 'log2fc', 'padj', 'rank', 'rank_up', 'rank_down', 'expression_status', 'growth_phase', 'control_timing', 'low_signal_reason']
+hli genes absent from both tables: 8
+locus_tag gene_name  breadth             group_id  copies_in_strain
+  PMM0815       hli pro_only cyanorak:CK_00002332               2.0
+  PMM0816       hli pro_only cyanorak:CK_00043616               2.0
+  PMM0817       hli pro_only cyanorak:CK_00002026               3.0
+  PMM0818       hli pro_only cyanorak:CK_00002168               4.0
+  PMM1396       hli pro_only cyanorak:CK_00002332               2.0
+  PMM1397       hli pro_only cyanorak:CK_00043616               2.0
+  PMM1398       hli pro_only cyanorak:CK_00002026               3.0
+  PMM1399       hli pro_only cyanorak:CK_00002168               4.0
+condition  day                    group  n_measured  n_up    pct_up
+   axenic   14 Prochlorococcus-only hli          11    10 90.909091
+   axenic   14            conserved hli           4     0  0.000000
+   axenic   14                all genes        1849   551 29.799892
+coculture   18 Prochlorococcus-only hli          11     2 18.181818
+coculture   18            conserved hli           4     0  0.000000
+coculture   18                all genes        1849    22  1.189832
+coculture   31 Prochlorococcus-only hli          11     8 72.727273
+coculture   31            conserved hli           4     0  0.000000
+coculture   31                all genes        1849   236 12.763656
+coculture   60 Prochlorococcus-only hli          11     6 54.545455
+coculture   60            conserved hli           4     1 25.000000
+coculture   60                all genes        1849   221 11.952407
+coculture   89 Prochlorococcus-only hli          11     2 18.181818
+coculture   89            conserved hli           4     0  0.000000
+coculture   89                all genes        1849   172  9.302326
