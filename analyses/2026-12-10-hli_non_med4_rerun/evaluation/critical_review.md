@@ -71,3 +71,37 @@ A fresh critic checked the new parts against the data, the plan and the decision
 | N6 | Note | Abstract states the MED4 result as fact | **Fixed:** "an earlier, exploratory analysis … suggested" |
 | N7 | Note | Title and Question promise light | **Fixed:** researcher chose title B; Question states that light is only via the MED4 control |
 | N8 | Note | Ribosomal row label | **Fixed:** "description added before the hli results" |
+
+## Frozen rerun delta pass (2026-12-10, KG 0.1.0-alpha.10)
+
+Scope: changes to `paper.md` since f913160 (the approved copy), figures fig1, fig4, figS1, figS2 and figE2, and the new `scripts/12_shares_without_mit0604.py` with its output. Lens: data-integrity + interpretation. The critic checked every changed number against the data files, and all matched. Its other checks:
+- "All other experiments gave the same calls" holds (`hli_unit_calls.csv` f913160 vs HEAD: only MIT0604_DNA_damage changed).
+- "Without MIT0604 the shares equal the earlier ones" holds exactly (37/122, 3/28, 933/16161).
+- The MIT0604 `n_up` == `n_down` == 772 in `fig_nodark_genome_baseline.csv` is a coincidence: genome_unit_cells has 782 up and 777 down; removing the 16 *hli* genes (10 up, 5 down) gives 772/772.
+
+No Blockers. The critic wrote no files (`git status` clean apart from an unrelated Office lock file).
+
+| # | Severity | Finding (critic, condensed verbatim) | Disposition |
+|---|---|---|---|
+| N1 | Concern | "*hli* did not rise under DNA damage" (This version, Abstract, Discussion, Fig. 4) conflicts with 10 of 16 MIT0604 *hli* genes up under mitomycin C (63% vs 43% of all genes, p 0.092, q 0.351); the set was not over-represented, not flat. | **Fixed:** This version, Abstract, Results, Discussion and Fig. 4 caption now say *hli* was not over-represented / did not stand out from other genes. Fig. 4 gets a data-driven note under the DNA-damage box ("most genes changed; hli not over-represented"). |
+| N2 | Concern | New Abstract clause ("being *Prochlorococcus*-specific … marks the genes that respond") and Discussion sentence state the specific-vs-copy-number reading more firmly while the rerun weakens it (MIT0604 5/9 vs 2/4; score difference −0.057); the caveat "although each strain has only a few such genes" was dropped. | **Fixed:** Abstract clause removed; Discussion sentence removed and the caveat restored (approved wording). |
+| N3 | Note | "in each of the six strains, although only narrowly in MIT0604" vs Discussion "about equally": inconsistent; the margin is one gene. | **Fixed:** "in five of the six strains; in MIT0604 the two were about equal (5 of 9 against 2 of 4)". |
+| N4 | Note | Conserved falls 4/32 = 12.5% vs genome 12.3%: "no more often" should be "about as often". | **Fixed.** |
+| N5 | Note | Fig. 4 reading box "(urea; p = 0.24)" implies urea decides the result; without the urea rise p = 0.070. | **Fixed:** label now "(p = 0.24)". |
+| N6 | Note | "About three times as often" uses the genome rate raised by MIT0604; about five times without it. | **Fixed in the Discussion** ("about five times without MIT0604"). Left out of the Abstract, which the cold reader asked to carry fewer numbers; the Fig. 4 caption and the findings table give the without-MIT0604 shares. |
+
+### Cold reader (rerun-rewritten passages)
+
+Read the Abstract, This version, Results, Discussion, Fig. 4 caption and the two new Supplementary paragraphs.
+
+| Point | Disposition |
+|---|---|
+| Abstract last sentence overloaded (four percentages, nested clause) | **Fixed:** split into two sentences (the closing interpretation was later removed per N2). |
+| "Three of six kinds is half; the rule … read fewer than half as …" reads inverted | **Fixed:** rule stated forwards. |
+| Discussion paragraph 3 lists exceptions as a catalogue, no bottom line | **Fixed:** leads with the claim; NATL and MIT0604 as qualifiers. |
+| Supplementary DNA-damage paragraph: "43%" unexplained, no bottom line | **Fixed:** 866 of 2,015 given; closing sentence on what it means. |
+| "This version" reads as a changelog in Methods | **Kept:** same place as in the approved MED4 rerun. |
+| Unknown terms, Discussion paragraph 1 ending on the MED4 exception, references to the earlier MED4 analysis | **Deferred:** present in the approved paper; for the fresh redo. |
+
+### Deferred
+- `med4_claims.csv` evidence strings E14, E26, E29 (and E17 independence, E22 reason) still carry pre-rerun wording. They are not drawn in Fig. S5 and not quoted in the paper, and the kg-coder found no single data file for them. For the fresh redo.
