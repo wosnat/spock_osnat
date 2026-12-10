@@ -19,7 +19,7 @@ Outputs (methods/data/):
   comparison_sets.csv, marker_sets.csv, qc_marker_name_hits.csv,
   qc_oxidative_stress_candidates.csv, qc_oxidative_stress_examples.csv, qc_gene_set_sizes.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/04_gene_sets.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/04_gene_sets.py
 """
 import re
 from pathlib import Path
@@ -27,7 +27,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, gene_details, genes_by_ontology, resolve_gene, to_dataframe
 
-OUT = Path("analyses/2026-12-04-hli_non_med4/methods/data")
+OUT = Path("analyses/2026-12-10-hli_non_med4_rerun/methods/data")
 hli = pd.read_csv(OUT / "hli_set.csv", encoding="utf-8")
 HLI = set(hli["locus_tag"])
 

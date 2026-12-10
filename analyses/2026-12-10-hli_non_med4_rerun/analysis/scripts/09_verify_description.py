@@ -8,7 +8,7 @@
    points from methods/data/testable.csv (testable in either direction), units from testable_units.csv.
 Outputs (analysis/data/): qc_random_cells.csv, qc_hand_scores.csv
 Run from the repo root (after 07):
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/09_verify_description.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/09_verify_description.py
 """
 import sys
 from pathlib import Path
@@ -16,7 +16,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, differential_expression_by_gene
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

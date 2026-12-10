@@ -4,13 +4,13 @@ more than a few genes, and in which strains.
 Annotation only (hli_set.csv from script 04, med4_hli_set.csv from script 09).
 Output: spike/data/og_sizes.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/10_og_sizes.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/10_og_sizes.py
 """
 from pathlib import Path
 
 import pandas as pd
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 TARGET = ["AS9601", "NATL1A", "NATL2A", "MIT9313", "MIT0604", "MIT9312"]
 
 hs = pd.read_csv(D / "hli_set.csv", encoding="utf-8")

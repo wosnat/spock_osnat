@@ -12,7 +12,7 @@ Purpose:
 Inputs: spike/data/hli_groups.csv (01), eggnog_hli_groups.csv (03).
 Outputs (spike/data/): med4_experiments.csv, med4_hli_set.csv, med4_table_qc.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/09_med4_reference.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/09_med4_reference.py
 """
 import re
 from pathlib import Path
@@ -29,7 +29,7 @@ from multiomics_explorer import (
     to_dataframe,
 )
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 ORG = "Prochlorococcus MED4"
 
 # 1. experiments

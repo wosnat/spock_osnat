@@ -4,14 +4,14 @@ Annotation only. Per strain, every gene with PF00504 (and the HliA-D-like PF3121
 cross-tabulated with the hli set (spike/data/hli_set.csv, script 04) and by product.
 Output: spike/data/cab_domain_genes.csv; prints per-strain counts and products.
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/07_cab_domain_specificity.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/07_cab_domain_specificity.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import gene_details, genes_by_ontology, to_dataframe
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 hs = pd.read_csv(D / "hli_set.csv", encoding="utf-8")
 strains = sorted(hs["organism"].unique())
 rows = []

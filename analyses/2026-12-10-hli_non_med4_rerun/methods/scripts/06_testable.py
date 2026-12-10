@@ -14,7 +14,7 @@ Outputs (methods/data/):
   testable_units.csv    one row per unit: testable up / down / either (before marker checks)
   qc_testable_crosscheck.csv  builder counts vs gene_set_enrichment counts
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/06_testable.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/06_testable.py
 """
 import sys
 from pathlib import Path
@@ -22,7 +22,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, de_enrichment_inputs, gene_set_enrichment, list_organisms
 
-M = Path("analyses/2026-12-04-hli_non_med4/methods")
+M = Path("analyses/2026-12-10-hli_non_med4_rerun/methods")
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402
 

@@ -2,7 +2,7 @@
 base64 PNG, inline CSS/JS). Words are labels and definitions; numbers are computed from analysis/data/.
 Style and table helper copied from build_reports.py (not imported: importing it would rebuild test.html).
 Run from the repo root (after 06-09):
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/build_description.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/build_description.py
 """
 import base64
 import io

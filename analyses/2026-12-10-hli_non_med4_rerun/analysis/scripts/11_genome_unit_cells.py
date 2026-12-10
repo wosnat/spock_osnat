@@ -16,7 +16,7 @@ pooled over testable target stress units, and over testable target not-stress un
 KG calls: run_cypher (locus tags per strain), differential_expression_by_gene (all genes, the strain's units).
 Outputs (analysis/data/): genome_unit_cells.csv, og_stress_baseline.csv, qc_11_warnings.txt
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/11_genome_unit_cells.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/11_genome_unit_cells.py
 """
 import sys
 from pathlib import Path
@@ -25,7 +25,7 @@ import pandas as pd
 from multiomics_explorer import GraphConnection, differential_expression_by_gene, run_cypher
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
-A = ROOT / "analyses/2026-12-04-hli_non_med4"
+A = ROOT / "analyses/2026-12-10-hli_non_med4_rerun"
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

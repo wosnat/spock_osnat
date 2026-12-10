@@ -9,7 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
-A = ROOT / "analyses/2026-12-04-hli_non_med4"
+A = ROOT / "analyses/2026-12-10-hli_non_med4_rerun"
 cells = pd.read_csv(A / "analysis/data/gene_unit_cells.csv")
 calls = pd.read_csv(A / "analysis/data/hli_unit_calls.csv")
 stress_units = set(calls[(calls.family == "target") & (calls["class"] == "stress") & (calls.testable_up | calls.testable_down)].unit_id)

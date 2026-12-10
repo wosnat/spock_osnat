@@ -29,7 +29,7 @@ Outputs (methods/data/):
   qc_hli_group_breadth.csv per Cyanorak hli group: organisms with members, by genus
   qc_hli_counts.csv        per strain counts vs proposal.md
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/01_hli_set.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/01_hli_set.py
 """
 import re
 from pathlib import Path
@@ -46,7 +46,7 @@ from multiomics_explorer import (
     to_dataframe,
 )
 
-OUT = Path("analyses/2026-12-04-hli_non_med4/methods/data")
+OUT = Path("analyses/2026-12-10-hli_non_med4_rerun/methods/data")
 LOG = []
 
 

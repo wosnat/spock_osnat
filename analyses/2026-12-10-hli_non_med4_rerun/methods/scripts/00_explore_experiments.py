@@ -3,14 +3,14 @@
 Writes methods/data/qc_experiments_raw.csv: one row per experiment x time point, with
 table_scope, gene counts, significant up/down per time point, caveats, design notes.
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/00_explore_experiments.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/00_explore_experiments.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import GraphConnection, kg_release_info, list_experiments, to_dataframe
 
-OUT = Path("analyses/2026-12-04-hli_non_med4/methods/data")
+OUT = Path("analyses/2026-12-10-hli_non_med4_rerun/methods/data")
 OUT.mkdir(parents=True, exist_ok=True)
 
 with GraphConnection() as conn:

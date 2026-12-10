@@ -14,7 +14,7 @@ import pandas as pd
 from multiomics_explorer import genes_by_boolean_metric, list_derived_metrics, to_dataframe
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
-A = ROOT / "analyses/2026-12-04-hli_non_med4"
+A = ROOT / "analyses/2026-12-10-hli_non_med4_rerun"
 DOI = "10.1128/mSystems.00040-18"
 
 hli = pd.read_csv(A / "spike/data/hli_set.csv", encoding="utf-8")

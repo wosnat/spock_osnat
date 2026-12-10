@@ -3,7 +3,7 @@ Pages are rebuilt from the data, never edited by hand. Words here are labels and
 interpretation belongs to notebook.md (main thread).
 
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/build_reports.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/build_reports.py
 """
 import html
 from pathlib import Path

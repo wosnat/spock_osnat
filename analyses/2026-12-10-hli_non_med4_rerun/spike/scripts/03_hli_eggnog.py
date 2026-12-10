@@ -13,14 +13,14 @@ Outputs (spike/data/):
   eggnog_hli_members.csv    - members in the 15 strains, with known-hli flag
   eggnog_hli_by_strain.csv  - per strain x level: recall / extra / new
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/03_hli_eggnog.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/03_hli_eggnog.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import gene_homologs, genes_by_homolog_group, search_homolog_groups, to_dataframe
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 strains = sorted(pd.read_csv(D / "experiments_by_strain.csv", encoding="utf-8")["organism"].unique())
 NON_CYANORAK = ["Synechococcus PCC 7002", "Synechococcus elongatus PCC 7942", "Synechococcus elongatus UTEX 2973"]
 grp = pd.read_csv(D / "hli_genes_by_strain.csv", encoding="utf-8")

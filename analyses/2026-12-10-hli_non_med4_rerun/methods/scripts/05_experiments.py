@@ -19,14 +19,14 @@ Outputs (methods/data/):
   experiments.csv          one row per experiment
   qc_shared_controls.csv   evidence for every pair the unit rule depends on
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/05_experiments.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/05_experiments.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import GraphConnection, de_enrichment_inputs, list_publications
 
-OUT = Path("analyses/2026-12-04-hli_non_med4/methods/data")
+OUT = Path("analyses/2026-12-10-hli_non_med4_rerun/methods/data")
 raw = pd.read_csv(OUT / "qc_experiments_raw.csv", encoding="utf-8")
 ex = raw.drop_duplicates("experiment_id").set_index("experiment_id")
 

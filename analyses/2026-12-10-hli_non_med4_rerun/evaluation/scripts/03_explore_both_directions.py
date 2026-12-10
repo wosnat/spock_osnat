@@ -12,13 +12,13 @@ Writes evaluation/data/explore_c1_by_unit.csv, explore_c1_summary.csv, explore_c
 explore_c2_genome_breadth_reference.csv, explore_c3_core_accessory.csv, explore_c4_copy_number.csv
 (C5 MED4 rows are in each file under family = MED4).
 Run from repo root:
-  uv run python -X utf8 analyses/2026-12-04-hli_non_med4/evaluation/scripts/03_explore_both_directions.py
+  uv run python -X utf8 analyses/2026-12-10-hli_non_med4_rerun/evaluation/scripts/03_explore_both_directions.py
 """
 from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path("analyses/2026-12-04-hli_non_med4")
+ROOT = Path("analyses/2026-12-10-hli_non_med4_rerun")
 ANA = ROOT / "analysis" / "data"
 OUT = ROOT / "evaluation" / "data"
 KEEP = ["up", "down", "mixed", "not_changed"]

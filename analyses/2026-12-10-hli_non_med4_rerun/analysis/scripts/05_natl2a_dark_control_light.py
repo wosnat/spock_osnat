@@ -9,7 +9,7 @@ point; the matching is printed so the main thread can check it.
 
 Outputs (analysis/data/): qc_natl2a_dark_experiment_fields.json, qc_natl2a_dark_control_light_state.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/05_natl2a_dark_control_light.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/05_natl2a_dark_control_light.py
 """
 import json
 from pathlib import Path
@@ -17,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, list_experiments, list_publications
 
-AN = Path("analyses/2026-12-04-hli_non_med4/analysis")
+AN = Path("analyses/2026-12-10-hli_non_med4_rerun/analysis")
 OUT = AN / "data"
 IDS = ["10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture",
        "10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic"]

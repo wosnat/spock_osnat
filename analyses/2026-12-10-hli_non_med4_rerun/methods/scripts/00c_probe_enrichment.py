@@ -1,7 +1,7 @@
 """Probe de_enrichment_inputs and gene_set_enrichment output shapes on one MIT9313 experiment,
 with the ribosomal-protein set (no hli). Prints only.
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/00c_probe_enrichment.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/00c_probe_enrichment.py
 """
 import inspect
 
@@ -19,7 +19,7 @@ for k in sorted(inp.gene_sets):
     print(k, len(inp.gene_sets[k]), len(inp.background[k]), inp.cluster_metadata[k])
 print("not_found", inp.not_found, "not_matched", inp.not_matched, "no_expression", inp.no_expression)
 
-rib = pd.read_csv("analyses/2026-12-04-hli_non_med4/methods/data/comparison_sets.csv", encoding="utf-8")
+rib = pd.read_csv("analyses/2026-12-10-hli_non_med4_rerun/methods/data/comparison_sets.csv", encoding="utf-8")
 rib = rib[(rib.set_name == "ribosomal_proteins") & (rib.organism == "Prochlorococcus MIT9313")]["locus_tag"].tolist()
 res = gene_set_enrichment(organism="MIT9313", experiment_ids=E, gene_sets={"ribosomal_proteins": rib},
                           include_nonsignificant=True)

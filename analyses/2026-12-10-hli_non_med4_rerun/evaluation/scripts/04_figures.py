@@ -5,7 +5,7 @@ All values from evaluation/data/explore_*.csv (written by 03_explore_both_direct
 Colours: orange #eb6834 = up, blue #2a78d6 = down; the lighter tint of each marks gene-experiment pairs that
 were both up and down (mixed), which count toward both shares; grey = reference.
 Run from repo root:
-  uv run python -X utf8 analyses/2026-12-04-hli_non_med4/evaluation/scripts/04_figures.py
+  uv run python -X utf8 analyses/2026-12-10-hli_non_med4_rerun/evaluation/scripts/04_figures.py
 """
 import sys
 from pathlib import Path
@@ -22,7 +22,7 @@ REPO = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml"
 sys.path.insert(0, str(REPO / "scripts"))
 from paper_fig import figure, axes_at, panel_letter, clean_spines, save_paper_figure  # noqa: E402
 
-ROOT = Path("analyses/2026-12-04-hli_non_med4")
+ROOT = Path("analyses/2026-12-10-hli_non_med4_rerun")
 DATA = ROOT / "evaluation" / "data"
 FIG = ROOT / "evaluation" / "figures"
 

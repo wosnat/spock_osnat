@@ -10,7 +10,7 @@ import pandas as pd
 from scipy.stats import fisher_exact
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
-EV = ROOT / "analyses/2026-12-04-hli_non_med4/evaluation/data"
+EV = ROOT / "analyses/2026-12-10-hli_non_med4_rerun/evaluation/data"
 wd = pd.read_csv(EV / "wd_fisher.csv")
 print(wd.columns.tolist())
 rows = []

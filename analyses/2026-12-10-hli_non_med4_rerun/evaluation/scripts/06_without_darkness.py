@@ -16,7 +16,7 @@
 Outputs: evaluation/data/wd_rule_walk.csv, wd_fisher.csv, wd_ribosomal.csv, wd_group_shares.csv,
   wd_conserved_groups.csv, wd_fig3c_rows.csv, wd_scores_difference.csv, wd_gene_scores.csv
 Run from repo root:
-  uv run python -X utf8 analyses/2026-12-04-hli_non_med4/evaluation/scripts/06_without_darkness.py
+  uv run python -X utf8 analyses/2026-12-10-hli_non_med4_rerun/evaluation/scripts/06_without_darkness.py
 """
 import ast
 import json
@@ -26,7 +26,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import fisher_exact
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 AD, MD, OUT = A / "analysis" / "data", A / "methods" / "data", A / "evaluation" / "data"
 DARK = "NATL2A_darkness"
 DTL = "NATL2A_dark_tolerant_line"

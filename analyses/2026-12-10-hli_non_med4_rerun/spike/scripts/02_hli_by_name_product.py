@@ -8,7 +8,7 @@ Outputs (spike/data/):
   hli_name_product_hits.csv - every text hit with its class
   hli_sources_by_strain.csv - per strain: group-only, text-only, both
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/02_hli_by_name_product.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/02_hli_by_name_product.py
 """
 import re
 from pathlib import Path
@@ -16,7 +16,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import genes_by_function, to_dataframe
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 strains = sorted(pd.read_csv(D / "experiments_by_strain.csv", encoding="utf-8")["organism"].unique())
 group_genes = pd.read_csv(D / "hli_genes_by_strain.csv", encoding="utf-8")
 

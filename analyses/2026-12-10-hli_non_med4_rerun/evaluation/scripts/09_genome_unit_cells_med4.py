@@ -13,7 +13,7 @@ KG calls: run_cypher (MED4 locus tags), differential_expression_by_gene (all gen
 Outputs (evaluation/data/): genome_unit_cells_med4.csv, med4_genome_baseline.csv, med4_genome_kg_calls.csv,
   qc_09_warnings.txt
 Run from the repo root:
-  uv run python -X utf8 analyses/2026-12-04-hli_non_med4/evaluation/scripts/09_genome_unit_cells_med4.py
+  uv run python -X utf8 analyses/2026-12-10-hli_non_med4_rerun/evaluation/scripts/09_genome_unit_cells_med4.py
 """
 import sys
 from pathlib import Path
@@ -22,7 +22,7 @@ import pandas as pd
 from multiomics_explorer import GraphConnection, differential_expression_by_gene, run_cypher
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
-A = ROOT / "analyses/2026-12-04-hli_non_med4"
+A = ROOT / "analyses/2026-12-10-hli_non_med4_rerun"
 M, AN, EV = A / "methods", A / "analysis", A / "evaluation"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

@@ -13,7 +13,7 @@ Writes evaluation/data/literature_comparison.csv  (one row per finding x stateme
        evaluation/data/literature_kg_calls.csv
        evaluation/data/literature_experiment_text_hits.csv
 Run from repo root:
-  uv run python -X utf8 analyses/2026-12-04-hli_non_med4/evaluation/scripts/01_literature.py
+  uv run python -X utf8 analyses/2026-12-10-hli_non_med4_rerun/evaluation/scripts/01_literature.py
 
 Verdicts and their reasons are written by hand below (VERDICTS) after reading the computed columns;
 the evidence columns are computed from the files.
@@ -24,7 +24,7 @@ from pathlib import Path
 import pandas as pd
 import multiomics_explorer as me
 
-ROOT = Path("analyses/2026-12-04-hli_non_med4")
+ROOT = Path("analyses/2026-12-10-hli_non_med4_rerun")
 OUT = ROOT / "evaluation" / "data"
 OUT.mkdir(parents=True, exist_ok=True)
 ANA = ROOT / "analysis" / "data"

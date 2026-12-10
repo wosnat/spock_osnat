@@ -4,7 +4,7 @@ interpretation belongs to notebook.md (main thread). Style and table helper copi
 methods/scripts/build_reports.py (not imported: importing it would rebuild the methods page).
 
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/build_reports.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/build_reports.py
 """
 import html
 import json

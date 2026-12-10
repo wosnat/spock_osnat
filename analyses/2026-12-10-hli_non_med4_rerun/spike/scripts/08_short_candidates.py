@@ -6,14 +6,14 @@ for neighbours in the hli set.
 Inputs: spike/data/hli_set.csv (04), cab_domain_genes.csv (07).
 Output: spike/data/short_candidates.csv, short_candidate_neighbours.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/08_short_candidates.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/08_short_candidates.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import gene_details, gene_homologs, gene_neighbors, to_dataframe
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 hs = pd.read_csv(D / "hli_set.csv", encoding="utf-8")
 cab = pd.read_csv(D / "cab_domain_genes.csv", encoding="utf-8")
 short = hs[(hs["status"] == "candidate") & ~hs["locus_tag"].isin(cab["locus_tag"])].copy()

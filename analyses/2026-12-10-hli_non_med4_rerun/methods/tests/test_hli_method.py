@@ -2,7 +2,7 @@
 field arrives as the string a real CSV yields. Expected values are computed by hand (comments).
 
 Run from the repo root:
-  uv run python -m pytest -q analyses/2026-12-04-hli_non_med4/methods/tests
+  uv run python -m pytest -q analyses/2026-12-10-hli_non_med4_rerun/methods/tests
 """
 import csv
 import io

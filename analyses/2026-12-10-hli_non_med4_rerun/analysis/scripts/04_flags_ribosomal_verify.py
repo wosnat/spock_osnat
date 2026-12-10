@@ -10,7 +10,7 @@ separately written Simes (not hli_method).
 
 Outputs (analysis/data/): hli_up_with_ribosomal.csv, test_table.csv, qc_hand_unit_p.csv
 Run from the repo root (after 03):
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/04_flags_ribosomal_verify.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/04_flags_ribosomal_verify.py
 """
 import sys
 from pathlib import Path
@@ -18,7 +18,7 @@ from pathlib import Path
 import pandas as pd
 from scipy.stats import hypergeom
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

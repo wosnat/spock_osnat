@@ -21,14 +21,14 @@ Outputs (methods/data/):
   qc_hli_overlaps.csv     pairs of hli genes whose coordinates overlap or abut (bp_gap == 0)
   qc_hli_set_vs_spike.csv rebuild vs spike/data/hli_set.csv + med4_hli_set.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/02_hli_blocks.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/02_hli_blocks.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import GraphConnection, gene_neighbors, to_dataframe
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 OUT = A / "methods/data"
 MAX_BETWEEN = 3
 WINDOW = MAX_BETWEEN + 1

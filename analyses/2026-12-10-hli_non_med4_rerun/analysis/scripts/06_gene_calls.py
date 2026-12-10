@@ -18,7 +18,7 @@ hli genes called in that direction equals k_hli_changed.
 Column unit_in_use: False for MIT0604 DNA-damage rows (removed by the marker check) and NATL2A axenic darkness.
 Outputs (analysis/data/): gene_calls.csv, gene_unit_cells.csv, qc_gene_calls_vs_k.csv, qc_06_warnings.txt
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/06_gene_calls.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/06_gene_calls.py
 """
 import sys
 from pathlib import Path
@@ -26,7 +26,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, differential_expression_by_gene
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

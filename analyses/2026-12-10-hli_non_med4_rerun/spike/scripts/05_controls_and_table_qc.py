@@ -17,7 +17,7 @@ Outputs (spike/data/):
   experiment_classes.csv, control_genes.csv, table_qc.csv, table_qc_by_target.csv,
   med4_light_onset_qc.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/05_controls_and_table_qc.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/05_controls_and_table_qc.py
 """
 from pathlib import Path
 
@@ -31,7 +31,7 @@ from multiomics_explorer import (
     to_dataframe,
 )
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 ex = pd.read_csv(D / "experiments_by_strain.csv", encoding="utf-8")
 exps = ex.drop_duplicates("experiment_id")[["organism", "experiment_id", "experiment_name", "treatment_type", "table_scope"]]
 

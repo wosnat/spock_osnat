@@ -5,14 +5,14 @@ genome's? Annotation only; no expression.
 
 Output: spike/data/genome_breadth_by_strain.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/11_genome_breadth.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/11_genome_breadth.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import run_cypher
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 STRAINS = ["AS9601", "NATL1A", "NATL2A", "MIT9313", "MIT0604", "MIT9312", "MED4"]  # MED4 = reference
 
 q = """

@@ -8,14 +8,14 @@ B2  evaluation/data/med4_split_comparison.csv — the earlier responder / quiet 
     evaluation/data/med4_split_crosstab.csv — the cross-tabs in long form.
 No KG calls: files only.
 Run from repo root:
-  uv run python -X utf8 analyses/2026-12-04-hli_non_med4/evaluation/scripts/02_med4_vs_earlier.py
+  uv run python -X utf8 analyses/2026-12-10-hli_non_med4_rerun/evaluation/scripts/02_med4_vs_earlier.py
 """
 from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path("analyses/2026-12-04-hli_non_med4")
-EARLY = Path("analyses/2026-11-16-hli_light_stress")
+ROOT = Path("analyses/2026-12-10-hli_non_med4_rerun")
+EARLY = Path("analyses/2026-12-10-hli_light_stress_rerun")
 ANA = ROOT / "analysis" / "data"
 MET = ROOT / "methods" / "data"
 OUT = ROOT / "evaluation" / "data"

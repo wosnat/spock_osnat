@@ -2,7 +2,7 @@
 
 Annotation only. Prints, writes nothing.
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/03_probe_ontology.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/03_probe_ontology.py
 """
 import pandas as pd
 from multiomics_explorer import GraphConnection, search_ontology

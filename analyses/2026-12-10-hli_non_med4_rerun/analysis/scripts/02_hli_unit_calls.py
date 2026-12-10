@@ -19,7 +19,7 @@ p with one more stress unit up.
 Outputs (analysis/data/): hli_unit_calls.csv, hli_kind_calls.csv, prediction1_reading.json,
   prediction1_steps.csv, hli_strain_summary.csv, qc_testable_units_check.csv
 Run from the repo root (after 01):
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/02_hli_unit_calls.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/02_hli_unit_calls.py
 """
 import json
 import sys
@@ -28,7 +28,7 @@ from pathlib import Path
 import pandas as pd
 from scipy.stats import fisher_exact
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

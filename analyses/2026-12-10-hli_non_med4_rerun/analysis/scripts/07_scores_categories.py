@@ -23,7 +23,7 @@ Outputs (analysis/data/): gene_scores.csv, breadth_difference.csv, gene_categori
   qc_gene_scores_per_unit.csv, qc_genome_scores.csv, qc_genome_group_breadth.csv, qc_genome_label_counts.csv,
   qc_07_warnings.txt
 Run from the repo root (after 06):
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/07_scores_categories.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/07_scores_categories.py
 """
 import sys
 from pathlib import Path
@@ -32,7 +32,7 @@ import pandas as pd
 from multiomics_explorer import (GraphConnection, differential_expression_by_gene, gene_homologs,
                                  genes_by_homolog_group, run_cypher, to_dataframe)
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

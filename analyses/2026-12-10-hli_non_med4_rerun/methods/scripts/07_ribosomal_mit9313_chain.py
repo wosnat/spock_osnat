@@ -8,7 +8,7 @@ experiments (unit p; this unit has one experiment). An independent check recompu
 the row's counts with scipy's hypergeometric (hli_method.hypergeom_upper).
 Output: methods/data/qc_ribosomal_mit9313_nitrogen_chain.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/07_ribosomal_mit9313_chain.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/07_ribosomal_mit9313_chain.py
 """
 import sys
 from pathlib import Path
@@ -17,7 +17,7 @@ import numpy as np
 import pandas as pd
 from multiomics_explorer import gene_set_enrichment
 
-M = Path("analyses/2026-12-04-hli_non_med4/methods")
+M = Path("analyses/2026-12-10-hli_non_med4_rerun/methods")
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402
 

@@ -17,7 +17,7 @@ fill carry identity, in ink. Fig. 3c: sequential violet (matplotlib Purples, fro
 is still a visible light violet; every dot outlined in ink).
 
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/10_paper_figures.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/10_paper_figures.py
 """
 import json
 import math
@@ -39,7 +39,7 @@ ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml"
 sys.path.insert(0, str(ROOT / "scripts"))
 from paper_fig import PAGE_W, figure, axes_at, panel_letter, clean_spines, save_paper_figure  # noqa: E402
 
-A = ROOT / "analyses/2026-12-04-hli_non_med4"
+A = ROOT / "analyses/2026-12-10-hli_non_med4_rerun"
 D, MD = A / "analysis/data", A / "methods/data"
 PF = A / "analysis/figures/paper"
 PF.mkdir(parents=True, exist_ok=True)

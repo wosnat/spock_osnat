@@ -16,7 +16,7 @@ Outputs (analysis/data/):
   qc_de_inputs.json        changed genes (and all-genes table backgrounds) per cluster
   qc_01_warnings.txt       every warnings line the KG calls returned
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/01_hli_timepoints.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/01_hli_timepoints.py
 """
 import json
 import sys
@@ -25,7 +25,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, de_enrichment_inputs, gene_set_enrichment
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

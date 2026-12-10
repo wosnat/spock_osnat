@@ -30,7 +30,7 @@ Outputs (analysis/data/): sensitivity_checks.csv, qc_sens_a_array_universe.csv, 
   qc_sens_c_kindb.csv, qc_sens_d_identical_copies.csv, qc_sens_d_timepoints.csv, qc_sens_e_axenic.csv,
   qc_03_warnings.txt
 Run from the repo root (after 02):
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/03_sensitivity.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/03_sensitivity.py
 """
 import json
 import sys
@@ -39,7 +39,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, gene_aa_sequence, gene_set_enrichment
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402

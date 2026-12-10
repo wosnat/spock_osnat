@@ -1,7 +1,7 @@
 """Probe differential_expression_by_gene row fields on two MIT0604 DNA-repair markers (control genes).
 Prints only.
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/00d_probe_de_rows.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/00d_probe_de_rows.py
 """
 from multiomics_explorer import differential_expression_by_gene
 

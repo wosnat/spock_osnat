@@ -18,14 +18,14 @@ Outputs (spike/data/):
   hli_group_breadth.csv    - per Cyanorak hli group: organism counts by genus
   hli_breadth_by_strain.csv- per strain: genes per breadth label, candidates
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/04_hli_groups_and_candidates.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/04_hli_groups_and_candidates.py
 """
 from pathlib import Path
 
 import pandas as pd
 from multiomics_explorer import gene_details, gene_ontology_terms, genes_by_homolog_group, to_dataframe
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 grp = pd.read_csv(D / "hli_genes_by_strain.csv", encoding="utf-8")
 txt = pd.read_csv(D / "hli_name_product_hits.csv", encoding="utf-8")
 egg = pd.read_csv(D / "eggnog_hli_members.csv", encoding="utf-8")

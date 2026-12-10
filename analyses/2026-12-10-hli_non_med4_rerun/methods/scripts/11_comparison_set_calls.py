@@ -16,7 +16,7 @@ in n_no_tool_row.
 Outputs (methods/data/): comparison_set_calls.csv, comparison_set_timepoints.csv,
   qc_ribosomal_negative_control.csv
 Run from the repo root (after 09_marker_checks.py):
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/11_comparison_set_calls.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/11_comparison_set_calls.py
 """
 import sys
 from pathlib import Path
@@ -24,7 +24,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import GraphConnection, gene_set_enrichment
 
-M = Path("analyses/2026-12-04-hli_non_med4/methods")
+M = Path("analyses/2026-12-10-hli_non_med4_rerun/methods")
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402
 

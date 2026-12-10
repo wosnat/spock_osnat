@@ -7,14 +7,14 @@ Outputs: spike/data/qc_summary_by_experiment.csv (printed too) and
 No fold-change values are read; marker presence in a significant-only table is
 control data (it is a marker's result, not hli's).
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/06_summarise_qc.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/06_summarise_qc.py
 """
 import ast
 from pathlib import Path
 
 import pandas as pd
 
-D = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+D = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 q = pd.read_csv(D / "table_qc.csv", encoding="utf-8")
 c = pd.read_csv(D / "experiment_classes.csv", encoding="utf-8")
 cg = pd.read_csv(D / "control_genes.csv", encoding="utf-8")

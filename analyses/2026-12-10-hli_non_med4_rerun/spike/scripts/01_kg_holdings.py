@@ -9,7 +9,7 @@ Outputs (spike/data/):
   hli_genes_by_strain.csv - one row per (locus_tag, group)
   experiments_by_strain.csv - one row per transcriptome experiment x time point
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/spike/scripts/01_kg_holdings.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/spike/scripts/01_kg_holdings.py
 """
 from pathlib import Path
 
@@ -21,7 +21,7 @@ from multiomics_explorer import (
     to_dataframe,
 )
 
-OUT = Path("analyses/2026-12-04-hli_non_med4/spike/data")
+OUT = Path("analyses/2026-12-10-hli_non_med4_rerun/spike/data")
 OUT.mkdir(parents=True, exist_ok=True)
 
 # 1. hli groups: curated Cyanorak, product mentions high light inducible protein

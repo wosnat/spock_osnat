@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").exists())
-EV = ROOT / "analyses/2026-12-04-hli_non_med4/evaluation/data"
+EV = ROOT / "analyses/2026-12-10-hli_non_med4_rerun/evaluation/data"
 
 ROWS = [
     # claim_id, short_claim, med4_short, non_med4_short, verdict, reason_short, independence_short, show

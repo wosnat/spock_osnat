@@ -2,13 +2,13 @@
 genes). The hli set diff is written by 02_hli_blocks.py (qc_hli_set_vs_spike.csv).
 Output: methods/data/qc_diff_vs_spike.csv
 Run from the repo root:
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/08_diff_vs_spike.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/08_diff_vs_spike.py
 """
 from pathlib import Path
 
 import pandas as pd
 
-A = Path("analyses/2026-12-04-hli_non_med4")
+A = Path("analyses/2026-12-10-hli_non_med4_rerun")
 D = A / "methods/data"
 S = A / "spike/data"
 rows = []

@@ -10,7 +10,7 @@ and reported beside, outside the BH and the verdict.
 Note: the call's p_adjust (tool BH across the 6 tables) is not used; only raw p enters.
 Output: methods/data/control_med4_light_onset.csv
 Run from the repo root (after 09_marker_checks.py):
-  uv run python analyses/2026-12-04-hli_non_med4/methods/scripts/10_med4_light_onset.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/methods/scripts/10_med4_light_onset.py
 """
 import sys
 from pathlib import Path
@@ -18,7 +18,7 @@ from pathlib import Path
 import pandas as pd
 from multiomics_explorer import gene_set_enrichment
 
-M = Path("analyses/2026-12-04-hli_non_med4/methods")
+M = Path("analyses/2026-12-10-hli_non_med4_rerun/methods")
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402
 

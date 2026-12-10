@@ -5,7 +5,7 @@ Pulls:
   - discussed_by_publication(all DOIs, verbose=True, limit=None): every discusses edge with evidence quote.
 Writes evaluation/data/lit_raw_publications.csv, lit_raw_discusses_hli.csv, lit_raw_kg_calls.csv.
 Run from repo root:
-  uv run python -X utf8 analyses/2026-12-04-hli_non_med4/evaluation/scripts/00_probe_literature.py
+  uv run python -X utf8 analyses/2026-12-10-hli_non_med4_rerun/evaluation/scripts/00_probe_literature.py
 """
 import re
 from pathlib import Path
@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 import multiomics_explorer as me
 
-ROOT = Path("analyses/2026-12-04-hli_non_med4")
+ROOT = Path("analyses/2026-12-10-hli_non_med4_rerun")
 OUT = ROOT / "evaluation" / "data"
 OUT.mkdir(parents=True, exist_ok=True)
 HLI_RE = re.compile(r"\bhli|high[\s-]*light[\s-]*induc|\bHLIP|\bscp[A-E]\b|small CAB", re.IGNORECASE)

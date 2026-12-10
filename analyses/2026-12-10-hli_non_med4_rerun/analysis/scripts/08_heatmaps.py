@@ -21,7 +21,7 @@ Figures (analysis/figures/):
   heatmap_small_groups.png/.svg      the smaller groups and the ungrouped hli genes, one panel
 Also analysis/data/heatmap_columns.csv (column order and membership) and qc_heatmap_groups.csv.
 Run from the repo root (after 06):
-  uv run python analyses/2026-12-04-hli_non_med4/analysis/scripts/08_heatmaps.py
+  uv run python analyses/2026-12-10-hli_non_med4_rerun/analysis/scripts/08_heatmaps.py
 """
 import re
 import sys
@@ -37,7 +37,7 @@ ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml"
 sys.path.insert(0, str(ROOT / "scripts"))
 from paper_fig import PAGE_W, figure, save_paper_figure  # noqa: E402
 
-A = ROOT / "analyses/2026-12-04-hli_non_med4"
+A = ROOT / "analyses/2026-12-10-hli_non_med4_rerun"
 M, AN = A / "methods", A / "analysis"
 sys.path.insert(0, str(M))
 import hli_method as hm  # noqa: E402
