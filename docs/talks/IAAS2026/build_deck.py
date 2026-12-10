@@ -29,9 +29,9 @@ PG = ROOT / "docs/paper graphics"
 FIGS = {
     "overview": PG / "figOV_overview.png",
     "kg_questions": PG / "figKG_questions.png",
-    "med4_sets": MED4 / "analysis/figures/paper_fig1.png",
+    "hli_rows_med4": ROOT / "analyses/2026-12-10-weissberg2025_hli_timecourse/figures/slides/hli_rows_med4.png",
+    "hli_rows_all": ROOT / "analyses/2026-12-10-weissberg2025_hli_timecourse/figures/slides/hli_rows_all.png",
     "hli_timecourse": ROOT / "analyses/2026-12-10-weissberg2025_hli_timecourse/figures/fig_hli_up_timecourse.png",
-    "nm_summary": NM / "analysis/figures/paper/fig4.png",
     "daynight": HERE / "figs/daynight.png",
     "steglich_fig4": HERE / "figs/steglich2006_fig4.png",
 }
@@ -39,8 +39,6 @@ FIGS = {
 CROPS = {
     "overview": (0.0, 0.10, 1.0, 1.0),        # drop the figure's own title
     "kg_band": (0.12, 0.06, 0.90, 0.145),     # phytoplankton <-> partner bacterium band
-    "med4_sets": (0.0, 0.025, 0.384, 0.385),  # panel a, row labels + hli up/down (below the "a")
-    "nm_summary": (0.0, 0.0, 1.0, 0.93),       # drop the footnote line
 }
 
 NUMBERS = {
@@ -367,17 +365,15 @@ def body_5(s, i, W, H):
 
 def body_6(s, i, W, H):
     title(s, SLIDES[i]["title"], W)
-    add_fig(s, FIGS["med4_sets"], Inches(0.6), Inches(1.45), Inches(6.4), Inches(5.0),
-            crop=CROPS["med4_sets"], name="fig_med4")
-    stat(s, Inches(7.5), Inches(1.6), Inches(2.5), N["med4_comparisons"], "comparisons", color=HET)
-    stat(s, Inches(10.0), Inches(1.6), Inches(2.5), N["med4_papers"], "papers", color=HET)
-    tb(s, Inches(7.5), Inches(3.2), Inches(5.3), Inches(2.6), [
+    # same canvas as slide 8 (MED4 column only), so slide 6 -> 8 reads as a build; text sits in the empty half
+    add_fig(s, FIGS["hli_rows_med4"], Inches(0.6), Inches(1.35), Inches(12.1), Inches(5.7), name="fig_med4")
+    tb(s, Inches(7.5), Inches(2.0), Inches(5.3), Inches(3.0), [
         [("Up with light onset — as expected", {})],
         [("Also up under ", {}), ("CO₂ limitation", {"bold": True}), (", ", {}),
          ("nitrogen starvation", {"bold": True}), (", iron", {})],
         [("A first, exploratory look", {"italic": True, "color": MUTED})],
     ], size=20, after=14)
-    label(s, Inches(7.5), Inches(5.95), "exploratory", "label_exploratory")
+    label(s, Inches(7.5), Inches(5.3), "exploratory", "label_exploratory")
 
 
 def chevrons(s, steps, x, y, w, h, fill, color):
@@ -410,8 +406,7 @@ def body_7(s, i, W, H):
 
 def body_8(s, i, W, H):
     title(s, SLIDES[i]["title"], W)
-    add_fig(s, FIGS["nm_summary"], Inches(0.6), Inches(1.4), Inches(12.1), Inches(5.4), name="fig_summary",
-            crop=CROPS["nm_summary"])
+    add_fig(s, FIGS["hli_rows_all"], Inches(0.6), Inches(1.35), Inches(12.1), Inches(5.7), name="fig_summary")
 
 
 def body_9(s, i, W, H):
