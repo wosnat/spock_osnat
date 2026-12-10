@@ -85,7 +85,7 @@ def test_descriptive_labels(deck):
 def test_left_out_items_absent(deck):
     text = " ".join(sh.text_frame.text for s in deck.slides for sh in s.shapes if sh.has_text_frame)
     notes = " ".join(s.notes_slide.notes_text_frame.text for s in deck.slides)
-    for banned in ("82%", "wrong genes", "DNA damage", "DNA-damage"):
+    for banned in ("82%", "wrong genes", "attached to the wrong"):
         assert banned not in text + notes, banned
 
 

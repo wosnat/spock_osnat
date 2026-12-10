@@ -21,10 +21,10 @@ ROOT = HERE.parents[2]
 OUT = HERE / "spock_IAAS2026.pptx"
 
 # Slides 6-11 carry a "check after re-run" tag until the hli numbers are re-checked.
-PENDING_RERUN = True
+PENDING_RERUN = False
 
-MED4 = ROOT / "analyses/2026-11-16-hli_light_stress"
-NM = ROOT / "analyses/2026-12-04-hli_non_med4"
+MED4 = ROOT / "analyses/2026-12-10-hli_light_stress_rerun"
+NM = ROOT / "analyses/2026-12-10-hli_non_med4_rerun"
 PG = ROOT / "docs/paper graphics"
 FIGS = {
     "overview": PG / "figOV_overview.png",
@@ -49,13 +49,13 @@ NUMBERS = {
     "kg_version": "0.1.0-alpha.10",
     "kg_papers": "60", "kg_experiments": "340", "kg_organisms": "128", "kg_genes": "330,531",
     "kg_expression": "359,582", "kg_coculture_papers": "14", "kg_alteromonas_papers": "13",
-    # analyses/2026-11-16-hli_light_stress/paper.md (Question, Methods)
+    # analyses/2026-12-10-hli_light_stress_rerun/paper.md (Question, Methods) — KG alpha.10 re-run
     "med4_comparisons": "27", "med4_papers": "10", "med4_hli": "23",
-    # analyses/2026-12-04-hli_non_med4/paper.md (Abstract, Background)
+    # analyses/2026-12-10-hli_non_med4_rerun/paper.md (Abstract, Background) — KG alpha.10 re-run
     "nm_strains": "6", "hli_min": "9", "hli_max": "41",
-    "share_pro_specific": "30%", "share_conserved": "11%", "share_other": "5.8%",
-    "p_with_dark": "0.12", "p_without_dark": "0.18",
-    # analyses/2026-11-16-hli_light_stress/paper.md (timing; Methods, 2025 coculture)
+    "share_pro_specific": "33%", "share_conserved": "16%", "share_other": "11%",
+    "p_with_dark": "0.17", "p_without_dark": "0.24",
+    # analyses/2026-12-10-hli_light_stress_rerun/paper.md (timing; Methods, 2025 coculture)
     "cocult_peak_day": "31", "cocult_decline_day": "89",
     "axenic_dying_day": "11",  # paper.md Methods: axenic MED4 lost viability around day 11
 }
@@ -107,11 +107,12 @@ SLIDES = [
     dict(title="Act 2 — the real test", badge="DONE RIGHT", pending=True, notes=(
         f"Six other strains. Before looking at any hli result, the prediction, the controls and the decision "
         "rule were written down and frozen. Positive control: the method must find the known light response "
-        "in MED4 - it did. Where marker genes exist (nitrogen, iron, phosphate) they confirm the cells were "
-        "stressed; salt and plastic leachate have none. Only then did we look.")),
+        "in MED4 - it did. Where marker genes exist (nitrogen, iron, phosphate, DNA repair) they confirm the "
+        "cells were stressed; salt and plastic leachate have none. Only then did we look.")),
     dict(title="Broad responder, not (yet) a stress sensor", badge="DONE RIGHT", pending=True, notes=(
         "As a set, hli rose under salt (in one of two strains), nitrogen deprivation and plastic leachate - "
-        "not under iron or phosphate starvation. It also rose on urea, classed in advance as not a stress, and stress versus "
+        "not under iron or phosphate starvation, and under DNA damage it did not stand out, because most genes "
+        "changed. It also rose on urea, classed in advance as not a stress, and stress versus "
         f"not-stress was not significant (p = {N['p_without_dark']}). So: a broad responder, not shown to be "
         "stress-specific. An honest answer beats a hyped one.")),
     dict(title="Caught: the day/night trap", badge="DONE RIGHT", pending=True, notes=(
@@ -404,7 +405,7 @@ def body_7(s, i, W, H):
          [[("The method must find the known light response in MED4 — ", {}), ("it did", {"bold": True})]],
          fill=PRO_L, head_color=PRO, size=20)
     card(s, Inches(6.8), Inches(3.9), Inches(5.9), Inches(2.5), "Stress markers ✓",
-         [[("Where marker genes exist (N, Fe, P), they confirm the cells were stressed", {})]],
+         [[("Where marker genes exist (N, Fe, P, DNA repair), they confirm the cells were stressed", {})]],
          fill=PRO_L, head_color=PRO, size=20)
 
 
@@ -430,12 +431,14 @@ def body_10(s, i, W, H):
     title(s, [("The ", {}), ("Prochlorococcus", I), ("-specific copies carry it", {})], W)
     tb(s, Inches(0.6), Inches(1.5), Inches(12), Inches(0.5),
        "Share of stress cases in which a gene rose", size=20, color=MUTED)
-    rows = [(f"{N['share_pro_specific']}", [[("Prochlorococcus", I), ("-specific ", {}), ("hli", I)]], UP, 0.30),
+    rows = [(f"{N['share_pro_specific']}", [[("Prochlorococcus", I), ("-specific ", {}), ("hli", I)]], UP),
             (f"{N['share_conserved']}", [[("4 ", {}), ("hli", I), (" shared with ", {}), ("Synechococcus", I)]],
-             RGBColor(0xE8, 0xA8, 0x72), 0.11),
-            (f"{N['share_other']}", "all other genes", RGBColor(0x9A, 0xA1, 0xA8), 0.058)]
+             RGBColor(0xE8, 0xA8, 0x72)),
+            (f"{N['share_other']}", "all other genes", RGBColor(0x9A, 0xA1, 0xA8))]
+    top = max(float(r[0].rstrip("%")) for r in rows)
     full = Inches(7.5)
-    for k, (v, lab, col, frac) in enumerate(rows):
+    for k, (v, lab, col) in enumerate(rows):
+        frac = float(v.rstrip("%")) / top * 0.30
         y = Inches(2.3 + k * 1.3)
         tb(s, Inches(0.6), y, Inches(4.0), Inches(0.9), lab, size=20, anchor=MSO_ANCHOR.MIDDLE, after=0)
         box(s, Inches(4.7), y + Inches(0.15), full, Inches(0.6), PANEL, shape=MSO_SHAPE.RECTANGLE)
