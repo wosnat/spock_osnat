@@ -261,6 +261,7 @@ The KG holds 123 organisms. In these 14 groups the organism counts reach at most
   - The single-copy C2 genes are spread over 6 diel clusters (stated phases 12.5–22.4 h).
   - In each twin pair exactly one member is clustered, consistent with one shared array signal.
   - The KG's phase origin ("h after onset of dark") contradicts the clusters' own day-part labels, so phases are not placed on a light/dark axis.
+  - *Superseded by the frozen rerun (2026-12-10, KG 0.1.0-alpha.10):* the KG now states each peak in clock hours (midnight = 4 h after dark onset). The values above were clock hours, so every stated phase moves by +4 h after dark onset (cluster 8, PMM1384/PMM1385: 21.0 → 1.0 h; the C2 range is now 16.5–2.4 h), 7 more clusters gain a stated peak, and the contradiction with the day-part labels is gone. Per-cluster values: `data/qc_diel_peaks_vs_approved.csv`. The paper does not use these peaks.
 - **Reading (exploratory, weak):** the stress-responsive multi-copy genes share one diel pattern; the single-copy genes have diverse diel timing. The phase of the shared C4 pattern is not stated in the KG.
 - **Pandhal 2007 iTRAQ** (HL 100 / ML 60 vs LL 20 µE; acclimated; ~179 proteins): no hli protein quantified. Fewer than 10 significant proteins per direction, so no test was run. This check cannot inform question 1.
 

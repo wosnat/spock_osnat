@@ -33,3 +33,31 @@ No Blocker. V1–V11 and V14 confirmed in the text; spot-checks held except one 
 | W4 | Note | Thompson 2016 reading partial (uninfected: no change). | **Fixed:** "Agrees for infected cells; no change detected in uninfected cells". |
 | W5 | Note | PMM0689 "as strong as induced genes" too broad. | **Fixed:** magnitudes per light. |
 | W6 | Note | 55 µmol called "dim". | **Fixed:** "dim (13) or moderate (55)". |
+
+## Frozen rerun delta pass (2026-12-10, KG 0.1.0-alpha.10)
+
+Scope: changes to `paper.md` since 2812093 and the files they rest on; the four script edits. Lens: data-integrity + interpretation. Critic checked ~40 changed numbers against the data files; all matched. No Blockers. The critic wrote no files.
+
+| # | Severity | Finding (critic, condensed verbatim) | Disposition |
+|---|---|---|---|
+| R1 | Concern | "This version" understates the change: calls also changed in blue and both white lights (PMM1384, PMM1385 ns → up), PMM1482 gained rows (blue ns → up), and the blue-light photosystem I call went down → neither; "all other experiments gave the same calls" holds only outside Steglich. | **Fixed:** paragraph now says calls changed in every light-onset comparison except green, lists PMM1482, and the blue-light PSI change. |
+| R2 | Concern | "Read the same information as before" is wrong for the diel peaks: all 9 approved peaks move +4.0 h (`qc_diel_peaks_vs_approved.csv`, `delta_h`), 7 clusters newly gain a peak; `analysis/notebook.md` still gives the old values. Also Coculture HOT1A3 2016 light 10 → 27 µmol (dropped, A.8). | **Fixed:** paragraph says peaks move by 4 h and no paper result uses them; superseded note added to `analysis/notebook.md`. The coculture light change affects no result (A.8); recorded here. |
+| R3 | Concern | Thompson 2016 row: "PMM0689 (hli22) unchanged", but `hli_gene_calls.csv` has PMM0689 down in Phage lysate (dark) at 2.5 h (−1.16) and 4.5 h (−1.29), fitting "Diminished transcripts included hli22". | **Fixed:** row reports the dark-lysate decreases; reading "agrees … and for the decrease of hli22". |
+| R4 | Concern | Steglich light-onset row reads "Consistent (same data)", but the quoted sentences name gene groups, not induction; in red only 2 of the 8 own-signal genes are up (others log2fc 1.14–1.68, ns). | **Fixed:** row states the earlier release's "induced in all colours except green", gives the red-light result, reading "Agrees for blue and white; for red, the table's own marks support only 2 of the 8". |
+| R5 | Note | The operon sentence maps to 3 genes; the three sentences link 11 genes, PMM1397 via the separate hli8 sentence. | **Fixed:** "maps these to 11 MED4 genes, and PMM1397 (hli8) through a separate sentence". |
+| R6 | Note | hli8 red log2fc 1.14 is above the 2-fold cut; it fails on FDR, not fold change. | **Fixed:** "a 2.2-fold change the table does not mark at its FDR". |
+| R7 | Note | Tolonen: at 24 h PMM0690 is higher than PMM1390 (2.87 vs 2.64). | **Fixed:** 24 h ranking added. |
+| R8 | Note | Lindell: the phage table is up-only, so "unchanged" should be "not induced". | **Fixed.** |
+| R9 | Note | "The other six are quiet throughout": each now has `n_up` = 1 (`explore_D5_conservation.csv`). | **Fixed:** "were up in at most one call each". |
+| R10 | Note | Johnson 2026 statement is about the HLI iModulon, attached to a KEGG pathway, not hli genes. | **Fixed:** "(for one study, about an *hli*-named regulon)". |
+| R11 | Note | Bagby handling honest; "as recorded in the earlier knowledge-graph release" can't be checked against the current release; citing the paper's page would be stronger. | **Deferred:** the KG no longer holds the sentence and Rule 1 keeps us off the paper itself; the wording states the source. Researcher may choose to cite the page. |
+
+### Cold reader (same pass)
+
+| Point | Disposition |
+|---|---|
+| "This version" doesn't say whether conclusions changed; one sentence packs four changes; script-wording parenthesis opaque | **Fixed:** opens with "The conclusions are unchanged…"; split into short sentences; script detail reduced to one plain sentence. |
+| Steglich "modest to minor" row: real disagreement or mapping problem left unresolved | **Kept as is:** the KG cannot say which; the row says both and notes the rows are new in this release. |
+| "Consistent (same data)" circular | **Fixed:** "re-reads the source's own arrays". |
+| DCMU / darkness paragraph has no closing sentence | **Fixed:** closing sentence added, pointing to the Discussion. |
+| Terms (DCMU, responders, quiet genes, reference sets) | **Not changed:** each is defined earlier in Methods or Results; the reader read excerpts only. |
