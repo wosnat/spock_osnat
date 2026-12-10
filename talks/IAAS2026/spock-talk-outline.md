@@ -1,4 +1,4 @@
-# Talk outline — Israel Marine Science Conference, Dec 2026
+# Talk outline — IAAS 2026, Dec 2026
 
 **Title:** SPOCK: Literature-grounded AI research assistance, tested on
 *Prochlorococcus*–*Alteromonas* interactions
