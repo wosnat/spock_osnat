@@ -135,7 +135,7 @@ PMM0818,hli,target,,hli,high light inducible protein
 PMM1118,hli,target,,hli,high light inducible protein
 PMM1128,hli,target,,hli15,high light inducible protein
 PMM1135,hli,target,,hli,high light inducible protein
-PMM1317,hli,target,,hli6,high light inducible protein
+PMM1317,hli,target,,hli13,high light inducible protein
 PMM1384,hli,target,,hli,high light inducible protein
 PMM1385,hli,target,,hli,high light inducible protein
 PMM1390,hli,target,,hli,high light inducible protein
@@ -163,7 +163,7 @@ PMM1384,hli_group:cyanorak:CK_00002168,target_group,,hli,high light inducible pr
 PMM1399,hli_group:cyanorak:CK_00002168,target_group,,hli,high light inducible protein
 PMM0815,hli_group:cyanorak:CK_00002332,target_group,,hli,high light inducible protein
 PMM1396,hli_group:cyanorak:CK_00002332,target_group,,hli,high light inducible protein
-PMM1317,hli_group:cyanorak:CK_00002661,target_group,,hli6,high light inducible protein
+PMM1317,hli_group:cyanorak:CK_00002661,target_group,,hli13,high light inducible protein
 PMM0689,hli_group:cyanorak:CK_00003421,target_group,,hli,high light inducible protein
 PMM1128,hli_group:cyanorak:CK_00003510,target_group,,hli15,high light inducible protein
 PMM1390,hli_group:cyanorak:CK_00003573,target_group,,hli,high light inducible protein

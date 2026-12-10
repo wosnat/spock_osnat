@@ -470,11 +470,11 @@ PMM1396,responder,4,annotation,leaf,pfam,pfam:PF00504,Chlorophyll A-B binding pr
 PMM1397,responder,4,annotation,leaf,pfam,pfam:PF00504,Chlorophyll A-B binding protein,1.0,True,family_inferred
 PMM1398,responder,4,annotation,leaf,pfam,pfam:PF00504,Chlorophyll A-B binding protein,1.0,True,curated
 PMM1399,responder,4,annotation,leaf,pfam,pfam:PF00504,Chlorophyll A-B binding protein,1.0,True,curated
-PMM0064,quiet,2,annotation,leaf,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM1482,quiet,2,annotation,leaf,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM0817,responder,4,annotation,leaf,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM1135,responder,4,annotation,leaf,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM1398,responder,4,annotation,leaf,pfam,pfam:PF31213,PF31213,1.0,True,signature
+PMM0064,quiet,2,annotation,leaf,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM1482,quiet,2,annotation,leaf,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM0817,responder,4,annotation,leaf,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM1135,responder,4,annotation,leaf,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM1398,responder,4,annotation,leaf,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
 PMM1482,quiet,2,annotation,leaf,subcellular_localization,psortb_CytoplasmicMembrane,Cytoplasmic membrane,0.0,True,
 TX50_RS09730,quiet,2,annotation,leaf,subcellular_localization,psortb_CytoplasmicMembrane,Cytoplasmic membrane,0.0,True,
 PMM0689,responder,3,annotation,leaf,subcellular_localization,psortb_CytoplasmicMembrane,Cytoplasmic membrane,0.0,True,
@@ -585,11 +585,11 @@ PMM1396,responder,4,annotation,rollup_L1,pfam,pfam:PF00504,Chlorophyll A-B bindi
 PMM1397,responder,4,annotation,rollup_L1,pfam,pfam:PF00504,Chlorophyll A-B binding protein,1.0,True,family_inferred
 PMM1398,responder,4,annotation,rollup_L1,pfam,pfam:PF00504,Chlorophyll A-B binding protein,1.0,True,curated
 PMM1399,responder,4,annotation,rollup_L1,pfam,pfam:PF00504,Chlorophyll A-B binding protein,1.0,True,curated
-PMM0064,quiet,2,annotation,rollup_L1,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM1482,quiet,2,annotation,rollup_L1,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM0817,responder,4,annotation,rollup_L1,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM1135,responder,4,annotation,rollup_L1,pfam,pfam:PF31213,PF31213,1.0,True,signature
-PMM1398,responder,4,annotation,rollup_L1,pfam,pfam:PF31213,PF31213,1.0,True,signature
+PMM0064,quiet,2,annotation,rollup_L1,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM1482,quiet,2,annotation,rollup_L1,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM0817,responder,4,annotation,rollup_L1,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM1135,responder,4,annotation,rollup_L1,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
+PMM1398,responder,4,annotation,rollup_L1,pfam,pfam:PF31213,High light-inducible protein HliA,1.0,True,signature
 PMM0064,quiet,2,annotation,rollup_L1,tigr_role,tigr.role:149,Cellular processes / Adaptations to atypical conditions,1.0,True,curated
 PMM0093,quiet,2,annotation,rollup_L1,tigr_role,tigr.role:149,Cellular processes / Adaptations to atypical conditions,1.0,True,curated
 PMM0471,quiet,2,annotation,rollup_L1,tigr_role,tigr.role:149,Cellular processes / Adaptations to atypical conditions,1.0,True,curated

@@ -18,13 +18,13 @@ compartments_observed,22
 contig,23
 contributing_sources,23
 coordinate_source,23
-discussed_in_publication_count,15
+discussed_in_publication_count,22
 end,23
 expression_edge_count,23
 function_description,2
 gene_category,23
 gene_name,23
-gene_name_synonyms,18
+gene_name_synonyms,20
 gene_summary,23
 id,23
 informative_annotation_types,23
@@ -45,7 +45,7 @@ seed_ortholog_evalue,21
 sequence,23
 sequence_source,23
 significant_down_count,22
-significant_up_count,22
+significant_up_count,23
 start,23
 strand,23
 subcellular_localization,5

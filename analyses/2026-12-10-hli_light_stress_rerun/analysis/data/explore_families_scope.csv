@@ -13,7 +13,7 @@ ck_group,CK_00000050,1,nonlight_stress_type,viral,13,13,0,0,0.0,0.0
 ck_group,CK_00000050,1,timepoint_override,"N stress, control side (down = higher under stress)",1,1,0,0,0.0,0.0
 ck_group,CK_00000050,1,group,nonstress_possible_relief,4,4,0,0,0.0,0.0
 ck_group,CK_00000050,1,timepoint_override,"coculture, both exponential",1,1,0,0,0.0,0.0
-ck_group,CK_00001058,1,light_reading_group,light_onset,5,5,0,0,0.0,0.0
+ck_group,CK_00001058,1,light_reading_group,light_onset,5,5,1,0,0.2,0.0
 ck_group,CK_00001058,1,light_reading_group,constant_dark_vs_light,9,9,0,0,0.0,0.0
 ck_group,CK_00001058,1,light_reading_group,schedule_extension,4,4,0,2,0.0,0.5
 ck_group,CK_00001058,1,light_reading_group,electron_transport_DCMU,1,1,0,0,0.0,0.0
@@ -55,7 +55,7 @@ ck_group,CK_00001414,1,nonlight_stress_type,viral,13,13,0,0,0.0,0.0
 ck_group,CK_00001414,1,timepoint_override,"N stress, control side (down = higher under stress)",1,1,1,0,1.0,0.0
 ck_group,CK_00001414,1,group,nonstress_possible_relief,4,4,0,0,0.0,0.0
 ck_group,CK_00001414,1,timepoint_override,"coculture, both exponential",1,1,0,0,0.0,0.0
-ck_group,CK_00002025,3,light_reading_group,light_onset,5,15,8,0,0.5333333333333333,0.0
+ck_group,CK_00002025,3,light_reading_group,light_onset,5,15,9,0,0.6,0.0
 ck_group,CK_00002025,3,light_reading_group,constant_dark_vs_light,9,27,0,2,0.0,0.07407407407407407
 ck_group,CK_00002025,3,light_reading_group,schedule_extension,4,12,1,8,0.08333333333333333,0.6666666666666666
 ck_group,CK_00002025,3,light_reading_group,electron_transport_DCMU,1,3,0,0,0.0,0.0
@@ -69,7 +69,7 @@ ck_group,CK_00002025,3,nonlight_stress_type,viral,13,39,2,0,0.05128205128205128,
 ck_group,CK_00002025,3,timepoint_override,"N stress, control side (down = higher under stress)",1,3,0,3,0.0,1.0
 ck_group,CK_00002025,3,group,nonstress_possible_relief,4,12,4,3,0.3333333333333333,0.25
 ck_group,CK_00002025,3,timepoint_override,"coculture, both exponential",1,3,2,0,0.6666666666666666,0.0
-ck_group,CK_00002026,3,light_reading_group,light_onset,5,10,8,0,0.8,0.0
+ck_group,CK_00002026,3,light_reading_group,light_onset,5,10,7,0,0.7,0.0
 ck_group,CK_00002026,3,light_reading_group,constant_dark_vs_light,9,27,0,3,0.0,0.1111111111111111
 ck_group,CK_00002026,3,light_reading_group,schedule_extension,4,12,1,5,0.08333333333333333,0.4166666666666667
 ck_group,CK_00002026,3,light_reading_group,electron_transport_DCMU,1,2,0,0,0.0,0.0
@@ -83,7 +83,7 @@ ck_group,CK_00002026,3,nonlight_stress_type,viral,13,39,5,0,0.1282051282051282,0
 ck_group,CK_00002026,3,timepoint_override,"N stress, control side (down = higher under stress)",1,1,0,1,0.0,1.0
 ck_group,CK_00002026,3,group,nonstress_possible_relief,4,8,4,4,0.5,0.5
 ck_group,CK_00002026,3,timepoint_override,"coculture, both exponential",1,1,0,0,0.0,0.0
-ck_group,CK_00002103,1,light_reading_group,light_onset,5,5,1,0,0.2,0.0
+ck_group,CK_00002103,1,light_reading_group,light_onset,5,5,0,0,0.0,0.0
 ck_group,CK_00002103,1,light_reading_group,constant_dark_vs_light,9,9,0,0,0.0,0.0
 ck_group,CK_00002103,1,light_reading_group,schedule_extension,4,4,1,0,0.25,0.0
 ck_group,CK_00002103,1,light_reading_group,electron_transport_DCMU,1,1,0,0,0.0,0.0
@@ -97,10 +97,10 @@ ck_group,CK_00002103,1,nonlight_stress_type,viral,13,13,0,0,0.0,0.0
 ck_group,CK_00002103,1,timepoint_override,"N stress, control side (down = higher under stress)",1,1,0,1,0.0,1.0
 ck_group,CK_00002103,1,group,nonstress_possible_relief,4,2,0,0,0.0,0.0
 ck_group,CK_00002103,1,timepoint_override,"coculture, both exponential",1,1,0,0,0.0,0.0
-ck_group,CK_00002168,4,light_reading_group,light_onset,5,15,8,0,0.5333333333333333,0.0
+ck_group,CK_00002168,4,light_reading_group,light_onset,5,15,10,0,0.6666666666666666,0.0
 ck_group,CK_00002168,4,light_reading_group,constant_dark_vs_light,9,36,0,1,0.0,0.027777777777777776
 ck_group,CK_00002168,4,light_reading_group,schedule_extension,4,16,6,7,0.375,0.4375
-ck_group,CK_00002168,4,light_reading_group,electron_transport_DCMU,1,3,0,1,0.0,0.3333333333333333
+ck_group,CK_00002168,4,light_reading_group,electron_transport_DCMU,1,3,0,0,0.0,0.0
 ck_group,CK_00002168,4,light_reading_group,phage_dark,3,12,0,0,0.0,0.0
 ck_group,CK_00002168,4,nonlight_stress_type,carbon,3,10,6,0,0.6,0.0
 ck_group,CK_00002168,4,nonlight_stress_type,iron,3,9,2,0,0.2222222222222222,0.0
@@ -111,10 +111,10 @@ ck_group,CK_00002168,4,nonlight_stress_type,viral,13,52,3,0,0.057692307692307696
 ck_group,CK_00002168,4,timepoint_override,"N stress, control side (down = higher under stress)",1,2,0,1,0.0,0.5
 ck_group,CK_00002168,4,group,nonstress_possible_relief,4,11,2,4,0.18181818181818182,0.36363636363636365
 ck_group,CK_00002168,4,timepoint_override,"coculture, both exponential",1,2,0,0,0.0,0.0
-ck_group,CK_00002332,2,light_reading_group,light_onset,5,5,4,0,0.8,0.0
+ck_group,CK_00002332,2,light_reading_group,light_onset,5,5,3,0,0.6,0.0
 ck_group,CK_00002332,2,light_reading_group,constant_dark_vs_light,9,18,0,1,0.0,0.05555555555555555
 ck_group,CK_00002332,2,light_reading_group,schedule_extension,4,0,0,0,,
-ck_group,CK_00002332,2,light_reading_group,electron_transport_DCMU,1,1,0,1,0.0,1.0
+ck_group,CK_00002332,2,light_reading_group,electron_transport_DCMU,1,1,0,0,0.0,0.0
 ck_group,CK_00002332,2,light_reading_group,phage_dark,3,6,0,0,0.0,0.0
 ck_group,CK_00002332,2,nonlight_stress_type,carbon,3,4,2,0,0.5,0.0
 ck_group,CK_00002332,2,nonlight_stress_type,iron,3,3,0,0,0.0,0.0
@@ -181,10 +181,10 @@ ck_group,CK_00003573,1,nonlight_stress_type,viral,13,13,0,0,0.0,0.0
 ck_group,CK_00003573,1,timepoint_override,"N stress, control side (down = higher under stress)",1,1,0,0,0.0,0.0
 ck_group,CK_00003573,1,group,nonstress_possible_relief,4,4,2,0,0.5,0.0
 ck_group,CK_00003573,1,timepoint_override,"coculture, both exponential",1,1,0,0,0.0,0.0
-ck_group,CK_00043616,2,light_reading_group,light_onset,5,5,4,0,0.8,0.0
+ck_group,CK_00043616,2,light_reading_group,light_onset,5,5,3,0,0.6,0.0
 ck_group,CK_00043616,2,light_reading_group,constant_dark_vs_light,9,18,0,0,0.0,0.0
 ck_group,CK_00043616,2,light_reading_group,schedule_extension,4,8,0,4,0.0,0.5
-ck_group,CK_00043616,2,light_reading_group,electron_transport_DCMU,1,1,0,1,0.0,1.0
+ck_group,CK_00043616,2,light_reading_group,electron_transport_DCMU,1,1,0,0,0.0,0.0
 ck_group,CK_00043616,2,light_reading_group,phage_dark,3,6,0,0,0.0,0.0
 ck_group,CK_00043616,2,nonlight_stress_type,carbon,3,4,2,0,0.5,0.0
 ck_group,CK_00043616,2,nonlight_stress_type,iron,3,3,1,0,0.3333333333333333,0.0
@@ -198,7 +198,7 @@ ck_group,CK_00043616,2,timepoint_override,"coculture, both exponential",1,0,0,0,
 copy_class,multi_copy,14,light_reading_group,light_onset,5,50,32,0,0.64,0.0
 copy_class,multi_copy,14,light_reading_group,constant_dark_vs_light,9,126,0,7,0.0,0.05555555555555555
 copy_class,multi_copy,14,light_reading_group,schedule_extension,4,48,8,24,0.16666666666666666,0.5
-copy_class,multi_copy,14,light_reading_group,electron_transport_DCMU,1,10,0,3,0.0,0.3
+copy_class,multi_copy,14,light_reading_group,electron_transport_DCMU,1,10,0,0,0.0,0.0
 copy_class,multi_copy,14,light_reading_group,phage_dark,3,42,0,0,0.0,0.0
 copy_class,multi_copy,14,nonlight_stress_type,carbon,3,34,21,0,0.6176470588235294,0.0
 copy_class,multi_copy,14,nonlight_stress_type,iron,3,30,7,0,0.23333333333333334,0.0

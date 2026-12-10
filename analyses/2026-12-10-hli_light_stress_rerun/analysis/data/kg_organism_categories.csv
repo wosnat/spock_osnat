@@ -15,8 +15,11 @@ Cyanobium NS01,genome_strain,5.2,other in hli groups,2975
 Cyanobium PCC6307,genome_strain,5.2,other in hli groups,3425
 Cyanobium PCC7001,genome_strain,5.2,other in hli groups,2929
 Escherichia coli,treatment,none,other,0
+Prochlorococcus phage P-HM2,treatment,none,Pro clade unknown,0
+Synechococcus phage S-RSM4,treatment,none,Synechococcus,0
 Marinobacter (MarRef v6),reference_proteome_match,none,other,4240
 Meiothermus ruber,genome_strain,none,other,2884
+Synechococcus phage syn9,treatment,none,Synechococcus,0
 Synechococcus WH8102,genome_strain,III,Synechococcus,2830
 Synechococcus PCC 7002,genome_strain,none,Synechococcus,3207
 Prochlorococcus AS9601,genome_strain,HLII,HL,1945
@@ -66,7 +69,9 @@ Prochlorococcus SS52,genome_strain,LLII,LL,2041
 Prochlorococcus marinus subsp. marinus CCMP1375 (SS120),genome_strain,LLII,LL,1959
 Pseudomonas putida KT2440,genome_strain,none,other,5487
 Ruegeria pomeroyi DSS-3,genome_strain,none,other,4368
+Prochlorococcus phage P-SSM2,treatment,none,Pro clade unknown,0
 Shewanella sp. W3-18-1,genome_strain,none,other,4058
+Synechococcus phage S-SBP1,treatment,none,Synechococcus,0
 Synechococcus A15-127,genome_strain,WPC1,Synechococcus,2876
 Synechococcus A15-24,genome_strain,III,Synechococcus,2764
 Synechococcus A15-28,genome_strain,III,Synechococcus,2814
@@ -120,5 +125,5 @@ Synechococcus elongatus UTEX 2973,genome_strain,none,Synechococcus,2714
 Synechococcus sp. BL107,genome_strain,IV,Synechococcus,2567
 Thalassiosira pseudonana,treatment,none,other,0
 Thermosynechococcus vestitus BP-1,genome_strain,none,other,2449
+Prochlorococcus phage P-SSP7,treatment,none,Pro clade unknown,0
 Vibrio parahaemolyticus,treatment,none,other,0
-Phage,treatment,none,other,0

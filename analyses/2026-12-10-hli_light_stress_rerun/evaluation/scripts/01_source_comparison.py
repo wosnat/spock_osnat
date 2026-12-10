@@ -58,6 +58,7 @@ kg_calls.append(dict(tool="discussed_by_publication", args=f"publication_dois={l
                      total_matching=disc["total_matching"], returned=len(disc["results"])))
 assert disc["total_matching"] == len(disc["results"]), "truncated"
 d = pd.DataFrame(disc["results"])
+d = d.rename(columns={"organism_name": "organism"})  # explorer alpha.7 renamed the field; keep the approved column name
 d.to_csv(OUT / "source_comparison_discusses_all.csv", index=False, encoding="utf-8")
 print("discusses not_found:", disc["not_found"], "not_matched:", disc["not_matched"])
 

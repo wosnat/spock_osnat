@@ -1,13 +1,13 @@
 scope,family,set,set_label,direction,n_testable,n_sig,n_experiments,n_tests_all
-Light onset,light / dark,hli,hli,up,4,4,4,5
+Light onset,light / dark,hli,hli,up,3,3,3,5
 Light onset,light / dark,hli,hli,down,2,0,2,5
-Light onset,light / dark,ribosomal_proteins,Ribosomal,up,4,0,4,5
+Light onset,light / dark,ribosomal_proteins,Ribosomal,up,3,0,3,5
 Light onset,light / dark,ribosomal_proteins,Ribosomal,down,2,0,2,5
-Light onset,light / dark,photosystem_I,PSI,up,4,0,4,5
-Light onset,light / dark,photosystem_I,PSI,down,2,2,2,5
-Light onset,light / dark,photosystem_II,PSII,up,4,0,4,5
+Light onset,light / dark,photosystem_I,PSI,up,3,0,3,5
+Light onset,light / dark,photosystem_I,PSI,down,2,1,2,5
+Light onset,light / dark,photosystem_II,PSII,up,3,0,3,5
 Light onset,light / dark,photosystem_II,PSII,down,2,0,2,5
-Light onset,light / dark,co2_fixation,CO2 fixation,up,4,0,4,5
+Light onset,light / dark,co2_fixation,CO2 fixation,up,3,0,3,5
 Light onset,light / dark,co2_fixation,CO2 fixation,down,2,0,2,5
 Schedule ext.,light / dark,hli,hli,up,4,0,2,4
 Schedule ext.,light / dark,hli,hli,down,4,2,2,4
