@@ -100,13 +100,17 @@ or Plan→Run from `fig2_process_safeguards`.
 - So: a broad responder, not shown to be stress-specific. An honest answer
   beats a hyped one.
 
-**9. What it caught** (DONE RIGHT). A quick list, about 45 s.
+**9. What it caught** (DONE RIGHT). Two items, about 45 s.
 - A coculture table in which 82% of fold changes were negative: excluded as
   unreadable.
-- DNA-damage values attached to the wrong genes: flagged and sent back for
-  correction.
-- Extended-darkness controls sampled in their light period: set aside and
-  disclosed, with p reported both with it (0.12) and without it (0.18).
+- **The day/night trap.** Visual: two clock faces, treated cells in the dark
+  and control cells in daylight at the same moment.
+  - Spoken in one sentence: "To test extended darkness, the cells kept in the
+    dark were compared with control cells that were in their daytime, so the
+    comparison mixed 'dark' with 'time of day'."
+  - Spock flagged it, the experiment was set aside, and the answer was the
+    same with it and without it (p = 0.12 / 0.18).
+- (Left out on purpose: the DNA-damage values attached to the wrong genes.)
 
 **10. The twist** (INTEGRATION). Descriptive.
 - The rise comes mainly from the *Prochlorococcus*-specific copies.
@@ -130,6 +134,10 @@ or Plan→Run from `fig2_process_safeguards`.
 ## Open / to check
 
 - KG numbers: refresh from the release you are bringing up now.
+- Both *hli* analyses will be re-run on the new KG. Re-check every number in
+  slides 6–11 against the new papers before building slides: 27 comparisons /
+  10 papers, the stress list, 30% / 11% / 5.8%, p = 0.12 / 0.18, day 31 / 89 /
+  18.
 - Slide 11: confirm the day-31/89 and day-18 figures against the 2025 paper's
   framing. Check that showing your own coculture data this way is how you want
   it presented.
