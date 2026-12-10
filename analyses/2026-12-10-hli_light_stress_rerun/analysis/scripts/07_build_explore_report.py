@@ -285,8 +285,6 @@ def section_e():
         inc = bool(r.in_diel_cluster)
         dyn = r.expression_dynamics if isinstance(r.expression_dynamics, str) else "no phase in KG"
         lab = (f"diel {int(r.diel_cluster)}: {dyn}" if inc else "not in a diel cluster")
-        if inc and int(r.diel_cluster) == 1:
-            lab = "diel 1: midday (8.3 h, other scale)"
         tip = (f"<b>{r.locus_tag}</b> · {r.ck_group} · {r.copy_class}-copy · cluster C{r.D_cluster}<br>"
                + (f"Mfuzz diel cluster {int(r.diel_cluster)} ({int(r.diel_cluster_size)} genes), membership {r.membership_score:.2f}<br>"
                   f"{br.html.escape(str(r.temporal_pattern)) if isinstance(r.temporal_pattern, str) else 'no temporal pattern in KG'}"
@@ -297,21 +295,25 @@ def section_e():
                          ms=0 if pd.isna(r.membership_score) else float(r.membership_score), inc=inc, lab=lab, tip=tip))
     spec = dict(el="e1", rows=rows)
     n_in = int(g.in_diel_cluster.sum())
+    n_peak = int(cla["stated_peak_h"].notna().sum()) if "stated_peak_h" in cla else int(g.drop_duplicates("diel_cluster")["stated_peak_h"].notna().sum())
+    ca = br.read("explore_E_cluster_analysis.csv")
+    n_clu_genes = int(ca["total_gene_count"].iloc[0])
     html_ = f"""<h2>E. Diel cycle and the protein layer (exploratory)</h2>
 <p class="note">KG sources checked (call log below; every pull asserted no truncation):</p>
 <ul class="note"><li><b>Zinser 2009 diel microarray</b> (10.1371/journal.pone.0005135_diel_cycling_med4_microarray): the KG holds the
 experiment metadata (14:10 light:dark cycle, 232 µmol peak PAR, 50 time points at 2 h over 48 h, control "each time point vs mean
 expression") but <b>no expression rows</b> (gene_count 0; differential_expression_by_gene returns 0 rows for any gene). The planned
 genes × time-point heatmap (E2) cannot be drawn.</li>
-<li><b>Mfuzz diel clusters</b> of that experiment (18 clusters, 1,756 genes): {n_in} of 23 hli genes are members of a cluster; 5 are
-not (TX50_RS09730, PMM0815, PMM0816, PMM1398, PMM1399 — one member of each twin pair). The KG gives a phase only as cluster text
-("near X hours after onset of dark") for 9 clusters, and as "8.3 h in the paper's time scale" for cluster 1; clusters 2, 10–12, 14, 15
-and 17 have no phase text.</li>
+<li><b>Mfuzz diel clusters</b> of that experiment (18 clusters, {n_clu_genes:,} genes): {n_in} of 23 hli genes are members of a cluster; 5 are
+not (TX50_RS09730, PMM0815, PMM0816, PMM1398, PMM1399 — one member of each twin pair). The KG gives each cluster's peak as text, in
+clock hours with midnight 4 h after the onset of dark ("Mean peak expression at X h …"); {n_peak} clusters state a peak, converted here
+to hours after the onset of dark; cluster 17 is aperiodic and 18 not expressed. (KG release 0.1.0-alpha.9 gave 9 of these peaks
+without the clock-hour origin; they were read then as hours after dark onset, 4 h too early.)</li>
 <li><b>Waldbauer 2012 paired diel metrics</b> (peak time, amplitude, lag, damping; 312 genes): none of the 23 hli genes is among the
 312.</li></ul>
-<p class="note">No light/dark shading: the KG gives the 14:10 cycle and states phases as "hours after onset of dark", but the clusters'
-own day-part labels do not fit that origin (cluster 13 at 3.4 h and 16 at 5.5 h are labelled "early morning", cluster 3 at 12.5 h
-"mid-day"), so the light and dark periods cannot be placed from KG fields alone.</p>
+<p class="note">No light/dark shading is drawn. With the clock-hour origin the clusters' own day-part labels now fit (cluster 3 at
+16.5 h after dark onset, about 12:30, is labelled "mid-day"); a 14:10 cycle starting dark at 20:00 would put the dark period at 0–10 h
+on this axis, but the KG does not state the clock time of lights-off directly.</p>
 <h3>E1. Stated diel-cluster phase per hli gene</h3>
 <p class="note">One row per gene in D1 order (cluster bands C1–C4); grey box = ortholog-group breadth tier. Point = the stated peak of the
 gene's diel cluster (a cluster value, not a per-gene measurement); filled = multi-copy, hollow = single-copy; size = membership score.
