@@ -339,7 +339,15 @@ leg = [Patch(color=UP, label="up, called (corrected p < 0.05)"), Patch(color=DOW
        Patch(color=NC, label="not called")]
 fig.legend(handles=leg, loc="upper right", bbox_to_anchor=(1 - fx(0.05), 1 - 0.04 / fig_h), ncol=3,
            frameon=False, handlelength=1.2, columnspacing=1.2, borderaxespad=0)
-fig.text(fx(0.12), 1 - 0.26 / fig_h, "n.t. = not testable (too few genes changed, or experiment removed)", ha="left", va="top", fontsize=FS,
+# "or experiment removed" only if some Fig. 1 row lost an experiment to a failed marker check (KG alpha.10 rerun: none)
+_fig1_units = {o.unit_id for k_, o in rows1 if k_ == "U"}
+_mk1 = read(MD / "marker_checks.csv")
+_removed = _mk1[_mk1.marker_status.astype(str).str.startswith("fail") & _mk1.unit_id.isin(_fig1_units)]
+NT_REASON = "too few genes changed" + (", or experiment removed" if len(_removed) else "")
+if not len(_removed):  # then every n.t. in Fig. 1 comes from a unit that is tested but not testable in that direction
+    assert (ucall[ucall.unit_id.isin(_fig1_units)].status == "tested").all()
+checks.append(f"Fig 1 n.t. legend: experiments removed from Fig. 1 rows = {sorted(_removed.experiment_id)}")
+fig.text(fx(0.12), 1 - 0.26 / fig_h, f"n.t. = not testable ({NT_REASON})", ha="left", va="top", fontsize=FS,
          color=MUTED)
 
 # panel b

@@ -107,6 +107,40 @@ def check_our(s):
 
 base_stress = base[(base.scope == "pooled") & (base.side == "stress")].iloc[0]
 
+# E02 axenic reading (sensitivity check e) and E06 kinds / units / Fisher p (with darkness), from the data files
+# (KG alpha.10 rerun: these replaced hard-coded text)
+sens = pd.read_csv(ANA / "sensitivity_checks.csv", encoding="utf-8")
+_ax = sens[(sens.unit_id == "NATL2A_darkness") & sens.check.str.startswith("e:")].set_index("direction")
+assert bool(_ax.loc["up", "check_called"]) and not bool(_ax.loc["down", "check_called"])  # "up ..., no fall"
+AXENIC_Q_UP = float(_ax.loc["up", "check_q"])
+KIND_WORD = {"salt": "salt", "darkness": "extended darkness", "nitrogen": "nitrogen deprivation", "plastic": "plastic leachate",
+             "iron": "iron", "phosphorus": "phosphate", "DNA_damage": "DNA damage"}
+UNIT_WORD = {"NATL1A_salt": "low salinity"}  # wording kept from the approved text
+kc = pd.read_csv(ANA / "hli_kind_calls.csv", encoding="utf-8")
+kc = kc[kc.family == "target"]
+st_ = uc[(uc.family == "target") & (uc["class"] == "stress")]
+_up_kinds = [k for k in KIND_WORD if k in set(kc[kc.up].stress_kind)]
+_up_txt = ", ".join(f"{KIND_WORD[k]} ({', '.join(sorted(st_[(st_.stress_kind == k) & st_.called_up].unit_id.str.split('_').str[0]))})"
+                    for k in _up_kinds)
+_NOT_ORDER = ["iron", "phosphorus", "salt", "DNA_damage"]  # approved order, then any other kind
+_not = st_[st_.testable_up & ~st_.called_up].copy()
+_not = _not.assign(_o=_not.stress_kind.map(lambda k: _NOT_ORDER.index(k) if k in _NOT_ORDER else 99)).sort_values(["_o", "unit_id"])
+_not_txt = [f"{UNIT_WORD.get(r.unit_id, KIND_WORD[r.stress_kind])} ({r.unit_id.split('_')[0]})" for r in _not.itertuples()]
+_untest = sorted(kc[~kc.testable_up].stress_kind)
+E06_KINDS = (f"hli up under {len(_up_kinds)} of {kc[kc.testable_up].stress_kind.nunique()} "
+             f"testable kinds of stress: {_up_txt}; not " + ", ".join(_not_txt[:-1]) + f" or {_not_txt[-1]}"
+             + (f"; not testable: {', '.join(KIND_WORD[k] for k in _untest)}. " if _untest else ". "))
+fis = pd.read_csv(OUT / "wd_fisher.csv", encoding="utf-8").set_index("variant").loc["original (check)"]
+assert (fis.stress_up, fis.stress_up + fis.stress_not_up) == (int(st_.called_up.sum()), int(st_.testable_up.sum()))
+_ns = uc[(uc.family == "target") & (uc["class"] == "not_stress") & uc.testable_up]
+assert (fis.not_stress_up, fis.not_stress_up + fis.not_stress_not_up) == (int(_ns.called_up.sum()), len(_ns))
+assert sorted(fis.kinds_up.split(";")) == sorted(_up_kinds)
+E06_UNITS = (f"Up in {fis.stress_up} of {fis.stress_up + fis.stress_not_up} stress units vs {fis.not_stress_up} of "
+             f"{fis.not_stress_up + fis.not_stress_not_up} not-stress units, one-sided Fisher p = {fis.p_one_sided:.2f} "
+             "(reading: broad response, stress selectivity not shown). ")
+print("E02 axenic q:", f"{AXENIC_Q_UP:.2g}")
+print("E06:", E06_KINDS + E06_UNITS)
+
 # ---------------------------------------------------------------- claims
 # (claim id, source file, section, verbatim quote, label there, kind, evidence, evidence source,
 #  independence, our MED4 reference)
@@ -134,7 +168,7 @@ add("E02", "paper.md", "Results: The hli genes are the light-onset responders",
     ANALYSIS_LABEL + "; light-onset results seen during planning (Discussion)", "light specificity",
     "No light-onset experiment outside MED4 in the KG (decisions_log step 1). Nearest: NATL2A extended darkness, "
     + u("NATL2A_darkness") + "; hli up per tp " + per_tp("NATL2A_darkness") + "; down per tp " + per_tp("NATL2A_darkness", "down")
-    + ". Axenic culture (sensitivity): up (q 4.2e-14), no fall.",
+    + f". Axenic culture (sensitivity): up (q {AXENIC_Q_UP:.2g}), no fall.",
     "analysis/data/hli_unit_calls.csv; gene_calls.csv; sensitivity_checks.csv (check e)",
     "independent: different strain (NATL2A) and study (Biller et al. 2018); different design (extended darkness, not light onset)",
     "MED4 light onset (control): up in blue, white 13, white 55 (3 of 3 testable; red not testable) — methods/data/control_med4_light_onset.csv")
@@ -158,9 +192,7 @@ add("E05", "paper.md", "Results: The hli genes are the light-onset responders",
 add("E06", "paper.md", "Results: The same genes respond to several stresses applied in the light",
     "*hli* genes were over-represented among induced genes in four of the five stresses",
     ANALYSIS_LABEL, "breadth of conditions",
-    "hli up under 4 of 6 testable kinds of stress: salt (AS9601), extended darkness (NATL2A), nitrogen deprivation (MIT9313), "
-    "plastic leachate (MIT9312, NATL2A); not iron or phosphate (MIT9313) or low salinity (NATL1A); DNA damage (MIT0604) not testable. "
-    "Up in 5 of 8 stress units vs 1 of 6 not-stress units, one-sided Fisher p = 0.12 (reading: broad response, stress selectivity not shown). "
+    E06_KINDS + E06_UNITS
     + check_our("By the rule set in advance, the answer is a broad response whose specificity to stress could not be shown."),
     "analysis/data/hli_kind_calls.csv; hli_unit_calls.csv; prediction1_reading.json; paper.md",
     "independent: different strains (AS9601, MIT9312, MIT9313, NATL1A, NATL2A); 4 of 6 stress kinds from studies not in the MED4 set "
