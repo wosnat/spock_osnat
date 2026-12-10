@@ -1,0 +1,9 @@
+group,variant,n_cells,n_up,n_down,n_mixed,share_up,share_down
+cyanorak:CK_00000050,with darkness,8,1,0,0,0.125,0.0
+cyanorak:CK_00000050,without darkness,7,1,0,0,0.14285714285714285,0.0
+cyanorak:CK_00001058,with darkness,8,0,2,0,0.0,0.25
+cyanorak:CK_00001058,without darkness,7,0,1,0,0.0,0.14285714285714285
+cyanorak:CK_00001313,with darkness,8,2,0,0,0.25,0.0
+cyanorak:CK_00001313,without darkness,7,1,0,0,0.14285714285714285,0.0
+cyanorak:CK_00001414,with darkness,8,2,1,0,0.25,0.125
+cyanorak:CK_00001414,without darkness,7,1,1,0,0.14285714285714285,0.14285714285714285

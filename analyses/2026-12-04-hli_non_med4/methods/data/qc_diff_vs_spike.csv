@@ -1,0 +1,28 @@
+file,key,methods,spike
+experiments,10.1002/mbo3.1150_viral_s_sbp1_infection_wh7803_rnaseq,dropped,stress
+experiments,10.1038/ismej.2010.24_ptra_synw1019_knockout_p_stress_wh8102_microarray,dropped,unclear
+experiments,10.1038/ismej.2015.210_syn9_infection_wh7803,dropped,stress
+experiments,10.1038/ismej.2015.210_syn9_infection_wh8102,dropped,stress
+experiments,10.1038/ismej.2015.210_syn9_infection_wh8109,dropped,stress
+experiments,10.1038/ismej.2015.36_carbon_ambient_co2_no_o2_med4_microarray,dropped,unclear
+experiments,10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray,stress,unclear
+experiments,10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray,stress,unclear
+experiments,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_med4_rnaseq,dropped,not_stress
+experiments,10.1038/ismej.2016.70_coculture_alteromonas_hot1a3_mit9313_rnaseq_inoc_5e6,unclear,not_stress
+experiments,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,unclear,not_stress
+experiments,10.1038/ismej.2017.88_nitrogen_stress_ndepleted_pro99_medium_med4_rnaseq,dropped,stress
+experiments,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,unclear,not_stress
+experiments,10.1111/1462-2920.13104_phosphorus_plimited_natl2a_rnaseq_infected,dropped,stress
+experiments,10.1111/1462-2920.13104_phosphorus_plimited_natl2a_rnaseq_uninfected,dropped,stress
+experiments,10.1128/JB.01097-06_light_stress_blue_light_13_umol_med4_microarray,control,known_answer
+experiments,10.1128/JB.01097-06_light_stress_dcmu_white_light_13_med4_microarray,control,known_answer
+experiments,10.1128/JB.01097-06_light_stress_green_light_13_umol_med4_microarray,control,known_answer
+experiments,10.1128/JB.01097-06_light_stress_high_white_light_55_med4_microarray,control,known_answer
+experiments,10.1128/JB.01097-06_light_stress_red_light_13_umol_med4_microarray,control,known_answer
+experiments,10.1128/JB.01097-06_light_stress_white_light_13_umol_med4_microarray,control,known_answer
+experiments,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,sensitivity_only,stress
+experiments,10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_infected,dropped,stress
+markers phosphate Prochlorococcus MIT9313,PMT0043,absent,present
+markers phosphate Synechococcus WH8102,SYNW0045,absent,present
+markers phosphate Synechococcus WH8102,SYNW1019,absent,present
+markers phosphate Synechococcus WH8102,SYNW1286,absent,present

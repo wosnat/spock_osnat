@@ -1,0 +1,379 @@
+{
+ "experiments": [
+  {
+   "experiment_id": "10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic",
+   "experiment_name": "Axenic NATL2A Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)",
+   "publication_doi": "10.1128/mSystems.00040-18",
+   "authors": [
+    "Steven J. Biller",
+    "Allison Coe",
+    "Sara E. Roggensack",
+    "Sallie W. Chisholm"
+   ],
+   "organism_name": "Prochlorococcus NATL2A",
+   "treatment_type": [
+    "darkness"
+   ],
+   "background_factors": [
+    "axenic",
+    "diel"
+   ],
+   "coculture_partner": [],
+   "omics_type": "RNASEQ",
+   "is_time_course": true,
+   "table_scope": "significant_any_timepoint",
+   "table_scope_detail": "",
+   "control_timing": "matched",
+   "design_notes": "Dark and diel arms were split from the same bottles at 24 h and sampled at the same times at every timepoint.",
+   "gene_count": 5916,
+   "distinct_gene_count": 1972,
+   "clustering_analysis_count": 0,
+   "cluster_types": [],
+   "growth_phases": [
+    "darkness"
+   ],
+   "derived_metric_count": 3,
+   "derived_metric_value_kinds": [
+    "boolean",
+    "categorical"
+   ],
+   "compartment": "whole_cell",
+   "metabolite_count": 0,
+   "metabolite_assay_count": 0,
+   "metabolite_compartments": [],
+   "data_caveats": [
+    "fold_change_inflated_at_low_counts"
+   ],
+   "fold_change_provenance": [
+    "adjusted_p_value_is_significance_mark"
+   ],
+   "fold_change_type": "log2",
+   "data_caveats_reviewed_on": "2026-11-19",
+   "publication_title": "Heterotroph interactions alter Prochlorococcus transcriptome dynamics during extended periods of darkness",
+   "treatment": "Extended darkness",
+   "control": "13:11 diel light:dark cycle control",
+   "light_condition": "continuous darkness",
+   "light_intensity": "0 umol photons m-2 s-1",
+   "medium": "Pro99 natural seawater medium",
+   "temperature": "24C",
+   "statistical_test": "DESeq2",
+   "experimental_context": "Axenic Prochlorococcus NATL2A in Pro99 medium at 24C, bubbled with air",
+   "cluster_count": 0,
+   "derived_metric_gene_count": 1413,
+   "derived_metric_types": [
+    "darkness_survival_class",
+    "periodic_in_axenic_LD",
+    "periodic_in_axenic_extended_darkness"
+   ],
+   "reports_derived_metric_types": [
+    "darkness_survival_class",
+    "periodic_in_axenic_LD",
+    "periodic_in_axenic_extended_darkness"
+   ],
+   "coculture_partners": [],
+   "data_notes": "The axenic dark libraries lose most transcripts: at 40 h and 48 h they detect 889 to 1834 of 2198 genes (GEO counts). PMN2A_0131 and PMN2A_1993 have 732 to 2981 reads per light library and 0 or 1 in every 40 h dark library (log2FC -10.5, -11.3). 3 values exceed abs log2FC 10 and 38 exceed 8 (40 h and 48 h); their size is set by the empty arm, not measured. The source table marks significant genes with ***, its only mark (DESeq2, corrected p < 0.1), and reports no p-values. Marked genes are significant and carry significance_mark 3 and adjusted_p_value_below 0.1; unmarked genes carry significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.",
+   "low_signal_basis": null,
+   "genes_by_status": {
+    "significant_up": 1182,
+    "significant_down": 2084,
+    "not_significant": 2650
+   },
+   "table_stats": [
+    {
+     "timepoint": "1h extended darkness (36h)",
+     "timepoint_order": 1,
+     "timepoint_hours": 36.0,
+     "reported_gene_count": 1972,
+     "negative_fraction": 0.6064908722109533,
+     "median_log2fc": -0.1725,
+     "max_abs_log2fc": 7.777,
+     "large_fc_not_significant_count": 0,
+     "extreme_fc_count": 0,
+     "low_signal_count": null
+    },
+    {
+     "timepoint": "5h extended darkness (40h)",
+     "timepoint_order": 2,
+     "timepoint_hours": 40.0,
+     "reported_gene_count": 1972,
+     "negative_fraction": 0.5907707910750507,
+     "median_log2fc": -0.425,
+     "max_abs_log2fc": 11.313,
+     "large_fc_not_significant_count": 0,
+     "extreme_fc_count": 3,
+     "low_signal_count": null
+    },
+    {
+     "timepoint": "13h extended darkness (48h)",
+     "timepoint_order": 3,
+     "timepoint_hours": 48.0,
+     "reported_gene_count": 1972,
+     "negative_fraction": 0.6080121703853956,
+     "median_log2fc": -3.0205,
+     "max_abs_log2fc": 9.799,
+     "large_fc_not_significant_count": 0,
+     "extreme_fc_count": 0,
+     "low_signal_count": null
+    }
+   ],
+   "timepoints": [
+    {
+     "timepoint": "1h extended darkness (36h)",
+     "timepoint_order": 1,
+     "timepoint_hours": 36.0,
+     "growth_phase": "darkness",
+     "gene_count": 1972,
+     "genes_by_status": {
+      "significant_up": 136,
+      "significant_down": 174,
+      "not_significant": 1662
+     }
+    },
+    {
+     "timepoint": "5h extended darkness (40h)",
+     "timepoint_order": 2,
+     "timepoint_hours": 40.0,
+     "growth_phase": "darkness",
+     "gene_count": 1972,
+     "genes_by_status": {
+      "significant_up": 473,
+      "significant_down": 796,
+      "not_significant": 703
+     }
+    },
+    {
+     "timepoint": "13h extended darkness (48h)",
+     "timepoint_order": 3,
+     "timepoint_hours": 48.0,
+     "growth_phase": "darkness",
+     "gene_count": 1972,
+     "genes_by_status": {
+      "significant_up": 573,
+      "significant_down": 1114,
+      "not_significant": 285
+     }
+    }
+   ]
+  },
+  {
+   "experiment_id": "10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture",
+   "experiment_name": "NATL2A in coculture with MIT1002, Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)",
+   "publication_doi": "10.1128/mSystems.00040-18",
+   "authors": [
+    "Steven J. Biller",
+    "Allison Coe",
+    "Sara E. Roggensack",
+    "Sallie W. Chisholm"
+   ],
+   "organism_name": "Prochlorococcus NATL2A",
+   "treatment_type": [
+    "darkness"
+   ],
+   "background_factors": [
+    "coculture",
+    "diel"
+   ],
+   "coculture_partner": [
+    "Alteromonas macleodii MIT1002"
+   ],
+   "omics_type": "RNASEQ",
+   "is_time_course": true,
+   "table_scope": "significant_any_timepoint",
+   "table_scope_detail": "",
+   "control_timing": "matched",
+   "design_notes": "Dark and diel arms were split from the same bottles at 24 h and sampled at the same times at every timepoint.",
+   "gene_count": 5916,
+   "distinct_gene_count": 1972,
+   "clustering_analysis_count": 0,
+   "cluster_types": [],
+   "growth_phases": [
+    "darkness"
+   ],
+   "derived_metric_count": 2,
+   "derived_metric_value_kinds": [
+    "boolean"
+   ],
+   "compartment": "whole_cell",
+   "metabolite_count": 0,
+   "metabolite_assay_count": 0,
+   "metabolite_compartments": [],
+   "data_caveats": [],
+   "fold_change_provenance": [
+    "adjusted_p_value_is_significance_mark"
+   ],
+   "fold_change_type": "log2",
+   "data_caveats_reviewed_on": "2026-11-19",
+   "publication_title": "Heterotroph interactions alter Prochlorococcus transcriptome dynamics during extended periods of darkness",
+   "treatment": "Extended darkness",
+   "control": "13:11 diel light:dark cycle control",
+   "light_condition": "continuous darkness",
+   "light_intensity": "0 umol photons m-2 s-1",
+   "medium": "Pro99 natural seawater medium",
+   "temperature": "24C",
+   "statistical_test": "DESeq2",
+   "experimental_context": "Prochlorococcus NATL2A co-cultured with Alteromonas macleodii MIT1002 in Pro99 medium at 24C, bubbled with air",
+   "cluster_count": 0,
+   "derived_metric_gene_count": 1657,
+   "derived_metric_types": [
+    "periodic_in_coculture_LD",
+    "periodic_in_coculture_extended_darkness"
+   ],
+   "reports_derived_metric_types": [
+    "periodic_in_coculture_LD",
+    "periodic_in_coculture_extended_darkness"
+   ],
+   "coculture_partners": [
+    {
+     "organism_type": "genome_strain",
+     "organism_id": "insdc.gcf:GCF_901457835.2",
+     "name": "Alteromonas macleodii MIT1002",
+     "role": "background"
+    }
+   ],
+   "data_notes": "The source table marks significant genes with ***, its only mark (DESeq2, corrected p < 0.1), and reports no p-values. Marked genes are significant and carry significance_mark 3 and adjusted_p_value_below 0.1; unmarked genes carry significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.",
+   "low_signal_basis": null,
+   "genes_by_status": {
+    "significant_up": 798,
+    "significant_down": 1418,
+    "not_significant": 3700
+   },
+   "table_stats": [
+    {
+     "timepoint": "1h extended darkness (36h)",
+     "timepoint_order": 1,
+     "timepoint_hours": 36.0,
+     "reported_gene_count": 1972,
+     "negative_fraction": 0.5233265720081136,
+     "median_log2fc": -0.037,
+     "max_abs_log2fc": 8.335,
+     "large_fc_not_significant_count": 0,
+     "extreme_fc_count": 0,
+     "low_signal_count": null
+    },
+    {
+     "timepoint": "5h extended darkness (40h)",
+     "timepoint_order": 2,
+     "timepoint_hours": 40.0,
+     "reported_gene_count": 1972,
+     "negative_fraction": 0.545131845841785,
+     "median_log2fc": -0.1555,
+     "max_abs_log2fc": 8.807,
+     "large_fc_not_significant_count": 0,
+     "extreme_fc_count": 0,
+     "low_signal_count": null
+    },
+    {
+     "timepoint": "13h extended darkness (48h)",
+     "timepoint_order": 3,
+     "timepoint_hours": 48.0,
+     "reported_gene_count": 1972,
+     "negative_fraction": 0.6125760649087221,
+     "median_log2fc": -0.6545000000000001,
+     "max_abs_log2fc": 10.567,
+     "large_fc_not_significant_count": 0,
+     "extreme_fc_count": 1,
+     "low_signal_count": null
+    }
+   ],
+   "timepoints": [
+    {
+     "timepoint": "1h extended darkness (36h)",
+     "timepoint_order": 1,
+     "timepoint_hours": 36.0,
+     "growth_phase": "darkness",
+     "gene_count": 1972,
+     "genes_by_status": {
+      "significant_up": 109,
+      "significant_down": 129,
+      "not_significant": 1734
+     }
+    },
+    {
+     "timepoint": "5h extended darkness (40h)",
+     "timepoint_order": 2,
+     "timepoint_hours": 40.0,
+     "growth_phase": "darkness",
+     "gene_count": 1972,
+     "genes_by_status": {
+      "significant_up": 273,
+      "significant_down": 464,
+      "not_significant": 1235
+     }
+    },
+    {
+     "timepoint": "13h extended darkness (48h)",
+     "timepoint_order": 3,
+     "timepoint_hours": 48.0,
+     "growth_phase": "darkness",
+     "gene_count": 1972,
+     "genes_by_status": {
+      "significant_up": 416,
+      "significant_down": 825,
+      "not_significant": 731
+     }
+    }
+   ]
+  }
+ ],
+ "publication": [
+  {
+   "doi": "10.1128/mSystems.00040-18",
+   "title": "Heterotroph interactions alter Prochlorococcus transcriptome dynamics during extended periods of darkness",
+   "authors": [
+    "Steven J. Biller",
+    "Allison Coe",
+    "Sara E. Roggensack",
+    "Sallie W. Chisholm"
+   ],
+   "year": 2018,
+   "journal": "mSystems",
+   "study_type": "RNA-seq",
+   "organisms": [
+    "Alteromonas macleodii MIT1002",
+    "Prochlorococcus NATL2A"
+   ],
+   "experiment_count": 3,
+   "treatment_types": [
+    "darkness"
+   ],
+   "background_factors": [
+    "axenic",
+    "coculture",
+    "diel"
+   ],
+   "omics_types": [
+    "RNASEQ"
+   ],
+   "clustering_analysis_count": 0,
+   "cluster_types": [],
+   "growth_phases": [
+    "darkness"
+   ],
+   "derived_metric_count": 7,
+   "derived_metric_value_kinds": [
+    "boolean",
+    "categorical"
+   ],
+   "compartments": [
+    "whole_cell"
+   ],
+   "metabolite_count": 0,
+   "metabolite_assay_count": 0,
+   "metabolite_compartments": [],
+   "discussed_gene_count": 24,
+   "discussed_pathway_count": 12,
+   "abstract": "Microbes evolve within complex ecological communities where biotic interactions impact both individual cells and the environment as a whole. Here we examine how cellular regulation in the marine cyanobacterium Prochlorococcus is influenced by a heterotrophic bacterium, Alteromonas macleodii, under different light conditions. We monitored the transcriptome of Prochlorococcus, grown either alone or in coculture, across a diel light:dark cycle and under the stress of extended darkness\u2014a condition that cells would experience when mixed below the ocean\u2019s euphotic zone. More Prochlorococcus transcripts exhibited 24-h periodic oscillations in coculture than in pure culture, both over the normal diel cycle and after the shift to extended darkness. This demonstrates that biotic interactions, and not just light, can affect timing mechanisms in Prochlorococcus, which lacks a self-sustaining circadian oscillator. The transcriptomes of replicate pure cultures of Prochlorococcus lost their synchrony within 5 h of extended darkness and reflected changes in stress responses and metabolic functions consistent with growth cessation. In contrast, when grown with Alteromonas, replicate Prochlorococcus transcriptomes tracked each other for at least 13 h in the dark and showed signs of continued biosynthetic and metabolic activity. The transcriptome patterns suggest that the heterotroph may be providing energy or essential biosynthetic substrates to Prochlorococcus in the form of organic compounds, sustaining this autotroph when it is deprived of solar energy. Our findings reveal conditions where mixotrophic metabolism may benefit marine cyanobacteria and highlight new impacts of community interactions on basic Prochlorococcus cellular processes.",
+   "description": "Study examining how heterotrophic interactions with Alteromonas macleodii influence Prochlorococcus transcriptome regulation under diel light-dark cycles and extended darkness, comparing coculture to axenic culture and using transcriptomic analysis to assess oscillations and stress responses.",
+   "cluster_count": 0,
+   "derived_metric_gene_count": 2243,
+   "derived_metric_types": [
+    "darkness_survival_class",
+    "periodic_in_axenic_LD",
+    "periodic_in_axenic_extended_darkness",
+    "periodic_in_coculture_LD",
+    "periodic_in_coculture_extended_darkness"
+   ]
+  }
+ ],
+ "warnings": []
+}

@@ -42,6 +42,11 @@ Before diving into analysis, confirm the KG has what you need:
   `design_notes` record arm matching, reference-culture state, sampling
   days and separate runs — read them before asking the researcher or
   logging a design gap)
+- Can each DE table be read for these genes? (`de_table_qc(locus_tags=…)`,
+  one organism per call: caveats, sign fraction, targets reported, what a
+  missing gene means, paralog twins — see
+  [anti-hallucination.md 3.3–3.4](anti-hallucination.md#33-direction-claims-from-a-table-whose-sign-may-be-absent);
+  `list_experiments(exclude_data_caveats=[…])` when choosing without targets)
 - Are relevant publications available? (`list_publications`)
 - Is the gene set complete? (check `total_matching` vs `returned`)
 - Document any gaps: "The KG does not contain [X] data for [Y]"

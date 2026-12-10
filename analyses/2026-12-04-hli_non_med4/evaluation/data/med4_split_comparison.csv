@@ -1,0 +1,24 @@
+locus_tag,earlier_group,earlier_cluster,gene_name,group_id,breadth,core_or_accessory,copies_in_strain,block_id,block_size,score,down_share,n_stress_units_used,category,up_kinds,several_vs_one_stress,stress_only_vs_also_not_stress,breadth_label,pro_core_accessory,copy_class
+PMM1128,quiet,1,hli15,cyanorak:CK_00003510,pro_only,accessory,1.0,MED4_B08,1,0.1944444444444444,0.0,9,up,nitrogen,one stress,stress only,Pro-specific,accessory,single-copy
+PMM1317,quiet,2,hli13,cyanorak:CK_00002661,pro_only,accessory,1.0,MED4_B10,1,0.0555555555555555,0.0555555555555555,9,up,more_light,one stress,stress only,Pro-specific,accessory,single-copy
+PMM1390,quiet,2,hli,cyanorak:CK_00003573,pro_only,core,1.0,MED4_B12,1,0.3333333333333333,0.0555555555555555,9,up,darkness;nitrogen,several stresses,also up without stress,Pro-specific,core,single-copy
+TX50_RS09730,quiet,2,hli,cyanorak:CK_00002103,pro_only,accessory,1.0,MED4_B06,1,0.2142857142857142,0.0,7,up,darkness;nitrogen,several stresses,stress only,Pro-specific,accessory,single-copy
+PMM0064,quiet,2,hli,cyanorak:CK_00001313,shared,,1.0,MED4_B01,1,0.1666666666666666,0.1111111111111111,9,up,darkness;more_light,several stresses,stress only,conserved,conserved (n/a),single-copy
+PMM0093,quiet,2,hli,cyanorak:CK_00000050,shared,,1.0,MED4_B02,1,0.1944444444444444,0.0,9,up,darkness;more_light;nitrogen,several stresses,stress only,conserved,conserved (n/a),single-copy
+PMM0471,quiet,2,hli,cyanorak:CK_00001414,shared,,1.0,MED4_B03,1,0.0555555555555555,0.1111111111111111,9,up,more_light,one stress,stress only,conserved,conserved (n/a),single-copy
+PMM1482,quiet,2,hli,cyanorak:CK_00001058,shared,,1.0,MED4_B15,1,0.0,0.4074074074074074,9,down only,,,,conserved,conserved (n/a),single-copy
+PMM0689,responders,3,hli,cyanorak:CK_00003421,pro_only,accessory,1.0,MED4_B04,2,0.324074074074074,0.0555555555555555,9,up,CO2_limitation;darkness;nitrogen,several stresses,stress only,Pro-specific,accessory,single-copy
+PMM0690,responders,3,hli,cyanorak:CK_00002025,pro_only,core,3.0,MED4_B04,2,0.3611111111111111,0.1111111111111111,9,up,CO2_limitation;nitrogen,several stresses,stress only,Pro-specific,core,multi-copy
+PMM0815,responders,4,hli,cyanorak:CK_00002332,pro_only,accessory,2.0,MED4_B05,4,0.0,0.0,4,silent,,,,Pro-specific,accessory,multi-copy
+PMM0816,responders,4,hli,cyanorak:CK_00043616,pro_only,accessory,2.0,MED4_B05,4,0.0,0.1666666666666666,6,down only,,,,Pro-specific,accessory,multi-copy
+PMM0817,responders,4,hli,cyanorak:CK_00002026,pro_only,core,3.0,MED4_B05,4,0.238095238095238,0.1428571428571428,7,up,CO2_limitation;iron;nitrogen,several stresses,also up without stress,Pro-specific,core,multi-copy
+PMM0818,responders,4,hli,cyanorak:CK_00002168,pro_only,accessory,4.0,MED4_B05,4,0.3095238095238095,0.1428571428571428,7,up,CO2_limitation;darkness;iron;nitrogen,several stresses,also up without stress,Pro-specific,accessory,multi-copy
+PMM1118,responders,4,hli,cyanorak:CK_00002168,pro_only,accessory,4.0,MED4_B07,1,0.5104166666666666,0.125,8,up,CO2_limitation;darkness;iron;nitrogen,several stresses,stress only,Pro-specific,accessory,multi-copy
+PMM1135,responders,4,hli,cyanorak:CK_00002026,pro_only,core,3.0,MED4_B09,1,0.4074074074074074,0.0555555555555555,9,up,CO2_limitation;iron;nitrogen,several stresses,also up without stress,Pro-specific,core,multi-copy
+PMM1384,responders,4,hli,cyanorak:CK_00002168,pro_only,accessory,4.0,MED4_B11,2,0.3703703703703704,0.0555555555555555,9,up,CO2_limitation;darkness;nitrogen,several stresses,also up without stress,Pro-specific,accessory,multi-copy
+PMM1385,responders,4,hli,cyanorak:CK_00002025,pro_only,core,3.0,MED4_B11,2,0.3703703703703704,0.1111111111111111,9,up,CO2_limitation;darkness;nitrogen,several stresses,also up without stress,Pro-specific,core,multi-copy
+PMM1396,responders,4,hli,cyanorak:CK_00002332,pro_only,accessory,2.0,MED4_B13,4,0.2666666666666666,0.0,5,up,CO2_limitation;nitrogen,several stresses,also up without stress,Pro-specific,accessory,multi-copy
+PMM1397,responders,4,hli,cyanorak:CK_00043616,pro_only,accessory,2.0,MED4_B13,4,0.238095238095238,0.1428571428571428,7,up,CO2_limitation;iron;nitrogen,several stresses,also up without stress,Pro-specific,accessory,multi-copy
+PMM1398,responders,4,hli,cyanorak:CK_00002026,pro_only,core,3.0,MED4_B13,4,0.0833333333333333,0.1666666666666666,6,up,darkness,one stress,stress only,Pro-specific,core,multi-copy
+PMM1399,responders,4,hli,cyanorak:CK_00002168,pro_only,accessory,4.0,MED4_B13,4,0.1666666666666666,0.1666666666666666,6,up,darkness,one stress,stress only,Pro-specific,accessory,multi-copy
+PMM1404,responders,4,hli,cyanorak:CK_00002025,pro_only,core,3.0,MED4_B14,1,0.3518518518518518,0.2222222222222222,9,up,CO2_limitation;iron;nitrogen,several stresses,also up without stress,Pro-specific,core,multi-copy

@@ -63,9 +63,9 @@ final rewrite.
 
 | Section | Written at |
 |---|---|
-| Abstract | evaluation, last — 150–200 words: question, approach, findings, meaning |
+| Abstract | evaluation or write-up, last — 150–200 words: question, approach, findings, meaning |
 | Question, Background | Plan |
-| Methods | methods milestone (the proposal's framing + the implementation); updated at analysis for anything added |
+| Methods | methods milestone (the proposal's framing + the implementation); updated at analysis for anything added, and at evaluation for the statement of what was specified in advance and seen first |
 | Results | analysis, after its storyline is agreed |
 | Discussion | evaluation, its storyline agreed the same way |
 | References | every phase that cites |
@@ -102,15 +102,61 @@ set ([figures-and-reports.md — Paper figures](figures-and-reports.md#paper-fig
 *(hli light stress: the first draft was the notebook in sentences; the
 researcher rewrote it over a dozen rounds — "no narrative … too low-level".)*
 
+**Each Results paragraph has four parts, in this order:**
+1. **Why** — the question this paragraph answers, or why the check was needed,
+   in one sentence ("A test that misses a known response cannot show that one
+   is absent, so we first …").
+2. **What was done** — one sentence, naming the condition or culture concretely.
+3. **What it showed** — numbers and direction first, one finding per sentence;
+   a run of values (several genes, fold changes) goes to a figure or the
+   Supplementary Text, with the count in the sentence ("two of four markers
+   fell").
+4. **Bottom line** — the closing sentence says what the paragraph means for the
+   question ("So the method finds a known response, and the stresses that could
+   be checked did stress the cells.").
+
+One idea per sentence. A section is two to four such paragraphs; anything
+longer moves its detail to the Supplementary Text. *(hli non-MED4: three
+rounds of researcher rewrites — "targeted to Claude Code, not a reader", dense
+clauses not understood, paragraphs without a bottom line, a seven-paragraph
+section "over complicated".)*
+
 ### Discussion
 
-1. **Findings table first** — one row per question or route, one column per
-   reference or condition, a short verdict per cell, and a last column:
+The Discussion is an argument in prose for the paper's reader; the itemised
+evaluation lives in the Supplementary Discussion. *(hli non-MED4: a Discussion
+built as findings table → numbered meanings → comparison table → caveats "reads
+more like a technical report than a discussion"; it was moved to the supplement
+and rewritten.)*
+
+**Main text — four to six paragraphs, in this order:**
+1. **The question and the answer.** What was asked, and the main finding in
+   plain words, with the figure that summarises it.
+2. **One paragraph per main finding.** What it means; how it sits with earlier
+   work (named in the sentence, "Together with the earlier MED4 analysis …");
+   the alternative readings. Descriptive or exploratory findings say so in the
+   first sentence ("Descriptively, …").
+3. **What remains open.** The limits that matter, each stated as the reason a
+   part of the question stays open ("we could not show X: Y, and with only N
+   experiments …").
+4. **What would settle it.** The experiments or data that would close the open
+   parts.
+5. **Pointer.** One sentence pointing to the Supplementary Discussion for the
+   finding-by-finding account.
+
+The Discussion carries the few numbers its argument turns on ("30% against
+11%", "p = 0.18"); the full statistics stay in the Results.
+
+**One conceptual figure** closes the main Discussion: a schematic of the
+findings (conditions, gene groups, the reading), not a data plot. Its caption
+says what each element stands for.
+
+**Supplementary Discussion — the itemised evaluation, in this order:**
+1. **Summary of findings** — a table, one row per finding: the result, and
    **tested as planned** or **exploratory** (omitted in an exploratory
-   analysis, which says so once in Methods).
-2. **Numbered plain-language meanings**, one per pattern, each a sentence or two
-   an outsider could restate.
-3. **Comparison with other studies** — a short table: each finding against the
+   analysis, which says so once in Methods). Name it "Summary of findings",
+   not "Table 1", so it doesn't collide with the main tables.
+2. **Comparison with other studies** — each finding against the
    other KG experiments or publications that bear on it (via
    `list_publications`): **agrees / disagrees / can't tell**, and why (design,
    platform, time point, strain, gene not measured). "Can't tell" is common and
@@ -122,10 +168,11 @@ researcher rewrote it over a dozen rounds — "no narrative … too low-level".)
    give the source's magnitudes where the KG holds them — publication links can spread one
    sentence over more genes than it names, and gene names may not follow the
    paper's numbering. *(hli light stress: a "three hli genes" sentence was
-   linked to 18 genes.)*
-4. **Caveats** in their own short section, each tied to the finding it limits.
-   Don't fold them into the conclusion. *(N-import: the critic-hardened
-   conclusion read as "a long paragraph that says we know nothing".)*
+   linked to 18 genes.)* A comparison with an earlier analysis goes here too,
+   one verdict per conclusion.
+3. **Caveats**, grouped under the finding each one limits. *(N-import: the
+   critic-hardened conclusion read as "a long paragraph that says we know
+   nothing".)*
 
 **The two labels.** *Tested as planned* only if the proposal's decision rule
 produced it on data nobody looked at before the plan was set
@@ -143,10 +190,28 @@ where the prediction came from and how independent the test data is
 
 Background and Discussion cite what frames the question and the findings;
 Methods cite every publication whose data is used, where its data is described,
-and state once the KG release and explorer version. With more than a handful of
+and state once the versions the results came from: the KG release, the explorer
+and the Spock template. Take the sentence from `scripts/versions.py` (the last
+milestone's `versions.json`); it names a commit for anything that isn't a
+release (a KG dev build, an explorer on a branch). Results meant to be shared
+are re-run on released versions first. With more than a handful of
 experiments, add Table S1 (experiment, publication, organism, platform, table
 type, use). Two sources only:
 - **KG publications** — resolved through `list_publications`, cited by DOI.
+  Build the list with `scripts/build_references.py analyses/<slug> --dois-from
+  <experiments CSV>`: author–year cite keys (2006a / 2006b when they collide)
+  and full reference lines in `references.md`, ready for paper.md. DOIs match
+  case-insensitively (a `https://doi.org/` prefix is fine); it stops if one is
+  not in the KG. A name it splits wrongly gets `--cite-override DOI=NAME`.
+- **Databases and annotation tools** the results drew on: gene families, the
+  annotations behind a gene set, ontologies used for enrichment. Cite each in
+  Methods with its version, by its KG source id (`kg_release_info` →
+  `data_sources`; on rows, homolog groups' `source` and genes'
+  `contributing_sources`; for an ontology, the table "Which sources to cite for
+  an ontology" in `docs://analysis/annotation_evidence` — `kegg` terms on genes
+  cite both `kegg` and `eggnog`): add `--source cyanorak --source eggnog …` to the same
+  `build_references.py` run. Versions and references come from the KG; a source
+  with no version in the KG is cited without one, and the Methods say so.
 - **Literature outside the KG** — only through a web search the researcher
   authorised, for citations only, never data. Record the authorisation in
   `decisions_log.md`, check each record, and list these after the KG sources,

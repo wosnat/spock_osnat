@@ -1,0 +1,145 @@
+group_id,known_hli_seed_genes,named_hli,found_by,taxonomic_level,consensus_gene_name,consensus_product
+eggnog:1G907@1117,12.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1G90H@1117,6.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1G918@1117,1.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1G91P@1117,8.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1G93B@1117,8.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GEPK@1117,4.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GFTA@1117,9.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GGCH@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GGE4@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GGKH@1117,5.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GHMK@1117,9.0,True,member+name,Cyanobacteria,hli,possible high light inducible protein
+eggnog:1GI5X@1117,18.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GI80@1117,3.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GIFQ@1117,3.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GIR7@1117,7.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GJM7@1117,2.0,True,member+name,Cyanobacteria,hli6,high light inducible protein
+eggnog:1GK0W@1117,6.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GKVI@1117,4.0,True,member+name,Cyanobacteria,hli15,high light inducible protein
+eggnog:1GM2Y@1117,8.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMBI@1117,6.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMC5@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMED@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMR4@1117,6.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMRZ@1117,4.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMTT@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMTV@1117,7.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMUF@1117,4.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GMVC@1117,,True,+name,Cyanobacteria,hli,possible high light inducible protein
+eggnog:1GN1D@1117,5.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GN69@1117,8.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GN7P@1117,4.0,True,member+name,Cyanobacteria,hli6,high light inducible protein
+eggnog:1GN8X@1117,2.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNAT@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNB7@1117,6.0,True,member+name,Cyanobacteria,hli,possible high light inducible protein
+eggnog:1GNFQ@1117,4.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNGH@1117,2.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNIY@1117,1.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNKN@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNSB@1117,6.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNTT@1117,4.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GNVB@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GPAR@1117,7.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GPE3@1117,4.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GPGP@1117,4.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GPUN@1117,4.0,True,member+name,Cyanobacteria,hli,possible high light inducible protein
+eggnog:1GRBB@1117,3.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GRD6@1117,2.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GRER@1117,6.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GRHJ@1117,3.0,True,member+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1GRMV@1117,,True,+name,Cyanobacteria,hli,high light inducible protein
+eggnog:1H11T@1129,7.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H13E@1129,4.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1CG@1129,3.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1H0@1129,9.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1HA@1129,6.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1K6@1129,4.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1KU@1129,5.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1M0@1129,5.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1NZ@1129,,True,+name,Synechococcus,hli,high light inducible protein
+eggnog:1H1QH@1129,5.0,True,member+name,Synechococcus,hli,high light inducible protein
+eggnog:1H2CG@1129,,True,+name,Synechococcus,hli,high light inducible protein
+eggnog:1MMMY@1212,6.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MMPM@1212,4.0,True,member+name,Prochloraceae,hli15,high light inducible protein
+eggnog:1MMS8@1212,4.0,True,member+name,Prochloraceae,hli6,high light inducible protein
+eggnog:1MMVK@1212,5.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MMVY@1212,3.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MMWW@1212,3.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MMYF@1212,7.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MMZ0@1212,4.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MMZP@1212,7.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MMZV@1212,2.0,True,member+name,Prochloraceae,hli6,high light inducible protein
+eggnog:1MN0K@1212,4.0,True,member+name,Prochloraceae,hli,possible high light inducible protein
+eggnog:1MN20@1212,4.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MN4V@1212,4.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MN54@1212,18.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MN56@1212,7.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MN5J@1212,6.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MN60@1212,4.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MN70@1212,4.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MN7I@1212,,True,+name,Prochloraceae,hli,possible high light inducible protein
+eggnog:1MN7S@1212,4.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MNXM@1212,8.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MNZ1@1212,8.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MP1M@1212,2.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MP3S@1212,2.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MP4G@1212,3.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MP4J@1212,,True,+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MP4V@1212,6.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MP59@1212,6.0,True,member+name,Prochloraceae,hli,possible high light inducible protein
+eggnog:1MP9E@1212,3.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MPA3@1212,6.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MPBZ@1212,4.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MPDB@1212,2.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MPGT@1212,1.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:1MPHU@1212,9.0,True,member+name,Prochloraceae,hli,possible high light inducible protein
+eggnog:1MPPV@1212,1.0,True,member+name,Prochloraceae,hli,high light inducible protein
+eggnog:2ZIMD@2,9.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:2ZJMC@2,5.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:2ZSPX@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:3036T@2,8.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:3095S@2,7.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:30HG8@2,3.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:30PA5@2,6.0,True,member+name,Bacteria,hli,possible high light inducible protein
+eggnog:30QYN@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:30R47@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:30S3X@2,2.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:30S6K@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:30UD6@2,3.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:30UE3@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:30VM9@2,4.0,True,member+name,Bacteria,hli,possible high light inducible protein
+eggnog:31A72@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:31U0X@2,18.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:321GY@2,6.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:321KN@2,4.0,True,member+name,Bacteria,hli6,high light inducible protein
+eggnog:321W7@2,4.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:321WC@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:321YH@2,,True,+name,Bacteria,hli,possible high light inducible protein
+eggnog:32273@2,5.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:322DZ@2,8.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:322RR@2,6.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:322T6@2,4.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32355@2,3.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32385@2,6.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:323AY@2,4.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:323D4@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:324D0@2,4.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32EIP@2,2.0,True,member+name,Bacteria,hli6,high light inducible protein
+eggnog:32FIT@2,,True,+name,Bacteria,hli,high light inducible protein
+eggnog:32GBW@2,4.0,True,member+name,Bacteria,hli15,high light inducible protein
+eggnog:32HWS@2,4.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32HYC@2,7.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32IEQ@2,6.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32IF8@2,2.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32IPK@2,2.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32IU2@2,1.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32MCI@2,6.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32PDB@2,9.0,True,member+name,Bacteria,hli,possible high light inducible protein
+eggnog:32YD8@2,18.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32YPA@2,8.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32Z0N@2,10.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:32ZS0@2,3.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:334GG@2,12.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:3412Q@2,4.0,True,member+name,Bacteria,hli,high light inducible protein
+eggnog:COG0276@2,1.0,False,member,Bacteria,hemH,ferrochelatase

@@ -1,0 +1,13 @@
+locus_tag,organism,group_id,copies,score,units_used
+sync_1238,Synechococcus CC9311,cyanorak:CK_00000050,5.0,,
+sync_2075,Synechococcus CC9311,cyanorak:CK_00000050,5.0,,
+sync_2227,Synechococcus CC9311,cyanorak:CK_00000050,5.0,,
+sync_2304,Synechococcus CC9311,cyanorak:CK_00000050,5.0,,
+sync_2528,Synechococcus CC9311,cyanorak:CK_00000050,5.0,,
+sync_2355,Synechococcus CC9311,cyanorak:CK_00001058,1.0,,
+sync_2465,Synechococcus CC9311,cyanorak:CK_00001313,1.0,,
+sync_2157,Synechococcus CC9311,cyanorak:CK_00001414,1.0,,
+SYNW2180,Synechococcus WH8102,cyanorak:CK_00000050,1.0,0.5,WH8102_phosphorus
+SYNW0616,Synechococcus WH8102,cyanorak:CK_00001058,1.0,0.0,WH8102_phosphorus
+SYNW0330,Synechococcus WH8102,cyanorak:CK_00001313,1.0,0.0,WH8102_phosphorus
+SYNW1833,Synechococcus WH8102,cyanorak:CK_00001414,1.0,0.0,WH8102_phosphorus

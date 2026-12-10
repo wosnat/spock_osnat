@@ -16,14 +16,20 @@ edited here).
 
 ```
 .claude/skills/research-methodology/   # Domain rules + the Plan→Run research arc (reference skill)
+.claude/skills/critical-review/        # Fresh-context critic dispatch for the proposal and each milestone
 .claude/skills/recipes/                # On-demand analysis protocols land here as methods are formalized (none yet)
-.claude/agents/                        # kg-coder (Run-phase coding subagent) + critic (read-only reviewer) + proposal-critic (Plan-phase reviewer, no access to results)
+.claude/agents/                        # kg-coder (Run-phase coding subagent) + critic (reviewer; reports, never edits) + proposal-critic (Plan-phase reviewer, no access to results)
 .mcp.json                              # Registers the multiomics-kg MCP server (uv run)
 .env / .env.example                    # KG credentials (gitignored; copy the example)
 hooks/                                 # Usage-logging hook (writes into usage/)
 scripts/preflight.sh                   # DOA gate: version triple + KG contract + API smoke
 scripts/build_report_index.py          # analyses/<slug>/index.html: every report + the paper
 scripts/build_paper.py                 # analyses/<slug>/paper.html: paper.md with figures embedded
+scripts/check_paper_numbers.py         # numbers added to / removed from paper.md since a reviewed commit
+scripts/build_references.py            # analyses/<slug>/references.md: paper.md references from KG publications
+scripts/versions.py                    # KG build / explorer / template versions: versions.json + the Methods sentence
+scripts/paper_fig.py                   # paper-figure frame: fixed width, >= 8 pt, nothing cut off, PNG + SVG
+tests/                                 # the template's own tests (`uv run pytest`)
 analyses/                              # YOUR research output (one dir per analysis)
 usage/                                 # Usage logs (committed — ride along with your pushes)
 VERSION / CHANGELOG.md                 # Template version + history

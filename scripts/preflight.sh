@@ -8,15 +8,30 @@
 #   1. Triple      — template / explorer / KG versions, printed on one line.
 #   2. Contract    — kg_release_info: installed explorer satisfies KG.mcp_min_version,
 #                    the load-bearing schema shape is present, and the KG's
-#                    deployment_role is 'production' (warns if alpha/staging/other).
+#                    deployment_role is 'production' (warns if alpha/staging/other);
+#                    and the reverse: the KG is at least [tool.spock] kg_min_version
+#                    from pyproject.toml (RED if older; a local dev KG only warns);
+#                    and the build stamp (warns on a '-dirty' build).
+#   2.5 Release    — with --release only: RED unless the explorer is pinned to a tag
+#                    and the KG is a committed, production release build.
 #   3. API smoke   — GraphConnection() + gene_overview([...]): import + Neo4j auth
 #                    + a real round-trip.
 #
 # RED means: don't proceed to an analysis chat; fix what's reported. The three
 # common failures (env unset, off-subnet, version mismatch) each get a distinct hint.
 #
-# Usage:  ./scripts/preflight.sh
+# Usage:  ./scripts/preflight.sh            # everyday check
+#         ./scripts/preflight.sh --release  # release QA: dev builds and branch pins are RED
 set -uo pipefail
+
+SPOCK_RELEASE_CHECK=0
+for arg in "$@"; do
+  case "$arg" in
+    --release) SPOCK_RELEASE_CHECK=1 ;;
+    *) echo "unknown argument: $arg (use --release or nothing)"; exit 2 ;;
+  esac
+done
+export SPOCK_RELEASE_CHECK
 
 # Run from the repo root regardless of where invoked (so `.env`, VERSION, and
 # pyproject.toml resolve, and the MCP/explorer sees CWD = repo root).
@@ -97,7 +112,7 @@ fi
 
 # ── 1–3. Version triple + KG contract + API smoke (Python, via the synced venv) ──
 # Exit codes from the Python block: 0 = green, 2 = env unset, 3 = cannot connect,
-# 4 = version mismatch, 5 = other red.
+# 4 = version mismatch, 5 = other red, 6 = not a release (with --release).
 # Force UTF-8 stdout so the ✓/⚠ glyphs don't crash on Windows consoles (cp1252).
 PYTHONUTF8=1 PYTHONIOENCODING=utf-8 uv run python - <<'PY'
 import sys
@@ -121,7 +136,14 @@ explorer_pin = "unknown"
 try:
     import tomllib
     data = tomllib.loads(pathlib.Path("pyproject.toml").read_text())
-    explorer_pin = data["tool"]["uv"]["sources"]["multiomics-explorer"].get("tag", "?")
+    src = data["tool"]["uv"]["sources"]["multiomics-explorer"]
+    explorer_pin = src.get("tag") or (f"branch {src['branch']}" if "branch" in src else "?")
+except Exception:
+    pass
+
+kg_min_version = None
+try:
+    kg_min_version = data["tool"]["spock"]["kg_min_version"]
 except Exception:
     pass
 
@@ -145,12 +167,9 @@ settings = get_settings()
 uri = settings.neo4j_uri
 
 # --- env / creds present? (distinct hint #1: env unset) ---
-if not settings.neo4j_username or not settings.neo4j_password:
-    red("✗ KG credentials are not set.")
-    yellow("   NEO4J_USERNAME / NEO4J_PASSWORD are empty.")
-    yellow("   Fix: cp .env.example .env  then fill in the operator-provided values.")
-    yellow("        (The MCP reads .env from the repo root — see the README.)")
-    sys.exit(2)
+# A local dev KG may run without auth, so empty credentials are only an error
+# when the connection then fails.
+no_creds = not settings.neo4j_username or not settings.neo4j_password
 
 # --- connect (distinct hint #2: off-subnet / unreachable) ---
 conn = GraphConnection(settings)
@@ -161,6 +180,16 @@ except Exception as e:
     conn_err = e
 else:
     conn_err = None
+
+if not reachable and no_creds:
+    red("✗ KG credentials are not set.")
+    yellow("   NEO4J_USERNAME / NEO4J_PASSWORD are empty.")
+    yellow("   Fix: cp .env.example .env  then fill in the operator-provided values.")
+    yellow("        (The MCP reads .env from the repo root — see the README.)")
+    sys.exit(2)
+
+if no_creds:
+    yellow(f"⚠ No KG credentials set; connected without auth to {uri} (local dev KG?).")
 
 if not reachable:
     red(f"✗ Cannot reach the KG at {uri}")
@@ -180,6 +209,7 @@ verdict = report.get("verdict", "unknown")
 # build's self-declared role; the lab runs prod/alpha/staging side by side on the
 # same schema, so the version triple alone can't tell them apart (see TEMPLATE_GAPS G1).
 kg_role = kg.get("deployment_role") or "unknown"
+kg_sha = kg.get("git_sha_short") or "?"
 expected_role = os.environ.get("EXPECTED_KG_ROLE", "production")
 
 # --- print the version triple ---
@@ -189,6 +219,7 @@ print(f"  explorer  {explorer_version}   (pinned: {explorer_pin})")
 print(f"  KG        {kg_version}   (mcp_min_version: {kg.get('mcp_min_version', '?')})")
 print(f"  KG URI    {uri}")
 print(f"  KG role   {kg_role}   (expected: {expected_role})")
+print(f"  KG build  {kg.get('built_at') or '?'}   commit {kg_sha}")
 print()
 
 # record the full triple into usage/ (completes §9's per-run triple record)
@@ -204,6 +235,8 @@ try:
             "kg_version": kg_version,
             "kg_uri": uri,
             "kg_role": kg_role,
+            "kg_built_at": kg.get("built_at"),
+            "kg_git_sha_short": kg_sha,
             "verdict": verdict,
         }) + "\n")
 except Exception:
@@ -218,6 +251,26 @@ if version_compat_failed:
     yellow("   Either upgrade the explorer (git pull upstream main && uv sync)")
     yellow("   or use a KG release whose mcp_min_version your explorer satisfies.")
     sys.exit(4)
+
+# --- reverse contract: is the KG new enough for this template's skills? ---
+# The KG checks the explorer (mcp_min_version); nothing checks the KG. An older
+# KG lacks data the skills rely on (e.g. DE-table caveats), and tools then
+# return empty fields that read as "clean" rather than failing.
+if kg_min_version:
+    from packaging.version import Version, InvalidVersion
+    try:
+        kg_too_old = Version(kg_version) < Version(kg_min_version)
+    except InvalidVersion:
+        kg_too_old = None
+    if kg_role == "local-dev" and (kg_too_old or kg_too_old is None):
+        yellow(f"⚠ KG {kg_version} is a local dev build; can't check it against the minimum {kg_min_version}.")
+    elif kg_too_old is None:
+        yellow(f"⚠ Can't compare KG version '{kg_version}' with the minimum {kg_min_version}.")
+    elif kg_too_old:
+        red(f"✗ KG {kg_version} is older than this template needs ({kg_min_version}).")
+        yellow("   The skills rely on KG data an older release doesn't have.")
+        yellow("   Point NEO4J_URI at a current KG release, or ask the operator to deploy one.")
+        sys.exit(4)
 
 if verdict == "warn":
     fails = [a for a in report.get("asserts", []) if not a.get("passed")]
@@ -238,6 +291,31 @@ if kg_role != expected_role:
     yellow(f"   The URI {uri} may point at a non-production KG (alpha/staging/legacy).")
     yellow("   Confirm NEO4J_URI targets the intended release before running an analysis.")
     yellow("   (Override the expectation with EXPECTED_KG_ROLE=<role> if intentional.)")
+
+# --- build stamp: a '-dirty' KG was built from uncommitted files, so its
+# commit doesn't identify its data. Fine for development; never for results
+# that will be shared (record it with scripts/versions.py either way).
+if kg_sha.endswith("-dirty"):
+    yellow(f"⚠ KG build {kg_sha} was made from uncommitted files; its commit doesn't identify its data.")
+    yellow("   Fine for development; re-run anything you will share on a KG release.")
+
+# --- release check (--release): what a release is tested on must itself be released ---
+if os.environ.get("SPOCK_RELEASE_CHECK") == "1":
+    problems = []
+    if not explorer_pin or explorer_pin.startswith("branch") or explorer_pin in ("?", "unknown"):
+        problems.append(f"explorer pinned to '{explorer_pin}', not a tag (pyproject.toml [tool.uv.sources])")
+    if "dev" in kg_version or kg_version == "unknown":
+        problems.append(f"KG version {kg_version} is not a release")
+    if kg_role != "production":
+        problems.append(f"KG deployment_role '{kg_role}', not 'production'")
+    if kg_sha.endswith("-dirty"):
+        problems.append(f"KG build {kg_sha} was made from uncommitted files")
+    if problems:
+        for pr in problems:
+            red(f"✗ release check: {pr}")
+        conn.close()
+        sys.exit(6)
+    green("✓ Release check — explorer pinned to a tag; KG is a committed production release.")
 
 # --- API smoke: a real round-trip ---
 try:

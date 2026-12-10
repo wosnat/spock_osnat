@@ -50,6 +50,21 @@ threshold, for a plan they had not been shown.)*
    in `decisions_log.md` before the choices they inform. Show per-time-point
    gene counts, not cumulative `gene_count`
    ([anti-hallucination.md 5.3](anti-hallucination.md#53-field-semantics-from-memory--cumulative-vs-per-timepoint-counts)).
+   For each experiment the analysis may use, also show:
+   - **What else the KG attaches to it.** Run
+     `list_derived_metrics(experiment_ids=[…])` (`list_experiments` gives only
+     `derived_metric_count`) and say
+     in the summary what each metric could tell the analysis — periodicity
+     calls, cluster labels, per-gene scores from the source study. *(hli
+     non-MED4: the source study's table of genes that cycle daily was in the KG
+     as derived metrics; nobody looked, and it was later read from the PDF.)*
+   - **The controls' light schedule at each sampling time**, for any
+     experiment that changes light or runs over hours (diel, darkness, light
+     shifts, time courses): read the `control` and design notes; if they don't
+     say, ask the researcher. A control sampled at a different point of the day
+     than the treatment can't separate a response from the daily cycle. *(hli
+     non-MED4: extended-darkness controls were sampled in their light period
+     while *hli* cycles daily; the experiment was set aside after the results.)*
 3. **Agree the general approach**, in plain words.
 4. **Check that the approach can work** — a throwaway test in `spike/` of what
    the data and annotations can actually tell apart: annotation depth and
@@ -59,6 +74,40 @@ threshold, for a plan they had not been shown.)*
    own gene set or mixes platforms. It may send you back to step 3. *(N-import:
    inherited TCDB substrates and a "Medium" tier full of helicases surfaced
    only after the plan was locked; the module went through seven versions.)*
+   **Whenever DE values feed the analysis, run `de_table_qc` here** — once per
+   organism, before any experiment is chosen. Per experiment × time point, it
+   gives the KG's caveats (and, with `verbose=True`, `data_notes` and
+   `table_scope_detail`), the table's sign fraction and extreme-value counts,
+   what a missing gene means there (`absent_gene_means`), and for the genes
+   passed, how many the table reports and paralog hints. Record in
+   `decisions_log.md` each experiment dropped or restricted, and why. Don't
+   re-implement these checks.
+   **How a missing gene is read follows the table's `table_scope` (and `de_table_qc`'s `absent_gene_means`):**
+   - `all_detected_genes`, `filtered_subset`, `top_n` — missing means *not
+     known*, never "not changed".
+   - `significant_only`, `significant_any_timepoint` — missing means *not
+     reported as changed*; the explorer's `response_matrix` calls it
+     `not_responded`. It assumes every gene was measured, so where a result
+     depends on it, treat it as *not known* and say so.
+
+   Write the plan's rule in these words and check it against `response_matrix`
+   on the control genes. *(hli non-MED4: the plan read a filtered-subset
+   table's missing genes as "not changed"; 3 control results disagreed with
+   the explorer.)* *(hli light stress: a 34-gene filtered phosphate
+   table and a caveated coculture table were found only in the analysis
+   milestone, after three hand-rolled checks.)*
+   - **Exploratory mode:** pass the target locus tags.
+   - **Control-validated mode:** in any table that lists only significant or
+     responding genes (`table_scope` `significant_only`,
+     `significant_any_timepoint`, `filtered_subset`), whether a target is
+     reported *is* the answer. Every target field shows it — `by_target`,
+     `targets_reported`, `targets_never_reported`, `missing_targets`, the
+     paralog flags — and `summary=True` still returns `by_target`. So pass the
+     control genes, not the targets: the table-level fields are the same
+     whatever genes are passed. Target paralog hints are free only from
+     `table_scope=['all_detected_genes']` tables; for the rest, ask the
+     question in [Looking at the data](#looking-at-the-data-before-the-plan-is-set)
+     first.
 5. **Set the framing** — control-validated mode only (below). Offer a
    plain-language explainer for any statistic or method the researcher hasn't
    used.
@@ -236,5 +285,6 @@ After the five steps are agreed, in order:
    the close is a design review, not a sign-off. *(N-import: four approval
    prompts in a row were answered with design input.)*
 
-Then populate `paper.md` Question and Background, and make the Plan approval
+Then populate `paper.md` Question and Background, update `overview.html` with
+the approved plan, and make the Plan approval
 commit (contents in [step-protocol.md — Commits](step-protocol.md#commits)).

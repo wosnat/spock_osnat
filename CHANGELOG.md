@@ -11,6 +11,61 @@ explorer pin lives in `pyproject.toml` and the KG version comes from
 
 ## [Unreleased]
 
+### Added — database and tool citations
+
+- `scripts/build_references.py --source <id>` (repeatable) cites the databases
+  and annotation tools the results drew on, by KG source id, with the version
+  and references from `kg_release_info` → `data_sources`; writes
+  `data_sources.csv` and a second list in `references.md`. An unknown id stops
+  the run and lists the valid ids.
+- `scripts/versions.py` records each source's version in `versions.json`.
+- `research-notebook.md` (Citations): Methods cite each database and tool, with
+  its version.
+
+### Changed — Plan checks, write-up step, release checks
+
+From the hli non-MED4 release test run (open issues S1–S6, R1).
+
+- **Plan step 2** lists what the KG attaches to each experiment
+  (`list_derived_metrics(experiment_ids=…)`) and, for experiments that change
+  light or run over hours, the controls' light schedule at each sampling time.
+- **Plan step 4:** a missing gene is read by the table's `table_scope`
+  (`all_detected_genes` / `filtered_subset` / `top_n`: not known;
+  significant-only: "not reported as changed"), checked against
+  `response_matrix` on the control genes.
+- **Write-up step** after the evaluation: the evaluation approves the
+  conclusions; paper polishing continues as `write-up` iterations with the cold
+  reader, a delta pass for any changed claim, number or label, and its own
+  approval commit. The push request follows the last approval.
+- **`scripts/check_paper_numbers.py`** (new, tested): the numbers added to or
+  removed from `paper.md` since a given commit, for tracing before each review.
+- **`kg-coder`** changes only what the task names; its run-manifest lists every
+  label or text change as `old → new`.
+- **Python guide:** enrichment tools return all rows from Python but only
+  significant rows over MCP; pass `include_nonsignificant` explicitly when
+  comparing the two.
+- **`preflight.sh --release`:** RED unless the explorer is pinned to a tag and
+  the KG is a committed production release. The everyday check is unchanged.
+
+### Changed — paper.md is written for its reader
+
+From the hli non-MED4 release test run (about ten rounds of researcher
+rewrites; the same friction in hli light stress).
+
+- **Results paragraphs have four parts:** why → what was done → what it showed
+  → a closing bottom line. One idea per sentence; sections of two to four
+  paragraphs, detail in the Supplementary Text.
+- **The Discussion is a narrative argument** (the answer → what each finding
+  means → what stays open → what would settle it) with one conceptual figure.
+  The findings table with labels, the comparison with other studies and the
+  caveats move to a **Supplementary Discussion**.
+- **Cold reader** (`critical-review/cold-reader.md`): a fresh agent reads only
+  `paper.md` as a biologist and reports each paragraph's bottom line, hard
+  sentences, unknown terms, and whether the Discussion is an argument or a
+  report; run before the researcher reads a new or rewritten section.
+- Eval `evaluation-source-comparison` updated to the new Discussion order, with
+  a cold-reader check.
+
 ### Changed — the Plan phase is a conversation
 
 From the first workshop (participant reflections, three workshop analyses) and
@@ -70,6 +125,186 @@ the Plan phase wrote a whole proposal before walking the researcher through it.
   when created, linked in every message that updates it, and self-refreshing. Files are now
   written for a named reader (`artifacts.md` — "Who reads which file");
   `decisions_log.md` is the researcher's and is written in plain language.
+
+### Changed — DE tables are checked before their values are read
+
+From the hli light-stress analysis, which found a caveated coculture table, a
+34-gene filtered table and identical-paralog twins by hand, late, in the
+analysis milestone. The KG now reviews every DE table, and the explorer's new
+`de_table_qc` reports it.
+
+- **Plan step 4 runs `de_table_qc`** on the target genes whenever DE values feed
+  the analysis, once per organism, before any experiment is chosen. Experiments
+  dropped or restricted are recorded in `decisions_log.md`.
+- **New anti-hallucination check 3.4, the KG's caveats on a table.** Every DE,
+  `gene_response_profile` and enrichment result carries a caveat `warnings` line;
+  scripts log it, and each caveat's meaning decides what the table can still be
+  used for. Check 3.3 (sign distribution) now reads `negative_fraction` together
+  with the table's scope, and 4.4 (missing is not zero) reads `absent_gene_means`.
+- **Identical paralogs ("twins")** in DE tables: a duplicated pair is one
+  measurement; a twin missing from a filtered table is undefined, not
+  "not significant", when the same paper (same omics type) shows the pair
+  identical in another table (`gene-identity.md`).
+- **Up / down / not-responded calls come from `response_matrix`**
+  (`group_by='timepoint'`), not hand-coded from
+  `table_scope`.
+- **`kg-coder` reports every `warnings` line verbatim** (caveat and
+  provenance) in its run manifest.
+- **Provenance rules in check 3.4.** What the KG did to a table now comes as
+  its own `warnings` line. On the 23 experiments whose papers marked
+  significance with asterisks, `padj` is null: filter on `significant`, word
+  a marked gene as "significant in the source study (q < …); no p-value
+  reported" (`statistical-rigor.md`), compare marks within one experiment,
+  use `adjusted_p_value_below` only to put studies on one q threshold, and
+  check the mark before calling a Tolonen / Thompson / Lindell gene
+  unresponsive. A log2FC of exactly ±10 (Al-Hosani) is a paper's cap for an
+  infinite ratio, not a measurement; `exclude_low_signal=True` drops it.
+- **Check 4.2:** a missing `transmembrane_regions` or `protein_id` is "not
+  annotated", and `is_reviewed = 'not reviewed'` says nothing while no
+  Swiss-Prot entry is loaded.
+- **Tools:** `de_table_qc` and `kegg_module_completeness` are on the allow-list;
+  `proposal-critic` gets `kegg_module_completeness` (annotation data) but not
+  `de_table_qc`, whose target counts in a significant-only table are answer data.
+
+### Changed — preflight
+
+- **Preflight checks the KG is new enough** for the skills:
+  `[tool.spock] kg_min_version` in `pyproject.toml`. The KG checked the
+  explorer's version, but nothing checked the KG's; an older KG lacks the caveat
+  data, and its empty fields read as "clean". A local dev KG gets a warning.
+- **A local KG without credentials passes.** Empty `NEO4J_USERNAME` /
+  `NEO4J_PASSWORD` are an error only when the connection then fails.
+- **The explorer pin line shows a branch** when the explorer is pulled from one.
+- **The KG build stamp is shown** (`built_at` and commit), with a warning when
+  the build was made from uncommitted files (`-dirty`).
+
+### Fixed — from the release QA cold read
+
+- **Plan step 4 no longer shows the answer in control-validated mode.** In
+  tables that list only significant genes, whether a target is reported is the
+  answer, and `de_table_qc` returns it in every target field, `summary=True`
+  included. Control-validated plans pass the control genes; the table-level
+  fields don't depend on the genes passed. `gene_overview` (which carries
+  significant counts) waits until the plan is approved there too.
+- **The twin rule is per paper, and `paralog_aware` stays off.** A survey of
+  the KG's 42 identical paralog pairs showed identity follows how a paper
+  measured the pair, not the pair: the hli twins are identical at every time
+  point in some papers (array and RNA-seq) and different at every one in
+  others. A missing twin is undefined only when another table of the same
+  paper and omics type shows the pair identical. `paralog_aware=True` marks
+  far more than that, so scripts leave it off instead of recoding its
+  `paralog_reported` cells; the few twin cells are set by hand.
+- **ORA of your own gene set** (`statistical-rigor.md`): a protocol for the
+  explorer's new `gene_set_enrichment` — tables chosen with `de_table_qc`,
+  `background='auto'` (significant-only tables against the genome, labelled
+  approximate), a fixed correction family, controls and size-matched random
+  sets outside it, flags set in advance, ortholog-group counts next to
+  paralog-heavy sets, and one call per experiment rather than per time point.
+- **Low-signal edges with `response_matrix`:** pass `exclude_low_signal=True`
+  (explorer alpha.7); a dropped cell reads `not_known`.
+- **The evaluation critic can read what it checks:** `decisions_log.md`,
+  `proposal.md` and the milestone's `paper.md` section are in its scope. A
+  Plan delta pass uses a fresh `proposal-critic`, never a general agent.
+- **`kg-coder` reads `statistical-rigor` and "Verifying the method"**, and
+  knows where Python-only functions are documented.
+- **`kg-coder` reads explorer docs as files.** It has no MCP resource reader
+  (confirmed in a test run; ntcA logged the same), so `docs://` pages are read
+  from the explorer package in the venv, the files the MCP server serves.
+  `proposal-critic` does the same; its two resource-reader tools, which
+  subagents never received, are removed.
+- **Explorations after the core result are approved one by one.** The core of
+  a milestone is approved once it passes its critic; each later exploration gets
+  a delta pass and its own approval commit, so a growing milestone is never
+  re-reviewed or re-approved as a whole.
+- **A critic's stray writes are caught.** `critical-review` commits before a
+  pass and runs `git status` after it, reverting anything the critic changed;
+  the critic keeps its shell for counts.
+- **The decide-gate checklist is finalized after the critic**, and pages are
+  rebuilt after the dispositions.
+- **`analyses/README.md`, the README and `CLAUDE.md`** describe the current
+  Plan, layout and commits.
+- **New python-api-guide row: don't regex-parse KG free text** without
+  asserting every row matched.
+- **Gene absence in a draft genome** (anti-hallucination 4.2 and the self-check):
+  read `list_organisms` `assembly_level` / `checkm_completeness` before "strain X
+  lacks Y"; compare presence across closed genomes, or report draft strains
+  separately.
+
+### Added — shared helpers from the hli analysis
+
+- **`scripts/paper_fig.py`**: the paper-figure frame. Layout in inches at print
+  size, panel letters, and `save_paper_figure`, which refuses a figure of the
+  wrong width, with text under 8 pt or with anything drawn past the edge, then
+  writes PNG + SVG at the exact size (never cropped, even with a global
+  `savefig.bbox="tight"`), byte-reproducibly for one matplotlib version.
+  Replaces the inline `check_figure` in `figures-and-reports.md`.
+- **`scripts/build_references.py`**: `references.md` / `references.csv` for
+  paper.md from KG publications: author–year cite keys with 2006a / 2006b;
+  particles, suffixes, "Filho"-type names, "Family Initials" and group names
+  parsed, `--cite-override` for the rest; DOIs matched case-insensitively; a
+  stop when a DOI is not in the KG. It reproduces the hli analysis's
+  hand-built cite keys for all 12 publications, and gives sensible keys for all
+  60 KG publications.
+- **Display decisions** (`figures-and-reports.md`): the `display_overrides.py`
+  pattern — display only, keyed by id, cited to `decisions_log.md`, drop vs
+  mark, toy-tested.
+- **`scripts/versions.py`**: the KG build, explorer and Spock template an
+  analysis ran on, each with its commit when it isn't a release. `kg-coder`
+  writes `<milestone>/versions.json` on every run and says when the KG build
+  changed since the previous milestone; paper.md Methods takes its sentence
+  ("Data were retrieved from the multiomics knowledge graph release … with
+  multiomics-explorer …, using the Spock research template …"). KG rebuilds
+  change results without an error (alpha.10 nulls `padj` on 23 experiments and
+  corrects several paper tables), so an analysis now says which build its
+  numbers came from.
+- **`tests/`** for the template's scripts; a bare `uv run pytest` runs them
+  (`testpaths`), and each analysis's tests run by path.
+
+### Upgrade notes — explorer main and the KG after alpha.9
+
+Re-running four analyses (85 scripts) on the new stack: nothing fails, and no
+explorer API change broke a script. Things that change without an error:
+- **Caveat warnings** appear on any DE call that includes a caveated table (e.g.
+  the 2016 MED4–HOT1A3 coculture). Scripts that discard the envelope never see
+  them; log `result["warnings"]` / `df.attrs["warnings"]`. A second line
+  names experiments whose values the KG changed from the paper
+  (`fold_change_provenance`).
+- **`pathway_enrichment` defaults to `background='auto'`** (explorer): a
+  significant-only or filtered table now tests against the genome instead
+  of its own rows, where "up" was tested against up + down (p = 1). Scripts
+  that left `background` unset get different p-values on those tables; each
+  row now carries `background_mode`. Pass `background='table_scope'` to
+  reproduce an old run. In Python, `include_nonsignificant` defaults to True
+  on the enrichment functions (every test; filter on `p_adjust`); MCP
+  returns only significant rows.
+- **Enrichment rows drop `gene_name` / `product` / `gene_category`**
+  (explorer, Python `pathway_enrichment` / `cluster_enrichment` /
+  `fisher_ora`): they named one member gene per term. Read a term's genes
+  with `overlap_genes()`.
+- **`padj` is null on 23 experiments** (8 papers that marked significance
+  with asterisks; earlier builds stored a stand-in 0.01 / 0.05 / 0.1 / 1.0).
+  A `padj < 0.05` filter now returns nothing from them; filter on
+  `significant`. Their DE rows gain `significance_mark` and
+  `adjusted_p_value_below`.
+- **Paper-table corrections (KG):** Steglich 2006 rebuilt from the paper
+  (33 hli calls changed), Oleza 2017 and Aharonovich HOT1A3 significant
+  counts, Martiny pstS1 dropped, Al-Hosani ±10 values tagged
+  `computed_by_kg`, Lindell 2007 now `significant_any_timepoint`.
+- **New columns:** `organism_name` on `genes_by_ontology` / `genes_in_cluster`
+  rows, `low_signal_reason` on DE rows, `data_caveats`, `fold_change_type`,
+  `low_signal_basis`, `table_stats` … on `list_experiments`. Code that writes
+  every column gets wider CSVs.
+- **Breaking (explorer):** a locus tag from another organism raises
+  `ValueError` when `organism` is given; the generic `Phage` organism is
+  replaced by six named cyanophages (e.g. `Prochlorococcus phage P-SSP7`), so
+  code matching `Phage` as a partner or organism name finds nothing.
+- **KG content:** the paper numbers hli1–hli22 now resolve to one MED4 gene
+  each with `resolve_gene` (most `gene_name`s stay `hli`), and PMM1317's
+  `gene_name` changed hli6 → hli13; the 2016 coculture light
+  level and the 2025 coculture `control_timing` changed; EC/KO annotations,
+  publication–gene links and phage organisms changed; diel-cluster
+  `temporal_pattern` text is reworded, which empties any regex that parsed the
+  old wording.
 
 ## [0.2.0-alpha.2] — 2026-11-01
 

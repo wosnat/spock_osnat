@@ -1,6 +1,6 @@
 ---
 name: critical-review
-description: Use before the researcher sees a claim-bearing artifact of a research analysis — the proposal at the close of the Plan phase, and the methods (when it emits a data file), analysis and evaluation milestones at their decide phase — again as a delta pass whenever that artifact's claims grow, and on demand. Dispatches a fresh-context critic that re-checks the artifact's claims against its own files.
+description: Use before the researcher sees a claim-bearing artifact of a research analysis — the proposal at the close of the Plan phase, and the methods (when it emits a data file), analysis and evaluation milestones at their decide phase — again as a delta pass whenever that artifact's claims grow, and on demand. Dispatches a fresh-context critic that re-checks the artifact's claims against its own files, and a cold reader for each new or rewritten paper.md section.
 ---
 
 # Critical review
@@ -26,7 +26,8 @@ file only when there are findings.
 | methods milestone | automatic when it emits a data file later milestones read; otherwise on demand | data-integrity + interpretation | `critic` |
 | analysis milestone | automatic — the heavy gate | data-integrity + interpretation | `critic` |
 | evaluation milestone | automatic | interpretation (plus data-integrity on any new computation) | `critic` |
-| any of the above | a **delta pass** when claims grew after the pass | as above, over the new work only | fresh agent |
+| any of the above | a **delta pass** when claims grew after the pass | as above, over the new work only | a fresh `proposal-critic` for the proposal, a fresh `critic` otherwise |
+| `paper.md` Results, Discussion or Abstract | whenever a section is written or rewritten, before the researcher reads it | reader | a fresh `general-purpose` agent with [cold-reader.md](cold-reader.md) |
 
 **Proposal.** A framing flaw propagates through all three milestones, so it is
 reviewed before the Run. The critic weighs testability, confounders, and
@@ -79,6 +80,18 @@ delta passes found one Blocker and five Concerns in the additions; Alteromonas
 coculture: a delta pass after a clean analysis review found a figure caveat
 citing the wrong module's number, inverting its meaning.)*
 
+**Cold reader.** The critic checks claims against data; it reads as an expert
+on the analysis, so it passes prose a biologist cannot follow. The cold reader
+reads only `paper.md`, as the paper's reader, and reports each paragraph's
+bottom line in its own words, the sentences it had to reread, unknown terms,
+and whether the Discussion reads as an argument or a report. Fix what it
+reports before the researcher reads the section; record it in the milestone's
+`critical_review.md` under "Cold reader", with dispositions like any other
+pass. It runs alongside the critic, not instead of it. *(hli non-MED4: about
+ten rounds of researcher rewrites — "targeted to Claude Code, not a reader",
+paragraphs without a bottom line, a Discussion that "reads more like a
+technical report".)*
+
 **Not the critic's job:** routine compliance — locus tags present, computations
 scripted, tables not paraphrase, checklist filled. That is the author's
 decide-gate checklist.
@@ -87,6 +100,7 @@ decide-gate checklist.
 
 1. **Identify** the analysis root and the folder under review (for the
    proposal, `proposal.md` at the root).
+   Commit first, so the working tree is clean when the critic starts.
 2. **Dispatch a fresh agent** — `proposal-critic` for the proposal, `critic`
    otherwise — filling the template in [critical-reviewer.md](critical-reviewer.md).
    Never continue an earlier critic; one that remembers the last pass isn't
@@ -100,7 +114,15 @@ decide-gate checklist.
    plain sentences: what it set out to do and its main judgment calls);
    `{REVIEW_LENS}` (from the table; for other on-demand runs, data files →
    include data-integrity); `{TRUSTED_INPUTS}` (earlier outputs it builds on —
-   e.g. the analysis `data/` for an evaluation review; empty for the proposal).
+   e.g. the analysis `data/` for an evaluation review, plus `proposal.md` and
+   `decisions_log.md`, which the label check reads; for the proposal,
+   `decisions_log.md` without its "seen early" lines, never `spike/` output on
+   target genes). For a milestone, `{REVIEW_FOLDER}` includes this milestone's
+   section of `paper.md`.
+   When the critic returns, run `git status`. The `critic` has a shell for its
+   counts and must not write files; anything it changed or created shows up
+   here. Revert it (`git checkout -- <file>`, delete new files), and note in
+   the review record what it touched.
 3. **Record the result.** Findings → copy them verbatim into
    `critical_review.md` in the reviewed folder (`proposal_critical_review.md`
    for the proposal), each with your disposition: fixed (what changed),

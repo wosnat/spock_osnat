@@ -1,0 +1,32 @@
+organism,experiment,timepoint,table_scope,marker_kind,markers,markers_listed
+Prochlorococcus MIT0604,MIT0604 mitomycin C DNA-damage induction vs untreated contro,2h,all_detected_genes,DNA damage,5,4
+Prochlorococcus MIT0604,MIT0604 UV shock vs untreated control (RNA-seq),1h post-shock,all_detected_genes,DNA damage,5,4
+Prochlorococcus MIT9313,MIT9313 Iron starvation (MIT9313) vs Iron-replete control (M,16h,significant_any_timepoint,iron,2,2
+Prochlorococcus MIT9313,MIT9313 Iron starvation (MIT9313) vs Iron-replete control (M,28h,significant_any_timepoint,iron,2,2
+Prochlorococcus MIT9313,MIT9313 Iron starvation (MIT9313) vs Iron-replete control (M,53h,significant_any_timepoint,iron,2,2
+Prochlorococcus MIT9313,MIT9313 Nitrogen deprivation (MIT9313) vs N-replete Pro99 me,0h,all_detected_genes,nitrogen,7,7
+Prochlorococcus MIT9313,MIT9313 Nitrogen deprivation (MIT9313) vs N-replete Pro99 me,3h,all_detected_genes,nitrogen,7,7
+Prochlorococcus MIT9313,MIT9313 Nitrogen deprivation (MIT9313) vs N-replete Pro99 me,6h,all_detected_genes,nitrogen,7,7
+Prochlorococcus MIT9313,MIT9313 Nitrogen deprivation (MIT9313) vs N-replete Pro99 me,12h,all_detected_genes,nitrogen,7,7
+Prochlorococcus MIT9313,MIT9313 Nitrogen deprivation (MIT9313) vs N-replete Pro99 me,24h,all_detected_genes,nitrogen,7,7
+Prochlorococcus MIT9313,MIT9313 Nitrogen deprivation (MIT9313) vs N-replete Pro99 me,48h,all_detected_genes,nitrogen,7,7
+Prochlorococcus MIT9313,MIT9313 Phosphate starvation vs P-replete Pro99 medium (MICR,0h,filtered_subset,phosphorus,10,6
+Prochlorococcus MIT9313,MIT9313 Phosphate starvation vs P-replete Pro99 medium (MICR,4h,filtered_subset,phosphorus,10,6
+Prochlorococcus MIT9313,MIT9313 Phosphate starvation vs P-replete Pro99 medium (MICR,12h,filtered_subset,phosphorus,10,6
+Prochlorococcus MIT9313,MIT9313 Phosphate starvation vs P-replete Pro99 medium (MICR,24h,filtered_subset,phosphorus,10,6
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",47h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",48h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",49h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",51h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",55h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",55h (P added),filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",59h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,"NATL2A P-limited vs P-replete control, phage-infected (RNASE",59h (P added),filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,NATL2A P-limited vs P-replete control (RNASEQ),4h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,NATL2A P-limited vs P-replete control (RNASEQ),24h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,NATL2A P-limited vs P-replete control (RNASEQ),46h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,NATL2A P-limited vs P-replete control (RNASEQ),50h (P added),filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,NATL2A P-limited vs P-replete control (RNASEQ),59h,filtered_subset,phosphorus,8,7
+Prochlorococcus NATL2A,NATL2A P-limited vs P-replete control (RNASEQ),59h (P added),filtered_subset,phosphorus,8,7
+Synechococcus WH8102,WH8102 early and late phosphate stress vs P-replete (microar,early P stress,significant_only,phosphorus,12,11
+Synechococcus WH8102,WH8102 early and late phosphate stress vs P-replete (microar,late P stress,significant_only,phosphorus,12,1

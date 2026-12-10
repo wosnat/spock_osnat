@@ -1,0 +1,43 @@
+kind,locus_tag,gene_name
+phosphorus,PMM0710,pstS
+phosphorus,PMM0723,pstC
+phosphorus,PMM0035,PSTA
+phosphorus,PMM0724,pstA
+phosphorus,PMM0725,pstB
+phosphorus,PMM0705,phoB
+phosphorus,PMM0706,phoR
+nitrogen,PMM0920,glnA
+nitrogen,PMM1463,glnB
+nitrogen,PMM0263,amt1
+nitrogen,PMM0246,ntcA
+nitrogen,PMM1512,glsF
+nitrogen,PMM0393,pipX
+nitrogen,PMM0970,urtA
+iron,PMM1171,isiB
+iron,PMM1164,idiA2
+DNA damage,PMM1562,recA
+DNA damage,PMM1262,lexA
+DNA damage,PMM0937,umuC
+DNA damage,PMM0936,umuD
+DNA damage,PMM1713,recN
+chaperones_by_name,PMM0897,dnaK2
+chaperones_by_name,PMM1704,dnaK3
+chaperones_by_name,PMM0017,dnaJ1
+chaperones_by_name,PMM1437,groES
+chaperones_by_name,PMM0452,groL2
+chaperones_by_name,PMM1436,groL1
+chaperones_by_name,PMM0901,htpG
+chaperones_by_name,PMM0016,grpE
+chaperones_cyanorak_D4,PMM0016,grpE
+chaperones_cyanorak_D4,PMM0211,trxB
+chaperones_cyanorak_D4,PMM0447,ctaA
+chaperones_cyanorak_D4,PMM0556,raf
+chaperones_cyanorak_D4,PMM0580,clpB1
+chaperones_cyanorak_D4,PMM0901,htpG
+chaperones_cyanorak_D4,PMM0966,ureD
+chaperones_cyanorak_D4,PMM0967,ureE
+chaperones_cyanorak_D4,PMM0968,ureF
+chaperones_cyanorak_D4,PMM0969,ureG
+chaperones_cyanorak_D4,PMM1436,groL1
+chaperones_cyanorak_D4,PMM1437,groES
+chaperones_cyanorak_D4,PMM1657,clpX

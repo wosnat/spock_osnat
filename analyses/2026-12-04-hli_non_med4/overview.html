@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="30"><title>hli outside MED4</title>
+<style>:root{--bg:#fff;--fg:#1d1d1f;--mut:#666;--line:#ddd;--acc:#c75b12}@media (prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--mut:#aaa;--line:#333;--acc:#f0924a}}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px}h1{font-size:1.5em;margin-bottom:.2em}h2{font-size:1.15em;margin-top:1.8em;border-bottom:1px solid var(--line)}
+.map{color:var(--mut)}.map b{color:var(--acc)}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.flow{width:100%;max-width:760px;height:auto;display:block;margin:12px 0}
+.flow .box{fill:var(--bg);stroke:var(--fg);stroke-width:1.2}
+.flow .q{fill:var(--bg);stroke:var(--acc);stroke-width:1.6}
+.flow .end{fill:var(--acc);fill-opacity:.12;stroke:var(--acc);stroke-width:1.2}
+.flow .good{fill:#2a9d5c;fill-opacity:.15;stroke:#2a9d5c;stroke-width:1.4}
+.flow text{fill:var(--fg);font:13px system-ui,sans-serif}
+.flow .small{font-size:11.5px;fill:var(--mut)}
+.flow .lbl{font-size:12px;font-weight:600;fill:var(--acc)}
+.flow line,.flow path{stroke:var(--mut);stroke-width:1.3;fill:none;marker-end:url(#ar)}
+</style></head><body>
+<h1>hli genes outside MED4: a general stress response?</h1>
+<p class="map">✓ Plan (approved 2026-12-06) &nbsp;|&nbsp; ✓ Methods (approved 2026-12-06) · ✓ Analysis (approved 2026-12-07) · ✓ Evaluation (approved 2026-12-07) — analysis complete</p>
+<p><b>Plan approved.</b> One test — is hli induced across many kinds of stress, and more often than in comparisons that are not stresses? — with everything else (Prochlorococcus-specific vs conserved genes, one heatmap per ortholog group, silent / up / down-only genes) described, not tested. MED4 is the reference throughout. Full plan: <code>proposal.md</code>; six review rounds: <code>proposal_critical_review.md</code>.</p>
+<h2>Methods milestone (approved 2026-12-06)</h2>
+<p><b>Built and frozen:</b> the hli set (259 genes; counts match the plan in every strain), each gene's ortholog group, breadth, copy number and block; the comparison sets (ribosomal proteins, photosystem II, chaperones, oxidative stress = Cyanorak "Oxidative stress", your choice); the marker sets; the experiment list with units and kept time points; which time points can be tested.</p>
+<p><b>Your decisions (2026-12-06):</b> oxidative-stress set = Cyanorak D.1.4; experiment pairs whose shared control the KG cannot confirm stay one unit; the 4 MIT9313 units from significant-only tables (iron, phosphorus, chitosan, viral organic matter) also get a check with the array's 2,241 genes as background, flagging any call that does not survive; beside each hli up call, show whether ribosomal proteins went down in the same unit (a possible sign of slower growth); the power floor stays as defined.</p>
+<p><b>Review:</b> a fresh reviewer re-checked every number against the data files — no blocking problems. It noted that the planned ribosomal flag cannot fire, that chaperones and oxidative-stress genes went up nowhere, and that the larger MIT9313 background makes four tests too lenient; all addressed above. Record: <code>methods/critical_review.md</code>.</p>
+<table><tr><th>Control</th><th>Result</th></tr>
+<tr><td>MED4 light onset</td><td><b>pass, at the minimum</b>: hli up under blue (13 of 23 genes), white 13 (11) and white 55 (12); red not testable (only 7 genes changed)</td></tr>
+<tr><td>Stress markers</td><td>pass: MIT9313 nitrogen (4 of 7, at the minimum), iron (2 of 2), phosphate (6 of 9); WH8102 phosphorus (9 of 9). <b>Fail: MIT0604 UV and mitomycin C</b> (1 of 4 measured repair genes up in each; recA goes down after UV) → DNA damage not testable</td></tr>
+<tr><td>Ribosomal proteins</td><td>up in 0 of 8 stress units; down in 3 (MIT9313 nitrogen and phosphate, NATL2A darkness)</td></tr>
+<tr><td>Comparison sets</td><td>chaperones up in no stress unit; oxidative-stress genes called in no unit; photosystem II down under salt, plastic, nitrogen, but up in NATL2A darkness — mostly not as the plan expected</td></tr></table>
+<p><b>What the test now has:</b> 6 of 7 stress kinds testable (salt, darkness, nitrogen, iron, phosphorus, plastic) in 8 units, and 6 not-stress units (4 in MIT9313). No hli result in the target strains has been opened. Reports: <a href="methods/reports/controls.html">controls report</a>, <a href="index.html">index</a>.</p>
+<h2>After approval (2026-12-09)</h2>
+<p><b>To be rerun.</b> The two MIT0604 DNA-damage experiments were removed by the marker check, but the KG had attached their expression values to the wrong genes. In corrected data the DNA-repair markers rise, so DNA damage may join as a sixth kind of stress, and the count of kinds and the stress comparison may change. The analysis will be rerun on the corrected KG. Until then, the result holds for the KG version it was run on.</p>
+<p>The daily-rhythm count for NATL2A <i>hli</i> now comes from the KG: 33 of our 43 genes are rhythmic in the light–dark controls, and 10 in extended darkness. It previously came from the PDF.</p>
+<h2>Evaluation (approved 2026-12-07)</h2>
+<p><b>Title:</b> Beyond light: <i>Prochlorococcus</i>-specific <i>hli</i> genes respond to several stresses.</p>
+<p><b>Answer:</b> as a set, hli rose under salt (1 of 2 strains), nitrogen deprivation and plastic leachate, not iron or phosphate: a broad response, not shown to be specific to stress (p = 0.18; 0.12 as planned with darkness; 0.049 had hli not risen on urea). NATL2A extended darkness was set aside after the results: its controls were sampled in their light period and their hli cycle daily (Biller 2018), so light cannot be addressed outside MED4. Only the nitrogen rise came with a ribosomal fall. Descriptively, Prochlorococcus-specific hli rose in 30% of cases under stress, conserved hli in 11%, all other genes in 5.8%; copy number alone does not explain it.</p>
+<p><b>Against the earlier MED4 analysis:</b> breadth extended (salt, plastic); responders Prochlorococcus-specific strengthened; the link to copy number weakened; several same-study results consistent; light-related conclusions can't be tested outside MED4. Published statements in the KG come only from the source studies (consistency, not independent support).</p>
+<p>Paper: <a href="paper.html">paper</a> (Abstract, Results, narrative Discussion with Fig. 4, Supplementary Discussion). Reviewed in three critic passes, 0 Blockers.</p>
+<h2>Analysis milestone (approved 2026-12-07)</h2>
+<p><b>Next, evaluation (scope agreed 2026-12-07):</b> the final reading with each finding labelled tested as planned or exploratory and caveats apart; comparison with the KG studies that discuss hli (agrees / disagrees / can't tell); what these strains add to the earlier MED4 analysis: for each of its conclusions about hli (including its responder / quiet split), whether the evidence here strengthens, weakens or extends it; Abstract and Discussion in plain style, then a fresh review.</p>
+<p><b>The test's answer</b> (fixed and committed before the gene-level description was built):</p>
+<table><tr><th>Step</th><th>Result</th></tr>
+<tr><td>Stress kinds testable</td><td>6 of 7 (DNA damage removed)</td></tr>
+<tr><td>Kinds with hli up</td><td>4: salt (AS9601), darkness (NATL2A), nitrogen (MIT9313), plastic (MIT9312, NATL2A). Not up: MIT9313 iron and phosphorus, NATL1A salt</td></tr>
+<tr><td>Up in at least half?</td><td>yes, 4 against a threshold of 3</td></tr>
+<tr><td>Stress vs not stress</td><td>up in 5 of 8 stress units vs 1 of 6 not-stress units; p = 0.12</td></tr>
+<tr><td><b>Reading</b></td><td><b>broad response, stress selectivity not shown</b></td></tr></table>
+<p><b>How firm it is:</b>
+the one not-stress unit with hli up is MIT9313 grown on urea, and without it p would be 0.028 (exploratory, outside the rule);
+darkness goes up, then down, then up again within 12 h, and the KG doesn't say whether the control was in light or dark at each sampling;
+salt is up in one of two strains, at one time point.
+Ribosomal proteins go down alongside the nitrogen and darkness rises, but not salt or plastic.
+No check removed an up call in the reading; the darkness down call did not hold in the experiment without other bacteria.</p>
+<p><b>Description (no p-values):</b> Prochlorococcus-specific hli genes respond more often than the 4 shared ones per strain (average difference 0.31, against −0.01 for other genes), but this rests mostly on AS9601 and MIT9312, each with one stress experiment of 1–2 time points, and breadth can't be separated from copy number (shared genes are single-copy). NATL1A's hli are almost all silent at its single time point.</p>
+<p><b>Review:</b> as you asked, each phase had a separate code review and results review; both recomputed every call, cell and score from the files. No blocking problems; one check (the MIT9313 background) was set up wrongly and was corrected, with no call affected.
+Reports: <a href="analysis/reports/test.html">test</a>, <a href="analysis/reports/description.html">description and heatmaps</a>, and the <a href="paper.html">paper</a>, rewritten for a journal reader: three Results sections with Figs 1–3 (the test; the time courses; ortholog groups and Prochlorococcus-specific vs conserved genes, with the genome baseline), controls as Supplementary Fig. S1, gene scores as Fig. S2, and Extended Methods in an appendix. MED4 and Synechococcus appear only as labelled references; the comparison with the earlier MED4 analysis is left to evaluation.</p>
+<h2>The question</h2>
+<p>In <i>Prochlorococcus</i> and <i>Synechococcus</i> strains other than MED4, are the high-light-inducible (hli) genes part of a general stress response, and in which strains and which stresses? Light is treated as one stress among the others.</p>
+<p><b>Mode:</b> a test. The method is first checked on cases with a known answer, then applied to the question.</p>
+<p><b>Why now:</b> a fresh end-to-end run to check the new release of the template and tools.</p>
+<h2>The approach</h2>
+<ul><li><b>Test:</b> per experiment and time point, are hli genes over-represented among the genes the study called up (or down)? Run with the explorer's enrichment tools.</li>
+<li><b>Beside it:</b> each hli gene's up / down / unchanged call in every experiment.</li>
+<li><b>Two predictions:</b> (1) hli as a set goes up across many stresses, not only light; (2) in Prochlorococcus, hli genes from Prochlorococcus-specific ortholog groups respond more often than those shared with Synechococcus (the MED4 "responder / quiet" split, tested on new strains).</li>
+<li><b>Comparisons sorted:</b> stress (salt, darkness, P, N, Fe, UV, mitomycin C, phage, plastic) / not stress (coculture, N source, added organic matter, biofilm, evolved line) / unclear, reported apart (elevated CO2, iron re-added, regulator mutants).</li>
+<li><b>Checks:</b> MED4 light onset must read hli up; random gene sets; known stress responders in each experiment; chaperones as a general-stress comparison.</li></ul>
+<h2>The framing (agreed)</h2>
+<p><b>Prediction 1.</b> In Prochlorococcus strains other than MED4, hli goes up across many stresses and less often in comparisons that are not stresses.</p>
+<ul><li>Per experiment: is hli over-represented among the genes the study called up? Time points combined so long time courses get no extra chances; corrected across all experiments.</li>
+<li><b>General stress response</b> = hli up in at least half of the 7 stress kinds (salt, darkness, nitrogen, iron, phosphorus, DNA damage, plastic), and up in a smaller share of not-stress experiments than stress experiments. Other readings: moves in nearly everything / stress-specific (named) / not induced.</li></ul>
+<p><b>Prediction 2.</b> Prochlorococcus-specific hli genes go up under stress more often than the 4 per strain shared with Synechococcus. Six strains pooled; labels shuffled within strains.</p>
+<table><tr><th>Control</th><th>Expected</th></tr>
+<tr><td>MED4 light onset (blue, red, two whites)</td><td>hli up in at least 3 of 4, or nothing else is read</td></tr>
+<tr><td>Stress markers (N, Fe, P, DNA repair) in their own experiments</td><td>up; otherwise that experiment is uninterpretable</td></tr>
+<tr><td>200 random gene sets per strain</td><td>up in about 5% of tests</td></tr>
+<tr><td>Ribosomal proteins</td><td>not up under stress</td></tr>
+<tr><td>Chaperones, oxidative stress, photosystem II</td><td>comparison sets</td></tr></table>
+<p><b>MED4</b> is a reference column (already seen; does not count). <b>Synechococcus</b> is a described column (one stress experiment; does not count).</p>
+<h2>How prediction 1 is read (agreed)</h2>
+<p>All six target Prochlorococcus strains are pooled: stress kinds and experiments are counted across strains. Each strain's own calls are shown beside it, but the reading is one answer for all six. MED4 and Synechococcus are shown, not counted.</p>
+<svg class="flow" viewBox="0 0 760 560" role="img" aria-label="Decision tree for prediction 1">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--mut);stroke:none"/></marker></defs>
+<rect class="q" x="200" y="10" width="360" height="56" rx="8"/>
+<text x="380" y="33" text-anchor="middle">Step 1. How many of the 7 stress kinds can be tested?</text>
+<text x="380" y="52" text-anchor="middle" class="small">salt · darkness · nitrogen · iron · phosphorus · DNA damage · plastic</text>
+<line x1="230" y1="66" x2="110" y2="110"/><text x="140" y="86" class="lbl">fewer than 4</text>
+<rect class="end" x="20" y="112" width="180" height="44" rx="8"/><text x="110" y="139" text-anchor="middle">Too little data</text>
+<line x1="380" y1="66" x2="380" y2="110"/><text x="390" y="92" class="lbl">4 or more</text>
+<rect class="q" x="200" y="112" width="360" height="56" rx="8"/>
+<text x="380" y="135" text-anchor="middle">Step 2. In how many of those kinds does hli go up?</text>
+<text x="380" y="154" text-anchor="middle" class="small">a kind is "up" if hli is up in at least one of its experiments</text>
+<line x1="230" y1="168" x2="110" y2="212"/><text x="150" y="188" class="lbl">none</text>
+<rect class="end" x="20" y="214" width="180" height="44" rx="8"/><text x="110" y="241" text-anchor="middle">Not induced</text>
+<line x1="530" y1="168" x2="650" y2="212"/><text x="595" y="188" class="lbl">fewer than half</text>
+<rect class="end" x="560" y="214" width="190" height="58" rx="8"/><text x="655" y="238" text-anchor="middle">Stress-specific</text><text x="655" y="256" text-anchor="middle" class="small">the kinds are named</text>
+<line x1="380" y1="168" x2="380" y2="212"/><text x="390" y="194" class="lbl">half or more</text>
+<rect class="q" x="170" y="214" width="420" height="96" rx="8"/>
+<text x="380" y="238" text-anchor="middle">Step 3. Is hli up more often in stresses than in non-stresses?</text>
+<text x="380" y="260" text-anchor="middle" class="small">count experiments (one per independent control) where hli went up:</text>
+<text x="380" y="278" text-anchor="middle" class="small">stress side, e.g. 7 of 9 up  vs  not-stress side, e.g. 1 of 7 up</text>
+<text x="380" y="296" text-anchor="middle" class="small">Fisher test: is the stress share clearly higher? (p &lt; 0.05)</text>
+<line x1="260" y1="310" x2="190" y2="370"/><text x="160" y="345" class="lbl">yes, clearly higher</text>
+<rect class="good" x="40" y="372" width="300" height="58" rx="8"/><text x="190" y="396" text-anchor="middle">General stress response</text><text x="190" y="414" text-anchor="middle" class="small">up across stresses, rarely otherwise</text>
+<line x1="500" y1="310" x2="570" y2="370"/><text x="540" y="345" class="lbl">no</text>
+<rect class="end" x="420" y="372" width="320" height="58" rx="8"/><text x="580" y="396" text-anchor="middle">Broad response, stress selectivity not shown</text><text x="580" y="414" text-anchor="middle" class="small">up across stresses, but also in non-stresses (or too few to tell)</text>
+<text x="20" y="470" class="small">Why step 3 needs a test: with about 9 stress and 7 not-stress units, one experiment moves a share by 10–15 points.</text>
+<text x="20" y="490" class="small">Examples: 7/9 vs 1/7 → p = 0.02 → general. 6/9 vs 1/7 → p = 0.055 → broad (the test is weak). 6/9 vs 3/7 → p = 0.33 → broad.</text>
+<text x="20" y="510" class="small">Replaces the earlier rule, whose "general" and "moves in nearly everything" readings could both apply at once,</text>
+<text x="20" y="528" class="small">while some results (e.g. 42% vs 44%) fitted none.</text>
+</svg>
+<h3>What gets counted at each level</h3>
+<table><tr><th>Level</th><th>What it is</th><th>How it becomes one call</th><th>Example</th></tr>
+<tr><td>Time point</td><td>one sampling time in one experiment</td><td>testable if at least 10 genes changed in that direction; gives one p-value</td><td>MIT9313 nitrogen at 3, 6, 12 and 48 h</td></tr>
+<tr><td>Experiment</td><td>one treatment vs its control</td><td>its time-point p-values combined into one (Simes)</td><td>MIT9313 nitrogen: 4 time points → 1 call</td></tr>
+<tr><td>Unit</td><td>experiments that share one control count together</td><td>its experiments' p-values combined into one (Simes); then corrected across all target units (BH)</td><td>MIT9312 HDPE + PVC leachate (one control) → 1 unit</td></tr>
+<tr><td>Stress kind</td><td>salt, darkness, nitrogen, iron, phosphorus, DNA damage, plastic</td><td>"up" if at least one of its units is called up (salt and plastic have two units, in different strains)</td><td>plastic: MIT9312 unit or NATL2A unit up → kind up</td></tr>
+<p>Step 1 and step 2 count <b>kinds</b>. Step 3 counts <b>units</b>, because it compares stress with not-stress and there are only seven kinds. Time points never count on their own: they are folded into their experiment first, so a long time course gets no extra chances.</p>
+<h2>Prediction 2: described, not tested (simplified plan)</h2>
+<p>Prediction 2 asks whether hli genes found only in Prochlorococcus respond to stress more than the hli genes shared with Synechococcus. Each gene gets a score: how often it is up across its strain's stress experiments. The question is how to compare the scores of the two groups.</p>
+<svg class="flow" viewBox="0 0 760 640" role="img" aria-label="Why prediction 2 compares within each strain">
+<text x="20" y="24" style="font-weight:600">A. How many hli genes each strain brings (real counts)</text>
+<g>
+<text x="140" y="62" text-anchor="end">NATL1A</text><rect x="150" y="50" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="50" width="296" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="484" y="62" class="small">4 + 37</text>
+<text x="140" y="88" text-anchor="end">NATL2A</text><rect x="150" y="76" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="76" width="264" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="452" y="88" class="small">4 + 33</text>
+<text x="140" y="114" text-anchor="end">MIT9312</text><rect x="150" y="102" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="102" width="160" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="348" y="114" class="small">4 + 20</text>
+<text x="140" y="140" text-anchor="end">AS9601</text><rect x="150" y="128" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="128" width="136" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="324" y="140" class="small">4 + 17</text>
+<text x="140" y="166" text-anchor="end">MIT0604</text><rect x="150" y="154" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="154" width="88" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="276" y="166" class="small">4 + 11</text>
+<text x="140" y="192" text-anchor="end">MIT9313</text><rect x="150" y="180" width="32" height="16" style="fill:var(--mut);fill-opacity:.55"/><rect x="182" y="180" width="40" height="16" style="fill:#8a63b8;fill-opacity:.7"/><text x="228" y="192" class="small">4 + 5</text>
+<path d="M545,50 L555,50 L555,92 L545,92" style="marker-end:none"/>
+<text x="565" y="68" class="lbl">70 of the 123</text><text x="565" y="84" class="small">Prochlorococcus-specific genes</text>
+<rect x="150" y="212" width="14" height="12" style="fill:var(--mut);fill-opacity:.55"/><text x="170" y="222" class="small">shared with Synechococcus (4 in every strain, 24 in all)</text>
+<rect x="470" y="212" width="14" height="12" style="fill:#8a63b8;fill-opacity:.7"/><text x="490" y="222" class="small">Prochlorococcus-specific (123 in all)</text>
+</g>
+<text x="20" y="262" style="font-weight:600">B. Why that matters: an invented example (no real data)</text>
+<text x="20" y="284" class="small">Suppose the NATL strains simply respond more to everything: 60% of their hli genes are up, versus 20% in the other four strains,</text>
+<text x="20" y="300" class="small">and inside every strain Prochlorococcus-specific and shared genes behave exactly the same. The right answer is "no difference".</text>
+<rect class="end" x="20" y="314" width="350" height="150" rx="8"/>
+<text x="195" y="338" text-anchor="middle" style="font-weight:600">Pool all genes (as written now)</text>
+<text x="36" y="364">Pro-only: (70 × 60% + 53 × 20%) / 123 = 43%</text>
+<text x="36" y="386">shared: (8 × 60% + 16 × 20%) / 24 = 33%</text>
+<text x="36" y="412" class="lbl">difference: +10 points (wrong)</text>
+<text x="36" y="434" class="small">looks like Pro-only genes respond more, but it is</text>
+<text x="36" y="450" class="small">only the NATL strains weighing more on that side</text>
+<rect class="good" x="390" y="314" width="350" height="150" rx="8"/>
+<text x="565" y="338" text-anchor="middle" style="font-weight:600">Compare inside each strain (proposed)</text>
+<text x="406" y="364">each strain: 60% − 60% = 0, or 20% − 20% = 0</text>
+<text x="406" y="386">average of the six strain differences = 0</text>
+<text x="406" y="412" class="lbl" style="fill:#2a9d5c">difference: 0 points (right)</text>
+<text x="406" y="434" class="small">each strain counts once, whatever its gene count;</text>
+<text x="406" y="450" class="small">strain-wide differences cancel out</text>
+<text x="20" y="502" style="font-weight:600">C. The shared side is really 4 genes, not 24</text>
+<g class="small">
+<text x="180" y="524" text-anchor="middle">NATL1A</text><text x="240" y="524" text-anchor="middle">NATL2A</text><text x="300" y="524" text-anchor="middle">MIT9312</text><text x="360" y="524" text-anchor="middle">AS9601</text><text x="420" y="524" text-anchor="middle">MIT0604</text><text x="480" y="524" text-anchor="middle">MIT9313</text>
+</g>
+<text x="140" y="545" text-anchor="end" class="small">shared group 1</text><text x="140" y="567" text-anchor="end" class="small">shared group 2</text><text x="140" y="589" text-anchor="end" class="small">shared group 3</text><text x="140" y="611" text-anchor="end" class="small">shared group 4</text>
+<g style="fill:#2a9d5c;fill-opacity:.4"><rect x="155" y="532" width="50" height="18"/><rect x="215" y="532" width="50" height="18"/><rect x="275" y="532" width="50" height="18"/><rect x="335" y="532" width="50" height="18"/><rect x="395" y="532" width="50" height="18"/><rect x="455" y="532" width="50" height="18"/></g>
+<g style="fill:#c79a12;fill-opacity:.4"><rect x="155" y="554" width="50" height="18"/><rect x="215" y="554" width="50" height="18"/><rect x="275" y="554" width="50" height="18"/><rect x="335" y="554" width="50" height="18"/><rect x="395" y="554" width="50" height="18"/><rect x="455" y="554" width="50" height="18"/></g>
+<g style="fill:#8a63b8;fill-opacity:.4"><rect x="155" y="576" width="50" height="18"/><rect x="215" y="576" width="50" height="18"/><rect x="275" y="576" width="50" height="18"/><rect x="335" y="576" width="50" height="18"/><rect x="395" y="576" width="50" height="18"/><rect x="455" y="576" width="50" height="18"/></g>
+<g style="fill:var(--mut);fill-opacity:.45"><rect x="155" y="598" width="50" height="18"/><rect x="215" y="598" width="50" height="18"/><rect x="275" y="598" width="50" height="18"/><rect x="335" y="598" width="50" height="18"/><rect x="395" y="598" width="50" height="18"/><rect x="455" y="598" width="50" height="18"/></g>
+<text x="525" y="548" class="small">Each row is the same gene in six strains,</text>
+<text x="525" y="566" class="small">so its six copies tend to behave alike.</text>
+<text x="525" y="590" class="small">We show each of the 4 groups on its own,</text>
+<text x="525" y="608" class="small">so one odd group cannot hide in an average.</text>
+</svg>
+<p><b>Simplified:</b> prediction 2 is now shown, not tested: the per-strain comparison above, each shared group on its own, and the same difference for all other genes in the genome so hli can be read against genes in general. With only 4 shared groups, a p-value would mean little.</p>
+<h2>Can it work? (checks done)</h2>
+<ul><li><b>hli set:</b> 236 genes in 15 strains, from three routes, plus 10 extra genes found in the checks (a misnamed PCC 7942 gene, domain-carrying candidates, 4 short copies inside hli gene blocks). Six uncertain short genes are held out and tried as a sensitivity check.</li>
+<li><b>Second prediction:</b> every Prochlorococcus strain has exactly 4 hli genes shared with Synechococcus, all single-copy; it must be read pooled across strains, and "shared" cannot be separated from "single-copy".</li>
+<li><b>Stress tests that remain:</b> salt (AS9601, NATL1A), extended darkness (NATL2A), nitrogen and iron (MIT9313), phosphorus (MIT9313 at 24 h, WH8102), UV and mitomycin C (MIT0604), plastic leachate (MIT9312, NATL2A).</li>
+<li><b>Dropped:</b> phage infection (nearly the whole genome goes down), NATL2A phosphorus and a WH8102 mutant table (author-picked gene lists that leave hli out by design).</li></ul>
+<h2>What the KG holds</h2>
+<p>15 strains other than MED4 have transcriptome experiments. hli genes are found three ways (curated Cyanorak groups, gene name/product, eggNOG groups), which agree closely.</p>
+<table><tr><th>Strain</th><th>hli genes</th><th>Stresses</th><th>Other comparisons</th></tr>
+<tr><td>NATL2A</td><td>37</td><td>extended darkness, phosphorus, plastic leachate</td><td>coculture, dark-tolerant line</td></tr>
+<tr><td>NATL1A</td><td>41</td><td>low salt</td><td></td></tr>
+<tr><td>AS9601</td><td>21</td><td>high salt</td><td></td></tr>
+<tr><td>MIT9312</td><td>24</td><td>CO2, plastic leachate</td><td></td></tr>
+<tr><td>MIT9313</td><td>9</td><td>nitrogen, iron, phosphorus</td><td>N source, iron re-added, coculture, added organic matter</td></tr>
+<tr><td>MIT0604</td><td>16</td><td>UV, mitomycin C</td><td></td></tr>
+<tr><td>MIT9301 / MIT9303</td><td>16 / 9</td><td>—</td><td>free-living vs biofilm / chitosan</td></tr>
+<tr><td>WH8102</td><td>8</td><td>phosphorus, phage, CO2</td><td>regulator mutants, coculture</td></tr>
+<tr><td>WH7803 / WH8109</td><td>9 / 8</td><td>phage</td><td></td></tr>
+<tr><td>CC9311</td><td>16</td><td>CO2</td><td></td></tr>
+<tr><td>PCC 7002 / PCC 7942 / UTEX 2973</td><td>4 / 2 / 6</td><td>—</td><td>coculture only</td></tr></table>
+<h2>Decisions so far</h2>
+<table><tr><th>#</th><th>Decision</th><th>Who</th></tr>
+<tr><td>1.1</td><td>The question above</td><td>you</td></tr>
+<tr><td>1.2</td><td>A test, not an overview</td><td>you</td></tr>
+<tr><td>1.3</td><td>Fresh run; no methods reused from the MED4 hli analysis</td><td>you</td></tr><tr><td>1.5</td><td>Question reworded to stress in general, by strain and stress</td><td>you</td></tr>
+<tr><td>1.6</td><td>Targets: every non-MED4 strain with data; MED4 light onset only checks the method</td><td>proposed, you agreed</td></tr>
+<tr><td>2.1–2.3</td><td>hli set from all three routes; protein-family relatives (ferrochelatase, light-harvesting proteins, CP43, IsiA, Psb34) left out; a few extra candidates checked later</td><td>proposed, you agreed</td></tr>
+<tr><td>3.1–3.7</td><td>Approach above, including the second prediction</td><td>you</td></tr>
+<tr><td>4.1–4.5</td><td>Checks above: hli set completed; phage and two picked-list tables dropped; MIT9313 phosphate read at 24 h; NATL2A darkness led by the coculture experiment</td><td>you</td></tr>
+<tr><td>5.1–5.24</td><td>Framing above; MED4 as reference; Synechococcus described</td><td>you</td></tr>
+<tr><td>5.26–5.31</td><td>Simes/BH counting chain; ordered readings for prediction 1; three experiments moved to unclear; shared-control units; "kind (strain)" naming, with/without MIT9313, power floor</td><td>you (first review)</td></tr>
+<tr><td>5.32–5.35</td><td>Prediction 2 compared inside each strain; "not measured" left out; marker pass rule; random adjacent-gene blocks</td><td>you (first review)</td></tr>
+<tr><td>5.36–5.37</td><td>Described part: silent/active and general/stress-related categories, one heatmap per ortholog group; MED4 included</td><td>you</td></tr>
+<tr><td>5.38</td><td>Prediction 2 references: whole genome and multi-copy genes; "hli-specific" only if hli beats the genome</td><td>you</td></tr>
+<tr><td>5.39–5.45</td><td>Chance checks judged before correction; MED4 light check per condition; whole-group shuffle; "testable" defined; ≥3 not-stress units needed; score per unit; agreement defined</td><td>you (second review)</td></tr>
+<tr><td>5.46–5.48</td><td>Multi-copy reference shown as one number per strain; three outcomes for the genome reference ("hli-specific" / "in line with the genome" / "not distinguishable"); random sets drawn as whole groups</td><td>you (third review)</td></tr></table>
+<tr><td>5.50</td><td><b>Simplified:</b> one test (prediction 1) with one correction; a kind is up if any of its units is up; prediction 2 and the ortholog-group heatmaps described, not tested; random adjacent blocks as the negative control; oxidative stress and photosystem II kept; Synechococcus only in the shared-group heatmaps</td><td>you</td></tr>
+<tr><td>5.51</td><td>Genes sorted into silent / up / down only; each gene's down-share shown; "mixed" units flagged; a block check on hli itself replaces random gene blocks</td><td>you</td></tr>
+<tr><td>—</td><td><b>Plan approved</b></td><td>you</td></tr>
+</body></html>

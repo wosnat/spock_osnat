@@ -27,8 +27,9 @@ place).
 |---|---|---|
 | Iteration | after every round that changed files, before presenting it | `<slug> <phase>: iteration — <what changed>` |
 | Approval | only after the researcher's explicit approval | `<slug> <phase>: approved — <advance rationale>` |
+| Exploration approval | an exploration added after the milestone's core was approved, once its delta pass is done and the researcher approves it | `<slug> <phase>: approved exploration — <what it adds>` |
 
-`<phase>` is `plan`, `methods`, `analysis` or `evaluation`. The main thread
+`<phase>` is `plan`, `methods`, `analysis`, `evaluation` or `write-up`. The main thread
 commits, never the coding subagent. Commit everything the round produced,
 including `usage/`, rebuilt `reports/`, `index.html` and `paper.html`. Never
 amend or squash — a wrong turn stays in history. Redo also makes new commits.
@@ -46,8 +47,8 @@ amend or squash — a wrong turn stays in history. Redo also makes new commits.
 exist, with its notebook checklist and `paper.md` section written. If not, close
 it first.
 
-**Request a push when the analysis is done.** After the evaluation approval
-commit, ask the researcher to push — forks are public, so never push unasked.
+**Request a push when the analysis is done.** After the last approval commit
+(write-up, or evaluation when there is no write-up), ask the researcher to push — forks are public, so never push unasked.
 Show the branch, the commits not yet on the remote (`git log --oneline @{u}..`,
 or the whole branch with no upstream), and that the analysis and its usage logs
 become public. Push only on a yes; if they hold it back, note it in the
@@ -152,16 +153,52 @@ milestone while such a finding is open, log the moment and the prediction first
 and ask in one line: test it here, or a follow-up? A deferred one goes into
 `paper.md` as a suggested follow-up, naming the data its test needs.
 
+**Explorations after the core result.** Exploration is often the most
+interesting part of a milestone; don't cut it short. Once the milestone's core
+result has passed its critic, run decide on the core and approve it then.
+Further explorations continue in the same milestone: each gets a delta critic
+pass over its own claims only, its `paper.md` and `overview.html` updates, and
+its own approval commit. Nothing already approved is re-reviewed or re-approved,
+and the researcher is not asked to close the milestone. An exploration that
+turns into a new question is offered once as a follow-up analysis. *(hli light
+stress: about ten explorations after the core reopened one milestone through
+three full critic passes and repeated "approve?" questions.)*
+
+**Write-up after the evaluation.** The evaluation milestone approves the
+conclusions: each finding, its label, its comparison with other studies, and
+the Discussion's argument. Once those have passed the critic, present them for
+approval, even if the prose still needs work. Polishing the paper — rewording,
+restructuring sections, figure redesigns, the title, the Abstract — continues
+afterwards as `write-up` iterations:
+- each rewritten section gets the cold reader
+  ([critical-review — Cold reader](../../critical-review/SKILL.md)) before the
+  researcher reads it;
+- before each review, list what numbers changed since the last reviewed
+  version — `uv run python scripts/check_paper_numbers.py analyses/<slug>
+  --since <commit>` — trace each added number to its file, and check that the
+  claim behind each removed one was meant to go;
+- a rewrite that changes a claim, a number or a label gets a delta critic pass
+  over that change only;
+- it closes with `<slug> write-up: approved — <what the paper now says>`, and the
+  push request follows.
+
+*(hli non-MED4: the evaluation took 20 commits and three critic passes, most of
+it paper rewriting; the conclusions themselves were settled early.)*
+
 ## decide
 
-1. **Finalize `notebook.md`** and end it with the
-   [decide-gate checklist](research-notebook.md#decide-gate-checklist).
+1. **Bring `notebook.md` up to date.** Its
+   [decide-gate checklist](research-notebook.md#decide-gate-checklist) is
+   finalized after step 5, once the code-review and critic QC-gate lines exist.
 2. **Update `overview.html`**: where we are, this milestone's decisions and
    findings, links to its reports.
 3. **Update `paper.md`.** Agree the storyline of this milestone's section with
    the researcher first, then write it — at analysis the Results and paper
    figures; at evaluation the Discussion, then the Abstract, last
-   ([research-notebook.md — paper.md](research-notebook.md#papermd)). Rebuild `reports/` (`<milestone>/scripts/build_reports.py`), then from the repo root
+   ([research-notebook.md — paper.md](research-notebook.md#papermd)). Before the
+   researcher reads a new or rewritten section, run the cold reader on it
+   ([critical-review — Cold reader](../../critical-review/SKILL.md)) and fix
+   what it reports. Rebuild `reports/` (`<milestone>/scripts/build_reports.py`), then from the repo root
    `uv run python scripts/build_report_index.py analyses/<slug>` and
    `uv run python scripts/build_paper.py analyses/<slug>`. Check `summary.html`'s
    findings table against `notebook.md`.
@@ -182,12 +219,15 @@ and ask in one line: test it here, or a follow-up? A deferred one goes into
    "independent" support that re-read the same arrays, and "explains" for a
    partial split all reached the critic.)* Then dispatch the critic via the
    `critical-review` skill, which says which milestones get which lens, and
-   how to handle and record its findings.
+   how to handle and record its findings. After the dispositions, finalize the
+   decide-gate checklist and rebuild `reports/`, the index and `paper.html` if
+   anything changed.
 6. **Present:** link `overview.html` and `index.html` first, then the notebook,
    the `paper.md` diff, new friction entries and any `critical_review.md` with
    your dispositions. Wait for explicit approval or a redirect.
 7. **On approval, commit** `approved`. Changes after a redirect are iteration
-   commits. At evaluation, request the push.
+   commits. After the evaluation, offer the write-up; request the push after
+   the last approval.
 8. Begin the next milestone (create its folder then, not before).
 
 ## Redo and reopen

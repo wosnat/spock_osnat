@@ -1,0 +1,19 @@
+variant,step,test,value,met
+original (check),1,kinds testable < 4 (of 7 planned),6,False
+original (check),2,no kind up,4,False
+original (check),3,kinds up < half of testable kinds (6/2 = 3.0),4,False
+original (check),4a,not-stress units testable (up) < 3,6,False
+original (check),4b,one-sided Fisher p < 0.05,0.12121212121212122,False
+original (check),reading,,"broad response, stress selectivity not shown",
+without NATL2A darkness,1,kinds testable < 4 (of 7 planned),5,False
+without NATL2A darkness,2,no kind up,3,False
+without NATL2A darkness,3,kinds up < half of testable kinds (5/2 = 2.5),3,False
+without NATL2A darkness,4a,not-stress units testable (up) < 3,6,False
+without NATL2A darkness,4b,one-sided Fisher p < 0.05,0.1794871794871795,False
+without NATL2A darkness,reading,,"broad response, stress selectivity not shown",
+without NATL2A darkness and the dark-tolerant line,1,kinds testable < 4 (of 7 planned),5,False
+without NATL2A darkness and the dark-tolerant line,2,no kind up,3,False
+without NATL2A darkness and the dark-tolerant line,3,kinds up < half of testable kinds (5/2 = 2.5),3,False
+without NATL2A darkness and the dark-tolerant line,4a,not-stress units testable (up) < 3,6,False
+without NATL2A darkness and the dark-tolerant line,4b,one-sided Fisher p < 0.05,0.1794871794871795,False
+without NATL2A darkness and the dark-tolerant line,reading,,"broad response, stress selectivity not shown",

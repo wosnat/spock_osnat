@@ -1,0 +1,17 @@
+organism,no_group,pro_only,shared,syn_only,total,expected_total,match,kind_b
+Prochlorococcus AS9601,0,17,4,0,21,21,True,0
+Prochlorococcus MED4,0,19,4,0,23,23,True,0
+Prochlorococcus MIT0604,1,11,4,0,16,16,True,0
+Prochlorococcus MIT9301,0,12,4,0,16,16,True,0
+Prochlorococcus MIT9303,0,5,4,0,9,9,True,1
+Prochlorococcus MIT9312,1,20,4,0,25,25,True,0
+Prochlorococcus MIT9313,0,5,4,0,9,9,True,1
+Prochlorococcus NATL1A,0,37,4,0,41,41,True,2
+Prochlorococcus NATL2A,4,33,4,0,41,41,True,2
+Synechococcus CC9311,0,0,8,8,16,16,True,0
+Synechococcus PCC 7002,5,0,0,0,5,5,True,0
+Synechococcus WH7803,0,0,4,5,9,9,True,0
+Synechococcus WH8102,0,0,4,4,8,8,True,0
+Synechococcus WH8109,0,0,4,4,8,8,True,0
+Synechococcus elongatus PCC 7942,6,0,0,0,6,6,True,0
+Synechococcus elongatus UTEX 2973,6,0,0,0,6,6,True,0

@@ -1,0 +1,7 @@
+experiment_id,timepoint,direction,n_background,n_changed,n_hli_in_background,k_hli_changed,pvalue,testable
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,1h extended darkness (36h),up,2210,136,41,21,7.727815370508925e-16,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,5h extended darkness (40h),up,2210,473,41,5,0.9578808552052246,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,13h extended darkness (48h),up,2210,573,41,30,2.2107339629914487e-10,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,1h extended darkness (36h),down,2210,174,41,1,0.9664373587445634,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,5h extended darkness (40h),down,2210,796,41,8,0.993682111000448,True
+10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_axenic,13h extended darkness (48h),down,2210,1114,41,6,0.9999997567077316,True

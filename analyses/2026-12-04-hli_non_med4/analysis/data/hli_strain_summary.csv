@@ -1,0 +1,10 @@
+family,label_family,strain,stress_units,stress_testable_up,stress_up,stress_down,stress_mixed,stress_units_up,not_stress_units,not_stress_testable_up,not_stress_up,not_stress_down,not_stress_mixed,not_stress_units_up,unclear_units,unclear_testable_up,unclear_up,unclear_down,unclear_mixed,unclear_units_up
+MED4,"reference, already seen",MED4,9,8,5,1,0,MED4_CO2_limitation;MED4_iron;MED4_lowN_axenic;MED4_lowN_coculture;MED4_nitrogen,2,2,2,0,0,MED4_N_source;MED4_coculture_2025,2,2,0,2,0,
+target,target,AS9601,1,1,1,0,0,AS9601_salt,0,0,0,0,0,,0,0,0,0,0,
+target,target,MIT0604,1,0,0,0,0,,0,0,0,0,0,,0,0,0,0,0,
+target,target,MIT9301,0,0,0,0,0,,1,1,0,0,0,,0,0,0,0,0,
+target,target,MIT9303,0,0,0,0,0,,1,1,0,0,0,,0,0,0,0,0,
+target,target,MIT9312,1,1,1,0,0,MIT9312_plastic,0,0,0,0,0,,1,1,0,1,0,
+target,target,MIT9313,3,3,1,0,0,MIT9313_nitrogen,4,4,1,1,0,MIT9313_N_source,2,1,1,1,0,MIT9313_coculture_high_density
+target,target,NATL1A,1,1,0,0,0,,0,0,0,0,0,,0,0,0,0,0,
+target,target,NATL2A,2,2,2,1,1,NATL2A_darkness;NATL2A_plastic,0,0,0,0,0,,2,2,1,2,1,NATL2A_dark_tolerant_line

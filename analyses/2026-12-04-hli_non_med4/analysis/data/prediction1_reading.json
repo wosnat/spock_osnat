@@ -1,0 +1,281 @@
+{
+  "target": {
+    "family": "target",
+    "kinds_testable_grouped": [
+      "darkness (NATL2A)",
+      "iron (MIT9313)",
+      "nitrogen (MIT9313)",
+      "phosphorus (MIT9313)",
+      "plastic (MIT9312, NATL2A)",
+      "salt (AS9601, NATL1A)"
+    ],
+    "kinds_up_grouped": [
+      "darkness (NATL2A)",
+      "nitrogen (MIT9313)",
+      "plastic (MIT9312, NATL2A)",
+      "salt (AS9601)"
+    ],
+    "kinds_testable_not_up_grouped": [
+      "iron (MIT9313)",
+      "phosphorus (MIT9313)"
+    ],
+    "n_kinds_in_family": 7,
+    "kinds": [
+      "DNA_damage",
+      "darkness",
+      "iron",
+      "nitrogen",
+      "phosphorus",
+      "plastic",
+      "salt"
+    ],
+    "kinds_testable_definition": "kind testable = at least one unit testable in the up direction",
+    "n_kinds_testable_up": 6,
+    "n_kinds_testable_either": 6,
+    "kinds_testable_named": [
+      "darkness (NATL2A)",
+      "iron (MIT9313)",
+      "nitrogen (MIT9313)",
+      "phosphorus (MIT9313)",
+      "plastic (MIT9312)",
+      "plastic (NATL2A)",
+      "salt (AS9601)",
+      "salt (NATL1A)"
+    ],
+    "kinds_not_testable": [
+      "DNA_damage"
+    ],
+    "n_kinds_up": 4,
+    "kinds_up_named": [
+      "darkness (NATL2A)",
+      "nitrogen (MIT9313)",
+      "plastic (MIT9312)",
+      "plastic (NATL2A)",
+      "salt (AS9601)"
+    ],
+    "kinds_testable_not_up_named": [
+      "iron (MIT9313)",
+      "phosphorus (MIT9313)",
+      "salt (NATL1A)"
+    ],
+    "mixed_named": [
+      "darkness (NATL2A)"
+    ],
+    "n_kinds_planned": 7,
+    "kinds_planned_absent_from_family": [],
+    "fisher": {
+      "definition": "units testable in the up direction",
+      "table": {
+        "rows": [
+          "stress",
+          "not_stress"
+        ],
+        "cols": [
+          "hli_up",
+          "hli_not_up"
+        ],
+        "values": [
+          [
+            5,
+            3
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      "stress_units": [
+        "AS9601_salt",
+        "MIT9312_plastic",
+        "MIT9313_iron",
+        "MIT9313_nitrogen",
+        "MIT9313_phosphorus",
+        "NATL1A_salt",
+        "NATL2A_darkness",
+        "NATL2A_plastic"
+      ],
+      "not_stress_units": [
+        "MIT9301_freeliving_vs_biofilm",
+        "MIT9303_chitosan",
+        "MIT9313_N_source",
+        "MIT9313_chitosan",
+        "MIT9313_coculture_low_density",
+        "MIT9313_vDOM"
+      ],
+      "odds_ratio": 8.333333333333334,
+      "p_one_sided": 0.12121212121212122,
+      "either_direction_table": [
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "either_direction_p": 0.12121212121212122,
+      "either_direction_differs": false,
+      "n_not_stress_testable_either": 6,
+      "fragility": {
+        "label": "exploratory; not part of the decision rule",
+        "not_stress_units_called_up": [
+          {
+            "unit_id": "MIT9313_N_source",
+            "q_up": 1.5889582891576434e-09,
+            "experiment_carrying_up": "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray",
+            "experiment_p_up": "10.1038/msb4100087_growth_medium_growth_on_urea_as_mit9313_microarray=1.77e-10"
+          }
+        ],
+        "table_if_not_stress_up_units_set_not_up": [
+          [
+            5,
+            3
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "p_if_not_stress_up_units_set_not_up": 0.027972027972027972,
+        "table_if_one_more_stress_unit_up": [
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "p_if_one_more_stress_unit_up": 0.05128205128205128
+      }
+    },
+    "step_reached": 4,
+    "reading": "broad response, stress selectivity not shown",
+    "steps": [
+      {
+        "step": 1,
+        "test": "kinds testable < 4 (of 7)",
+        "value": 6,
+        "met": false,
+        "reading_if_met": "too little data"
+      },
+      {
+        "step": 2,
+        "test": "no kind up",
+        "value": 4,
+        "met": false,
+        "reading_if_met": "not induced"
+      },
+      {
+        "step": 3,
+        "test": "kinds up < half of testable kinds (6/2 = 3.0)",
+        "value": 4,
+        "met": false,
+        "reading_if_met": "stress-specific"
+      },
+      {
+        "step": "4a",
+        "test": "not-stress units testable (up) < 3",
+        "value": 6,
+        "met": false,
+        "reading_if_met": "broad response, stress selectivity not testable"
+      },
+      {
+        "step": "4b",
+        "test": "one-sided Fisher p < 0.05",
+        "value": 0.12121212121212122,
+        "met": false,
+        "reading_if_met": "general stress response"
+      }
+    ]
+  },
+  "MED4_reference_already_seen": {
+    "family": "MED4",
+    "kinds_testable_grouped": [
+      "CO2_limitation (MED4)",
+      "darkness (MED4)",
+      "iron (MED4)",
+      "more_light (MED4)",
+      "nitrogen (MED4)",
+      "salt (MED4)"
+    ],
+    "kinds_up_grouped": [
+      "CO2_limitation (MED4)",
+      "iron (MED4)",
+      "nitrogen (MED4)"
+    ],
+    "kinds_testable_not_up_grouped": [
+      "darkness (MED4)",
+      "more_light (MED4)",
+      "salt (MED4)"
+    ],
+    "n_kinds_in_family": 6,
+    "kinds": [
+      "CO2_limitation",
+      "darkness",
+      "iron",
+      "more_light",
+      "nitrogen",
+      "salt"
+    ],
+    "kinds_testable_definition": "kind testable = at least one unit testable in the up direction",
+    "n_kinds_testable_up": 6,
+    "n_kinds_testable_either": 6,
+    "kinds_testable_named": [
+      "CO2_limitation (MED4)",
+      "darkness (MED4)",
+      "iron (MED4)",
+      "more_light (MED4)",
+      "nitrogen (MED4)",
+      "salt (MED4)"
+    ],
+    "kinds_not_testable": [],
+    "n_kinds_up": 3,
+    "kinds_up_named": [
+      "CO2_limitation (MED4)",
+      "iron (MED4)",
+      "nitrogen (MED4)"
+    ],
+    "kinds_testable_not_up_named": [
+      "darkness (MED4)",
+      "more_light (MED4)",
+      "salt (MED4)"
+    ],
+    "mixed_named": [],
+    "step_reached": 4,
+    "reading": "broad response, stress selectivity not testable",
+    "steps": [
+      {
+        "step": 1,
+        "test": "kinds testable < 4 (of 6)",
+        "value": 6,
+        "met": false,
+        "reading_if_met": "too little data"
+      },
+      {
+        "step": 2,
+        "test": "no kind up",
+        "value": 3,
+        "met": false,
+        "reading_if_met": "not induced"
+      },
+      {
+        "step": 3,
+        "test": "kinds up < half of testable kinds (6/2 = 3.0)",
+        "value": 3,
+        "met": false,
+        "reading_if_met": "stress-specific"
+      },
+      {
+        "step": "4a",
+        "test": "not-stress units testable (up) < 3",
+        "value": 2,
+        "met": true,
+        "reading_if_met": "broad response, stress selectivity not testable"
+      }
+    ]
+  }
+}

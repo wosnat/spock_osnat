@@ -9,9 +9,10 @@
 
 ## What you must compute in scripts
 
-- Enrichment: call `pathway_enrichment` (DE results) or `cluster_enrichment`
-  (clusters), choosing their `background`; the primitives below are for a
-  custom gene list the tools don't cover
+- Enrichment: call `pathway_enrichment` (KG terms over DE results),
+  `gene_set_enrichment` (your own gene sets over DE results; protocol
+  below) or `cluster_enrichment` (clusters), choosing their `background`;
+  the primitives below are for anything the tools don't cover
 - Multiple testing correction when comparing across conditions
 - Effect size reporting (not just significance)
 - Volcano plots and heatmaps (row order by meaning — [figures-and-reports.md](figures-and-reports.md))
@@ -72,6 +73,50 @@ upregulated genes (Fisher's exact p = X, BH-corrected q = Y,
 Always report: fold enrichment, raw p-value, corrected q-value,
 counts (k/K from n/N), and the background set definition.
 
+### ORA of your own gene set (protocol)
+
+Asking "is my gene set (a paper's list, a function, the controls) over-
+represented among the genes that changed?" across DE tables. Use
+`gene_set_enrichment` (`docs://tools/gene_set_enrichment`,
+`docs://analysis/enrichment`); it shares `pathway_enrichment`'s backgrounds,
+test and envelope. Settle every choice below in the Plan, before results.
+
+- **Tables first.** Choose `experiment_ids` with `de_table_qc` (caveats,
+  scope, sign). One test is one experiment × time point × direction × set.
+- **Background** (`background='auto'`, each row's `background_mode`): a full
+  table tests against its listed genes. A significant-only or filtered table
+  tests against the genome, which assumes every unlisted gene was measured
+  and not significant — label those tests approximate. An up-only table has
+  no testable down direction; a top-N or expression-filtered table is
+  described, not tested.
+- **Correction family** (`p_adjust_across`): the default `'tables'` corrects
+  each set across every table, time point and direction in the call. The
+  family is the call's `experiment_ids`, so fix that list in the plan;
+  adding a table changes every `p_adjust`. State the family in Methods.
+- **Controls, outside the family:** a positive and a negative control set
+  tested identically, and size-matched random sets drawn from the same
+  background (about 5% should come out enriched; far more means the test
+  is anti-conservative there). Run them as separate calls so they don't
+  enter the target set's family.
+- **Flags, thresholds set in advance:** too few genes changed in a direction
+  to test (report the set's gene-level calls instead); a genome-wide
+  response (a large share of the genome changed, where a real partial
+  response can miss significance — show the set's share next to the
+  genome's); `not_found_genes` / `empty_gene_sets` reported, never dropped.
+- **Near-identical paralogs** in the set are not independent, so the
+  p-value overstates the evidence; show a count per ortholog group next to
+  the gene-level test ([gene-identity.md](gene-identity.md#paralog-handling)).
+- **What counts as a finding.** Time points are not independent replicates:
+  per experiment, report "enriched at k of n time points" and one call per
+  direction (smallest time-point p × number of testable time points, then
+  BH across experiments within the set). Across studies compare calls, not
+  p-values. A finding names its experiments, direction and flags.
+- **Report** per test: k/K from n/N, fold enrichment, p, `p_adjust` and its
+  family, `background_mode`, flags. Aggregates, random sets and thresholds
+  like "too few" are the analysis's own code (the tool leaves them out).
+*(hli light stress: the protocol above, run with `fisher_ora` before the
+tool existed; the tool reproduces its backgrounds on all 1,284 tests.)*
+
 ## Worked examples for formulas
 
 Every formula in the proposal or a methods module must include at least one worked example
@@ -85,7 +130,8 @@ include an example for those too.
 
 ## What to flag
 
-- Studies without adjusted p-values (report as fold-change only)
+- Studies without adjusted p-values: report as fold-change only, unless
+  the study marked significance (see the wording below)
 - Borderline significance (padj near 0.05)
 - Duplicate KG entries for the same gene/condition (different
   contrasts — investigate, don't cherry-pick)
@@ -98,7 +144,15 @@ include an example for those too.
 - padj < 0.01: "significant"
 - padj < 0.05: "nominally significant" or "borderline significant"
 - padj = 0.05: "at the conventional threshold" — flag explicitly
-- No padj: "fold-change of X (no statistical test available)"
+- No padj because the study ran no test: "fold-change of X (no statistical
+  test available)"
+- No padj because the paper marked significance with asterisks
+  (`fold_change_provenance` has `adjusted_p_value_is_significance_mark`): the
+  study did test. A marked gene: "significant in the source study (q < 0.01,
+  its `**` mark); no p-value reported", with the bound from
+  `adjusted_p_value_below`, or the paper's legend when the mark has no bound.
+  An unmarked gene: "not marked in the source study", never "not significant
+  (padj = 1)". Read the provenance before writing either sentence.
 - Never write "consistent with [mechanism]" for data without
   statistical support — use "suggestive of" or "potentially
   related to"

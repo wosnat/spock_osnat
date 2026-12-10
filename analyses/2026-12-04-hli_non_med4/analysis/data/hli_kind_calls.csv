@@ -1,0 +1,16 @@
+family,stress_kind,strain,label,units,n_units,n_units_testable_up,n_units_testable_either,testable_up,testable_either,up,units_up,experiment_carrying_up,unit_q_up,mixed,units_down,unit_calls,label_family
+target,DNA_damage,MIT0604,DNA_damage (MIT0604),MIT0604_DNA_damage,1,0,0,False,False,False,,,,False,,MIT0604_DNA_damage=not testable,target
+target,darkness,NATL2A,darkness (NATL2A),NATL2A_darkness,1,1,1,True,True,True,NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,1.19e-13,True,NATL2A_darkness,NATL2A_darkness=up,target
+target,iron,MIT9313,iron (MIT9313),MIT9313_iron,1,1,1,True,True,False,,,,False,,MIT9313_iron=not_up,target
+target,nitrogen,MIT9313,nitrogen (MIT9313),MIT9313_nitrogen,1,1,1,True,True,True,MIT9313_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,3.12e-08,False,,MIT9313_nitrogen=up,target
+target,phosphorus,MIT9313,phosphorus (MIT9313),MIT9313_phosphorus,1,1,1,True,True,False,,,,False,,MIT9313_phosphorus=not_up,target
+target,plastic,MIT9312,plastic (MIT9312),MIT9312_plastic,1,1,1,True,True,True,MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,2.88e-09,False,,MIT9312_plastic=up,target
+target,plastic,NATL2A,plastic (NATL2A),NATL2A_plastic,1,1,1,True,True,True,NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq,0.00123,False,,NATL2A_plastic=up,target
+target,salt,AS9601,salt (AS9601),AS9601_salt,1,1,1,True,True,True,AS9601_salt,10.1016/j.micres.2015.04.006_salt_saltacclimated_5_salt_as9601_rnaseq,0.000287,False,,AS9601_salt=up,target
+target,salt,NATL1A,salt (NATL1A),NATL1A_salt,1,1,1,True,True,False,,,,False,,NATL1A_salt=not_up,target
+MED4,CO2_limitation,MED4,CO2_limitation (MED4),MED4_CO2_limitation,1,1,1,True,True,True,MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray,1.97e-10,False,,MED4_CO2_limitation=up,"reference, already seen"
+MED4,darkness,MED4,darkness (MED4),MED4_constant_dark;MED4_extended_darkness,2,1,2,True,True,False,,,,False,,MED4_constant_dark=not_up;MED4_extended_darkness=not_up,"reference, already seen"
+MED4,iron,MED4,iron (MED4),MED4_iron,1,1,1,True,True,True,MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,5.94e-05,False,,MED4_iron=up,"reference, already seen"
+MED4,more_light,MED4,more_light (MED4),MED4_extended_light,1,1,1,True,True,False,,,,False,MED4_extended_light,MED4_extended_light=down,"reference, already seen"
+MED4,nitrogen,MED4,nitrogen (MED4),MED4_lowN_axenic;MED4_lowN_coculture;MED4_nitrogen,3,3,3,True,True,True,MED4_lowN_axenic;MED4_lowN_coculture;MED4_nitrogen,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic;10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture;10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,0.00667;0.00174;1.11e-12,False,,MED4_lowN_axenic=up;MED4_lowN_coculture=up;MED4_nitrogen=up,"reference, already seen"
+MED4,salt,MED4,salt (MED4),MED4_salt,1,1,1,True,True,False,,,,False,,MED4_salt=not_up,"reference, already seen"

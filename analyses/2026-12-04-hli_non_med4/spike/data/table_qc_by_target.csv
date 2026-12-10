@@ -1,0 +1,540 @@
+locus_tag,tables_in_scope,tables_reported,tables_low_signal,tables_duplicated_with_paralog,tables_missing_with_reported_paralog,organism
+A9601_05071,1,0,0.0,0,0,Prochlorococcus AS9601
+A9601_19141,1,0,0.0,0,0,Prochlorococcus AS9601
+A9601_00151,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_00161,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_00341,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_02291,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_02681,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_02851,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_04441,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_05021,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_06121,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_06361,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_07741,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_07751,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_07761,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_07771,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_08881,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_08891,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_08901,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_08911,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_08921,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_09231,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_09241,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_09401,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_09601,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_09641,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_13641,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_14611,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_16381,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_16391,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_16651,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_17161,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_17691,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_18661,1,1,0.0,0,0,Prochlorococcus AS9601
+A9601_19221,1,1,0.0,0,0,Prochlorococcus AS9601
+EW14_1561,2,0,0.0,0,0,Prochlorococcus MIT0604
+EW14_1851,2,0,0.0,0,0,Prochlorococcus MIT0604
+EW14_50003,2,0,0.0,0,0,Prochlorococcus MIT0604
+EW14_0016,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0017,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0035,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0254,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0291,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0307,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0431,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0489,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0494,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0602,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0802,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0803,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0804,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0805,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0917,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0918,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0919,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0920,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0921,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0953,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0954,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0971,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0991,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_0995,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1294,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1420,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1776,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1777,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1803,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_1920,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_2025,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_2074,2,2,0.0,0,0,Prochlorococcus MIT0604
+EW14_2082,2,2,0.0,0,0,Prochlorococcus MIT0604
+P9301_07741,1,0,0.0,0,1,Prochlorococcus MIT9301
+P9301_00151,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_00161,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_00341,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_02691,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_02861,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_04711,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_04761,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_05821,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_06061,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_08861,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_08871,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_08881,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_08891,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_08901,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_09211,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_09221,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_09391,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_09621,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_12411,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_12431,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_13731,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_14471,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_16261,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_16271,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_16531,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_17041,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_17531,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_18471,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_18951,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_19031,1,0,0.0,0,0,Prochlorococcus MIT9301
+P9301_02311,1,1,0.0,0,0,Prochlorococcus MIT9301
+P9301_04131,1,1,0.0,0,0,Prochlorococcus MIT9301
+P9301_07751,1,1,0.0,0,0,Prochlorococcus MIT9301
+P9301_07761,1,1,0.0,0,0,Prochlorococcus MIT9301
+P9301_07771,1,1,0.0,0,0,Prochlorococcus MIT9301
+P9301_09581,1,1,0.0,0,0,Prochlorococcus MIT9301
+P9301_12391,1,1,0.0,0,0,Prochlorococcus MIT9301
+P9303_00201,1,0,,0,0,Prochlorococcus MIT9303
+P9303_00211,1,0,,0,0,Prochlorococcus MIT9303
+P9303_00431,1,0,,0,0,Prochlorococcus MIT9303
+P9303_00681,1,0,,0,0,Prochlorococcus MIT9303
+P9303_03841,1,0,,0,0,Prochlorococcus MIT9303
+P9303_04671,1,0,,0,0,Prochlorococcus MIT9303
+P9303_06441,1,0,,0,0,Prochlorococcus MIT9303
+P9303_08161,1,0,,0,0,Prochlorococcus MIT9303
+P9303_11071,1,0,,0,0,Prochlorococcus MIT9303
+P9303_11081,1,0,,0,0,Prochlorococcus MIT9303
+P9303_11101,1,0,,0,0,Prochlorococcus MIT9303
+P9303_14081,1,0,,0,0,Prochlorococcus MIT9303
+P9303_15181,1,0,,0,0,Prochlorococcus MIT9303
+P9303_15191,1,0,,0,0,Prochlorococcus MIT9303
+P9303_15201,1,0,,0,0,Prochlorococcus MIT9303
+P9303_15211,1,0,,0,0,Prochlorococcus MIT9303
+P9303_15251,1,0,,0,0,Prochlorococcus MIT9303
+P9303_15961,1,0,,0,0,Prochlorococcus MIT9303
+P9303_16001,1,0,,0,0,Prochlorococcus MIT9303
+P9303_16421,1,0,,0,0,Prochlorococcus MIT9303
+P9303_17591,1,0,,0,0,Prochlorococcus MIT9303
+P9303_18321,1,0,,0,0,Prochlorococcus MIT9303
+P9303_19141,1,0,,0,0,Prochlorococcus MIT9303
+P9303_21491,1,0,,0,0,Prochlorococcus MIT9303
+P9303_22971,1,0,,0,0,Prochlorococcus MIT9303
+P9303_23581,1,0,,0,0,Prochlorococcus MIT9303
+P9303_24561,1,0,,0,0,Prochlorococcus MIT9303
+P9303_24801,1,0,,0,0,Prochlorococcus MIT9303
+P9303_29741,1,0,,0,0,Prochlorococcus MIT9303
+P9303_29751,1,0,,0,0,Prochlorococcus MIT9303
+P9303_29761,1,0,,0,0,Prochlorococcus MIT9303
+P9303_29771,1,0,,0,0,Prochlorococcus MIT9303
+P9303_29781,1,0,,0,0,Prochlorococcus MIT9303
+P9303_30201,1,0,,0,0,Prochlorococcus MIT9303
+P9303_50006,1,0,,0,0,Prochlorococcus MIT9303
+P9303_05041,1,1,,0,0,Prochlorococcus MIT9303
+P9303_06501,1,1,,0,0,Prochlorococcus MIT9303
+P9303_30041,1,1,,0,0,Prochlorococcus MIT9303
+P9303_RS02295,1,1,,0,0,Prochlorococcus MIT9303
+PMT9312_0017,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0035,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0248,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0389,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0556,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0580,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0718,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0727,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0728,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0729,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0830,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0831,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0862,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0863,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0880,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0903,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1356,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1556,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1604,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1654,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1805,4,0,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0717,4,1,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0832,4,1,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0833,4,1,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1272,4,1,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0016,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0213,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0265,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0446,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0451,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0829,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1529,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1530,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1749,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_1797,4,2,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0899,4,3,0.0,0,0,Prochlorococcus MIT9312
+PMT9312_0722,4,4,0.0,0,0,Prochlorococcus MIT9312
+PMT0508,28,10,0.0,0,4,Prochlorococcus MIT9313
+PMT0021,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0022,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0043,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0061,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0205,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0380,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0449,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0601,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0635,28,10,1.0,0,0,Prochlorococcus MIT9313
+PMT0638,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT0703,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1334,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1340,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1449,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1450,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1551,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1727,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1777,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT1831,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT2231,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT2233,28,10,0.0,0,0,Prochlorococcus MIT9313
+PMT_0996,28,10,2.0,0,0,Prochlorococcus MIT9313
+PMT0287,28,14,0.0,0,0,Prochlorococcus MIT9313
+PMT0701,28,14,0.0,0,0,Prochlorococcus MIT9313
+PMT0801,28,14,0.0,0,0,Prochlorococcus MIT9313
+PMT0993,28,14,0.0,0,0,Prochlorococcus MIT9313
+PMT_0995,28,14,2.0,0,0,Prochlorococcus MIT9313
+PMT1198,28,15,0.0,0,0,Prochlorococcus MIT9313
+PMT0696,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT1481,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT1853,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT2229,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT2230,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT2232,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT2255,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT2271,28,19,0.0,0,0,Prochlorococcus MIT9313
+PMT_0997,28,19,2.0,0,0,Prochlorococcus MIT9313
+PMT0498,28,23,0.0,0,0,Prochlorococcus MIT9313
+PMT0700,28,23,0.0,0,0,Prochlorococcus MIT9313
+PMT0702,28,23,1.0,0,0,Prochlorococcus MIT9313
+PMT0994,28,23,0.0,0,0,Prochlorococcus MIT9313
+NATL1_00151,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_00161,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_00331,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_02881,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_03241,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_03411,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_04451,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_05011,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_05061,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_06111,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_06361,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_07731,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_08451,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_09431,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_09441,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_09791,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_09821,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_09831,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_09841,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_09851,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_11461,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_11471,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_11481,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_11521,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_16491,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_16801,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_18361,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_18371,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_18621,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_19191,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_19201,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_19211,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_19221,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_19231,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_19531,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_20071,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_21261,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_21861,1,1,0.0,0,0,Prochlorococcus NATL1A
+NATL1_21971,1,1,0.0,0,0,Prochlorococcus NATL1A
+PMN2A_1051,36,7,,0,0,Prochlorococcus NATL2A
+PMN2A_1324,36,7,,0,0,Prochlorococcus NATL2A
+PMN2A_0213,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_0306,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_0312,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_0794,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_0828,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_0968,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_0969,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1050,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1052,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1078,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1133,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1313,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1343,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1361,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1578,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1728,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1783,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_1886,36,13,,0,0,Prochlorococcus NATL2A
+PMN2A_0141,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_0274,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_0993,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_1048,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_1049,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_1255,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_1612,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_1629,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_1778,36,14,,0,0,Prochlorococcus NATL2A
+PMN2A_0016,36,20,,0,0,Prochlorococcus NATL2A
+PMN2A_1344,36,20,,0,0,Prochlorococcus NATL2A
+PMN2A_0275,36,21,,0,0,Prochlorococcus NATL2A
+PMN2A_0309,36,27,,0,0,Prochlorococcus NATL2A
+PMN2A_0310,36,27,,0,0,Prochlorococcus NATL2A
+PMN2A_0311,36,27,,0,0,Prochlorococcus NATL2A
+PMN2A_0435,36,27,,0,0,Prochlorococcus NATL2A
+PMN2A_0437,36,27,,0,0,Prochlorococcus NATL2A
+PMN2A_0441,36,27,,0,0,Prochlorococcus NATL2A
+PMN2A_0436,36,35,,0,0,Prochlorococcus NATL2A
+sync_0022,1,0,,0,0,Synechococcus CC9311
+sync_0023,1,0,,0,0,Synechococcus CC9311
+sync_0045,1,0,,0,0,Synechococcus CC9311
+sync_0064,1,0,,0,0,Synechococcus CC9311
+sync_0293,1,0,,0,0,Synechococcus CC9311
+sync_0316,1,0,,0,0,Synechococcus CC9311
+sync_0387,1,0,,0,0,Synechococcus CC9311
+sync_0443,1,0,,0,0,Synechococcus CC9311
+sync_0598,1,0,,0,0,Synechococcus CC9311
+sync_0681,1,0,,0,0,Synechococcus CC9311
+sync_0831,1,0,,0,0,Synechococcus CC9311
+sync_1389,1,0,,0,0,Synechococcus CC9311
+sync_1390,1,0,,0,0,Synechococcus CC9311
+sync_1391,1,0,,0,0,Synechococcus CC9311
+sync_1392,1,0,,0,0,Synechococcus CC9311
+sync_1398,1,0,,0,0,Synechococcus CC9311
+sync_1569,1,0,,0,0,Synechococcus CC9311
+sync_1606,1,0,,0,0,Synechococcus CC9311
+sync_1607,1,0,,0,0,Synechococcus CC9311
+sync_1897,1,0,,0,0,Synechococcus CC9311
+sync_1946,1,0,,0,0,Synechococcus CC9311
+sync_1950,1,0,,0,0,Synechococcus CC9311
+sync_1951,1,0,,0,0,Synechococcus CC9311
+sync_2128,1,0,,0,0,Synechococcus CC9311
+sync_2135,1,0,,0,0,Synechococcus CC9311
+sync_2282,1,0,,0,0,Synechococcus CC9311
+sync_2283,1,0,,0,0,Synechococcus CC9311
+sync_2306,1,0,,0,0,Synechococcus CC9311
+sync_2331,1,0,,0,0,Synechococcus CC9311
+sync_2872,1,0,,0,0,Synechococcus CC9311
+sync_2873,1,0,,0,0,Synechococcus CC9311
+sync_2874,1,0,,0,0,Synechococcus CC9311
+sync_2875,1,0,,0,0,Synechococcus CC9311
+sync_2876,1,0,,0,0,Synechococcus CC9311
+sync_2920,1,0,,0,0,Synechococcus CC9311
+sync_2923,1,0,,0,0,Synechococcus CC9311
+sync_2940,1,0,,0,0,Synechococcus CC9311
+sync_1293,1,1,,0,0,Synechococcus CC9311
+sync_2775,1,1,,0,0,Synechococcus CC9311
+SYNPCC7002_A2754,3,0,0.0,0,2,Synechococcus PCC 7002
+SYNPCC7002_A0147,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0398,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0431,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0654,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0695,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0851,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1285,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1675,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1902,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1916,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2160,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2284,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2458,3,0,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2208,3,1,0.0,0,1,Synechococcus PCC 7002
+SYNPCC7002_A0426,3,1,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0693,3,1,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0694,3,1,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2286,3,1,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2353,3,1,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2418,3,1,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A0451,3,2,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1292,3,2,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1630,3,2,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1849,3,2,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A1895,3,2,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2285,3,2,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2457,3,2,0.0,0,0,Synechococcus PCC 7002
+SYNPCC7002_A2635,3,2,0.0,0,0,Synechococcus PCC 7002
+SynWH7803_0748,12,7,0.0,0,0,Synechococcus WH7803
+SynWH7803_0749,12,7,0.0,0,0,Synechococcus WH7803
+SynWH7803_0022,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0046,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0064,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0297,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0319,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0385,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0439,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0570,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0599,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_0688,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1024,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1045,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1046,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1080,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1081,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1228,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1238,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1243,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1244,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1245,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1347,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1545,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1546,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1680,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1810,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1870,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1998,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_1999,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_2035,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_2403,12,12,0.0,0,0,Synechococcus WH7803
+SynWH7803_2530,12,12,0.0,0,0,Synechococcus WH7803
+SYNW1044,15,7,0.0,0,0,Synechococcus WH8102
+SYNW0045,15,8,0.0,0,0,Synechococcus WH8102
+SYNW1043,15,8,0.0,0,0,Synechococcus WH8102
+SYNW1269,15,8,0.0,0,0,Synechococcus WH8102
+SYNW1708,15,8,0.0,0,0,Synechococcus WH8102
+SYNW2444,15,8,0.0,0,0,Synechococcus WH8102
+SYNW2445,15,8,0.0,0,0,Synechococcus WH8102
+SYNW0374,15,9,0.0,0,1,Synechococcus WH8102
+SYNW2442,15,9,0.0,0,1,Synechococcus WH8102
+SYNW0275,15,9,0.0,0,0,Synechococcus WH8102
+SYNW1271,15,9,0.0,0,0,Synechococcus WH8102
+SYNW2446,15,9,0.0,0,0,Synechococcus WH8102
+SYNW2523,15,9,0.0,0,0,Synechococcus WH8102
+SYNW1815,15,10,0.0,0,1,Synechococcus WH8102
+SYNW0659,15,10,0.0,0,0,Synechococcus WH8102
+SYNW0947,15,10,0.0,0,0,Synechococcus WH8102
+SYNW0948,15,10,0.0,0,0,Synechococcus WH8102
+SYNW1272,15,10,0.0,0,0,Synechococcus WH8102
+SYNW1582,15,10,0.0,0,0,Synechococcus WH8102
+SYNW1799,15,10,0.0,0,0,Synechococcus WH8102
+SYNW2132,15,10,0.0,0,0,Synechococcus WH8102
+SYNW2365,15,10,0.0,0,0,Synechococcus WH8102
+SYNW2443,15,10,0.0,0,0,Synechococcus WH8102
+SYNW2507,15,10,0.0,0,0,Synechococcus WH8102
+SYNW0063,15,11,0.0,0,0,Synechococcus WH8102
+SYNW0253,15,11,0.0,0,0,Synechococcus WH8102
+SYNW0462,15,11,0.0,0,0,Synechococcus WH8102
+SYNW1018,15,11,0.0,0,0,Synechococcus WH8102
+SYNW1073,15,11,0.0,0,0,Synechococcus WH8102
+SYNW1270,15,11,0.0,0,0,Synechococcus WH8102
+SYNW1286,15,11,0.0,0,0,Synechococcus WH8102
+SYNW1860,15,11,0.0,0,0,Synechococcus WH8102
+SYNW2062,15,11,0.0,0,0,Synechococcus WH8102
+SYNW0023,15,12,0.0,0,0,Synechococcus WH8102
+SYNW0024,15,12,0.0,0,0,Synechococcus WH8102
+SYNW0513,15,12,0.0,0,0,Synechococcus WH8102
+SYNW1019,15,12,0.0,0,0,Synechococcus WH8102
+SYNW1278,15,12,0.0,0,0,Synechococcus WH8102
+SYNW1503,15,12,0.0,0,0,Synechococcus WH8102
+SYNW1854,15,12,0.0,0,0,Synechococcus WH8102
+SYNW0514,15,13,0.0,0,0,Synechococcus WH8102
+SYNW2508,15,13,0.0,0,0,Synechococcus WH8102
+Syncc8109_RS11640,7,0,0.0,0,0,Synechococcus WH8109
+Syncc8109_0022,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0023,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0050,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0068,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0244,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0268,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0331,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0389,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0667,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_0673,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1009,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1010,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1040,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1051,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1259,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1265,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1266,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1267,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1268,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1316,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1378,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1379,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1475,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1516,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1517,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1542,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1591,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1681,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1812,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_1944,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2118,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2250,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2251,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2288,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2605,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2679,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2680,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2681,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2682,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2684,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2744,7,7,0.0,0,0,Synechococcus WH8109
+Syncc8109_2761,7,7,0.0,0,0,Synechococcus WH8109
+H6G84_00550,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_00680,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_00685,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_00690,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_01340,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_01345,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_02155,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_02595,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_02600,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_02605,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_02660,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_03925,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_04095,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_06045,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_07175,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_08005,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_09580,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_12995,1,1,,0,0,Synechococcus elongatus PCC 7942
+H6G84_13410,1,1,,0,0,Synechococcus elongatus PCC 7942
+M744_04020,2,0,,0,1,Synechococcus elongatus UTEX 2973
+M744_00755,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_01270,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_01410,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_02430,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_03280,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_03880,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_04025,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_04035,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_04255,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_04720,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_04725,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_05575,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_06020,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_06025,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_06030,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_06085,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_07405,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_07585,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_08705,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_08740,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_08745,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_11635,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_12815,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_13370,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_13640,2,0,,0,0,Synechococcus elongatus UTEX 2973
+M744_04015,2,1,,0,0,Synechococcus elongatus UTEX 2973
+M744_04030,2,1,,0,0,Synechococcus elongatus UTEX 2973
+M744_11220,2,1,,0,0,Synechococcus elongatus UTEX 2973

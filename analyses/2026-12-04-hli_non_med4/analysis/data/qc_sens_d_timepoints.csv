@@ -1,0 +1,98 @@
+unit_id,experiment_id,timepoint,direction,k,M,K,N,p,p_main,testable,family,organism
+MIT9301_freeliving_vs_biofilm,10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq,mid-exponential,up,3,15,137,1925,0.08541541416307417,0.0997439362106992,True,target,Prochlorococcus MIT9301
+MIT9312_elevated_CO2,10.1038/ismej.2017.189_carbon_stress_elevated_co2_800_ppm_mit9312_rnaseq,acclimated,up,0,22,12,1967,1.0,1.0,True,target,Prochlorococcus MIT9312
+MIT9312_elevated_CO2,10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_mit9312_rnaseq,mid-exponential,up,0,22,10,1967,1.0,1.0,True,target,Prochlorococcus MIT9312
+MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq,120 min,up,12,22,202,1967,2.577630274233288e-07,1.6954493646299846e-08,True,target,Prochlorococcus MIT9312
+MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,90 min,up,15,22,299,1967,2.4124978685154276e-08,2.399567094767237e-10,True,target,Prochlorococcus MIT9312
+NATL1A_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_natl1a_rnaseq,acclimated,up,1,25,59,2174,0.49929014366209784,0.6770364766283523,True,target,Prochlorococcus NATL1A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,2h,up,0,25,0,2194,1.0,1.0,False,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,4h,up,0,25,0,2194,1.0,1.0,False,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,6h,up,0,25,0,2194,1.0,1.0,False,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,12h,up,0,25,8,2194,1.0,1.0,False,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,24h,up,1,25,117,2194,0.7478692391720114,0.8947232395902869,True,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,48h,up,1,25,97,2194,0.6791683674217026,0.8439351837533339,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,0h,up,2,25,664,2194,0.998618471142984,0.9999929569230326,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,4h,up,14,25,420,2194,4.082807417307135e-05,0.0002234834395572,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,8h,up,0,25,265,2194,1.0,1.0,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,13h,up,2,25,325,2194,0.9041471224824164,0.988662578063282,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,16h,up,3,25,681,2194,0.9934920885894294,0.999955477172764,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,20h,up,10,25,808,2194,0.4444373655699675,0.9671873494737578,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,24h,up,8,25,726,2194,0.6207996403565268,0.9813482319420502,True,target,Prochlorococcus NATL2A
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,1h extended darkness (36h),up,6,25,106,2194,0.0009221697217812174,0.0001153084651743,True,target,Prochlorococcus NATL2A
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,5h extended darkness (40h),up,0,25,273,2194,1.0,1.0,True,target,Prochlorococcus NATL2A
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,13h extended darkness (48h),up,17,25,402,2194,5.6037330042317614e-08,2.203683625481669e-15,True,target,Prochlorococcus NATL2A
+NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_natl2a_rnaseq,120 min,up,2,25,67,2194,0.1762233052227245,0.3549002773479708,True,target,Prochlorococcus NATL2A
+NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq,90 min,up,4,25,31,2194,0.0003357473332931976,0.0002384055698548,True,target,Prochlorococcus NATL2A
+MIT9301_freeliving_vs_biofilm,10.1038/s41467-026-77598-7_growth_state_freeliving_planktonic_enrichment_mit9301_rnaseq,mid-exponential,down,3,15,97,1925,0.03629302257691384,0.0430182041366732,True,target,Prochlorococcus MIT9301
+MIT9312_elevated_CO2,10.1038/ismej.2017.189_carbon_stress_elevated_co2_800_ppm_mit9312_rnaseq,acclimated,down,5,22,13,1967,1.3099857899659088e-07,6.1753498359160115e-09,True,target,Prochlorococcus MIT9312
+MIT9312_elevated_CO2,10.1038/s43705-022-00197-2_carbon_stress_elevated_pco2_800_ppm_mit9312_rnaseq,mid-exponential,down,7,22,27,1967,5.917701018394231e-09,1.6066290033568292e-08,True,target,Prochlorococcus MIT9312
+MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq,120 min,down,0,22,197,1967,1.0,1.0,True,target,Prochlorococcus MIT9312
+MIT9312_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,90 min,down,0,22,284,1967,1.0,1.0,True,target,Prochlorococcus MIT9312
+NATL1A_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_natl1a_rnaseq,acclimated,down,0,25,22,2174,1.0,1.0,True,target,Prochlorococcus NATL1A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,2h,down,0,25,0,2194,1.0,1.0,False,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,4h,down,0,25,0,2194,1.0,1.0,False,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,6h,down,6,25,6,2194,1.1510733494897628e-12,2.8719392977947186e-22,True,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,12h,down,16,25,65,2194,8.37026599821983e-20,2.7546644465367108e-39,True,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,24h,down,16,25,129,2194,1.0632083432187152e-14,9.482709145872318e-32,True,target,Prochlorococcus NATL2A
+NATL2A_coculture,10.1038/ismej.2016.82_coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq,48h,down,17,25,110,2194,1.7966126490996927e-17,4.6542031702999946e-34,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,0h,down,12,25,751,2194,0.10771371989852119,0.789028487474206,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,4h,down,2,25,447,2194,0.9757159605597064,0.9989984725341304,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,8h,down,17,25,478,2194,8.150809868289822e-07,3.208796992817177e-07,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,13h,down,15,25,288,2194,4.0193182104680533e-08,1.8057210509361765e-07,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,16h,down,10,25,691,2194,0.23678284609551922,0.6713989936001672,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,20h,down,6,25,808,2194,0.9431766342115133,0.9995629593820796,True,target,Prochlorococcus NATL2A
+NATL2A_dark_tolerant_line,10.1093/ismeco/ycae131_darkness_darktolerant_coculture_under_1311_natl2a_rnaseq,24h,down,9,25,773,2194,0.543369628065193,0.9021734007412376,True,target,Prochlorococcus NATL2A
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,1h extended darkness (36h),down,0,25,129,2194,1.0,1.0,True,target,Prochlorococcus NATL2A
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,5h extended darkness (40h),down,15,25,451,2194,1.6878664229090018e-05,5.859740734306819e-11,True,target,Prochlorococcus NATL2A
+NATL2A_darkness,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,13h extended darkness (48h),down,2,25,825,2194,0.9998862002529161,0.9999999001677256,True,target,Prochlorococcus NATL2A
+NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_natl2a_rnaseq,120 min,down,0,25,68,2194,1.0,1.0,True,target,Prochlorococcus NATL2A
+NATL2A_plastic,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_natl2a_rnaseq,90 min,down,0,25,33,2194,1.0,1.0,True,target,Prochlorococcus NATL2A
+MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray,max across 70min-24h,up,10,18,73,1968,9.133004180008788e-11,9.185949957668212e-11,True,MED4,Prochlorococcus MED4
+MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray,max across 70min-24h,up,9,18,47,1968,4.718175479856568e-11,2.466360383272081e-11,True,MED4,Prochlorococcus MED4
+MED4_N_source,10.1038/msb4100087_growth_medium_growth_on_cyanate_as_med4_microarray,steady state,up,8,17,14,1696,4.248551706636816e-14,4.2485517066368165e-14,True,MED4,Prochlorococcus MED4
+MED4_N_source,10.1038/msb4100087_growth_medium_growth_on_urea_as_med4_microarray,steady state,up,7,17,14,1696,8.136635703156055e-12,8.136635703156055e-12,True,MED4,Prochlorococcus MED4
+MED4_air_vs_time0,10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray,max across 70min-24h,up,1,18,121,1968,0.6825123256319386,0.7687124185833079,True,MED4,Prochlorococcus MED4
+MED4_coculture_2025,10.1101/2025.11.24.690089_coculture_alteromonas_hot1a3_med4_rnaseq,day 11,up,2,14,30,1848,0.02054399080177784,0.0234437724491996,True,MED4,Prochlorococcus MED4
+MED4_extended_darkness,10.64898/2026.04.15.718746_extended_darkness_med4,2h,up,5,17,487,1872,0.4650797075425562,0.670992216850306,True,MED4,Prochlorococcus MED4
+MED4_extended_darkness,10.64898/2026.04.15.718746_extended_darkness_med4,4h,up,9,17,631,1872,0.07950061159956848,0.0594722953844795,True,MED4,Prochlorococcus MED4
+MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,14h,up,0,17,73,1872,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,16h,up,4,17,579,1871,0.8219024652408067,0.9279400317779178,True,MED4,Prochlorococcus MED4
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,12h,up,0,18,19,1968,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,24h,up,1,18,18,1968,0.15304999134721053,0.191023582834475,True,MED4,Prochlorococcus MED4
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,48h,up,6,18,44,1968,1.3385264434126622e-06,6.597078413710747e-06,True,MED4,Prochlorococcus MED4
+MED4_iron_readded,10.1038/ismej.2011.49_iron_rescue_med4_microarray,R (rescue: 70h vs 48h),up,0,18,38,1968,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_lowN_axenic,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic,day 14,up,9,14,550,1848,0.0076154654814638185,0.003335404819314,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 18,up,2,14,22,1848,0.011293875821649667,0.0129245216952389,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 31,up,7,14,235,1848,0.0007671532058365115,0.0001809501709634,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 60,up,6,14,220,1848,0.0034971678964458436,0.0008779394282051,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 89,up,2,14,172,1848,0.3796861190393033,0.4136194176636036,True,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,3h,up,0,17,6,1696,1.0,1.0,False,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,6h,up,2,17,81,1696,0.1932859225012095,0.1932859225012095,True,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,12h,up,3,17,92,1696,0.06044724975493811,0.0604472497549381,True,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,48h,up,10,17,35,1696,6.143783581984272e-14,6.143783581984272e-14,True,MED4,Prochlorococcus MED4
+MED4_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_med4_rnaseq,acclimated,up,0,17,13,1948,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_0004_co2_med4_microarray,max across 70min-24h,down,1,18,211,1968,0.8713648590398887,0.9269719503134162,True,MED4,Prochlorococcus MED4
+MED4_CO2_limitation,10.1038/ismej.2015.36_carbon_low_co2_and_no_med4_microarray,max across 70min-24h,down,1,18,204,1968,0.8617728195299185,0.9199533909306928,True,MED4,Prochlorococcus MED4
+MED4_air_vs_time0,10.1038/ismej.2015.36_carbon_air_0036_co2_21_med4_microarray,max across 70min-24h,down,6,18,44,1968,1.3385264434126622e-06,3.705042321577629e-07,True,MED4,Prochlorococcus MED4
+MED4_constant_dark,10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark,1.5h post-inoculation,down,0,18,0,1968,1.0,1.0,False,MED4,Prochlorococcus MED4
+MED4_constant_dark,10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark,2.5h post-inoculation,down,0,18,1,1968,1.0,1.0,False,MED4,Prochlorococcus MED4
+MED4_constant_dark,10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark,4.5h post-inoculation,down,0,18,9,1968,1.0,1.0,False,MED4,Prochlorococcus MED4
+MED4_constant_dark,10.1371/journal.pone.0165375_light_stress_constant_dark_med4_rnaseq_dark,8.5h post-inoculation,down,0,18,26,1968,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_extended_darkness,10.64898/2026.04.15.718746_extended_darkness_med4,2h,down,3,17,482,1872,0.8538083953755639,0.9357456014983844,True,MED4,Prochlorococcus MED4
+MED4_extended_darkness,10.64898/2026.04.15.718746_extended_darkness_med4,4h,down,4,17,619,1872,0.8658139813154715,0.9516266270946004,True,MED4,Prochlorococcus MED4
+MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,14h,down,7,17,59,1872,3.278564960836408e-07,1.9680090322912315e-10,True,MED4,Prochlorococcus MED4
+MED4_extended_light,10.64898/2026.04.15.718746_extended_light_med4,16h,down,8,17,576,1871,0.11764687330561141,0.0109703704084143,True,MED4,Prochlorococcus MED4
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,12h,down,0,18,3,1968,1.0,1.0,False,MED4,Prochlorococcus MED4
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,24h,down,0,18,3,1968,1.0,1.0,False,MED4,Prochlorococcus MED4
+MED4_iron,10.1038/ismej.2011.49_iron_iron_starvation_med4_med4_microarray_light,48h,down,0,18,12,1968,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_iron_readded,10.1038/ismej.2011.49_iron_rescue_med4_microarray,R (rescue: 70h vs 48h),down,7,18,60,1968,4.2082468763128994e-07,2.828049464463883e-06,True,MED4,Prochlorococcus MED4
+MED4_lowN_axenic,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_axenic,day 14,down,3,14,572,1848,0.8578622427652258,0.8892889378863517,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 18,down,0,14,15,1848,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 31,down,0,14,309,1848,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 60,down,0,14,311,1848,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_lowN_coculture,10.1101/2025.11.24.690089_growth_state_pro99lown_nutrient_starvation_med4_rnaseq_coculture,day 89,down,0,14,229,1848,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,3h,down,0,17,0,1696,1.0,1.0,False,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,6h,down,1,17,95,1696,0.6264636674593863,0.6264636674593863,True,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,12h,down,1,17,129,1696,0.7411506488875961,0.7411506488875961,True,MED4,Prochlorococcus MED4
+MED4_nitrogen,10.1038/msb4100087_nitrogen_nitrogen_deprivation_med4_med4_microarray,48h,down,0,17,32,1696,1.0,1.0,True,MED4,Prochlorococcus MED4
+MED4_salt,10.3389/fmicb.2022.1038136_salt_low_salinity_acclimation_28_med4_rnaseq,acclimated,down,0,17,14,1948,1.0,1.0,True,MED4,Prochlorococcus MED4

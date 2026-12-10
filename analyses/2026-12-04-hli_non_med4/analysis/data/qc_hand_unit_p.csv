@@ -1,0 +1,12 @@
+unit_id,direction,experiment_id,timepoint,k,M,K,N,p_hand,p_tool,level,rel_diff
+NATL2A_darkness,up,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,1h extended darkness (36h),9.0,41.0,109.0,2210.0,0.00011530846517431278,0.0001153084651743,time point,1.1083343351118772e-13
+NATL2A_darkness,up,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,5h extended darkness (40h),0.0,41.0,273.0,2210.0,1.0,1.0,time point,0.0
+NATL2A_darkness,up,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture,13h extended darkness (48h),31.0,41.0,416.0,2210.0,2.203683625481669e-15,2.203683625481669e-15,time point,0.0
+NATL2A_darkness,up,10.1128/mSystems.00040-18_darkness_extended_darkness_natl2a_rnaseq_coculture=6.611e-15,,,,,,6.611050876445008e-15,6.611050876445008e-15,unit,0.0
+MIT9312_plastic,up,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq,120 min,14.0,25.0,204.0,1970.0,1.6954493646299846e-08,1.6954493646299846e-08,time point,0.0
+MIT9312_plastic,up,10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq,90 min,18.0,25.0,302.0,1970.0,2.399567094767237e-10,2.399567094767237e-10,time point,0.0
+MIT9312_plastic,up,10.1038/s42003-019-0410-x_plastic_hdpe_plastic_leachate_50_mit9312_rnaseq=1.695e-08;10.1038/s42003-019-0410-x_plastic_pvc_plastic_leachate_2_mit9312_rnaseq=2.4e-10,,,,,,4.799134189534474e-10,4.799134189534474e-10,unit,0.0
+MIT9313_nitrogen,up,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,6h,2.0,9.0,18.0,2241.0,0.002122404299671927,0.0021224042996719,time point,1.2668752076028646e-14
+MIT9313_nitrogen,up,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,12h,3.0,9.0,19.0,2241.0,4.2072753363254484e-05,4.207275336325448e-05,time point,1.610606161077316e-16
+MIT9313_nitrogen,up,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray,48h,7.0,9.0,82.0,2241.0,2.3110085865083432e-09,2.311008586508343e-09,time point,1.7896528324950936e-16
+MIT9313_nitrogen,up,10.1038/msb4100087_nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray=6.933e-09,,,,,,6.93302575952503e-09,6.9330257595250285e-09,unit,2.386203776660125e-16

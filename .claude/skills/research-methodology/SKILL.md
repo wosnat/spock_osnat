@@ -106,7 +106,8 @@ shows where you are.
 each ending with a "so far" summary the researcher confirms and recorded in
 `decisions_log.md`: (1) clarify and size the question, and choose the mode;
 (2) show what the KG holds; (3) agree the approach; (4) check it can work, in
-`spike/`; (5) set the framing. Then `proposal.md` → self-review →
+`spike/` — including `de_table_qc` whenever DE values feed the analysis (on the
+control genes, not the targets, in control-validated mode); (5) set the framing. Then `proposal.md` → self-review →
 `proposal-critic` → findings brought to the researcher as suggestions → delta
 pass → approval commit. **Read [plan-phase.md](references/plan-phase.md) before
 step 1.**
@@ -120,7 +121,8 @@ step 1.**
 **Run** — `methods/` → `analysis/` → `evaluation/`, each going **co-define → do
 → show → explore → decide**: the researcher agrees the scope before the work
 and approves after it. Commit every iteration; an `approved` commit closes each
-milestone; ask before pushing. **Read
+milestone; paper polishing after the evaluation is a separate `write-up` step;
+ask before pushing. **Read
 [step-protocol.md](references/step-protocol.md) before the first milestone.**
 - **Delegate execution, keep judgment.** The `kg-coder` agent writes and runs
   scripts and returns files plus a factual run-manifest; the main thread reads
@@ -211,7 +213,7 @@ hearing the rules explained made it worse.
   because Y; change it?"
 - **Keep `overview.html` current** — the researcher's page
   ([artifacts.md](references/artifacts.md#who-reads-which-file)). Update it when
-  a Plan step closes and at every decide. Open it in the browser when first
+  a Plan step closes, at the Plan approval and at every decide. Open it in the browser when first
   created (`start "" <path>` / `open` / `xdg-open`) and say in one line that
   it's their page; afterwards end every message that updates it with
   "Overview updated: <path>".

@@ -1,0 +1,70 @@
+search_homolog_groups cyanorak: total_matching=36 returned=36 warnings=[]
+Cyanorak hli groups: 36 (possible/putative: 4)
+genes_by_homolog_group all organisms: total_matching=1193 returned=1193 warnings=[]
+strains with no Cyanorak hli member: ['Synechococcus PCC 7002', 'Synechococcus elongatus PCC 7942', 'Synechococcus elongatus UTEX 2973']
+genes_by_function Prochlorococcus AS9601: total_matching=24 returned=24 warnings=[]
+genes_by_function Prochlorococcus MIT0604: total_matching=19 returned=19 warnings=[]
+genes_by_function Prochlorococcus MIT9301: total_matching=19 returned=19 warnings=[]
+genes_by_function Prochlorococcus MIT9303: total_matching=14 returned=14 warnings=[]
+genes_by_function Prochlorococcus MIT9312: total_matching=28 returned=28 warnings=[]
+genes_by_function Prochlorococcus MIT9313: total_matching=14 returned=14 warnings=[]
+genes_by_function Prochlorococcus NATL1A: total_matching=51 returned=51 warnings=[]
+genes_by_function Prochlorococcus NATL2A: total_matching=51 returned=51 warnings=[]
+genes_by_function Prochlorococcus MED4: total_matching=25 returned=25 warnings=[]
+genes_by_function Synechococcus CC9311: total_matching=19 returned=19 warnings=[]
+genes_by_function Synechococcus WH7803: total_matching=11 returned=11 warnings=[]
+genes_by_function Synechococcus WH8102: total_matching=10 returned=10 warnings=[]
+genes_by_function Synechococcus WH8109: total_matching=11 returned=11 warnings=[]
+genes_by_function Synechococcus PCC 7002: total_matching=8 returned=8 warnings=[]
+genes_by_function Synechococcus elongatus PCC 7942: total_matching=9 returned=9 warnings=[]
+genes_by_function Synechococcus elongatus UTEX 2973: total_matching=9 returned=9 warnings=[]
+gene_homologs eggnog Cyanobacteria: total_matching=235 returned=235 warnings=[]
+search_homolog_groups eggnog Cyanobacteria: total_matching=51 returned=51
+eggNOG Cyanobacteria hli groups: 50 (40 from members, 50 named)
+genes_by_homolog_group eggnog members: total_matching=244 returned=244
+gene_details: total_matching=265 returned=265
+decision-4.1 named genes found by the routes: 16 of 16; missing: []
+non-core genes:
+                        organism        locus_tag          routes                         product  aa_length                              status
+         Prochlorococcus MIT9303    P9303_RS14740        bare_cab chlorophyll a/b-binding protein         37             kind_B_sensitivity_only
+         Prochlorococcus MIT9312     PMT9312_1479          eggnog            hypothetical protein         35           added_decision_4.1_kind_A
+         Prochlorococcus MIT9313    AKG35_RS13795        bare_cab chlorophyll a/b-binding protein         37             kind_B_sensitivity_only
+          Prochlorococcus NATL1A    NATL1_RS10295        bare_cab chlorophyll a/b-binding protein         36             kind_B_sensitivity_only
+          Prochlorococcus NATL1A    NATL1_RS11140        bare_cab chlorophyll a/b-binding protein         33             kind_B_sensitivity_only
+          Prochlorococcus NATL2A       PMN2A_0420          eggnog            hypothetical protein         35           added_decision_4.1_kind_A
+          Prochlorococcus NATL2A       PMN2A_0576          eggnog            hypothetical protein         35           added_decision_4.1_kind_A
+          Prochlorococcus NATL2A       PMN2A_0941          eggnog            hypothetical protein         35           added_decision_4.1_kind_A
+          Prochlorococcus NATL2A    PMN2A_RS05980 bare_cab+eggnog chlorophyll a/b-binding protein         41           added_decision_4.1_domain
+          Prochlorococcus NATL2A    PMN2A_RS11095        bare_cab chlorophyll a/b-binding protein         33             kind_B_sensitivity_only
+          Prochlorococcus NATL2A    PMN2A_RS11105        bare_cab chlorophyll a/b-binding protein         36             kind_B_sensitivity_only
+          Synechococcus PCC 7002 SYNPCC7002_A0186        bare_cab chlorophyll a/b-binding protein         45           added_decision_4.1_domain
+Synechococcus elongatus PCC 7942      H6G84_04195          eggnog                  ferrochelatase         54 added_decision_4.1_ferrochelatase54
+Synechococcus elongatus PCC 7942      H6G84_06585 bare_cab+eggnog chlorophyll a/b-binding protein         47           added_decision_4.1_domain
+Synechococcus elongatus PCC 7942      H6G84_08325 bare_cab+eggnog chlorophyll a/b-binding protein         58           added_decision_4.1_domain
+Synechococcus elongatus PCC 7942      H6G84_08630          eggnog            hypothetical protein         68           added_decision_4.1_domain
+genes in more than one Cyanorak hli group: 0
+
+per-strain counts:
+breadth                            no_group  pro_only  shared  syn_only  total  expected_total  match  kind_b
+organism                                                                                                     
+Prochlorococcus AS9601                    0        17       4         0     21              21   True       0
+Prochlorococcus MED4                      0        19       4         0     23              23   True       0
+Prochlorococcus MIT0604                   1        11       4         0     16              16   True       0
+Prochlorococcus MIT9301                   0        12       4         0     16              16   True       0
+Prochlorococcus MIT9303                   0         5       4         0      9               9   True       1
+Prochlorococcus MIT9312                   1        20       4         0     25              25   True       0
+Prochlorococcus MIT9313                   0         5       4         0      9               9   True       1
+Prochlorococcus NATL1A                    0        37       4         0     41              41   True       2
+Prochlorococcus NATL2A                    4        33       4         0     41              41   True       2
+Synechococcus CC9311                      0         0       8         8     16              16   True       0
+Synechococcus PCC 7002                    5         0       0         0      5               5   True       0
+Synechococcus WH7803                      0         0       4         5      9               9   True       0
+Synechococcus WH8102                      0         0       4         4      8               8   True       0
+Synechococcus WH8109                      0         0       4         4      8               8   True       0
+Synechococcus elongatus PCC 7942          6         0       0         0      6               6   True       0
+Synechococcus elongatus UTEX 2973         6         0       0         0      6               6   True       0
+six stress strains, shared: 24 genes in 4 groups
+six stress strains, pro_only: 123 genes in 18 groups
+six stress strains, no_group: 6 genes in 0 groups
+six stress strains, pro_only core: 37 genes in 3 groups
+six stress strains, pro_only accessory: 86 genes in 15 groups

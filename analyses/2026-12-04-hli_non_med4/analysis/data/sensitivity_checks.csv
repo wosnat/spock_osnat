@@ -1,0 +1,113 @@
+family,unit_id,direction,check,status,main_unit_p,main_q,main_called,check_unit_p,check_q,check_called,call_lost,call_gained,flag,detail
+target,MIT9313_chitosan,up,"a: M7 array universe, restricted (N=2241)",no valid array universe in KG,1.0,1.0,False,,,False,False,False,,"no valid array universe in KG: RNASEQ experiment, no array"
+target,MIT9313_chitosan,down,"a: M7 array universe, restricted (N=2241)",no valid array universe in KG,1.0,1.0,False,,,False,False,False,,"no valid array universe in KG: RNASEQ experiment, no array"
+target,MIT9313_iron,up,"a: M7 array universe, restricted (N=2241)",no valid array universe in KG,0.2403998175464172,0.43271967158355096,False,,,False,False,False,,no valid array universe in KG: this array covers loci absent from the nitrogen-array list (23 of 41 up genes off the list at 53h)
+target,MIT9313_iron,down,"a: M7 array universe, restricted (N=2241)",no valid array universe in KG,1.0,1.0,False,,,False,False,False,,no valid array universe in KG: this array covers loci absent from the nitrogen-array list (20 of 34 down genes off the list at 53h)
+target,MIT9313_iron_readded,up,"a: M7 array universe, restricted (N=2241) - outside M7",no valid array universe in KG,,,False,,,False,False,False,,no valid array universe in KG: this array covers loci absent from the nitrogen-array list (3 of 6 up genes off the list at R (rescue: 72h vs 53h))
+target,MIT9313_iron_readded,down,"a: M7 array universe, restricted (N=2241) - outside M7",no valid array universe in KG,8.00362625280854e-05,0.0002881305451011075,True,,,False,False,False,,no valid array universe in KG: this array covers loci absent from the nitrogen-array list (10 of 30 down genes off the list at R (rescue: 72h vs 53h))
+target,MIT9313_phosphorus,up,"a: M7 array universe, restricted (N=2241)",run,1.0,1.0,False,1.0,1.0,False,False,False,,"this unit's p swapped, others unchanged"
+target,MIT9313_phosphorus,down,"a: M7 array universe, restricted (N=2241)",run,1.0,1.0,False,1.0,1.0,False,False,False,,"this unit's p swapped, others unchanged"
+target,MIT9313_vDOM,up,"a: M7 array universe, restricted (N=2241)",no valid array universe in KG,0.2765726968040008,0.4525735038610923,False,,,False,False,False,,"no valid array universe in KG: RNASEQ experiment, no array"
+target,MIT9313_vDOM,down,"a: M7 array universe, restricted (N=2241)",no valid array universe in KG,1.0,1.0,False,,,False,False,False,,"no valid array universe in KG: RNASEQ experiment, no array"
+MED4,MED4_air_vs_time0,down,"b: block check (down call; outside the plan, which checks up calls)",run,3.705042321577629e-07,2.0377732768676957e-06,True,3.8288513221597845e-07,2.1058682271878813e-06,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_extended_light,down,"b: block check (down call; outside the plan, which checks up calls)",run,3.9360180645824626e-10,4.329619871040709e-09,True,5.5311545319928065e-06,2.028089995064029e-05,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_iron_readded,down,"b: block check (down call; outside the plan, which checks up calls)",run,2.828049464463883e-06,1.0369514703034237e-05,True,4.511530069729546e-05,0.00016542276922341668,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_CO2_limitation,up,b: block check,run,4.9327207665441615e-11,1.9730883066176646e-10,True,2.2931607529137793e-08,9.172643011655117e-08,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_N_source,up,b: block check,run,8.497103413273634e-14,1.0196524095928362e-12,True,8.891329432342529e-11,3.5565317729370115e-10,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_coculture_2025,up,b: block check,run,0.0234437724491996,0.04018932419862788,True,0.017805422066154823,0.03052358068483684,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_iron,up,b: block check,run,1.979123524113224e-05,5.9373705723396716e-05,True,3.033714980390438e-05,9.101144941171314e-05,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_lowN_axenic,up,b: block check,run,0.003335404819314,0.006670809638628,True,0.01686539918001364,0.03373079836002728,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_lowN_coculture,up,b: block check,run,0.0007238006838536,0.00173712164124864,True,0.006146601779674171,0.012293203559348343,True,False,False,,23 hli genes -> 15 blocks
+MED4,MED4_nitrogen,up,b: block check,run,1.8431350745952817e-13,1.105881044757169e-12,True,1.072881257621275e-07,4.2915250304851e-07,True,False,False,,23 hli genes -> 15 blocks
+target,MIT9312_elevated_CO2,down,"b: block check (down call; outside the plan, which checks up calls)",run,1.2350699671832025e-08,7.410419803099214e-08,True,0.00014149355229297746,0.0005093767882547188,True,False,False,,25 hli genes -> 16 blocks
+target,MIT9313_coculture_low_density,down,"b: block check (down call; outside the plan, which checks up calls)",run,0.0155486815512777,0.0466460446538331,True,0.006776420754166793,0.02032926226250038,True,False,False,,9 hli genes -> 6 blocks
+target,MIT9313_iron_readded,down,"b: block check (down call; outside the plan, which checks up calls)",run,8.00362625280854e-05,0.0002881305451011075,True,0.0014102594571580767,0.005076934045769076,True,False,False,,9 hli genes -> 6 blocks
+target,NATL2A_coculture,down,"b: block check (down call; outside the plan, which checks up calls)",run,1.1018657786146843e-38,1.983358401506432e-37,True,2.887733474254881e-09,2.598960126829393e-08,True,False,False,,41 hli genes -> 15 blocks
+target,NATL2A_dark_tolerant_line,down,"b: block check (down call; outside the plan, which checks up calls)",run,1.123078947486012e-06,5.053855263687054e-06,True,0.0007297544243099684,0.0026271159275158863,True,False,False,,41 hli genes -> 15 blocks
+target,NATL2A_darkness,down,"b: block check (down call; outside the plan, which checks up calls)",run,1.7579222202920454e-10,1.5821299982628409e-09,True,0.0003843283848671848,0.0013835821855218652,True,False,False,,41 hli genes -> 15 blocks
+target,AS9601_salt,up,b: block check,run,7.98165693576303e-05,0.0002873396496874691,True,0.011923134760471663,0.02682705321106124,True,False,False,,21 hli genes -> 14 blocks
+target,MIT9312_plastic,up,b: block check,run,4.799134189534474e-10,2.879480513720684e-09,True,3.247971188060978e-06,1.4615870346274402e-05,True,False,False,,25 hli genes -> 16 blocks
+target,MIT9313_N_source,up,b: block check,run,1.7655092101751595e-10,1.5889582891576434e-09,True,2.4113390604022645e-05,0.00010851025771810191,True,False,False,,9 hli genes -> 6 blocks
+target,MIT9313_coculture_high_density,up,b: block check,run,0.0003228058294755,0.0009684174884265002,True,0.022922166774313107,0.05157487524220449,False,True,False,could be a single gene block,9 hli genes -> 6 blocks
+target,MIT9313_nitrogen,up,b: block check,run,6.9330257595250285e-09,3.119861591786263e-08,True,6.142217842787433e-05,0.0002763998029254345,True,False,False,,9 hli genes -> 6 blocks
+target,NATL2A_dark_tolerant_line,up,b: block check,run,0.0015643840769004,0.0035198641730258997,True,0.0035147546764238246,0.007908198021953606,True,False,False,,41 hli genes -> 15 blocks
+target,NATL2A_darkness,up,b: block check,run,6.611050876445008e-15,1.1899891577601014e-13,True,9.062094923467879e-07,4.077942715560546e-06,True,False,False,,41 hli genes -> 15 blocks
+target,NATL2A_plastic,up,b: block check,run,0.0004768111397096,0.0012260857878246857,True,8.143745202128284e-05,0.00024431235606384855,True,False,False,,41 hli genes -> 15 blocks
+target,AS9601_salt,up,c: kind-B genes added,run,7.98165693576303e-05,0.0002873396496874691,True,7.98165693576303e-05,0.0002873396496874691,True,False,False,,set unchanged (no kind-B gene in strain); q moves with the family
+target,MIT9303_chitosan,up,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9312_plastic,up,c: kind-B genes added,run,4.799134189534474e-10,2.879480513720684e-09,True,4.799134189534474e-10,2.879480513720684e-09,True,False,False,,set unchanged (no kind-B gene in strain); q moves with the family
+target,MIT9313_N_source,up,c: kind-B genes added,run,1.7655092101751595e-10,1.5889582891576434e-09,True,1.7655092101751595e-10,1.5889582891576434e-09,True,False,False,,set changed in this unit
+target,MIT9313_chitosan,up,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_coculture_high_density,up,c: kind-B genes added,run,0.0003228058294755,0.0009684174884265002,True,0.00032280582947555195,0.0009684174884266558,True,False,False,,set changed in this unit
+target,MIT9313_coculture_low_density,up,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_iron,up,c: kind-B genes added,run,0.2403998175464172,0.43271967158355096,False,0.26530268516139704,0.47754483329051467,False,False,False,,set changed in this unit
+target,MIT9313_nitrogen,up,c: kind-B genes added,run,6.9330257595250285e-09,3.119861591786263e-08,True,6.93302575952503e-09,3.1198615917862636e-08,True,False,False,,set changed in this unit
+target,MIT9313_phosphorus,up,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_vDOM,up,c: kind-B genes added,run,0.2765726968040008,0.4525735038610923,False,0.3035662373988128,0.49674475210714814,False,False,False,,set changed in this unit
+target,NATL1A_salt,up,c: kind-B genes added,run,0.6770364766283523,1.0,False,0.6770364766283523,1.0,False,False,False,,set changed in this unit
+target,NATL2A_coculture,up,c: kind-B genes added,run,0.8947232395902869,1.0,False,0.9057770495841564,1.0,False,False,False,,set changed in this unit
+target,NATL2A_dark_tolerant_line,up,c: kind-B genes added,run,0.0015643840769004,0.0035198641730258997,True,0.003212017132160001,0.007227038547360003,True,False,False,,set changed in this unit
+target,NATL2A_darkness,up,c: kind-B genes added,run,6.611050876445008e-15,1.1899891577601014e-13,True,6.207574038954893e-14,1.1173633270118807e-12,True,False,False,,set changed in this unit
+target,NATL2A_plastic,up,c: kind-B genes added,run,0.0004768111397096,0.0012260857878246857,True,0.0005999914774814175,0.0015428352278093593,True,False,False,,set changed in this unit
+target,MIT9303_chitosan,down,c: kind-B genes added,run,0.0400837041020959,0.09679095930751469,False,0.044444128548095534,0.09999928923321495,False,False,False,,set changed in this unit
+target,MIT9312_elevated_CO2,down,c: kind-B genes added,run,1.2350699671832025e-08,7.410419803099214e-08,True,1.2350699671832025e-08,7.410419803099214e-08,True,False,False,,set unchanged (no kind-B gene in strain); q moves with the family
+target,MIT9313_N_source,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_chitosan,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_coculture_low_density,down,c: kind-B genes added,run,0.0155486815512777,0.0466460446538331,True,0.015548681551277713,0.04664604465383313,True,False,False,,set changed in this unit
+target,MIT9313_iron,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_iron_readded,down,c: kind-B genes added,run,8.00362625280854e-05,0.0002881305451011075,True,0.00011354089119608043,0.00040874720830588957,True,False,False,,set changed in this unit
+target,MIT9313_nitrogen,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_phosphorus,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,MIT9313_vDOM,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,NATL1A_salt,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,NATL2A_coculture,down,c: kind-B genes added,run,1.1018657786146843e-38,1.983358401506432e-37,True,1.4422986971720145e-37,2.596137654909626e-36,True,False,False,,set changed in this unit
+target,NATL2A_dark_tolerant_line,down,c: kind-B genes added,run,1.123078947486012e-06,5.053855263687054e-06,True,3.2135931015899926e-06,1.4461168957154968e-05,True,False,False,,set changed in this unit
+target,NATL2A_darkness,down,c: kind-B genes added,run,1.7579222202920454e-10,1.5821299982628409e-09,True,9.839657755672554e-10,8.855691980105298e-09,True,False,False,,set changed in this unit
+target,NATL2A_plastic,down,c: kind-B genes added,run,1.0,1.0,False,1.0,1.0,False,False,False,,set changed in this unit
+target,AS9601_salt,up,d: identical non-neighbour copies counted once,run,7.98165693576303e-05,0.0002873396496874691,True,7.98165693576303e-05,0.0002873396496874691,True,False,False,,no collapsed group in strain; q moves with the family
+target,MIT9301_freeliving_vs_biofilm,up,d: identical non-neighbour copies counted once,run,0.0997439362106992,0.1994878724213984,False,0.08541541416307417,0.17083082832614835,False,False,False,,set collapsed in this unit
+target,MIT9312_elevated_CO2,up,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+target,MIT9312_plastic,up,d: identical non-neighbour copies counted once,run,4.799134189534474e-10,2.879480513720684e-09,True,4.824995737030855e-08,2.894997442218513e-07,True,False,False,,set collapsed in this unit
+target,MIT9313_N_source,up,d: identical non-neighbour copies counted once,run,1.7655092101751595e-10,1.5889582891576434e-09,True,1.7655092101751595e-10,3.177916578315287e-09,True,False,False,,no collapsed group in strain; q moves with the family
+target,MIT9313_coculture_high_density,up,d: identical non-neighbour copies counted once,run,0.0003228058294755,0.0009684174884265002,True,0.0003228058294755,0.0008300721329370001,True,False,False,,no collapsed group in strain; q moves with the family
+target,MIT9313_nitrogen,up,d: identical non-neighbour copies counted once,run,6.9330257595250285e-09,3.119861591786263e-08,True,6.9330257595250285e-09,6.239723183572526e-08,True,False,False,,no collapsed group in strain; q moves with the family
+target,NATL1A_salt,up,d: identical non-neighbour copies counted once,run,0.6770364766283523,1.0,False,0.49929014366209784,0.7489352154931468,False,False,False,,set collapsed in this unit
+target,NATL2A_coculture,up,d: identical non-neighbour copies counted once,run,0.8947232395902869,1.0,False,0.7478692391720114,1.0,False,False,False,,set collapsed in this unit
+target,NATL2A_dark_tolerant_line,up,d: identical non-neighbour copies counted once,run,0.0015643840769004,0.0035198641730258997,True,0.0002857965192114994,0.0008300721329370001,True,False,False,,set collapsed in this unit
+target,NATL2A_darkness,up,d: identical non-neighbour copies counted once,run,6.611050876445008e-15,1.1899891577601014e-13,True,1.6811199012695283e-07,7.565039555712878e-07,True,False,False,,set collapsed in this unit
+target,NATL2A_plastic,up,d: identical non-neighbour copies counted once,run,0.0004768111397096,0.0012260857878246857,True,0.0006714946665863951,0.0015108629998193891,True,False,False,,set collapsed in this unit
+target,MIT9301_freeliving_vs_biofilm,down,d: identical non-neighbour copies counted once,run,0.0430182041366732,0.09679095930751469,False,0.03629302257691384,0.09018833422971577,False,False,False,,set collapsed in this unit
+target,MIT9312_elevated_CO2,down,d: identical non-neighbour copies counted once,run,1.2350699671832025e-08,7.410419803099214e-08,True,1.1835402036788461e-08,1.0651861833109615e-07,True,False,False,,set collapsed in this unit
+target,MIT9312_plastic,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+target,MIT9313_coculture_low_density,down,d: identical non-neighbour copies counted once,run,0.0155486815512777,0.0466460446538331,True,0.0155486815512777,0.0466460446538331,True,False,False,,no collapsed group in strain; q moves with the family
+target,MIT9313_iron_readded,down,d: identical non-neighbour copies counted once,run,8.00362625280854e-05,0.0002881305451011075,True,8.00362625280854e-05,0.0002881305451011075,True,False,False,,no collapsed group in strain; q moves with the family
+target,NATL1A_salt,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+target,NATL2A_coculture,down,d: identical non-neighbour copies counted once,run,1.1018657786146843e-38,1.983358401506432e-37,True,3.348106399287932e-19,6.0265915187182775e-18,True,False,False,,set collapsed in this unit
+target,NATL2A_dark_tolerant_line,down,d: identical non-neighbour copies counted once,run,1.123078947486012e-06,5.053855263687054e-06,True,2.813522747327637e-07,1.6881136483965822e-06,True,False,False,,set collapsed in this unit
+target,NATL2A_darkness,down,d: identical non-neighbour copies counted once,run,1.7579222202920454e-10,1.5821299982628409e-09,True,5.063599268727005e-05,0.00022786196709271523,True,False,False,,set collapsed in this unit
+target,NATL2A_plastic,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_CO2_limitation,up,d: identical non-neighbour copies counted once,run,4.9327207665441615e-11,1.9730883066176646e-10,True,9.133004180008788e-11,3.653201672003515e-10,True,False,False,,set collapsed in this unit
+MED4,MED4_N_source,up,d: identical non-neighbour copies counted once,run,8.497103413273634e-14,1.0196524095928362e-12,True,8.497103413273632e-14,1.0196524095928358e-12,True,False,False,,set collapsed in this unit
+MED4,MED4_air_vs_time0,up,d: identical non-neighbour copies counted once,run,0.7687124185833079,1.0,False,0.6825123256319386,0.9100164341759182,False,False,False,,set collapsed in this unit
+MED4,MED4_coculture_2025,up,d: identical non-neighbour copies counted once,run,0.0234437724491996,0.04018932419862788,True,0.02054399080177784,0.03521826994590487,True,False,False,,set collapsed in this unit
+MED4,MED4_extended_darkness,up,d: identical non-neighbour copies counted once,run,0.118944590768959,0.17841688615343848,False,0.15900122319913695,0.23850183479870543,False,False,False,,set collapsed in this unit
+MED4,MED4_extended_light,up,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_iron,up,d: identical non-neighbour copies counted once,run,1.979123524113224e-05,5.9373705723396716e-05,True,4.015579330237987e-06,1.2046737990713961e-05,True,False,False,,set collapsed in this unit
+MED4,MED4_iron_readded,up,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_lowN_axenic,up,d: identical non-neighbour copies counted once,run,0.003335404819314,0.006670809638628,True,0.0076154654814638185,0.015230930962927637,True,False,False,,set collapsed in this unit
+MED4,MED4_lowN_coculture,up,d: identical non-neighbour copies counted once,run,0.0007238006838536,0.00173712164124864,True,0.003068612823346046,0.00736467077603051,True,False,False,,set collapsed in this unit
+MED4,MED4_nitrogen,up,d: identical non-neighbour copies counted once,run,1.8431350745952817e-13,1.105881044757169e-12,True,1.8431350745952817e-13,1.105881044757169e-12,True,False,False,,set collapsed in this unit
+MED4,MED4_salt,up,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_CO2_limitation,down,d: identical non-neighbour copies counted once,run,0.9269719503134162,1.0,False,0.8713648590398887,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_air_vs_time0,down,d: identical non-neighbour copies counted once,run,3.705042321577629e-07,2.0377732768676957e-06,True,1.3385264434126622e-06,4.907930292513095e-06,True,False,False,,set collapsed in this unit
+MED4,MED4_constant_dark,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_extended_darkness,down,d: identical non-neighbour copies counted once,run,0.9516266270946004,1.0,False,0.8658139813154715,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_extended_light,down,d: identical non-neighbour copies counted once,run,3.9360180645824626e-10,4.329619871040709e-09,True,6.557129921672816e-07,3.606421456920049e-06,True,False,False,,set collapsed in this unit
+MED4,MED4_iron,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_iron_readded,down,d: identical non-neighbour copies counted once,run,2.828049464463883e-06,1.0369514703034237e-05,True,4.2082468763128994e-07,3.606421456920049e-06,True,False,False,,set collapsed in this unit
+MED4,MED4_lowN_axenic,down,d: identical non-neighbour copies counted once,run,0.8892889378863517,1.0,False,0.8578622427652258,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_lowN_coculture,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_nitrogen,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+MED4,MED4_salt,down,d: identical non-neighbour copies counted once,run,1.0,1.0,False,1.0,1.0,False,False,False,,set collapsed in this unit
+target,NATL2A_darkness,up,e: NATL2A darkness read from the axenic experiment,run,6.611050876445008e-15,1.1899891577601014e-13,True,2.3183446111526777e-15,4.17302030007482e-14,True,False,False,,"axenic testable time points 3 of 3; k/M per time point: 1h extended darkness (36h)=21/41 (K=136, p=7.73e-16); 5h extended darkness (40h)=5/41 (K=473, p=0.958); 13h extended darkness (48h)=30/41 (K=573, p=2.21e-10)"
+target,NATL2A_darkness,down,e: NATL2A darkness read from the axenic experiment,run,1.7579222202920454e-10,1.5821299982628409e-09,True,0.9999997567077316,1.0,False,True,False,axenic reading differs,"axenic testable time points 3 of 3; k/M per time point: 1h extended darkness (36h)=1/41 (K=174, p=0.966); 5h extended darkness (40h)=8/41 (K=796, p=0.994); 13h extended darkness (48h)=6/41 (K=1114, p=1)"

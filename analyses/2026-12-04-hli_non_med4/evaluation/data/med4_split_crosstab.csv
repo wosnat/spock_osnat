@@ -1,0 +1,31 @@
+table,earlier_group,our_label,n_genes
+breadth_label,quiet,Pro-specific,4.0
+breadth_label,quiet,conserved,4.0
+breadth_label,responders,Pro-specific,15.0
+breadth_label,responders,conserved,0.0
+pro_core_accessory,quiet,accessory,3.0
+pro_core_accessory,quiet,conserved (n/a),4.0
+pro_core_accessory,quiet,core,1.0
+pro_core_accessory,responders,accessory,9.0
+pro_core_accessory,responders,conserved (n/a),0.0
+pro_core_accessory,responders,core,6.0
+copy_class,quiet,multi-copy,0.0
+copy_class,quiet,single-copy,8.0
+copy_class,responders,multi-copy,14.0
+copy_class,responders,single-copy,1.0
+category,quiet,down only,1.0
+category,quiet,silent,0.0
+category,quiet,up,7.0
+category,responders,down only,1.0
+category,responders,silent,1.0
+category,responders,up,13.0
+MED4 gene score,quiet,count,8.0
+MED4 gene score,quiet,median,0.181
+MED4 gene score,quiet,mean,0.152
+MED4 gene score,quiet,min,0.0
+MED4 gene score,quiet,max,0.333
+MED4 gene score,responders,count,15.0
+MED4 gene score,responders,median,0.31
+MED4 gene score,responders,mean,0.267
+MED4 gene score,responders,min,0.0
+MED4 gene score,responders,max,0.51

@@ -1,0 +1,16 @@
+organism,cyanorak_group,name_product,both,group_only,name_product_only,cab_candidates_not_in_group,cab_candidates_in_group,union_hli
+Prochlorococcus AS9601,21,21,21,0,0,0,0,21
+Prochlorococcus MIT0604,15,16,15,0,1,0,0,16
+Prochlorococcus MIT9301,16,16,16,0,0,0,0,16
+Prochlorococcus MIT9303,9,9,9,0,0,1,0,9
+Prochlorococcus MIT9312,24,24,24,0,0,0,0,24
+Prochlorococcus MIT9313,9,9,9,0,0,1,0,9
+Prochlorococcus NATL1A,41,41,41,0,0,2,0,41
+Prochlorococcus NATL2A,37,37,37,0,0,3,0,37
+Synechococcus CC9311,16,16,16,0,0,0,0,16
+Synechococcus PCC 7002,0,4,0,0,4,1,0,4
+Synechococcus WH7803,9,9,9,0,0,0,0,9
+Synechococcus WH8102,8,8,8,0,0,0,0,8
+Synechococcus WH8109,8,8,8,0,0,0,0,8
+Synechococcus elongatus PCC 7942,0,2,0,0,2,2,0,2
+Synechococcus elongatus UTEX 2973,0,6,0,0,6,0,0,6

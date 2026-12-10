@@ -1,0 +1,31 @@
+label,unit_id,timepoint,direction,k,M,K,N,p,p_main,changed_not_on_array
+"invalid: N swapped, K not restricted",MIT9313_chitosan,day 1,up,0,9,43,2241,1.0,1.0,6
+"invalid: N swapped, K not restricted",MIT9313_chitosan,day 1,down,0,9,30,2241,1.0,1.0,5
+"invalid: N swapped, K not restricted",MIT9313_iron,16h,up,0,9,15,2241,1.0,1.0,6
+"invalid: N swapped, K not restricted",MIT9313_iron,28h,up,0,9,9,2241,1.0,1.0,3
+"invalid: N swapped, K not restricted",MIT9313_iron,53h,up,1,9,41,2241,0.1533633454888561,0.1201999087732086,23
+"invalid: N swapped, K not restricted",MIT9313_iron,16h,down,0,9,8,2241,1.0,1.0,5
+"invalid: N swapped, K not restricted",MIT9313_iron,28h,down,0,9,3,2241,1.0,1.0,1
+"invalid: N swapped, K not restricted",MIT9313_iron,53h,down,0,9,34,2241,1.0,1.0,20
+"invalid: N swapped, K not restricted",MIT9313_iron_readded,R (rescue: 72h vs 53h),up,0,9,6,2241,1.0,1.0,3
+"invalid: N swapped, K not restricted",MIT9313_iron_readded,R (rescue: 72h vs 53h),down,3,9,30,2241,0.0001724021987361515,8.00362625280854e-05,10
+"invalid: N swapped, K not restricted",MIT9313_phosphorus,24h,up,0,9,34,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_phosphorus,24h,down,0,9,142,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,0.5h,up,0,9,14,2241,1.0,1.0,1
+"invalid: N swapped, K not restricted",MIT9313_vDOM,1h,up,0,9,8,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,2h,up,1,9,22,2241,0.08510834520504483,0.0661960789781164,4
+"invalid: N swapped, K not restricted",MIT9313_vDOM,4h,up,1,9,71,2241,0.25194756622093756,0.1998303536921827,4
+"invalid: N swapped, K not restricted",MIT9313_vDOM,8h,up,1,9,62,2241,0.22350378307466798,0.1766427400920208,4
+"invalid: N swapped, K not restricted",MIT9313_vDOM,12h,up,1,9,46,2241,0.1705553109356872,0.1339417466524798,4
+"invalid: N swapped, K not restricted",MIT9313_vDOM,24h,up,1,9,74,2241,0.26122083858948125,0.2074295226030006,3
+"invalid: N swapped, K not restricted",MIT9313_vDOM,48h,up,1,9,100,2241,0.33740738173263674,0.2706493182604235,7
+"invalid: N swapped, K not restricted",MIT9313_vDOM,72h,up,1,9,64,2241,0.2299063817934512,0.1818465301267915,4
+"invalid: N swapped, K not restricted",MIT9313_vDOM,0.5h,down,0,9,8,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,1h,down,0,9,1,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,2h,down,0,9,9,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,4h,down,0,9,106,2241,1.0,1.0,2
+"invalid: N swapped, K not restricted",MIT9313_vDOM,8h,down,0,9,17,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,12h,down,0,9,60,2241,1.0,1.0,1
+"invalid: N swapped, K not restricted",MIT9313_vDOM,24h,down,0,9,105,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,48h,down,0,9,41,2241,1.0,1.0,0
+"invalid: N swapped, K not restricted",MIT9313_vDOM,72h,down,0,9,25,2241,1.0,1.0,0

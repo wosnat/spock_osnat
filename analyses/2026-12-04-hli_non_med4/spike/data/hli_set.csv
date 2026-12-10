@@ -1,0 +1,243 @@
+locus_tag,organism,routes,product,gene_name,aa_length,pfam,status,group_id,breadth,copies_in_strain
+A9601_01091,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504,core,cyanorak:CK_00000050,shared,1.0
+EW14_0116,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504,core,cyanorak:CK_00000050,shared,1.0
+P9301_01081,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504,core,cyanorak:CK_00000050,shared,1.0
+P9303_02401,Prochlorococcus MIT9303,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,1.0
+PMT9312_0097,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504,core,cyanorak:CK_00000050,shared,1.0
+PMT_1640,Prochlorococcus MIT9313,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,1.0
+NATL1_01611,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,1.0
+PMN2A_1459,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,1.0
+sync_1238,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,47,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,5.0
+sync_2075,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,5.0
+sync_2227,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,47,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,5.0
+sync_2304,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,45,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,5.0
+sync_2528,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,47,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,5.0
+SynWH7803_2191,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,1.0
+SYNW2180,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,46,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,1.0
+Syncc8109_2409,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,46,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000050,shared,1.0
+sync_1851,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,78,pfam:PF00504,core,cyanorak:CK_00000067,shared,1.0
+SynWH7803_0797,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,78,pfam:PF00504,core,cyanorak:CK_00000067,shared,1.0
+TX72_RS12145,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,76,pfam:PF00504,core,cyanorak:CK_00000067,shared,1.0
+Syncc8109_2642,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,78,pfam:PF00504,core,cyanorak:CK_00000067,shared,1.0
+sync_1223,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,83,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000969,shared,1.0
+SynWH7803_1441,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,83,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000969,shared,1.0
+SYNW0817,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,84,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000969,shared,1.0
+Syncc8109_0852,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,83,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00000969,shared,1.0
+A9601_16861,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+EW14_1823,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+P9301_16731,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+P9303_04401,Prochlorococcus MIT9303,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+PMT9312_1575,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+PMT1504,Prochlorococcus MIT9313,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+NATL1_18831,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+PMN2A_1013,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+sync_2355,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+SynWH7803_2059,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+SYNW0616,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+Syncc8109_2154,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001058,shared,1.0
+A9601_00761,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,91,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+EW14_0083,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,91,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+P9301_00751,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,91,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+P9303_03161,Prochlorococcus MIT9303,cyanorak+name_product,high light inducible protein,hli,94,pfam:PF00504,core,cyanorak:CK_00001313,shared,1.0
+PMT9312_0066,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,91,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+AKG35_RS13550,Prochlorococcus MIT9313,cyanorak+eggnog+name_product,high light inducible protein,hli,52,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+NATL1_01281,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,79,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+PMN2A_1427,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,79,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+sync_2465,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,74,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+SynWH7803_2134,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,67,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+SYNW0330,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+Syncc8109_2353,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00001313,shared,1.0
+A9601_05261,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,58,,core,cyanorak:CK_00001414,shared,1.0
+EW14_0514,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,58,,core,cyanorak:CK_00001414,shared,1.0
+P9301_04961,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,59,,core,cyanorak:CK_00001414,shared,1.0
+P9303_06721,Prochlorococcus MIT9303,cyanorak+eggnog+name_product,high light inducible protein,hli,67,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+PMT9312_0471,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,58,,core,cyanorak:CK_00001414,shared,1.0
+PMT1314,Prochlorococcus MIT9313,cyanorak+eggnog+name_product,high light inducible protein,hli,67,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+NATL1_05261,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,60,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+PMN2A_1803,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,60,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+sync_2157,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,61,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+SynWH7803_1842,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,65,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+SYNW1833,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,59,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+Syncc8109_0695,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504,core,cyanorak:CK_00001414,shared,1.0
+sync_1818,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,72,pfam:PF00504,core,cyanorak:CK_00001609,shared,1.0
+SynWH7803_0823,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00001609,shared,1.0
+SYNW1331,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,73,pfam:PF00504,core,cyanorak:CK_00001609,shared,1.0
+Syncc8109_1185,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,73,pfam:PF00504,core,cyanorak:CK_00001609,shared,1.0
+A9601_12511,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,44,,core,cyanorak:CK_00002025,pro_only,2.0
+A9601_15961,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,46,,core,cyanorak:CK_00002025,pro_only,2.0
+EW14_1698,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,46,,core,cyanorak:CK_00002025,pro_only,1.0
+P9301_15801,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,46,,core,cyanorak:CK_00002025,pro_only,1.0
+P9303_08751,Prochlorococcus MIT9303,cyanorak+eggnog+name_product,high light inducible protein,hli,47,,core,cyanorak:CK_00002025,pro_only,1.0
+PMT9312_0687,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,46,,core,cyanorak:CK_00002025,pro_only,5.0
+PMT9312_1143,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,44,,core,cyanorak:CK_00002025,pro_only,5.0
+PMT9312_1239,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,44,,core,cyanorak:CK_00002025,pro_only,5.0
+PMT9312_1480,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,46,pfam:PF00504,core,cyanorak:CK_00002025,pro_only,5.0
+PMT9312_1509,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,50,pfam:PF00504,core,cyanorak:CK_00002025,pro_only,5.0
+PMT_1154,Prochlorococcus MIT9313,cyanorak+eggnog+name_product,high light inducible protein,hli,47,,core,cyanorak:CK_00002025,pro_only,1.0
+NATL1_04341,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+NATL1_11161,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+NATL1_12361,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+NATL1_13171,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+NATL1_13561,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+PMN2A_0419,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+PMN2A_0508,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+PMN2A_0552,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+PMN2A_0577,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+PMN2A_1716,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00002025,pro_only,5.0
+A9601_04211,Prochlorococcus AS9601,cyanorak+name_product,high light inducible protein,hli,69,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,3.0
+A9601_13041,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,3.0
+A9601_15981,Prochlorococcus AS9601,cyanorak+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,3.0
+EW14_1361,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,2.0
+EW14_1700,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,2.0
+P9301_13181,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,2.0
+P9301_15821,Prochlorococcus MIT9301,cyanorak+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,2.0
+P9303_08761,Prochlorococcus MIT9303,cyanorak+eggnog+name_product,high light inducible protein,hli,67,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,1.0
+PMT9312_1228,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,3.0
+PMT9312_1481,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,68,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,3.0
+PMT9312_1510,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,69,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,3.0
+PMT1153,Prochlorococcus MIT9313,cyanorak+eggnog+name_product,high light inducible protein,hli,67,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,1.0
+NATL1_18061,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,1.0
+PMN2A_0946,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00002026,pro_only,1.0
+A9601_11131,Prochlorococcus AS9601,cyanorak+eggnog+name_product,possible high light inducible protein,hli,59,,core,cyanorak:CK_00002103,pro_only,1.0
+EW14_1146,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,possible high light inducible protein,hli,59,,core,cyanorak:CK_00002103,pro_only,1.0
+P9301_11121,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,possible high light inducible protein,hli,59,,core,cyanorak:CK_00002103,pro_only,1.0
+PMT9312_1887,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,possible high light inducible protein,hli,59,,core,cyanorak:CK_00002103,pro_only,1.0
+A9601_12241,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+A9601_15951,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+EW14_1697,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,1.0
+P9301_12251,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+P9301_15791,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+PMT9312_1129,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+PMT9312_RS07805,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+NATL1_11181,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,5.0
+NATL1_13541,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,5.0
+NATL1_14121,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,5.0
+NATL1_18001,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,5.0
+NATL1_RS05380,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,5.0
+PMN2A_0434,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+PMN2A_0604,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00002168,pro_only,2.0
+A9601_13061,Prochlorococcus AS9601,cyanorak+name_product,high light inducible protein,hli,42,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,1.0
+EW14_1363,Prochlorococcus MIT0604,cyanorak+name_product,high light inducible protein,hli,42,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,1.0
+P9301_13201,Prochlorococcus MIT9301,cyanorak+name_product,high light inducible protein,hli,42,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,1.0
+PMT9312_0686,Prochlorococcus MIT9312,cyanorak+name_product,high light inducible protein,hli,42,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,3.0
+PMT9312_1230,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,42,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,3.0
+PMT9312_RS10090,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,3.0
+NATL1_04361,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,6.0
+NATL1_11141,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,6.0
+NATL1_12351,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,6.0
+NATL1_13161,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,6.0
+NATL1_13551,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,6.0
+NATL1_14091,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,6.0
+PMN2A_0417,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,39,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,5.0
+PMN2A_0507,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,5.0
+PMN2A_0551,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,5.0
+PMN2A_0602,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,5.0
+PMN2A_1718,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00002332,pro_only,5.0
+A9601_15161,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli6,81,pfam:PF00504,core,cyanorak:CK_00002661,pro_only,1.0
+EW14_1619,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli6,81,pfam:PF00504,core,cyanorak:CK_00002661,pro_only,1.0
+P9301_15031,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli6,81,pfam:PF00504,core,cyanorak:CK_00002661,pro_only,1.0
+PMT9312_1414,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli6,81,pfam:PF00504,core,cyanorak:CK_00002661,pro_only,1.0
+NATL1_17411,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli6,97,pfam:PF00504,core,cyanorak:CK_00002661,pro_only,1.0
+PMN2A_0886,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli6,97,pfam:PF00504,core,cyanorak:CK_00002661,pro_only,1.0
+A9601_07501,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,84,pfam:PF00504,core,cyanorak:CK_00003421,pro_only,1.0
+EW14_0777,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,84,pfam:PF00504,core,cyanorak:CK_00003421,pro_only,1.0
+P9301_07481,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,84,pfam:PF00504,core,cyanorak:CK_00003421,pro_only,1.0
+PMT9312_0700,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,84,pfam:PF00504,core,cyanorak:CK_00003421,pro_only,1.0
+A9601_12601,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli15,84,,core,cyanorak:CK_00003510,pro_only,1.0
+EW14_1319,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli15,84,,core,cyanorak:CK_00003510,pro_only,1.0
+P9301_12661,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli15,84,,core,cyanorak:CK_00003510,pro_only,1.0
+PMT9312_1173,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli15,84,,core,cyanorak:CK_00003510,pro_only,1.0
+A9601_13031,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,1.0
+EW14_1360,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,42,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,1.0
+P9301_13101,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,42,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,1.0
+P9303_11191,Prochlorococcus MIT9303,cyanorak+eggnog+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,1.0
+PMT9312_0688,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,2.0
+PMT9312_1491,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,2.0
+PMT0992,Prochlorococcus MIT9313,cyanorak+name_product,high light inducible protein,hli,41,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,1.0
+NATL1_13111,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,1.0
+PMN2A_0548,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,pfam:PF00504,core,cyanorak:CK_00003573,pro_only,1.0
+P9303_11221,Prochlorococcus MIT9303,cyanorak+eggnog+name_product,high light inducible protein,hli,49,pfam:PF00504,core,cyanorak:CK_00003763,pro_only,1.0
+PMT_0990,Prochlorococcus MIT9313,cyanorak+eggnog+name_product,high light inducible protein,hli,49,pfam:PF00504,core,cyanorak:CK_00003763,pro_only,1.0
+P9303_08771,Prochlorococcus MIT9303,cyanorak+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00003799,pro_only,1.0
+PMT1152,Prochlorococcus MIT9313,cyanorak+name_product,high light inducible protein,hli,35,pfam:PF00504,core,cyanorak:CK_00003799,pro_only,1.0
+A9601_12411,Prochlorococcus AS9601,cyanorak+eggnog+name_product,possible high light inducible protein,hli,38,,core,cyanorak:CK_00004195,pro_only,1.0
+NATL1_04331,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+NATL1_11171,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+NATL1_12371,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+NATL1_13181,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+NATL1_13571,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+NATL1_14111,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+NATL1_17991,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+PMN2A_1925,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+PMN2A_1983,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+PMN2A_2022,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+PMN2A_2061,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+PMN2A_2077,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+PMN2A_2108,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+PMN2A_2155,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,possible high light inducible protein,hli,39,,core,cyanorak:CK_00004195,pro_only,7.0
+sync_2184,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00008051,shared,2.0
+sync_2439,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,65,pfam:PF00504,core,cyanorak:CK_00008051,shared,2.0
+SynWH7803_0937,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,66,pfam:PF00504,core,cyanorak:CK_00008051,shared,1.0
+SYNW1449,Synechococcus WH8102,cyanorak+eggnog+name_product,high light inducible protein,hli,67,pfam:PF00504,core,cyanorak:CK_00008051,shared,1.0
+Syncc8109_0931,Synechococcus WH8109,cyanorak+eggnog+name_product,high light inducible protein,hli,65,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00008051,shared,1.0
+sync_2074,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,61,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00008659,shared,1.0
+sync_2839,Synechococcus CC9311,cyanorak+eggnog+name_product,high light inducible protein,hli,77,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00009165,shared,1.0
+SynWH7803_0931,Synechococcus WH7803,cyanorak+eggnog+name_product,high light inducible protein,hli,77,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00009165,shared,1.0
+A9601_04201,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,86,,core,cyanorak:CK_00043616,pro_only,2.0
+A9601_13051,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,86,pfam:PF00504,core,cyanorak:CK_00043616,pro_only,2.0
+EW14_1362,Prochlorococcus MIT0604,cyanorak+eggnog+name_product,high light inducible protein,hli,86,pfam:PF00504,core,cyanorak:CK_00043616,pro_only,1.0
+P9301_13191,Prochlorococcus MIT9301,cyanorak+eggnog+name_product,high light inducible protein,hli,86,pfam:PF00504,core,cyanorak:CK_00043616,pro_only,1.0
+PMT9312_1229,Prochlorococcus MIT9312,cyanorak+eggnog+name_product,high light inducible protein,hli,86,pfam:PF00504,core,cyanorak:CK_00043616,pro_only,1.0
+NATL1_04321,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,68,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+NATL1_12381,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+NATL1_13191,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+NATL1_13581,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+PMN2A_0509,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+PMN2A_0553,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+PMN2A_0578,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+PMN2A_1715,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,71,pfam:PF00504,core,cyanorak:CK_00045762,pro_only,4.0
+NATL1_01031,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,,core,cyanorak:CK_00048556,pro_only,1.0
+PMN2A_1404,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,35,,core,cyanorak:CK_00048556,pro_only,1.0
+sync_1086,Synechococcus CC9311,cyanorak+eggnog+name_product,possible high light inducible protein,,85,pfam:PF00504;pfam:PF31213,core,cyanorak:CK_00048783,shared,1.0
+NATL1_18051,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,54,pfam:PF00504,core,cyanorak:CK_00050791,pro_only,1.0
+PMN2A_0945,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,59,pfam:PF00504,core,cyanorak:CK_00050791,pro_only,1.0
+A9601_12401,Prochlorococcus AS9601,cyanorak+eggnog+name_product,high light inducible protein,hli,47,,core,cyanorak:CK_00051839,pro_only,1.0
+NATL1_04351,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,49,,core,cyanorak:CK_00051839,pro_only,4.0
+NATL1_11151,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,49,,core,cyanorak:CK_00051839,pro_only,4.0
+NATL1_14101,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,49,,core,cyanorak:CK_00051839,pro_only,4.0
+NATL1_17981,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00051839,pro_only,4.0
+PMN2A_0418,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,49,,core,cyanorak:CK_00051839,pro_only,4.0
+PMN2A_0603,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,49,,core,cyanorak:CK_00051839,pro_only,4.0
+PMN2A_0940,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,48,,core,cyanorak:CK_00051839,pro_only,4.0
+PMN2A_1717,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,49,,core,cyanorak:CK_00051839,pro_only,4.0
+NATL1_RS10715,Prochlorococcus NATL1A,cyanorak+eggnog+name_product,high light inducible protein,hli,51,,core,cyanorak:CK_00057173,pro_only,1.0
+PMN2A_RS10545,Prochlorococcus NATL2A,cyanorak+eggnog+name_product,high light inducible protein,hli,51,,core,cyanorak:CK_00057173,pro_only,1.0
+EW14_RS05945,Prochlorococcus MIT0604,eggnog+name_product,high light inducible protein,,35,,core,,no_cyanorak_group,
+SYNPCC7002_A1476,Synechococcus PCC 7002,eggnog+name_product,chlorophyll a/b-binding protein,hliA,69,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+SYNPCC7002_A0602,Synechococcus PCC 7002,eggnog+name_product,high light inducible protein,hliA,70,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+SYNPCC7002_RS02630,Synechococcus PCC 7002,eggnog+name_product,high light inducible protein,hliC,47,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+SYNPCC7002_A0858,Synechococcus PCC 7002,eggnog+name_product,hypothetical protein,hli3,56,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+H6G84_02990,Synechococcus elongatus PCC 7942,eggnog+name_product,high light inducible protein,H6G84_RS02990,72,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+H6G84_09425,Synechococcus elongatus PCC 7942,eggnog+name_product,high light inducible protein,H6G84_RS09425,51,pfam:PF00504,core,,no_cyanorak_group,
+M744_06430,Synechococcus elongatus UTEX 2973,eggnog+name_product,high light inducible protein,hliA,72,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+M744_11065,Synechococcus elongatus UTEX 2973,eggnog+name_product,high light inducible protein,hliC,51,pfam:PF00504,core,,no_cyanorak_group,
+M744_01810,Synechococcus elongatus UTEX 2973,eggnog+name_product,chlorophyll a/b-binding protein,hli6,47,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+M744_RS09485,Synechococcus elongatus UTEX 2973,eggnog+name_product,chlorophyll a/b-binding protein,hli2,58,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+M744_07685,Synechococcus elongatus UTEX 2973,eggnog+name_product,chlorophyll a/b-binding protein,hli3,54,pfam:PF00504;pfam:PF31213,core,,no_cyanorak_group,
+M744_10280,Synechococcus elongatus UTEX 2973,eggnog+name_product,hypothetical protein,hli8,68,pfam:PF00504,core,,no_cyanorak_group,
+H6G84_06585,Synechococcus elongatus PCC 7942,bare_cab+eggnog,chlorophyll a/b-binding protein,H6G84_RS06585,47,pfam:PF00504;pfam:PF31213,candidate,,no_cyanorak_group,
+H6G84_04195,Synechococcus elongatus PCC 7942,eggnog,ferrochelatase,H6G84_RS04195,54,pfam:PF00504;pfam:PF31213,relative_excluded,,no_cyanorak_group,
+H6G84_08325,Synechococcus elongatus PCC 7942,bare_cab+eggnog,chlorophyll a/b-binding protein,H6G84_RS08325,58,pfam:PF00504;pfam:PF31213,candidate,,no_cyanorak_group,
+H6G84_08630,Synechococcus elongatus PCC 7942,eggnog,hypothetical protein,H6G84_RS08630,68,pfam:PF00504,candidate,,no_cyanorak_group,
+PMT9312_1479,Prochlorococcus MIT9312,eggnog,hypothetical protein,,35,,candidate,,no_cyanorak_group,
+PMN2A_0420,Prochlorococcus NATL2A,eggnog,hypothetical protein,PMN2A_RS05105,35,,candidate,,no_cyanorak_group,
+PMN2A_0576,Prochlorococcus NATL2A,eggnog,hypothetical protein,PMN2A_RS05975,35,,candidate,,no_cyanorak_group,
+PMN2A_0941,Prochlorococcus NATL2A,eggnog,hypothetical protein,PMN2A_RS07920,35,,candidate,,no_cyanorak_group,
+PMN2A_RS05980,Prochlorococcus NATL2A,bare_cab+eggnog,chlorophyll a/b-binding protein,,41,pfam:PF00504,candidate,,no_cyanorak_group,
+P9303_RS14740,Prochlorococcus MIT9303,bare_cab,chlorophyll a/b-binding protein,,37,,candidate,,no_cyanorak_group,
+AKG35_RS13795,Prochlorococcus MIT9313,bare_cab,chlorophyll a/b-binding protein,,37,,candidate,,no_cyanorak_group,
+NATL1_RS10295,Prochlorococcus NATL1A,bare_cab,chlorophyll a/b-binding protein,,36,,candidate,,no_cyanorak_group,
+NATL1_RS11140,Prochlorococcus NATL1A,bare_cab,chlorophyll a/b-binding protein,,33,,candidate,,no_cyanorak_group,
+PMN2A_RS11095,Prochlorococcus NATL2A,bare_cab,chlorophyll a/b-binding protein,,33,,candidate,,no_cyanorak_group,
+PMN2A_RS11105,Prochlorococcus NATL2A,bare_cab,chlorophyll a/b-binding protein,,36,,candidate,,no_cyanorak_group,
+SYNPCC7002_A0186,Synechococcus PCC 7002,bare_cab,chlorophyll a/b-binding protein,,45,pfam:PF00504;pfam:PF31213,candidate,,no_cyanorak_group,
