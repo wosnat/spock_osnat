@@ -112,3 +112,5 @@ Decisions R.1, R.2 (`decisions_log.md`). Every script rerun unchanged (82875c8);
 | All other unit calls | — | unchanged; corrected p moved slightly (one more unit in the correction) | `hli_unit_calls.csv` |
 
 Critic delta pass + cold reader: `critical_review.md` (Frozen rerun delta pass). Process note: as for the MED4 rerun, methods → analysis → evaluation ran as one pass with one approval (frozen method).
+
+Rerun approved by the researcher 2026-12-10.
