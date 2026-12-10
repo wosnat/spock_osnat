@@ -58,6 +58,9 @@ threshold, for a plan they had not been shown.)*
      calls, cluster labels, per-gene scores from the source study. *(hli
      non-MED4: the source study's table of genes that cycle daily was in the KG
      as derived metrics; nobody looked, and it was later read from the PDF.)*
+     To read one: `genes_by_boolean_metric` / `genes_by_numeric_metric` /
+     `genes_by_categorical_metric` (genes by value), `gene_derived_metrics`
+     (all metrics on given genes); methodology in `docs://analysis/derived_metrics`.
    - **The controls' light schedule at each sampling time**, for any
      experiment that changes light or runs over hours (diel, darkness, light
      shifts, time courses): read the `control` and design notes; if they don't
