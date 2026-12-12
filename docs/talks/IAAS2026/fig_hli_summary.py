@@ -74,6 +74,22 @@ fig = plt.figure(figsize=(W * CM, H * CM))
 ax = fig.add_axes([0, 0, 1, 1])
 ax.set_xlim(0, W); ax.set_ylim(0, H); ax.set_aspect("equal"); ax.axis("off")
 
+# builds, for a step-by-step reveal on the slide: every artist is tagged with the step it first appears in
+#   1 light onset   2 + stress   3 + not stress   4 + the test   5 + the conclusion
+STAGE = {}
+_seen = set()
+
+
+def tag(step):
+    """Tag every artist added since the last call with `step`."""
+    for a in ax.get_children():
+        if a not in _seen:
+            STAGE[a] = step
+            _seen.add(a)
+
+
+_seen.update(ax.get_children())  # axis spines etc.: always there (and hidden)
+
 COUNT_X = SQ_X + PER_LINE * S + 0.45
 counts, top = [], H - 0.5
 for c, name, note in ROWS:
@@ -91,6 +107,7 @@ for c, name, note in ROWS:
     counts.append((ax.text(COUNT_X, y, f"{up} of {n}", va="center", fontsize=22, fontweight="bold", color=INK),
                    y, note))
     top -= h + ROW_GAP
+    tag(len(counts))
 fig.canvas.draw()
 count_r = max(t_.get_window_extent().transformed(ax.transData.inverted()).x1 for t_, _, _ in counts)
 # bracket joining the stress and not-stress counts, with the test's p
@@ -98,18 +115,22 @@ ys_, yn_ = counts[1][1], counts[2][1]
 bx = count_r + 0.55
 ax.plot([bx - 0.25, bx, bx, bx - 0.25], [ys_, ys_, yn_, yn_], color=MUTED, lw=1.5)
 tp = ax.text(bx + 0.3, (ys_ + yn_) / 2, f"p = {p_fisher:.2f}", va="center", fontsize=18, color=INK)
+tag(4)
 fig.canvas.draw()
 NOTE_X = tp.get_window_extent().transformed(ax.transData.inverted()).x1 + 0.9
-for _, y, note in counts:
+for step, (_, y, note) in enumerate(counts, 1):
     ax.text(NOTE_X, y, note, va="center", fontsize=17, color=NAVY, style="italic")
+    tag(step)
 ax.text(CHIP_X, 0.55, "one square = one experiment, all 9 strains  \u00b7  "
         f"the {n_other} experiments that are neither stress nor not stress are left out",
         va="center", fontsize=15, color=MUTED)
+tag(1)
 
 # take-home
 ax.plot([0.6, W - 0.6], [3.7, 3.7], color="#D5DADF", lw=1)
 ax.text(W / 2, 2.75, "$hli$ responds to many stresses, but it isn't a stress marker",
         ha="center", va="center", fontsize=24, fontweight="bold", color=NAVY)
+tag(5)
 # key, laid out by measured text width
 kx, ky = 0.6, 1.4
 for c, lab in (("up", "$hli$ rose as a set"), ("down", "fell"), ("not_up", "no more than other genes")):
@@ -118,8 +139,10 @@ for c, lab in (("up", "$hli$ rose as a set"), ("down", "fell"), ("not_up", "no m
     tx = ax.text(kx + 0.8, ky, lab, va="center", fontsize=15, color=MUTED)
     fig.canvas.draw()
     kx = tx.get_window_extent().transformed(ax.transData.inverted()).x1 + 0.7
+tag(1)
 ax.text(kx, ky, "\u00b7  p: one-sided Fisher's exact test, stress vs not stress", va="center", fontsize=15,
         color=MUTED)
+tag(4)
 fig.canvas.draw()
 right = max(t_.get_window_extent().transformed(ax.transData.inverted()).x1 for t_ in ax.texts)
 assert right <= W - 0.3, f"text runs off the right: {right:.1f} cm"
@@ -127,3 +150,11 @@ assert right <= W - 0.3, f"text runs off the right: {right:.1f} cm"
 for ext in ("png", "svg"):
     fig.savefig(FIGS / f"hli_summary.{ext}", dpi=300, transparent=(ext == "png"))
 print("wrote", FIGS / "hli_summary.png", tally)
+# the builds: same canvas, so they stack exactly (one slide each, or overlaid with Appear)
+assert set(STAGE.values()) == {1, 2, 3, 4, 5}
+for k in range(1, 6):
+    for a, st in STAGE.items():
+        a.set_visible(st <= k)
+    for ext in ("png", "svg"):
+        fig.savefig(FIGS / f"hli_summary_build{k}.{ext}", dpi=300, transparent=(ext == "png"))
+print("wrote builds 1-5:", FIGS / "hli_summary_build{1..5}.png")

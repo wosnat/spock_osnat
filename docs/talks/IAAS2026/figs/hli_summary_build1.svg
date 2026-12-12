@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.086614pt" height="289.133858pt" viewBox="0 0 907.086614 289.133858" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T14:45:10.032853</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 289.133858 
+L 907.086614 289.133858 
+L 907.086614 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.110236 41.102362 
+L 122.456693 41.102362 
+Q 127.559055 41.102362 127.559055 36 
+L 127.559055 20.692913 
+Q 127.559055 15.590551 122.456693 15.590551 
+L 22.110236 15.590551 
+Q 17.007874 15.590551 17.007874 20.692913 
+L 17.007874 36 
+Q 17.007874 41.102362 22.110236 41.102362 
+z
+" clip-path="url(#p15d52e0ac3)" style="fill: #c9c2f0; stroke: #5a4cb0; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 144.566929 40.677165 
+L 163.559055 40.677165 
+Q 166.393701 40.677165 166.393701 37.84252 
+L 166.393701 18.850394 
+Q 166.393701 16.015748 163.559055 16.015748 
+L 144.566929 16.015748 
+Q 141.732283 16.015748 141.732283 18.850394 
+L 141.732283 37.84252 
+Q 141.732283 40.677165 144.566929 40.677165 
+z
+" clip-path="url(#p15d52e0ac3)" style="fill: #d7301f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 172.913386 40.677165 
+L 191.905512 40.677165 
+Q 194.740157 40.677165 194.740157 37.84252 
+L 194.740157 18.850394 
+Q 194.740157 16.015748 191.905512 16.015748 
+L 172.913386 16.015748 
+Q 170.07874 16.015748 170.07874 18.850394 
+L 170.07874 37.84252 
+Q 170.07874 40.677165 172.913386 40.677165 
+z
+" clip-path="url(#p15d52e0ac3)" style="fill: #d7301f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 201.259843 40.677165 
+L 220.251969 40.677165 
+Q 223.086614 40.677165 223.086614 37.84252 
+L 223.086614 18.850394 
+Q 223.086614 16.015748 220.251969 16.015748 
+L 201.259843 16.015748 
+Q 198.425197 16.015748 198.425197 18.850394 
+L 198.425197 37.84252 
+Q 198.425197 40.677165 201.259843 40.677165 
+z
+" clip-path="url(#p15d52e0ac3)" style="fill: #d7301f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 19.275591 257.385827 
+L 30.614173 257.385827 
+Q 32.88189 257.385827 32.88189 255.11811 
+L 32.88189 243.779528 
+Q 32.88189 241.511811 30.614173 241.511811 
+L 19.275591 241.511811 
+Q 17.007874 241.511811 17.007874 243.779528 
+L 17.007874 255.11811 
+Q 17.007874 257.385827 19.275591 257.385827 
+z
+" clip-path="url(#p15d52e0ac3)" style="fill: #d7301f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 155.794914 257.385827 
+L 167.133497 257.385827 
+Q 169.401213 257.385827 169.401213 255.11811 
+L 169.401213 243.779528 
+Q 169.401213 241.511811 167.133497 241.511811 
+L 155.794914 241.511811 
+Q 153.527198 241.511811 153.527198 243.779528 
+L 153.527198 255.11811 
+Q 153.527198 257.385827 155.794914 257.385827 
+z
+" clip-path="url(#p15d52e0ac3)" style="fill: #2c7bb6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 217.124599 257.385827 
+L 228.463182 257.385827 
+Q 230.730899 257.385827 230.730899 255.11811 
+L 230.730899 243.779528 
+Q 230.730899 241.511811 228.463182 241.511811 
+L 217.124599 241.511811 
+Q 214.856883 241.511811 214.856883 243.779528 
+L 214.856883 255.11811 
+Q 214.856883 257.385827 217.124599 257.385827 
+z
+" clip-path="url(#p15d52e0ac3)" style="fill: #d3d9df"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: middle; fill: #2c3e50" x="72.283465" y="32.863332" transform="rotate(-0 72.283465 32.863332)">light onset</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="409.606299" y="33.873957" transform="rotate(-0 409.606299 33.873957)">3 of 3</text>
+   </g>
+   <g id="text_3">
+    <text style="font-style: italic; font-size: 17px; font-family: 'Calibri'; text-anchor: start; fill: #0b2e4a" x="579.722598" y="32.616379" transform="rotate(-0 579.722598 32.616379)">the known response, in MED4</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="17.007874" y="277.336666" transform="rotate(-0 17.007874 277.336666)">one square = one experiment, all 9 strains  ·  the 7 experiments that are neither stress nor not stress are left out</text>
+   </g>
+   <g id="text_5">
+    <!-- $hli$ rose as a set -->
+    <g style="fill: #59636e" transform="translate(39.685039 253.216397)">
+     <text>
+      <tspan x="0" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">h</tspan>
+      <tspan x="7.712402" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">l</tspan>
+      <tspan x="11.154785" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">i</tspan>
+      <tspan x="14.597168" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="17.988281" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">r</tspan>
+      <tspan x="23.217773" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">o</tspan>
+      <tspan x="31.12793" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="36.994629" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">e</tspan>
+      <tspan x="44.458008" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="47.724121" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">a</tspan>
+      <tspan x="54.90918" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="60.775879" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="64.041992" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">a</tspan>
+      <tspan x="71.227051" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="74.618164" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="80.484863" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">e</tspan>
+      <tspan x="87.948242" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="176.204363" y="253.216397" transform="rotate(-0 176.204363 253.216397)">fell</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="237.534048" y="253.212881" transform="rotate(-0 237.534048 253.212881)">no more than other genes</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p15d52e0ac3">
+   <rect x="0" y="0" width="907.086614" height="289.133858"/>
+  </clipPath>
+ </defs>
+</svg>
