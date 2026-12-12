@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="317.480315pt" height="102.047244pt" viewBox="0 0 317.480315 102.047244" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T12:52:13.196995</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 102.047244 
+L 317.480315 102.047244 
+L 317.480315 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 168.661417 18.992126 
+L 182.834646 18.992126 
+Q 185.669291 18.992126 185.669291 16.15748 
+L 185.669291 9.354331 
+Q 185.669291 6.519685 182.834646 6.519685 
+L 168.661417 6.519685 
+Q 165.826772 6.519685 165.826772 9.354331 
+L 165.826772 16.15748 
+Q 165.826772 18.992126 168.661417 18.992126 
+z
+" clip-path="url(#p6f3906b15a)" style="fill: #ffd95a; stroke: #e0a800; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 168.661417 44.503937 
+L 182.834646 44.503937 
+Q 185.669291 44.503937 185.669291 41.669291 
+L 185.669291 34.866142 
+Q 185.669291 32.031496 182.834646 32.031496 
+L 168.661417 32.031496 
+Q 165.826772 32.031496 165.826772 34.866142 
+L 165.826772 41.669291 
+Q 165.826772 44.503937 168.661417 44.503937 
+z
+" clip-path="url(#p6f3906b15a)" style="fill: #c9c2f0; stroke: #5a4cb0; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 168.661417 70.015748 
+L 182.834646 70.015748 
+Q 185.669291 70.015748 185.669291 67.181102 
+L 185.669291 60.377953 
+Q 185.669291 57.543307 182.834646 57.543307 
+L 168.661417 57.543307 
+Q 165.826772 57.543307 165.826772 60.377953 
+L 165.826772 67.181102 
+Q 165.826772 70.015748 168.661417 70.015748 
+z
+" clip-path="url(#p6f3906b15a)" style="fill: #f4f6f7; stroke: #1b2631; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 168.661417 95.527559 
+L 182.834646 95.527559 
+Q 185.669291 95.527559 185.669291 92.692913 
+L 185.669291 85.889764 
+Q 185.669291 83.055118 182.834646 83.055118 
+L 168.661417 83.055118 
+Q 165.826772 83.055118 165.826772 85.889764 
+L 165.826772 92.692913 
+Q 165.826772 95.527559 168.661417 95.527559 
+z
+" clip-path="url(#p6f3906b15a)" style="fill: #ffffff; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #8a949e; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 4.251969 12.755906 
+L 29.76378 12.755906 
+" clip-path="url(#p6f3906b15a)" style="fill: none; stroke: #d7301f; stroke-width: 5"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 4.251969 38.267717 
+L 29.76378 38.267717 
+" clip-path="url(#p6f3906b15a)" style="fill: none; stroke: #2c7bb6; stroke-width: 5"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 4.251969 63.779528 
+L 29.76378 63.779528 
+" clip-path="url(#p6f3906b15a)" style="fill: none; stroke: #9b7fd1; stroke-width: 5"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 4.251969 89.291339 
+L 29.76378 89.291339 
+" clip-path="url(#p6f3906b15a)" style="fill: none; stroke: #bac1c8; stroke-width: 5"/>
+   </g>
+   <g id="text_1">
+    <!-- $hli$ up -->
+    <g style="fill: #1f2328" transform="translate(36.850394 16.325906)">
+     <text>
+      <tspan x="0" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #1f2328">h</tspan>
+      <tspan x="7.198242" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
+      <tspan x="10.411133" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #1f2328">i</tspan>
+      <tspan x="13.624023" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328"> </tspan>
+      <tspan x="16.789062" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328">u</tspan>
+      <tspan x="24.144531" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328">p</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="195.590551" y="16.272312" transform="rotate(-0 195.590551 16.272312)">stress</text>
+   </g>
+   <g id="text_3">
+    <!-- $hli$ down -->
+    <g style="fill: #1f2328" transform="translate(36.850394 41.784123)">
+     <text>
+      <tspan x="0" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #1f2328">h</tspan>
+      <tspan x="7.198242" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
+      <tspan x="10.411133" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #1f2328">i</tspan>
+      <tspan x="13.624023" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328"> </tspan>
+      <tspan x="16.789062" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328">d</tspan>
+      <tspan x="24.144531" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
+      <tspan x="31.527344" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328">w</tspan>
+      <tspan x="41.535156" y="-0.484375" style="font-size: 14px; font-family: 'Calibri'; fill: #1f2328">n</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="195.590551" y="41.869435" transform="rotate(-0 195.590551 41.869435)">light onset (control)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="36.850394" y="67.295934" transform="rotate(-0 36.850394 67.295934)">mixed</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="195.590551" y="67.295934" transform="rotate(-0 195.590551 67.295934)">not stress</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="36.850394" y="92.804464" transform="rotate(-0 36.850394 92.804464)">not changed</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="195.590551" y="92.807745" transform="rotate(-0 195.590551 92.807745)">other</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6f3906b15a">
+   <rect x="0" y="0" width="317.480315" height="102.047244"/>
+  </clipPath>
+ </defs>
+</svg>
