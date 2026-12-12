@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="259.823622pt" height="112.195276pt" viewBox="0 0 259.823622 112.195276" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="342.992126pt" height="119.055118pt" viewBox="0 0 342.992126 119.055118" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-12T12:24:29.996996</dc:date>
+    <dc:date>2026-12-12T17:20:19.296668</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,143 +21,140 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 112.195276 
-L 259.823622 112.195276 
-L 259.823622 0 
+   <path d="M 0 119.055118 
+L 342.992126 119.055118 
+L 342.992126 0 
 L 0 0 
-L 0 112.195276 
+L 0 119.055118 
 z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 11.28189 107.943307 
-L 248.541732 107.943307 
-Q 255.571654 107.943307 255.571654 100.913386 
-L 255.571654 11.28189 
-Q 255.571654 4.251969 248.541732 4.251969 
-L 11.28189 4.251969 
-Q 4.251969 4.251969 4.251969 11.28189 
-L 4.251969 100.913386 
-Q 4.251969 107.943307 11.28189 107.943307 
+    <path d="M 14.173228 114.80315 
+L 328.818898 114.80315 
+Q 338.740157 114.80315 338.740157 104.88189 
+L 338.740157 14.173228 
+Q 338.740157 4.251969 328.818898 4.251969 
+L 14.173228 4.251969 
+Q 4.251969 4.251969 4.251969 14.173228 
+L 4.251969 104.88189 
+Q 4.251969 114.80315 14.173228 114.80315 
 z
-" clip-path="url(#p340c640b12)" style="fill: #f3f6fa; stroke: #1d5fae; stroke-width: 1.8; stroke-linejoin: miter"/>
+" clip-path="url(#p08159b153f)" style="fill: #f3f6fa; stroke: #1d5fae; stroke-width: 1.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 4.251969 107.943307 
-L 10.40315 107.943307 
-L 10.40315 4.251969 
+    <path d="M 4.251969 114.80315 
+L 12.755906 114.80315 
+L 12.755906 4.251969 
 L 4.251969 4.251969 
 z
-" clip-path="url(#pa0915a0fe7)" style="fill: #1d5fae"/>
+" clip-path="url(#p3a62354977)" style="fill: #1d5fae"/>
    </g>
    <g id="patch_4">
-    <path d="M 29.735433 35.35937 
-C 32.625186 35.35937 35.396972 34.211259 37.440336 32.167895 
-C 39.4837 30.124531 40.631811 27.352745 40.631811 24.462992 
-C 40.631811 21.573239 39.4837 18.801453 37.440336 16.758089 
-C 35.396972 14.714725 32.625186 13.566614 29.735433 13.566614 
-C 26.84568 13.566614 24.073894 14.714725 22.03053 16.758089 
-C 19.987166 18.801453 18.839055 21.573239 18.839055 24.462992 
-C 18.839055 27.352745 19.987166 30.124531 22.03053 32.167895 
-C 24.073894 34.211259 26.84568 35.35937 29.735433 35.35937 
+    <path d="M 34.015748 43.937008 
+C 37.774532 43.937008 41.379872 42.443627 44.037734 39.785765 
+C 46.695596 37.127904 48.188976 33.522564 48.188976 29.76378 
+C 48.188976 26.004995 46.695596 22.399655 44.037734 19.741794 
+C 41.379872 17.083932 37.774532 15.590551 34.015748 15.590551 
+C 30.256964 15.590551 26.651624 17.083932 23.993762 19.741794 
+C 21.3359 22.399655 19.84252 26.004995 19.84252 29.76378 
+C 19.84252 33.522564 21.3359 37.127904 23.993762 39.785765 
+C 26.651624 42.443627 30.256964 43.937008 34.015748 43.937008 
 z
-" clip-path="url(#p340c640b12)" style="fill: #d9711c"/>
+" clip-path="url(#p08159b153f)" style="fill: #d9711c"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 12.4px; font-family: 'Calibri'; text-anchor: middle; fill: #ffffff" x="29.735433" y="27.578492" transform="rotate(-0 29.735433 27.578492)">2</text>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: middle; fill: #ffffff" x="34.015748" y="34.28628" transform="rotate(-0 34.015748 34.28628)">2</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Calibri'; text-anchor: start; fill: #1d5fae" x="46.431496" y="25.920877" transform="rotate(-0 46.431496 25.920877)">ACROSS STRAINS</text>
+    <!-- In all $\mathbf{Prochlorococcus}$? -->
+    <g style="fill: #1f2328" transform="translate(55.275591 35.29128)">
+     <text>
+      <tspan x="0" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">I</tspan>
+      <tspan x="5.865234" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">n</tspan>
+      <tspan x="17.670898" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328"> </tspan>
+      <tspan x="22.394531" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">a</tspan>
+      <tspan x="33.254883" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
+      <tspan x="38.658203" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
+      <tspan x="44.061523" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328"> </tspan>
+      <tspan x="196.138672" y="-0.046875" style="font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">?</tspan>
+      <tspan x="49.035156" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">P</tspan>
+      <tspan x="60.744141" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">r</tspan>
+      <tspan x="68.489258" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
+      <tspan x="80.09082" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
+      <tspan x="89.146484" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">h</tspan>
+      <tspan x="100.748047" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
+      <tspan x="106.151367" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
+      <tspan x="117.75293" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">r</tspan>
+      <tspan x="125.498047" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
+      <tspan x="137.099609" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
+      <tspan x="146.155273" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
+      <tspan x="157.756836" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
+      <tspan x="166.8125" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
+      <tspan x="175.868164" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">u</tspan>
+      <tspan x="187.469727" y="-0.046875" style="font-style: italic; font-weight: 700; font-size: 22px; font-family: 'Calibri'; fill: #1f2328">s</tspan>
+     </text>
+    </g>
    </g>
    <g id="text_3">
-    <!-- In all $\mathbf{Prochlorococcus}$? -->
-    <g style="fill: #1f2328" transform="translate(20.948031 56.632827)">
-     <text>
-      <tspan x="0" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">I</tspan>
-      <tspan x="4.29895" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">n</tspan>
-      <tspan x="12.951965" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328"> </tspan>
-      <tspan x="16.472412" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">a</tspan>
-      <tspan x="24.432556" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
-      <tspan x="28.392944" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
-      <tspan x="32.353333" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328"> </tspan>
-      <tspan x="143.81897" y="-0.125" style="font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">?</tspan>
-      <tspan x="35.998779" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">P</tspan>
-      <tspan x="44.580933" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">r</tspan>
-      <tspan x="50.257751" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
-      <tspan x="58.761169" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
-      <tspan x="65.39856" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">h</tspan>
-      <tspan x="73.901978" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">l</tspan>
-      <tspan x="77.862366" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
-      <tspan x="86.365784" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">r</tspan>
-      <tspan x="92.042603" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
-      <tspan x="100.546021" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
-      <tspan x="107.183411" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">o</tspan>
-      <tspan x="115.686829" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
-      <tspan x="122.324219" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">c</tspan>
-      <tspan x="128.961609" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">u</tspan>
-      <tspan x="137.465027" y="-0.125" style="font-style: italic; font-weight: 700; font-size: 16.12px; font-family: 'Calibri'; fill: #1f2328">s</tspan>
-     </text>
-    </g>
-   </g>
-   <g id="text_4">
     <!-- Do the $hli$ copies in other strains -->
-    <g style="fill: #59636e" transform="translate(20.948031 77.85788)">
+    <g style="fill: #59636e" transform="translate(24.094488 63.480945)">
      <text>
-      <tspan x="0" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">D</tspan>
-      <tspan x="6.844482" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">o</tspan>
-      <tspan x="12.711182" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="15.226257" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">t</tspan>
-      <tspan x="18.952698" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">h</tspan>
-      <tspan x="24.797668" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">e</tspan>
-      <tspan x="30.333008" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="43.674316" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="46.064392" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">c</tspan>
-      <tspan x="50.768616" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">o</tspan>
-      <tspan x="56.635315" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">p</tspan>
-      <tspan x="62.480286" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
-      <tspan x="65.033386" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">e</tspan>
-      <tspan x="70.568726" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">s</tspan>
-      <tspan x="74.919861" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="77.434937" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
-      <tspan x="79.988037" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">n</tspan>
-      <tspan x="85.833008" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="88.348083" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">o</tspan>
-      <tspan x="94.214783" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">t</tspan>
-      <tspan x="97.941223" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">h</tspan>
-      <tspan x="103.786194" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">e</tspan>
-      <tspan x="109.321533" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">r</tspan>
-      <tspan x="113.200073" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="115.715149" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">s</tspan>
-      <tspan x="120.066284" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">t</tspan>
-      <tspan x="123.792725" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">r</tspan>
-      <tspan x="127.671265" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">a</tspan>
-      <tspan x="133.000183" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
-      <tspan x="135.553284" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">n</tspan>
-      <tspan x="141.398254" y="-0.515625" style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">s</tspan>
-      <tspan x="32.848083" y="-0.515625" style="font-style: italic; font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">h</tspan>
-      <tspan x="38.568115" y="-0.515625" style="font-style: italic; font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">l</tspan>
-      <tspan x="41.121216" y="-0.515625" style="font-style: italic; font-size: 11.16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
+      <tspan x="0" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">D</tspan>
+      <tspan x="9.84375" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">o</tspan>
+      <tspan x="18.28125" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="21.898438" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">t</tspan>
+      <tspan x="27.257812" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">h</tspan>
+      <tspan x="35.664062" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">e</tspan>
+      <tspan x="43.625" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="62.8125" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="66.304688" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">c</tspan>
+      <tspan x="73.070312" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">o</tspan>
+      <tspan x="81.507812" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">p</tspan>
+      <tspan x="89.914062" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
+      <tspan x="93.585938" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">e</tspan>
+      <tspan x="101.546875" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="107.804688" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="111.421875" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
+      <tspan x="115.09375" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">n</tspan>
+      <tspan x="123.5" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="127.117188" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">o</tspan>
+      <tspan x="135.554688" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">t</tspan>
+      <tspan x="140.914062" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">h</tspan>
+      <tspan x="149.320312" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">e</tspan>
+      <tspan x="157.28125" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">r</tspan>
+      <tspan x="162.859375" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="166.476562" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="172.734375" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">t</tspan>
+      <tspan x="178.09375" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">r</tspan>
+      <tspan x="183.671875" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">a</tspan>
+      <tspan x="191.335938" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
+      <tspan x="195.007812" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">n</tspan>
+      <tspan x="203.414062" y="-0.109375" style="font-size: 16px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="47.242188" y="-0.109375" style="font-style: italic; font-size: 16px; font-family: 'Calibri'; fill: #59636e">h</tspan>
+      <tspan x="55.46875" y="-0.109375" style="font-style: italic; font-size: 16px; font-family: 'Calibri'; fill: #59636e">l</tspan>
+      <tspan x="59.140625" y="-0.109375" style="font-style: italic; font-size: 16px; font-family: 'Calibri'; fill: #59636e">i</tspan>
      </text>
     </g>
-    <text style="font-size: 11.16px; font-family: 'Calibri'; fill: #59636e" transform="translate(20.948031 90.113914)">respond the same way?</text>
+    <text style="font-size: 16px; font-family: 'Calibri'; fill: #59636e" transform="translate(24.094488 79.96407)">respond the same way?</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p340c640b12">
-   <rect x="0" y="0" width="259.823622" height="112.195276"/>
+  <clipPath id="p08159b153f">
+   <rect x="0" y="0" width="342.992126" height="119.055118"/>
   </clipPath>
-  <clipPath id="pa0915a0fe7">
-   <path d="M 11.28189 107.943307 
-L 248.541732 107.943307 
-Q 255.571654 107.943307 255.571654 100.913386 
-L 255.571654 11.28189 
-Q 255.571654 4.251969 248.541732 4.251969 
-L 11.28189 4.251969 
-Q 4.251969 4.251969 4.251969 11.28189 
-L 4.251969 100.913386 
-Q 4.251969 107.943307 11.28189 107.943307 
+  <clipPath id="p3a62354977">
+   <path d="M 14.173228 114.80315 
+L 328.818898 114.80315 
+Q 338.740157 114.80315 338.740157 104.88189 
+L 338.740157 14.173228 
+Q 338.740157 4.251969 328.818898 4.251969 
+L 14.173228 4.251969 
+Q 4.251969 4.251969 4.251969 14.173228 
+L 4.251969 104.88189 
+Q 4.251969 114.80315 14.173228 114.80315 
 z
 "/>
   </clipPath>
