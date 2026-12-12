@@ -35,7 +35,8 @@ plt.rcParams.update({"font.family": "Calibri", "svg.fonttype": "none", "mathtext
                      "mathtext.it": "Calibri:italic", "mathtext.rm": "Calibri"})
 INK, MUTED = "#1F2328", "#59636E"
 NS_GREY = np.array([0.91, 0.92, 0.93])
-CLS_COL = {"light": "#5A4CB0", "stress": "#E0A800", "not_stress": "#8A949E", "unclear": "#FFFFFF"}
+CLS_COL = {"light": "#5A4CB0", "stress": "#E0A800", "not_stress": "#F4F6F7", "unclear": "#FFFFFF"}
+CLS_EDGE = {"light": "#5A4CB0", "stress": "#E0A800", "not_stress": "#1B2631", "unclear": "#8A949E"}  # as the flower
 CM = 1 / 2.54
 LIM = 5.0
 CMAP = LinearSegmentedColormap.from_list("div", ["#1B5E9E", "#6FA8D6", "#F2F2F2", "#F08A6A", "#B2182B"])
@@ -59,7 +60,7 @@ lt["organism"], lt["class"] = "Prochlorococcus MED4", "light"
 lt["call"] = lt["call"].replace({"ns": "not_changed"})
 assert set(lt["call"]) <= {"up", "down", "not_changed"}, set(lt["call"])
 for uid, lab in zip(lt["unit_id"].unique(), lt["unit_id"].unique()):
-    LABEL.setdefault(uid, uid.replace("MED4_light_", "") + " after dark")
+    LABEL.setdefault(uid, uid.replace("MED4_light_", ""))
 g = pd.concat([g, lt[g.columns]], ignore_index=True)
 assert g["unit_id"].nunique() == 35, g["unit_id"].nunique()
 
@@ -135,22 +136,6 @@ RH = (H - TOP - BOT) / NYH                # cm per row
 X = lambda x: L + x * SX
 Y = lambda y: H - TOP - y * RH
 FADE = {"unclear"}                        # kinds not part of the argument, drawn faded
-SHORT = {  # heatmap-only short names (the kind is given by the bracket below)
-    "MED4_light_high light": "high light", "MED4_light_blue light": "blue light",
-    "MED4_light_white light": "white light",
-    "MED4_lowN_axenic": "low N", "MED4_lowN_coculture": "low N, coculture", "MED4_nitrogen": "low N",
-    "MIT9313_nitrogen": "low N", "AS9601_salt": "salt", "MED4_salt": "low salt", "NATL1A_salt": "low salt",
-    "MIT9312_plastic": "plastic", "NATL2A_plastic": "plastic", "MED4_iron": "low iron", "MIT9313_iron": "low iron",
-    "MIT9313_phosphorus": "low P", "MED4_CO2_limitation": "low CO\u2082", "MED4_constant_dark": "constant dark",
-    "MED4_extended_darkness": "extended dark", "MED4_extended_light": "extended light",
-    "MIT0604_DNA_damage": "DNA damage",
-    "MIT9313_N_source": "urea", "MED4_N_source": "urea / cyanate", "MED4_coculture_2025": "coculture",
-    "MIT9313_vDOM": "viral lysate", "MIT9313_chitosan": "chitosan", "MIT9303_chitosan": "chitosan",
-    "MIT9301_freeliving_vs_biofilm": "biofilm", "MIT9313_coculture_low_density": "coculture, low",
-    "MIT9313_coculture_high_density": "coculture, high", "NATL2A_dark_tolerant_line": "dark-tolerant",
-    "MIT9312_elevated_CO2": "high CO\u2082", "NATL2A_coculture": "coculture", "MED4_iron_readded": "iron added",
-    "MIT9313_iron_readded": "iron added", "MED4_air_vs_time0": "air vs t0",
-}
 NOTE = {"light": "the known response", "stress": "rises under many stresses, not all",
         "not_stress": "… and without stress"}
 NAVY = "#0B2E4A"
@@ -204,8 +189,8 @@ for uid, d in cols.groupby("unit_id", sort=False):
     fade = cls in FADE
     x0 = X(unit_x[uid])
     ax.add_patch(Rectangle((x0, Y(0) + 0.12), SX, 0.3, lw=0.8, alpha=0.5 if fade else 1,
-                           fc=CLS_COL[cls], ec="#8A949E" if cls == "unclear" else CLS_COL[cls]))
-    txt(x0 + SX * 0.35, Y(0) + 0.55, SHORT.get(uid, LABEL[uid].replace("\n", " ")), size=12, rotation=45,
+                           fc=CLS_COL[cls], ec=CLS_EDGE[cls], ls="--" if cls == "unclear" else "-"))
+    txt(x0 + SX * 0.35, Y(0) + 0.55, LABEL[uid].replace("\n", " "), size=12, rotation=45,
         rotation_mode="anchor", ha="left", va="bottom", color=MUTED if fade else INK)
 # bottom: strain under each experiment
 yb = Y(NYH) - 0.15
@@ -225,7 +210,7 @@ def legend(LW, LH=1.0):
     x, y = 0.1, LH / 2
     for cls, lab in (("light", "light onset"), ("stress", "stress"), ("not_stress", "not stress"), ("unclear", "other")):
         la.add_patch(Rectangle((x, y - 0.15), 0.55, 0.3, fc=CLS_COL[cls],
-                               ec="#8A949E" if cls == "unclear" else CLS_COL[cls], lw=0.8))
+                               ec=CLS_EDGE[cls], ls="--" if cls == "unclear" else "-", lw=0.8))
         t = la.text(x + 0.7, y, lab, fontsize=12, color=MUTED, va="center")
         lf.canvas.draw(); x = t.get_window_extent().transformed(la.transData.inverted()).x1 + 0.6
     x += 0.3

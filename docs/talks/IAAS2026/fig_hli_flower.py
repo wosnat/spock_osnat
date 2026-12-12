@@ -35,22 +35,20 @@ GOLD, GOLD_FILL = "#E0A800", "#FFD95A"
 LIGHT, LIGHT_FILL = "#5A4CB0", "#C9C2F0"
 HUB, PETAL = "#1B3A4B", "#2C3E50"
 
-# short condition names for the rim
+# short condition names, shared by the flower, the heatmap and the conclusion figures
 LABEL = {
-    "MED4_N_source": "urea / cyanate\nas N source", "MED4_coculture_2025": "coculture",
-    "MED4_CO2_limitation": "low CO\u2082", "MED4_constant_dark": "constant dark",
+    "MED4_lowN_axenic": "low N", "MED4_lowN_coculture": "low N,\ncoculture", "MED4_nitrogen": "low N",
+    "MIT9313_nitrogen": "low N", "AS9601_salt": "salt", "MED4_salt": "low salt", "NATL1A_salt": "low salt",
+    "MIT9312_plastic": "plastic", "NATL2A_plastic": "plastic", "MED4_iron": "low iron", "MIT9313_iron": "low iron",
+    "MIT9313_phosphorus": "low P", "MED4_CO2_limitation": "low CO\u2082", "MED4_constant_dark": "constant dark",
     "MED4_extended_darkness": "extended dark", "MED4_extended_light": "extended light",
-    "MED4_iron": "iron starvation", "MED4_lowN_axenic": "N starvation", "MED4_lowN_coculture": "N starvation,\ncoculture",
-    "MED4_nitrogen": "N deprivation", "MED4_salt": "low salinity", "MED4_air_vs_time0": "air vs time 0",
-    "MED4_iron_readded": "iron re-added",
-    "MIT9301_freeliving_vs_biofilm": "free-living\nvs biofilm", "MIT9303_chitosan": "chitosan",
-    "MIT9313_N_source": "urea as N source", "MIT9313_chitosan": "chitosan",
-    "MIT9313_coculture_low_density": "coculture,\nlow density", "MIT9313_vDOM": "viral lysate",
-    "AS9601_salt": "salt acclimation", "MIT0604_DNA_damage": "DNA damage", "MIT9312_plastic": "plastic leachate",
-    "MIT9313_iron": "iron starvation", "MIT9313_nitrogen": "N deprivation", "MIT9313_phosphorus": "P starvation",
-    "NATL1A_salt": "low salinity", "NATL2A_plastic": "plastic leachate", "MIT9312_elevated_CO2": "elevated CO\u2082",
-    "MIT9313_coculture_high_density": "coculture,\nhigh density", "MIT9313_iron_readded": "iron re-added",
-    "NATL2A_coculture": "coculture", "NATL2A_dark_tolerant_line": "dark-tolerant line",
+    "MIT0604_DNA_damage": "DNA damage",
+    "MIT9313_N_source": "urea", "MED4_N_source": "urea / cyanate", "MED4_coculture_2025": "coculture",
+    "MIT9313_vDOM": "viral lysate", "MIT9313_chitosan": "chitosan", "MIT9303_chitosan": "chitosan",
+    "MIT9301_freeliving_vs_biofilm": "biofilm", "MIT9313_coculture_low_density": "coculture,\nlow",
+    "MIT9313_coculture_high_density": "coculture,\nhigh", "NATL2A_dark_tolerant_line": "dark-tolerant",
+    "MIT9312_elevated_CO2": "high CO\u2082", "NATL2A_coculture": "coculture", "MED4_iron_readded": "iron added",
+    "MIT9313_iron_readded": "iron added", "MED4_air_vs_time0": "air vs t0",
 }
 SET_ASIDE = {"NATL2A_darkness"}
 
@@ -84,7 +82,7 @@ for lab, g in t.groupby("label"):
             "High white 55 vs dark": "high light"}[lab]
     rows.append(dict(unit=f"MED4_light_{name}", strain="MED4", cls="light", call="up" if called else "not_up",
                      dois={g["experiment_id"].iloc[0].split("_")[0]}))
-    LABEL[f"MED4_light_{name}"] = f"{name}\nafter dark"
+    LABEL[f"MED4_light_{name}"] = name
 assert sum(r["cls"] == "light" for r in rows) == 3
 
 # ---------------------------------------------------------------- citations
@@ -113,8 +111,8 @@ print(pd.DataFrame(rows).groupby(["cls", "call"]).size())
 
 # ---------------------------------------------------------------- dot
 # sized for a 16:9 slide: the flower is scaled to fit BOX_CM, and every label must land at >= MIN_PT there
-BOX_CM = (20.0, 18.0)
-MIN_PT = 11  # 35 rim boxes set the circle; 12 pt would need the full 19 cm slide height
+BOX_CM = (20.0, 16.5)  # leaves room for a slide title
+MIN_PT = 12
 F_RIM, F_PETAL, F_HUB = 32, 32, 34
 RANKSEP = "0.4 0.6"
 from matplotlib.font_manager import FontProperties

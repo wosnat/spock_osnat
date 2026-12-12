@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-12T12:59:19.325898</dc:date>
+    <dc:date>2026-12-12T13:28:13.128388</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ C 18.351917 25.970713 17.007874 29.21552 17.007874 32.598425
 C 17.007874 35.981331 18.351917 39.226137 20.743992 41.618212 
 C 23.136068 44.010288 26.380874 45.354331 29.76378 45.354331 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d9711c; stroke: #d9711c; stroke-linejoin: miter"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d9711c; stroke: #d9711c; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 155.905512 84.755906 
@@ -53,7 +53,7 @@ Q 153.070866 65.480315 153.070866 68.314961
 L 153.070866 81.92126 
 Q 153.070866 84.755906 155.905512 84.755906 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_4">
     <path d="M 155.905512 112.535433 
@@ -66,7 +66,7 @@ Q 153.070866 93.259843 153.070866 96.094488
 L 153.070866 109.700787 
 Q 153.070866 112.535433 155.905512 112.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_5">
     <path d="M 178.015748 112.535433 
@@ -79,7 +79,7 @@ Q 175.181102 93.259843 175.181102 96.094488
 L 175.181102 109.700787 
 Q 175.181102 112.535433 178.015748 112.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_6">
     <path d="M 155.905512 140.314961 
@@ -92,7 +92,7 @@ Q 153.070866 121.03937 153.070866 123.874016
 L 153.070866 137.480315 
 Q 153.070866 140.314961 155.905512 140.314961 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_7">
     <path d="M 178.015748 140.314961 
@@ -105,7 +105,7 @@ Q 175.181102 121.03937 175.181102 123.874016
 L 175.181102 137.480315 
 Q 175.181102 140.314961 178.015748 140.314961 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_8">
     <path d="M 155.905512 168.094488 
@@ -118,7 +118,7 @@ Q 153.070866 148.818898 153.070866 151.653543
 L 153.070866 165.259843 
 Q 153.070866 168.094488 155.905512 168.094488 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_9">
     <path d="M 155.905512 195.874016 
@@ -131,7 +131,7 @@ Q 153.070866 176.598425 153.070866 179.433071
 L 153.070866 193.03937 
 Q 153.070866 195.874016 155.905512 195.874016 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_10">
     <path d="M 155.905512 223.653543 
@@ -144,7 +144,7 @@ Q 153.070866 204.377953 153.070866 207.212598
 L 153.070866 220.818898 
 Q 153.070866 223.653543 155.905512 223.653543 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_11">
     <path d="M 500.314961 45.354331 
@@ -157,7 +157,7 @@ C 488.903098 25.970713 487.559055 29.21552 487.559055 32.598425
 C 487.559055 35.981331 488.903098 39.226137 491.295173 41.618212 
 C 493.687249 44.010288 496.932055 45.354331 500.314961 45.354331 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d9711c; stroke: #d9711c; stroke-linejoin: miter"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d9711c; stroke: #d9711c; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 598.110236 97.511811 
@@ -170,7 +170,7 @@ Q 595.275591 78.23622 595.275591 81.070866
 L 595.275591 94.677165 
 Q 595.275591 97.511811 598.110236 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_13">
     <path d="M 620.220472 97.511811 
@@ -183,7 +183,7 @@ Q 617.385827 78.23622 617.385827 81.070866
 L 617.385827 94.677165 
 Q 617.385827 97.511811 620.220472 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_14">
     <path d="M 642.330709 97.511811 
@@ -196,7 +196,7 @@ Q 639.496063 78.23622 639.496063 81.070866
 L 639.496063 94.677165 
 Q 639.496063 97.511811 642.330709 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_15">
     <path d="M 664.440945 97.511811 
@@ -209,7 +209,7 @@ Q 661.606299 78.23622 661.606299 81.070866
 L 661.606299 94.677165 
 Q 661.606299 97.511811 664.440945 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_16">
     <path d="M 686.551181 97.511811 
@@ -222,7 +222,7 @@ Q 683.716535 78.23622 683.716535 81.070866
 L 683.716535 94.677165 
 Q 683.716535 97.511811 686.551181 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_17">
     <path d="M 708.661417 97.511811 
@@ -235,7 +235,7 @@ Q 705.826772 78.23622 705.826772 81.070866
 L 705.826772 94.677165 
 Q 705.826772 97.511811 708.661417 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_18">
     <path d="M 730.771654 97.511811 
@@ -248,7 +248,7 @@ Q 727.937008 78.23622 727.937008 81.070866
 L 727.937008 94.677165 
 Q 727.937008 97.511811 730.771654 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_19">
     <path d="M 752.88189 97.511811 
@@ -261,7 +261,7 @@ Q 750.047244 78.23622 750.047244 81.070866
 L 750.047244 94.677165 
 Q 750.047244 97.511811 752.88189 97.511811 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_20">
     <path d="M 598.110236 148.535433 
@@ -274,7 +274,7 @@ Q 595.275591 129.259843 595.275591 132.094488
 L 595.275591 145.700787 
 Q 595.275591 148.535433 598.110236 148.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_21">
     <path d="M 620.220472 148.535433 
@@ -287,7 +287,7 @@ Q 617.385827 129.259843 617.385827 132.094488
 L 617.385827 145.700787 
 Q 617.385827 148.535433 620.220472 148.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #2c7bb6"/>
+" clip-path="url(#pb91b14f286)" style="fill: #2c7bb6"/>
    </g>
    <g id="patch_22">
     <path d="M 642.330709 148.535433 
@@ -300,7 +300,7 @@ Q 639.496063 129.259843 639.496063 132.094488
 L 639.496063 145.700787 
 Q 639.496063 148.535433 642.330709 148.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_23">
     <path d="M 664.440945 148.535433 
@@ -313,7 +313,7 @@ Q 661.606299 129.259843 661.606299 132.094488
 L 661.606299 145.700787 
 Q 661.606299 148.535433 664.440945 148.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_24">
     <path d="M 686.551181 148.535433 
@@ -326,7 +326,7 @@ Q 683.716535 129.259843 683.716535 132.094488
 L 683.716535 145.700787 
 Q 683.716535 148.535433 686.551181 148.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_25">
     <path d="M 708.661417 148.535433 
@@ -339,7 +339,7 @@ Q 705.826772 129.259843 705.826772 132.094488
 L 705.826772 145.700787 
 Q 705.826772 148.535433 708.661417 148.535433 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="patch_26">
     <path d="M 19.275591 369.354331 
@@ -352,45 +352,45 @@ Q 17.007874 353.480315 17.007874 355.748031
 L 17.007874 367.086614 
 Q 17.007874 369.354331 19.275591 369.354331 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d7301f"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d7301f"/>
    </g>
    <g id="patch_27">
-    <path d="M 107.149606 369.354331 
-L 118.488189 369.354331 
-Q 120.755906 369.354331 120.755906 367.086614 
-L 120.755906 355.748031 
-Q 120.755906 353.480315 118.488189 353.480315 
-L 107.149606 353.480315 
-Q 104.88189 353.480315 104.88189 355.748031 
-L 104.88189 367.086614 
-Q 104.88189 369.354331 107.149606 369.354331 
+    <path d="M 155.794914 369.354331 
+L 167.133497 369.354331 
+Q 169.401213 369.354331 169.401213 367.086614 
+L 169.401213 355.748031 
+Q 169.401213 353.480315 167.133497 353.480315 
+L 155.794914 353.480315 
+Q 153.527198 353.480315 153.527198 355.748031 
+L 153.527198 367.086614 
+Q 153.527198 369.354331 155.794914 369.354331 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #2c7bb6"/>
+" clip-path="url(#pb91b14f286)" style="fill: #2c7bb6"/>
    </g>
    <g id="patch_28">
-    <path d="M 209.19685 369.354331 
-L 220.535433 369.354331 
-Q 222.80315 369.354331 222.80315 367.086614 
-L 222.80315 355.748031 
-Q 222.80315 353.480315 220.535433 353.480315 
-L 209.19685 353.480315 
-Q 206.929134 353.480315 206.929134 355.748031 
-L 206.929134 367.086614 
-Q 206.929134 369.354331 209.19685 369.354331 
+    <path d="M 217.124599 369.354331 
+L 228.463182 369.354331 
+Q 230.730899 369.354331 230.730899 367.086614 
+L 230.730899 355.748031 
+Q 230.730899 353.480315 228.463182 353.480315 
+L 217.124599 353.480315 
+Q 214.856883 353.480315 214.856883 355.748031 
+L 214.856883 367.086614 
+Q 214.856883 369.354331 217.124599 369.354331 
 z
-" clip-path="url(#pe85e59b61f)" style="fill: #d3d9df"/>
+" clip-path="url(#pb91b14f286)" style="fill: #d3d9df"/>
    </g>
    <g id="line2d_1">
     <path d="M 826.015748 87.874016 
 L 833.102362 87.874016 
 L 833.102362 138.897638 
 L 826.015748 138.897638 
-" clip-path="url(#pe85e59b61f)" style="fill: none; stroke: #59636e; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pb91b14f286)" style="fill: none; stroke: #59636e; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 17.007874 293.385827 
 L 890.07874 293.385827 
-" clip-path="url(#pe85e59b61f)" style="fill: none; stroke: #d5dadf; stroke-linecap: square"/>
+" clip-path="url(#pb91b14f286)" style="fill: none; stroke: #d5dadf; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: middle; fill: #ffffff" x="29.76378" y="37.687854" transform="rotate(-0 29.76378 37.687854)">1</text>
@@ -452,7 +452,7 @@ L 890.07874 293.385827
     </g>
    </g>
    <g id="text_3">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="79.639204" transform="rotate(-0 143.149606 79.639204)">N deprivation</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="79.639204" transform="rotate(-0 143.149606 79.639204)">low N</text>
    </g>
    <g id="text_4">
     <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="208.629921" y="78.885688" transform="rotate(-0 208.629921 78.885688)">MIT9313</text>
@@ -464,19 +464,19 @@ L 890.07874 293.385827
     <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="208.629921" y="106.665216" transform="rotate(-0 208.629921 106.665216)">AS9601 · NATL1A</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="135.198259" transform="rotate(-0 143.149606 135.198259)">plastic leachate</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="135.198259" transform="rotate(-0 143.149606 135.198259)">plastic</text>
    </g>
    <g id="text_8">
     <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="208.629921" y="134.444743" transform="rotate(-0 208.629921 134.444743)">MIT9312 · NATL2A</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="162.977787" transform="rotate(-0 143.149606 162.977787)">iron starvation</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="162.977787" transform="rotate(-0 143.149606 162.977787)">low iron</text>
    </g>
    <g id="text_10">
     <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="208.629921" y="162.224271" transform="rotate(-0 208.629921 162.224271)">MIT9313</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="190.757314" transform="rotate(-0 143.149606 190.757314)">P starvation</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="143.149606" y="190.757314" transform="rotate(-0 143.149606 190.757314)">low P</text>
    </g>
    <g id="text_12">
     <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="208.629921" y="190.003799" transform="rotate(-0 208.629921 190.003799)">MIT9313</text>
@@ -488,50 +488,99 @@ L 890.07874 293.385827
     <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="208.629921" y="217.783326" transform="rotate(-0 208.629921 217.783326)">MIT0604</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 20px; font-family: 'Calibri'; text-anchor: start; fill: #0b2e4a" x="17.007874" y="267.229724" transform="rotate(-0 17.007874 267.229724)">Yes: 3 of 6 kinds.</text>
+    <!-- many genes rose; $hli$ no more than the rest -->
+    <g style="fill: #0b2e4a" transform="translate(208.629921 235.160551)">
+     <text>
+      <tspan x="0" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">m</tspan>
+      <tspan x="11.074219" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">a</tspan>
+      <tspan x="18.272461" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">n</tspan>
+      <tspan x="25.470703" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">y</tspan>
+      <tspan x="31.732422" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="34.897461" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">g</tspan>
+      <tspan x="42.095703" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">e</tspan>
+      <tspan x="48.78125" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">n</tspan>
+      <tspan x="55.979492" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">e</tspan>
+      <tspan x="62.665039" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">s</tspan>
+      <tspan x="68.113281" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="71.27832" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">r</tspan>
+      <tspan x="76.077148" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">o</tspan>
+      <tspan x="83.261719" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">s</tspan>
+      <tspan x="88.709961" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">e</tspan>
+      <tspan x="95.395508" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">;</tspan>
+      <tspan x="99.141602" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="102.306641" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">h</tspan>
+      <tspan x="109.504883" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">l</tspan>
+      <tspan x="112.717773" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">i</tspan>
+      <tspan x="115.930664" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="119.095703" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">n</tspan>
+      <tspan x="126.293945" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">o</tspan>
+      <tspan x="133.478516" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="136.643555" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">m</tspan>
+      <tspan x="147.717773" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">o</tspan>
+      <tspan x="154.902344" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">r</tspan>
+      <tspan x="159.701172" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">e</tspan>
+      <tspan x="166.386719" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="169.551758" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">t</tspan>
+      <tspan x="174.241211" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">h</tspan>
+      <tspan x="181.439453" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">a</tspan>
+      <tspan x="188.637695" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">n</tspan>
+      <tspan x="195.835938" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="199.000977" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">t</tspan>
+      <tspan x="203.69043" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">h</tspan>
+      <tspan x="210.888672" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">e</tspan>
+      <tspan x="217.574219" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a"> </tspan>
+      <tspan x="220.739258" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">r</tspan>
+      <tspan x="225.538086" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">e</tspan>
+      <tspan x="232.223633" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">s</tspan>
+      <tspan x="237.671875" y="-0.484375" style="font-style: italic; font-size: 14px; font-family: 'Calibri'; fill: #0b2e4a">t</tspan>
+     </text>
+    </g>
    </g>
    <g id="text_16">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="162.694488" y="266.725818" transform="rotate(-0 162.694488 266.725818)">Many stresses, not all.</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Calibri'; text-anchor: start; fill: #0b2e4a" x="17.007874" y="267.229724" transform="rotate(-0 17.007874 267.229724)">Yes: 3 of 6 kinds.</text>
    </g>
    <g id="text_17">
-    <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: middle; fill: #ffffff" x="500.314961" y="37.687854" transform="rotate(-0 500.314961 37.687854)">2</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="162.694488" y="266.725818" transform="rotate(-0 162.694488 266.725818)">Many stresses, not all.</text>
    </g>
    <g id="text_18">
-    <text style="font-weight: 700; font-size: 20px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="521.574803" y="37.662488" transform="rotate(-0 521.574803 37.662488)">Is the rise specific to stress?</text>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: middle; fill: #ffffff" x="500.314961" y="37.687854" transform="rotate(-0 500.314961 37.687854)">2</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="585.354331" y="92.395109" transform="rotate(-0 585.354331 92.395109)">stress</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="521.574803" y="37.662488" transform="rotate(-0 521.574803 37.662488)">Is the rise specific to stress?</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="585.354331" y="143.418732" transform="rotate(-0 585.354331 143.418732)">not stress</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="585.354331" y="92.395109" transform="rotate(-0 585.354331 92.395109)">stress</text>
    </g>
    <g id="text_21">
-    <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="777.826772" y="92.396516" transform="rotate(-0 777.826772 92.396516)">4 of 8</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: end; fill: #1f2328" x="585.354331" y="143.418732" transform="rotate(-0 585.354331 143.418732)">not stress</text>
    </g>
    <g id="text_22">
-    <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="777.826772" y="143.420138" transform="rotate(-0 777.826772 143.420138)">1 of 6</text>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="777.826772" y="92.396516" transform="rotate(-0 777.826772 92.396516)">4 of 8</text>
    </g>
    <g id="text_23">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="777.826772" y="143.420138" transform="rotate(-0 777.826772 143.420138)">1 of 6</text>
+   </g>
+   <g id="text_24">
     <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="840.188976" y="117.906921" transform="rotate(-0 840.188976 117.906921)">p = 0.24</text>
    </g>
    <g id="patch_29">
-    <path d="M 633.195991 167.682054 
-Q 619.905722 159.484088 606.615452 151.286122 
+    <path d="M 609.256436 166.79622 
+Q 607.338857 159.484511 605.421277 152.172802 
 " style="fill: none; stroke: #59636e; stroke-linecap: round"/>
    </g>
-   <g id="text_24">
-    <text style="font-style: italic; font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="598.110236" y="180.932932" transform="rotate(-0 598.110236 180.932932)">urea as N source</text>
-   </g>
    <g id="text_25">
-    <text style="font-weight: 700; font-size: 20px; font-family: 'Calibri'; text-anchor: start; fill: #0b2e4a" x="487.559055" y="223.292717" transform="rotate(-0 487.559055 223.292717)">Not shown.</text>
+    <text style="font-style: italic; font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="598.110236" y="180.932932" transform="rotate(-0 598.110236 180.932932)">urea</text>
    </g>
    <g id="text_26">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="590.225669" y="222.78881" transform="rotate(-0 590.225669 222.78881)">Rose without stress too,</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Calibri'; text-anchor: start; fill: #0b2e4a" x="487.559055" y="223.292717" transform="rotate(-0 487.559055 223.292717)">Not shown.</text>
    </g>
    <g id="text_27">
-    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="487.559055" y="245.465976" transform="rotate(-0 487.559055 245.465976)">and not in half the stresses.</text>
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="590.225669" y="222.78881" transform="rotate(-0 590.225669 222.78881)">Rose without stress too,</text>
    </g>
    <g id="text_28">
+    <text style="font-size: 18px; font-family: 'Calibri'; text-anchor: start; fill: #1f2328" x="487.559055" y="245.465976" transform="rotate(-0 487.559055 245.465976)">and not in half the stresses.</text>
+   </g>
+   <g id="text_29">
     <!-- $hli$ responds to many stresses, but it isn't a clean stress signal -->
     <g style="fill: #0b2e4a" transform="translate(150.423307 327.852283)">
      <text>
@@ -603,44 +652,43 @@ Q 619.905722 159.484088 606.615452 151.286122
      </text>
     </g>
    </g>
-   <g id="text_29">
-    <!-- $hli$ up -->
-    <g style="fill: #59636e" transform="translate(39.685039 365.242323)">
-     <text>
-      <tspan x="0" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">h</tspan>
-      <tspan x="7.712402" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">l</tspan>
-      <tspan x="11.154785" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">i</tspan>
-      <tspan x="14.597168" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="17.988281" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">u</tspan>
-      <tspan x="25.869141" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">p</tspan>
-     </text>
-    </g>
-   </g>
    <g id="text_30">
-    <!-- $hli$ down -->
-    <g style="fill: #59636e" transform="translate(127.559055 365.184901)">
+    <!-- $hli$ rose as a set -->
+    <g style="fill: #59636e" transform="translate(39.685039 365.184901)">
      <text>
       <tspan x="0" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">h</tspan>
       <tspan x="7.712402" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">l</tspan>
       <tspan x="11.154785" y="-0.796875" style="font-style: italic; font-size: 15px; font-family: 'Calibri'; fill: #59636e">i</tspan>
       <tspan x="14.597168" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
-      <tspan x="17.988281" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">d</tspan>
-      <tspan x="25.869141" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">o</tspan>
-      <tspan x="33.779297" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">w</tspan>
-      <tspan x="44.501953" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">n</tspan>
+      <tspan x="17.988281" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">r</tspan>
+      <tspan x="23.217773" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">o</tspan>
+      <tspan x="31.12793" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="36.994629" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">e</tspan>
+      <tspan x="44.458008" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="47.724121" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">a</tspan>
+      <tspan x="54.90918" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="60.775879" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="64.041992" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">a</tspan>
+      <tspan x="71.227051" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e"> </tspan>
+      <tspan x="74.618164" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">s</tspan>
+      <tspan x="80.484863" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">e</tspan>
+      <tspan x="87.948242" y="-0.796875" style="font-size: 15px; font-family: 'Calibri'; fill: #59636e">t</tspan>
      </text>
     </g>
    </g>
    <g id="text_31">
-    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="229.606299" y="365.181385" transform="rotate(-0 229.606299 365.181385)">not changed</text>
+    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="176.204363" y="365.184901" transform="rotate(-0 176.204363 365.184901)">fell</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="323.149606" y="365.184901" transform="rotate(-0 323.149606 365.184901)">one square = one experiment · 14 experiments in the 6 strains other than MED4</text>
+    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="237.534048" y="365.181385" transform="rotate(-0 237.534048 365.181385)">no more than other genes</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 15px; font-family: 'Calibri'; text-anchor: start; fill: #59636e" x="415.956568" y="365.184901" transform="rotate(-0 415.956568 365.184901)">·  one square = one experiment  ·  6 strains other than MED4</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pe85e59b61f">
+  <clipPath id="pb91b14f286">
    <rect x="0" y="0" width="907.086614" height="382.677165"/>
   </clipPath>
  </defs>
