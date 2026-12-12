@@ -130,7 +130,7 @@ NYH = row_y[-1] + 1
 # ---------------------------------------------------------------- layout (cm), sized for a slide with a title
 W, H = 32, 15.5
 MIN_PT = 12                               # every label except the strain names (10 pt)
-L, R, TOP, BOT = 0.3, 1.5, 4.3, 1.75       # margins
+L, R, TOP, BOT = 1.0, 1.5, 4.3, 1.75       # margins (L holds the y label)
 SX = (W - L - R) / NXW                    # cm per experiment
 RH = (H - TOP - BOT) / NYH                # cm per row
 X = lambda x: L + x * SX
@@ -192,6 +192,8 @@ for uid, d in cols.groupby("unit_id", sort=False):
                            fc=CLS_COL[cls], ec=CLS_EDGE[cls], ls="--" if cls == "unclear" else "-"))
     txt(x0 + SX * 0.35, Y(0) + 0.55, LABEL[uid].replace("\n", " "), size=12, rotation=45,
         rotation_mode="anchor", ha="left", va="bottom", color=MUTED if fade else INK)
+# left: what the rows are
+txt(L / 2, (Y(0) + Y(NYH)) / 2, "$hli$ genes", size=16, rotation=90, ha="center", va="center", color=INK)
 # bottom: strain under each experiment
 yb = Y(NYH) - 0.15
 for r in units.itertuples():
