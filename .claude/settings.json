@@ -17,6 +17,7 @@
       "mcp__multiomics-kg__gene_ontology_terms",
       "mcp__multiomics-kg__gene_overview",
       "mcp__multiomics-kg__gene_response_profile",
+      "mcp__multiomics-kg__gene_set_enrichment",
       "mcp__multiomics-kg__genes_by_boolean_metric",
       "mcp__multiomics-kg__genes_by_categorical_metric",
       "mcp__multiomics-kg__genes_by_function",

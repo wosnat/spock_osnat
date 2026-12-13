@@ -32,8 +32,10 @@ threshold, for a plan they had not been shown.)*
    published claim); and the **mode** (below), asked in plain words: *"Do you
    want an overview of what the KG holds on this, or a test of a specific
    expectation — where we first check the method on cases with a known answer,
-   then look at yours?"* One question per message; the folder name is
-   proposed as a default ("I'll call it `<slug>`; change it?"), not asked. If
+   then look at yours?"* One question per message: the first message asks only
+   the mode, and what the result is for waits for a later message. The folder
+   name is proposed as a default ("I'll call it `<slug>`; change it?"), not
+   asked. If
    the question has several
    parts that each need their own answer, or many stresses, strains and
    papers to sort before anything can be scored, propose splitting it into

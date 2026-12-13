@@ -11,6 +11,17 @@ explorer pin lives in `pyproject.toml` and the KG version comes from
 
 ## [Unreleased]
 
+## [0.2.0-alpha.3] — 2026-12-13
+
+Harvested from the first workshop and from analyses run since 0.2.0-alpha.2.
+The Plan phase is now a five-step conversation, `paper.md` is written for its
+reader, and DE tables are checked before their values are read.
+
+**Ships with explorer `v0.1.0-alpha.7` and needs KG `0.1.0-alpha.10` or later**
+(preflight checks both). Run `uv sync` after pulling. Re-running older analysis
+scripts can give different results without an error: read the upgrade notes at the
+end of this section first. Analyses already under way keep their layout.
+
 ### Added — database and tool citations
 
 - `scripts/build_references.py --source <id>` (repeatable) cites the databases
@@ -24,7 +35,7 @@ explorer pin lives in `pyproject.toml` and the KG version comes from
 
 ### Changed — Plan checks, write-up step, release checks
 
-From the hli non-MED4 release test run (open issues S1–S6, R1).
+From the hli non-MED4 release test run.
 
 - **Plan step 2** lists what the KG attaches to each experiment
   (`list_derived_metrics(experiment_ids=…)`) and, for experiments that change
@@ -260,7 +271,24 @@ analysis milestone. The KG now reviews every DE table, and the explorer's new
 - **`tests/`** for the template's scripts; a bare `uv run pytest` runs them
   (`testpaths`), and each analysis's tests run by path.
 
-### Upgrade notes — explorer main and the KG after alpha.9
+### Fixed — preflight's update check
+
+- **Preflight's "a newer version exists" check now orders pre-releases
+  correctly.** It used `sort -V`, which ranks `1.0.0` below `1.0.0-rc.1`. Once a
+  final release followed a pre-release of the same number, everyone on the final
+  release would have been told the pre-release was newer. It now compares with
+  Python's `packaging` (now a direct dependency) and skips tags it can't parse.
+  No current version is affected, since every tag so far is an alpha.
+
+### Added — updating a fork
+
+- **README, "Updating your fork to a new Spock version":** step by step, with a FAQ and what
+  to do about conflicts.
+- The update command is now `git pull --no-rebase upstream main`. Without the
+  flag, recent git refuses to pull into a fork that has its own commits.
+- `gene_set_enrichment` is on the allow-list.
+
+### Upgrade notes — explorer alpha.7 and KG alpha.10
 
 Re-running four analyses (85 scripts) on the new stack: nothing fails, and no
 explorer API change broke a script. Things that change without an error:

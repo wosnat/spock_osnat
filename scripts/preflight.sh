@@ -52,13 +52,28 @@ if git remote 2>/dev/null | grep -qx upstream; then REMOTE=upstream
 elif git remote 2>/dev/null | grep -qx origin; then REMOTE=origin; fi
 if [[ -n "$REMOTE" ]]; then
   git fetch --tags --quiet "$REMOTE" 2>/dev/null || true
-  LATEST="$(git tag -l 'v*' | sed 's/^v//' | sort -V | tail -1)"
-  if [[ -n "$LATEST" && "$LATEST" != "$LOCAL_VER" ]]; then
-    NEWEST="$(printf '%s\n%s\n' "$LOCAL_VER" "$LATEST" | sort -V | tail -1)"
-    if [[ "$NEWEST" == "$LATEST" ]]; then
-      yellow "⚠ template v${LOCAL_VER} — latest is v${LATEST}"
-      yellow "   update:  git pull upstream main && uv sync   (changes: CHANGELOG.md)"
-    fi
+  # Semver-aware compare: `sort -V` ranks 1.0.0 BELOW 1.0.0-rc.1, which would tell
+  # everyone on a final release that its own pre-release is newer. packaging reads
+  # 1.0.0-rc.1 as 1.0.0rc1 < 1.0.0. Prints the newest tag only if it is newer than
+  # VERSION; unparseable tags are skipped.
+  LATEST="$(git tag -l 'v*' | uv run --quiet python -c '
+import sys
+from packaging.version import InvalidVersion, Version
+def v(s):
+    try:
+        return Version(s.strip().lstrip("v"))
+    except InvalidVersion:
+        return None
+tags = [(v(t), t.strip().lstrip("v")) for t in sys.stdin if v(t)]
+local = v(sys.argv[1])
+if tags:
+    newest = max(tags)
+    if local is None or newest[0] > local:
+        print(newest[1])
+' "$LOCAL_VER" 2>/dev/null)"
+  if [[ -n "$LATEST" ]]; then
+    yellow "⚠ template v${LOCAL_VER} — latest is v${LATEST}"
+    yellow "   update:  git pull --no-rebase upstream main && uv sync   (how: README, \"Updating your fork\")"
   fi
 fi
 
@@ -248,7 +263,7 @@ version_compat_failed = any(
 )
 if version_compat_failed:
     red(f"✗ Version mismatch: {report.get('summary')}")
-    yellow("   Either upgrade the explorer (git pull upstream main && uv sync)")
+    yellow("   Either upgrade the explorer (git pull --no-rebase upstream main && uv sync)")
     yellow("   or use a KG release whose mcp_min_version your explorer satisfies.")
     sys.exit(4)
 

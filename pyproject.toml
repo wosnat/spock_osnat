@@ -1,9 +1,9 @@
 [project]
 name = "spock"
 # Canonical version lives in the top-level VERSION file (read by preflight + the
-# usage hook). This mirror is the PEP 440 form of VERSION (0.2.0-alpha.2 → 0.2.0a2);
+# usage hook). This mirror is the PEP 440 form of VERSION (0.2.0-alpha.3 → 0.2.0a3);
 # keep it in sync on release.
-version = "0.2.0a2"
+version = "0.2.0a3"
 description = "Alpha tester template: research skills + MCP wiring for the multiomics KG. Clone, point at the lab KG, run analyses in Claude Code."
 requires-python = ">=3.11"
 dependencies = [
@@ -26,6 +26,7 @@ dependencies = [
     "adjusttext>=1.1",
     "biopython>=1.83,<1.87",  # 1.87+ has no Intel-Mac wheels
     "pytest>=8",
+    "packaging>=23",
 ]
 
 # The explorer is pulled from git — no sibling clone needed. A release pins a

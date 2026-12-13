@@ -179,24 +179,119 @@ What you get back at each step:
 
 ---
 
-## Keeping up to date
+## Updating your fork to a new Spock version
+
+Preflight tells you when a newer version is out (if `upstream` is set, step 2). Updating merges it into your
+fork: your analyses, usage logs and `.env` stay as they are, and you get the new
+skills, scripts and explorer version. Run these in a terminal (Git Bash on
+Windows), from your fork's folder.
+
+**1. Read what changed.** The top section of the
+[changelog](https://github.com/TheSherLab/spock/blob/main/CHANGELOG.md) says which
+explorer and KG versions the release needs. Its upgrade notes say what could
+change the results of scripts you already have. If you are in the middle of an
+analysis, finish the current milestone first.
+
+**2. Check that your fork knows where Spock is.** Your fork needs a link to the
+original Spock repo, called `upstream`. It is set once per computer, and easy to
+have missed during setup:
 
 ```bash
-git pull upstream main && uv sync     # preflight warns you when you're behind
+git remote -v
 ```
 
-The pull brings new skills and a possibly-updated explorer version; `uv sync`
-installs it. Preflight verifies the two match.
+| What you see | What to do |
+|---|---|
+| `upstream` lines with `TheSherLab/spock` | Nothing, go to step 3 |
+| No `upstream` lines | `git remote add upstream https://github.com/TheSherLab/spock.git` |
+| `upstream` lines with another address, such as the old `multiomics_research_template` | `git remote set-url upstream https://github.com/TheSherLab/spock.git` |
 
-**If the pull stops with a conflict in `pyproject.toml` / `uv.lock`** (it will if
-you added a package yourself, e.g. with `uv add`): in `pyproject.toml`, keep
-**both** lists of dependencies (delete only the `<<<<<<<`, `=======` and
-`>>>>>>>` marker lines), then regenerate the lock file instead of merging it:
+**3. Commit your own work**, so the update can't mix with it:
 
 ```bash
-git checkout --theirs uv.lock && uv lock && uv sync
-git add pyproject.toml uv.lock && git commit --no-edit
+git status             # shows anything not committed yet
+git add analyses usage && git commit -m "Save work before updating Spock"
 ```
+
+If `git status` lists files outside those two folders, commit those too.
+
+**4. Get the new version.** Close your Claude chats first; on Windows a running
+KG server can block the install.
+
+```bash
+git pull --no-rebase --no-edit upstream main
+uv sync
+```
+
+If the pull reports a **conflict**, see below before running `uv sync`.
+
+**5. Check it, then save it to GitHub:**
+
+```bash
+./scripts/preflight.sh     # should end in PREFLIGHT GREEN, with the new template version
+git push
+```
+
+If preflight can't reach the KG, ask the lab operator whether its address has
+changed, and update `NEO4J_URI` in your `.env`.
+
+**6. Reload VS Code** (Ctrl/Cmd+Shift+P → *Developer: Reload Window*) and start a new
+Claude chat, so it loads the new skills and KG tools.
+
+### If the pull reports a conflict
+
+This happens when you and the new version changed the same lines. Nothing is
+lost, and `git merge --abort` takes you back to where you were before the pull.
+
+- **`pyproject.toml` / `uv.lock`** (likely if you added a package, e.g. with
+  `uv add`): in `pyproject.toml`, keep **both** lists of dependencies, but only the
+  new version's `multiomics-explorer` line under `[tool.uv.sources]`. Delete the
+  `<<<<<<<`, `=======` and `>>>>>>>` marker lines. Then rebuild the lock file
+  instead of merging it:
+
+  ```bash
+  git checkout upstream/main -- uv.lock && uv lock
+  git add pyproject.toml uv.lock
+  ```
+
+- **Skills, scripts or other Spock files you haven't changed on purpose:** take
+  the new version. This discards your edits to that file:
+
+  ```bash
+  git checkout upstream/main -- path/to/file
+  ```
+
+- **Files you did change on purpose:** open the file in VS Code and choose what to
+  keep, or ask Claude to merge the two versions and explain the choices. Then
+  `git add` the file.
+
+When `git status` shows no more conflicts, finish with `git commit --no-edit` and
+`uv sync`, then go on from step 5.
+
+### Update FAQ
+
+**"fatal: 'upstream' does not appear to be a git repository".** The link to Spock
+was never set on this computer. Do step 2, then repeat the pull.
+
+**Preflight never told me there was a new version.** Without `upstream`, preflight
+can only look at your own fork, which doesn't get Spock's new versions by itself.
+Do step 2 and run preflight again.
+
+**"fatal: Need to specify how to reconcile divergent branches".** The pull was run
+without `--no-rebase`. Use the command in step 4.
+
+**`git remote -v` shows `TheSherLab/spock` as `origin`.** You cloned Spock itself, not
+a fork, so you can update but can't push your work. Fork Spock on GitHub, then:
+
+```bash
+git remote set-url origin <your-fork-url>
+git remote add upstream https://github.com/TheSherLab/spock.git   # if you have no upstream yet
+git push -u origin main
+```
+
+**"fatal: refusing to merge unrelated histories".** Your copy was started from a ZIP
+download, not a fork, so git can't update it. Make a fork, clone it, and copy your
+`analyses/` and `usage/` folders and your `.env` into it.
 
 ---
 
