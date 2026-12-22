@@ -1086,7 +1086,9 @@ def figure2_safeguards():
     assert RUN_X[-1] + BW <= W - 12
 
     # panel B layout first, so the canvas height is known
-    by = 384
+    WY, WH = 360, 50                    # write-up row (phase 3), under the lanes
+    LEG_Y = WY + WH + 42                # the "on the record" legend line
+    by = LEG_Y + 20
     bx, shw, RH = 40, 600, 25         # sheet x, width, row height
     bh = 34 + len(FRAMING) * RH + 10
     s = SVG(W, round(by + bh + 12))
@@ -1189,7 +1191,7 @@ def figure2_safeguards():
     for x, (t, step) in zip(RUN_X, [
             ("Check the computation", "Coding AI runs it, returns files"),
             ("Claims match evidence", "Main AI reads files, judges"),
-            ("Separate the roles", "Fresh AI re-checks claims")]):
+            ("Separate the roles", "Fresh AIs re-check claims and the paper")]):
         ai_box(x, t, step)
     s.arrow([(RUN_X[0] + BW, ym), (RUN_X[1] - 1, ym)])
     r_box(RUN_X[0], 76, BW, 46, ["Agree what this", "stage does"])
@@ -1214,8 +1216,50 @@ def figure2_safeguards():
           f'stroke-dasharray="2 3"/>')
     label(W - 20, yr + 17, "results contradict the plan → plan reopened, change recorded",
           anchor="end", fill=INK)
-    ring(PLAN_X[0] + 6, 364)
-    s.text(PLAN_X[0] + 18, 368.5, "every approval is saved: everything is on the record",
+    # ================= phase 3: write-up (after the evaluation), one row under the lanes
+    wy = WY + WH / 2
+    HW_, B0, B1, G = 140, 150, 200, 16    # header, rewrite box, check boxes, gap
+    s.rect(PLAN_X[0], WY, HW_, WH, stroke="none", fill=tint(INK2, 0.15), rx=6)
+    s.text(PLAN_X[0] + HW_ / 2, wy - 3, "3 · Write up", size=14, weight="bold", anchor="middle")
+    s.text(PLAN_X[0] + HW_ / 2, wy + 14, "after the evaluation", size=13, fill=INK2, anchor="middle",
+           style="italic")
+
+    def w_box(x, w, lines, title=None):   # an AI step in the write-up row
+        if title:
+            cd = card(title)
+            card_box(x, WY, w, WH, cd["color"])
+            s.add(f'<g transform="translate({x + 10},{wy - 12})">')
+            icon_cards(s, cd["icon"], 0, 0, cd["color"])
+            s.add("</g>")
+            tx = x + 42 + (w - 50) / 2
+        else:
+            s.rect(x, WY, w, WH, stroke=INK2, fill="#fff", rx=8)
+            tx = x + w / 2
+        assert all(len(ln) * 13 * 0.48 <= (w - 50 if title else w - 12) for ln in lines), lines
+        for i, ln in enumerate(lines):
+            s.text(tx, wy - 3 + i * 16, ln, size=13, anchor="middle")
+
+    x0 = PLAN_X[0] + HW_ + G
+    xs = [x0, x0 + B0 + G, x0 + B0 + B1 + 2 * G]
+    w_box(xs[0], B0, ["Main AI rewrites", "a paper section"])
+    w_box(xs[1], B1, ["Fresh AI reads it cold,", "as the paper's reader"], "Separate the roles")
+    w_box(xs[2], B1, ["Number or claim changed:", "a fresh AI re-checks it"],
+          "Separate the roles")
+    s.arrow([(PLAN_X[0] + HW_, wy), (xs[0] - 1, wy)])
+    s.arrow([(xs[0] + B0, wy), (xs[1] - 1, wy)])
+    s.arrow([(xs[1] + B1, wy), (xs[2] - 1, wy)])
+    wa = xs[2] + B1 + G + 40
+    diamond(wa, wy)
+    s.arrow([(xs[2] + B1, wy), (wa - 41, wy)])
+    s.arrow([(wa + 40, wy), (W - 13, wy)], INK, sw=2)
+    ring(wa + 40 + 8, wy + 13)
+    s.arrow([(wa, wy + 26), (wa, WY + WH + 10), (xs[0] + B0 / 2, WY + WH + 10), (xs[0] + B0 / 2, WY + WH + 1)],
+            dash="5 3")
+    label((wa + xs[0] + B0 / 2) / 2, WY + WH + 24, "revise", anchor="middle")
+    assert wa + 40 + 20 <= W - 12
+
+    ring(PLAN_X[0] + 6, LEG_Y)
+    s.text(PLAN_X[0] + 18, LEG_Y + 4.5, "every approval is saved: everything is on the record",
            size=13, fill=INK2)
 
     # ================= panel B: the plan as a locked sheet (what "Pre-register the test" fixes)

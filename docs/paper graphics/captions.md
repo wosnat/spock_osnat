@@ -1,6 +1,6 @@
 # Spock paper graphics — draft captions
 
-Figures are sized for A4 text width: 170 mm wide, ~94–123 mm tall,
+Figures are sized for A4 text width: 170 mm wide, ~71–138 mm tall,
 with text ≥ 6.5 pt at that size.
 
 Regenerate: `uv run python "docs/paper graphics/make_figures.py"` then
@@ -85,9 +85,16 @@ conclusions; the method is tested on toy data and against an answer built anothe
 someone other than the coding AI (*Check the computation*). The main AI reads the files and judges what they show, numbers
 before interpretation (*Claims match evidence*). The researcher and the AI explore the results
 together; a pattern nobody planned for is tested only through a prediction recorded first.
-Before the stage is presented for approval, the method and statistics code is reviewed and a fresh AI re-checks the claims against the files (*Separate the roles*); the researcher then approves, or asks for a revision
-or a redo. If the results contradict the frozen plan, the plan is reopened and the change
-recorded, never made silently. Every approval is saved and never overwritten (rings).
+Before the stage is presented for approval, the method and statistics code is reviewed, a fresh AI
+re-checks the claims against the files, and another fresh AI reads each new section of the paper
+as its reader would (*Separate the roles*); the researcher then approves, or asks for a revision
+or a redo. Once the core result is approved, each further exploration gets its own check, over
+its own claims only, and its own approval. If the results contradict the frozen plan, the plan is
+reopened and the change recorded, never made silently. After the evaluation has approved the
+conclusions, the paper is polished in a write-up phase (3): each rewritten section is read cold
+by a fresh AI before the researcher sees it, and a rewrite that changes a number or a claim is
+re-checked by a fresh AI; the researcher then approves the paper. Every approval is saved and
+never overwritten (rings).
 **(B)** What the plan fixes before the result is seen, drawn as the frozen plan: the seven
 parts of a framing, each with a few words quoted from the skill (`references/plan-phase.md`),
 and the run order the skill prescribes. Positive controls show the data
