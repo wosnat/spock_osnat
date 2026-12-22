@@ -268,7 +268,7 @@ CARDS = [
          quote="Without both kinds [positive and negative controls], a true null and a blind method "
                "look the same.",
          source="skills/research-methodology/references/plan-phase.md",
-         how="Controls and decision rule fixed before the answer is seen (Fig. 2B).",
+         how="Controls and decision rule fixed before the answer is seen (Fig. 4B).",
          icon="clipboard_lock", color=SLATE),
     dict(stage="Run", title="Check the computation",
          danger="silent errors",
