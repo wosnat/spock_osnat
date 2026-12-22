@@ -6,7 +6,7 @@
 <circle cx="150" cy="132" r="70" fill="#e5effa" stroke="#2a78d6" stroke-width="2"/>
 <text x="150" y="230" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="middle">Knowledge graph</text>
 <text x="150" y="250" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">published results of 60 papers</text>
-<text x="150" y="270" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">340 experiments · 123 organisms</text>
+<text x="150" y="270" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">340 experiments · 128 organisms</text>
 <text x="150" y="288" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">330,531 genes</text>
 <text x="150" y="308" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">Figure 2</text>
 <path d="M120,116 L172,102" stroke="#2a78d6" stroke-width="2.2"/>

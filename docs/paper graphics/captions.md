@@ -19,8 +19,8 @@ Figure 4 process, Supplementary Figure S1 agents. File names keep their drafting
 ## Figure 1 — figOV_overview (Spock at a glance)
 
 **Spock: an AI research assistant grounded in a knowledge graph.** Spock has three parts. The
-knowledge graph (blue) holds the published results of 60 papers (340 experiments, 123
-organisms, 330,531 genes; KG release 0.1.0-alpha.9) and is the AI's only data source. The AI
+knowledge graph (blue) holds the published results of 60 papers (340 experiments, 128
+organisms, 330,531 genes; KG release 0.1.0-alpha.10) and is the AI's only data source. The AI
 agent works under a research protocol (violet): rules learned from past failures and a plan it
 must follow. The researcher (orange) asks the question, explores the results with the AI and
 decides what they mean. The agent writes every step to files (the record), which the

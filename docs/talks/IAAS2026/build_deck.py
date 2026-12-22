@@ -247,16 +247,13 @@ CM = Inches  # alias for readability
 
 
 def overview_image():
-    """figOV_overview with its stale KG numbers and 'Figure N' pointers replaced (pixel boxes on 2400x1000)."""
-    from PIL import Image, ImageDraw, ImageFont
+    """figOV_overview with its paper 'Figure N' pointers blanked (pixel boxes on 2400x1000).
+    Its KG counts come from the paper figure (KG 0.1.0-alpha.10), so they are not redrawn."""
+    from PIL import Image, ImageDraw
     im = Image.open(FIGS["overview"]).convert("RGB")
     d = ImageDraw.Draw(im)
-    for bx in ((90, 640, 660, 785), (1030, 668, 1250, 714), (1990, 642, 2160, 690)):
+    for bx in ((250, 735, 500, 785), (1030, 668, 1250, 714), (1990, 642, 2160, 690)):
         d.rectangle(bx, fill="white")
-    f = ImageFont.truetype("C:/Windows/Fonts/arial.ttf", 32)
-    for txt, y in ((f"{N['kg_experiments']} experiments · {N['kg_organisms']} organisms", 664),
-                   (f"{N['kg_genes']} genes", 709)):
-        d.text((375, y), txt, fill=(89, 89, 89), font=f, anchor="mm")
     return im
 
 

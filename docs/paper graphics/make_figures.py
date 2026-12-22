@@ -2182,8 +2182,8 @@ def figure_kg():
 
 # ---------------------------------------------------------------- Overview figure
 # Spock's parts and how they fit (draft "Spock as a concept"). One red "against:" line per
-# part names the bias it answers. KG counts from release 0.1.0-alpha.9 (kg_release_info).
-KG_RELEASE = "0.1.0-alpha.9"
+# part names the bias it answers. KG counts from release 0.1.0-alpha.10 (kg_release_info, built 2026-12-09).
+KG_RELEASE = "0.1.0-alpha.10"
 
 
 def figure_overview_detailed():
@@ -2248,7 +2248,7 @@ def figure_overview_detailed():
               f'stroke="{BLUE}" stroke-width="2.2"/>')
     for nx, ny in nodes:
         s.add(f'<circle cx="{nx}" cy="{ny}" r="8" fill="{BLUE}"/>')
-    stack(130, 64, ["123 organisms · 330,531 genes", "340 experiments · 60 papers"], BLUE, KG_C)
+    stack(130, 64, ["128 organisms · 330,531 genes", "340 experiments · 60 papers"], BLUE, KG_C)
     stack(150, 360, ["published tables, not narratives", "grows with a lab’s own data"], BLUE)
 
     # the AI agent and its research protocol (the harness)
@@ -2332,7 +2332,7 @@ def figure_overview():
     label((MID_C[0] + MID_C[2] + RES_C[0] - RES_C[2]) / 2, Y - 10, "dialog", ORANGE_TXT)
 
     part(KG_C, BLUE, "Knowledge graph", "published results of 60 papers", "Figure 2",
-         extra=["340 experiments · 123 organisms", "330,531 genes"])
+         extra=["340 experiments · 128 organisms", "330,531 genes"])
     x, y = KG_C[0], KG_C[1]
     nodes = [(x - 30, y - 16), (x + 22, y - 30), (x + 34, y + 16), (x - 18, y + 28), (x + 2, y - 2)]
     for a, b in ((0, 1), (1, 2), (2, 3), (3, 0), (0, 4), (4, 2), (1, 4)):
