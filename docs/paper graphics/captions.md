@@ -42,6 +42,27 @@ log2 fold change, adjusted p-value and rank, and the table they came from. Tags 
 walk uses. The figure is
 illustrative: no result is claimed, and the values shown are invented.
 
+## Figure 2, alternative — figKG_questions_map (the map, then one walk per question)
+
+*Draft, side by side with figKG_questions until one is chosen.*
+
+**How the knowledge graph counters bias.** (A) The knowledge graph (KG) as a map: the kinds of
+things it holds (papers, experiments, genes, functions, ortholog groups) and the named links
+between them, drawn from the published result tables of many studies. Stacked boxes: many of
+each. Dashed frames: each organism's experiments and genes; papers, functions and ortholog groups
+are shared across organisms. (B) Five questions, each answered by one walk on the map (blue);
+the rest of the map is faded, and the cards shorten the link names. Each card gives the question,
+the kind of answer the walk returns, and (red) the bias the answer guards against. Card 1 uses
+negative controls: experiments on the same organism under other treatments; genes that also
+respond there belong to a general stress response, not to the treatment studied. Card 5 shows
+what a link carries, with real values from the KG: the high-light-inducible gene *hli* of
+*Prochlorococcus* MED4 under nitrogen starvation (Weissberg et al. 2025), log2 fold change 7.7,
+adjusted p-value 6 × 10⁻²⁷, rank 2 of 1,849 genes in the paper's own table. (C) Both sides of a coculture: one study measures both organisms' genes in the
+same samples (one paper, one experiment per organism). The two organisms' genes (green, brown)
+are unrelated; they meet at a molecule that one organism's genes make and the other's move
+(molecules are a further kind of thing in the KG, shown only here). Apart from card 5, the
+figure is illustrative: no result is claimed, and the values shown are invented.
+
 ## Figure 3 — fig1_concepts_cards (six safeguard cards)
 
 **How Spock guards AI-assisted research against hallucination and bias.** Six safeguards, labelled by the part of the research process where each mainly acts (plan or

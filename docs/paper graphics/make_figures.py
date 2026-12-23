@@ -3,7 +3,8 @@
 Sized for HALF AN A4 PAGE: canvas 960 units wide, printed at 170 mm text width
 (1 unit ~ 0.177 mm). Font floor 13 units (~6.5 pt); body 14-16 (~7-8 pt).
 
-Paper order: Fig 1 figOV_overview, Fig 2 figKG_questions, Fig 3 fig1_concepts_cards (six safeguard
+Paper order: Fig 1 figOV_overview, Fig 2 figKG_questions (alternative under review:
+figKG_questions_map, the KG map + one lit walk per question), Fig 3 fig1_concepts_cards (six safeguard
 cards), Fig 4 fig4_process (the five phases, safeguards as icons; B = the frozen plan, C = the loop in
 every phase), Fig 4 alternative fig4alt_process_lanes (researcher / AI / fresh-AI lanes; same B),
 Fig S1 figS1_agents (which AI may do what). Older file names keep their drafting numbers;
@@ -2229,6 +2230,388 @@ def figure_kg():
     s.save("figKG_questions.svg")
 
 
+# ---------------------------------------------------------------- KG figure, map version
+# Alternative to figKG_questions (side by side until one is chosen). Panel A draws the KG once
+# (node types + named links, simplified from kg_schema; same map as the IAAS 2026 talk's
+# kg_graph_* builds); panel B: five cards, each lighting ONE walk on a small copy of that map
+# (card 1 = negative controls); panel C: the two-organism walk of one coculture study (both
+# organisms measured in the same samples), drawn on its own layout. Generic and illustrative
+# (invented values, plain words, no species or gene names).
+# node: (cx, cy, w, card label, map label); card drawing frame is KGM_W x KGM_H units
+KGM_W, KGM_H = 272, 170
+KGM_NODES = {
+    "paper": (30, 20, 56, "paper", "paper"),
+    "func":  (110, 20, 70, "function", "function, pathway"),
+    "og":    (210, 20, 104, "ortholog group", "ortholog group"),
+    "exp":   (40, 92, 80, "experiment", "experiment"),
+    "gene":  (146, 92, 48, "gene", "gene"),
+    "gene2": (236, 92, 48, "gene", "gene"),
+    "exp2":  (232, 144, 80, "experiment", "experiment"),
+}
+KGM_STACKED = {"paper", "exp", "gene", "exp2", "gene2"}   # there are many of these
+# edge: (a, b, card label, map label, label pos 0-1, label dx, label dy, anchor); map labels
+# take their own (dx, dy, anchor) from KGM_FULL_AT when given
+KGM_EDGES = {
+    "has_exp":  ("paper", "exp", "has", "has experiment", 0.5, -5, 4, "end"),
+    "changes":  ("exp", "gene", "changes", "changes expression of", 0.5, 0, 22, "middle"),
+    "discuss":  ("paper", "gene", "discusses", "discusses", 0.45, 6, -4, "start"),
+    "func":     ("gene", "func", "has", "has function", 0.5, 5, 4, "start"),
+    "og1":      ("gene", "og", "ortholog", "in ortholog group", 0.5, 6, 6, "start"),
+    "og2":      ("gene2", "og", "", "", 0.5, 0, 0, "middle"),
+    "changes2": ("exp2", "gene2", "changes", "changes expression of", 0.5, -6, 2, "end"),
+}
+# Panel A has its own aligned grid (the cards keep the compact layout above): columns
+# paper/experiment | function/gene | ortholog group/gene/experiment of organism 2; node centres
+# and link-name positions in units from the map's top-left.
+KGM_MAP_AT = {"paper": (70, 20), "func": (240, 20), "og": (400, 20),
+              "exp": (70, 108), "gene": (240, 108), "gene2": (400, 108),
+              "exp2": (570, 108)}
+KGM_FULL_AT = {   # link name: (x, y, anchor); diagonal names sit on their line
+    "has_exp": (64, 68, "end"),
+    "discuss": (157, 68, "middle"),
+    "func": (234, 50, "end"),
+    "og1": (320, 68, "middle"),
+    "changes": (168, 135, "middle"),
+    "changes2": (485, 135, "middle"),
+}
+KGM_CARDS = [
+    dict(tag="with controls", title="Specific to this treatment?",
+         q="Do these genes respond to this treatment only, or to any stress?",
+         a="Only here, or also under other treatments (negative controls): "
+           "a general stress response.",
+         against="a stress response read as specific",
+         nodes={"paper", "exp", "gene"}, edges={"has_exp", "changes"},
+         notes=[("exp", -40, 40, "this treatment"), ("exp", -40, 57, "controls: other treatments")]),
+    dict(tag="across organisms", title="In other organisms too?",
+         q="Do related organisms switch on the same (ortholog) genes?",
+         a="The same response across organisms, or one organism’s quirk.",
+         against="one organism standing for all",
+         nodes={"gene", "og", "gene2", "exp2"}, edges={"og1", "og2", "changes2"}),
+    dict(tag="beyond the paper", title="What was overlooked?",
+         q="Which genes react strongly, but no paper mentions them?",
+         a="Genes the data flag but no paper discusses: new candidates.",
+         against="the paper’s narrative",
+         nodes={"paper", "exp", "gene"}, edges={"discuss", "has_exp", "changes"},
+         dashed={"discuss"}),
+    dict(tag="by function", title="What do they do?",
+         q="Which kinds of genes react: uptake, nutrient use…?",
+         a="The response summed up by function, e.g. mostly uptake.",
+         against="a story built from hand-picked genes",
+         nodes={"exp", "gene", "func"}, edges={"changes", "func"}),
+    dict(tag="traced to source", title="Is every number grounded?",
+         q="How big is the change, how sure is it, and which table says so?",
+         a="Any claim traces back to a published table.",
+         against="claims without numbers",
+         nodes={"paper", "exp", "gene"}, edges={"has_exp", "changes"},
+         callout=["hli, nitrogen starvation", "log2FC 7.7 · padj 6×10⁻²⁷",
+                  "rank 2 of 1,849 · paper’s own table"]),
+]
+# Panel C: both organisms of one coculture, read from the same samples (one paper, one
+# experiment per organism; e.g. a meta-transcriptome). Their genes meet at a molecule that one
+# organism's genes make and the other's move. Not an ortholog walk: the genes are unrelated.
+KGM_PAIR = dict(
+    tag="both organisms, one study", title="Who gives, who takes?",
+    q="Same samples, two organisms: does one switch on genes that make a molecule, "
+      "the other genes that take it up?",
+    a="Both sides of an exchange, from one study and one set of samples.",
+    against="one side of the exchange read as the whole")
+DIM_LINE, DIM_TXT = "#dddcd6", "#9e9d97"
+
+
+def kg_map(s, ox, oy, kx=1.0, ky=1.0, kw=1.0, lit_nodes=None, lit_edges=None, full=False,
+           dashed=(), hide=(), organisms=None, zones=True):
+    """Draw the KG map at (ox, oy). lit_* None = the plain map (everything normal);
+    otherwise lit nodes/edges are KG blue, the rest faded. full = map labels (panel A)."""
+    plain = lit_nodes is None
+    organisms = organisms or {}
+    NH = 22
+
+    def pos(n):
+        cx, cy, w, lab, flab = KGM_NODES[n]
+        text = flab if full else lab
+        w = max(w * kw, len(text) * (14 if full else 13) * 0.53 + 18)
+        if full:
+            mx_, my_ = KGM_MAP_AT[n]
+            return ox + mx_, oy + my_, w
+        return ox + cx * kx, oy + cy * ky, w
+
+    def border(n, tx, ty):
+        cx, cy, w = pos(n)
+        dx, dy = tx - cx, ty - cy
+        sx = (w / 2 + 2) / abs(dx) if dx else 1e9
+        sy = (NH / 2 + 2) / abs(dy) if dy else 1e9
+        k = min(sx, sy)
+        return cx + dx * k, cy + dy * k
+
+    if zones:   # each organism's experiments and genes; paper, function, ortholog group are shared
+        for nodes, zl, side in ((("exp", "gene"), "organism 1", "start"),
+                                (("gene2", "exp2"), "organism 2", "end")):
+            vis = [n for n in nodes if n not in hide]
+            if not vis:
+                continue
+            xs = [(pos(n)[0] - pos(n)[2] / 2, pos(n)[0] + pos(n)[2] / 2 + 6) for n in vis]
+            ys = [pos(n)[1] for n in vis]
+            pad = 10 if full else 5          # cards: tight, so the two frames don't touch
+            zx0, zx1 = min(a for a, _ in xs) - pad, max(b for _, b in xs) + pad - 2
+            zy0 = min(ys) - NH / 2 - (16 if full else 12)
+            zy1 = max(ys) + NH / 2 + (26 if full else 8)
+            if full and zl == "organism 2":   # room for its name, right of the link name
+                zx1 = max(zx1, 485 + ox + len("changes expression of") * 13 * 0.25
+                          + len("organism 2") * 13 * 0.5 + 30)
+            if not full and "exp" in vis:     # keep the 'changes' link name inside
+                zy1 = max(zy1, pos("exp")[1] + 30)
+            s.rect(zx0, zy0, zx1 - zx0, zy1 - zy0, stroke=LINE if full else DIM_LINE, fill="none",
+                   rx=10, sw=1.2, dash="5 4")
+            if full:
+                s.text(zx0 + 10 if side == "start" else zx1 - 10, zy1 - 8, zl, size=13,
+                       fill=INK2, anchor=side, style="italic")
+
+    labels = []
+    for key, (a, b, lab, flab, t, ldx, ldy, anchor) in KGM_EDGES.items():
+        if a in hide or b in hide:
+            continue
+        on = plain or key in lit_edges
+        (ax_, ay_, _), (bx_, by_, _) = pos(a), pos(b)
+        p0, p1 = border(a, bx_, by_), border(b, ax_, ay_)
+        col = (LINE if plain else BLUE) if on else DIM_LINE
+        sw = 1.6 if plain else (2.6 if on else 1.3)
+        dash = "5 3" if key in dashed else None
+        s.colors.add(col)
+        s.arrow([p0, p1], col, sw=sw, dash=dash)
+        text = flab if full else lab
+        if text and (on or full):
+            lx = p0[0] + (p1[0] - p0[0]) * t + ldx
+            ly = p0[1] + (p1[1] - p0[1]) * t + ldy
+            if full:
+                lx, ly, anchor = KGM_FULL_AT[key]
+                lx, ly = ox + lx, oy + ly
+            labels.append((lx, ly, text, anchor, BLUE if on else DIM_TXT))
+    for lx, ly, text, anchor, c in labels:           # link names on white chips, above lines
+        tw = len(text) * 13 * 0.46 + 6
+        x0_ = lx - tw / 2 if anchor == "middle" else (lx - 3 if anchor == "start" else lx - tw + 3)
+        s.rect(x0_, ly - 11, tw, 15, stroke="none", fill=BG, rx=3)
+        s.text(lx, ly, text, size=13, fill=c, anchor=anchor, style="italic")
+    for n, (cx, cy, w, lab, flab) in KGM_NODES.items():
+        if n in hide:
+            continue
+        on = plain or n in lit_nodes
+        x, y, w = pos(n)
+        stroke = (INK2 if plain else BLUE) if on else DIM_LINE
+        fill = (BG if plain else tint(BLUE, 0.10)) if on else BG
+        if n in organisms and on:
+            c = PHYTO if organisms[n] == "phyto" else BACT
+            stroke, fill = c, tint(c, 0.18)
+        if n in KGM_STACKED:
+            for k in (2, 1):
+                s.rect(x - w / 2 + 3 * k, y - NH / 2 - 3 * k, w, NH, stroke=stroke, fill=fill,
+                       rx=6, sw=1.2)
+        s.rect(x - w / 2, y - NH / 2, w, NH, stroke=stroke, fill=fill, rx=6,
+               sw=2.0 if (on and not plain) else 1.4)
+        s.text(x, y + 4.5, flab if full else lab, size=14 if full else 13,
+               weight="bold" if on else "normal", fill=INK if on else DIM_TXT, anchor="middle")
+    return pos
+
+
+def figure_kg_map():
+    W = 960
+    cols, gap, x0 = 3, 12, 12
+    cw = (W - 2 * x0 - (cols - 1) * gap) / cols
+    inner = cw - 32
+    assert KGM_W <= inner, (KGM_W, inner)
+
+    def blocks(c, inner=inner):
+        return (wrap(f"“{c['q']}”", inner, 14, k=0.48), wrap(c["a"], inner, 13, k=0.46),
+                wrap(f"against: {c['against']}", inner, 13, k=0.46))
+    nq = max(len(blocks(c)[0]) for c in KGM_CARDS)
+    na = max(len(blocks(c)[1]) for c in KGM_CARDS)
+    nr = max(len(blocks(c)[2]) for c in KGM_CARDS)
+    DY = 44 + nq * 14 * 1.28 + 14                  # drawing top, from card top
+    CH = round(DY + KGM_H + 14 + na * 13 * 1.28 + 4 + nr * 13 * 1.28 + 10)
+    TOP = 6
+    # panel A: the map, scaled up, link names in full
+    KX, KY, KW = 1.72, 1.4, 1.3
+    AH = 30 + max(y for _, y in KGM_MAP_AT.values()) + 11 + 26 + 4
+    SY = AH + 14 + 30                              # cards start, under the panel B header
+    cw2 = (W - 2 * x0 - gap) / 2                   # row 2: two wider cards, own height
+    row2 = KGM_CARDS[cols:]
+    TW2 = cw2 - 32 - KGM_W - 30                    # text column beside the map
+
+    def side_h(c):
+        qb, ab, rb = blocks(c, TW2)
+        return len(qb) * 14 * 1.28 + 10 + len(ab) * 13 * 1.28 + 4 + len(rb) * 13 * 1.28
+    DY2 = 54
+    CH2 = round(DY2 + max(KGM_H + 8, max(side_h(c) for c in row2)) + 10)
+    CY = SY + CH + gap + CH2 + 14 + 30             # panel C starts, under its header
+    CHC = 222
+    H = TOP + CY + CHC + 12
+    s = SVG(W, H)
+    s.colors |= {PHYTO, BACT, DIM_LINE}
+    s.add(f'<g transform="translate(0,{TOP})">')
+
+    # ---- panel A: the map
+    s.text(x0, 18, "A", size=18, weight="bold")
+    s.text(x0 + 22, 18, "The map: what the knowledge graph links", size=15, weight="bold",
+           fill=BLUE)
+    mx = x0 + 58
+    kg_map(s, mx, 30, KX, KY, KW, full=True)
+    map_right = mx + 652
+
+    # ---- right of the map: how to read the cards
+    rx = map_right + 16
+    rw = W - x0 - rx
+    ky = 56
+    yy = s.para(rx, ky, "Each question below lights one walk on this map. "
+                "A walk can join results from many papers.", rw, size=14)
+    s.arrow([(rx, yy + 10), (rx + 40, yy + 10)], BLUE, sw=2.6)
+    s.text(rx + 48, yy + 14, "a lit walk", size=13, fill=INK2)
+    s.arrow([(rx + 4, yy + 32), (rx + 40, yy + 32)], DIM_LINE, sw=1.3)
+    s.text(rx + 48, yy + 36, "the rest of the map", size=13, fill=INK2)
+    assert rx + 48 + len("the rest of the map") * 13 * 0.5 <= W - x0
+
+    # ---- panel B header, then the six cards
+    s.text(x0, SY - 12, "B", size=18, weight="bold")
+    s.text(x0 + 22, SY - 12, "Five questions, each one walk on the map", size=15,
+           weight="bold", fill=BLUE)
+    def card_frame(x, y, c, cw=cw, ch=CH):
+        s.rect(x, y, cw, ch, stroke="none", fill=c)
+        s.rect(x + 4, y, cw - 4, ch, stroke="none", fill=tint(c, 0.06))
+        s.rect(x, y, cw, ch, stroke=c, fill="none", sw=1.5)
+
+    cw1 = cw
+    for i, c in enumerate(KGM_CARDS):
+        if i < cols:
+            cw, x, y, ch, dy0 = cw1, x0 + i * (cw1 + gap), SY, CH, DY
+        else:
+            cw, x, y, ch, dy0 = cw2, x0 + (i - cols) * (cw2 + gap), SY + CH + gap, CH2, DY2
+        inner = cw - 32
+        tx = x + 16
+        wide = i >= cols
+        qb, ab, rb = blocks(c, TW2 if wide else inner)
+        card_frame(x, y, BLUE, cw, ch)
+        s.add(f'<circle cx="{x + cw - 22}" cy="{y + 20}" r="11" fill="{BLUE}"/>')
+        s.text(x + cw - 22, y + 24.5, str(i + 1), size=13, weight="bold", fill="#fff",
+               anchor="middle")
+        s.add(f'<text x="{tx}" y="{y + 20}" font-size="13" letter-spacing="1.2" '
+              f'fill="{INK2}">{escape(c["tag"].upper())}</text>')
+        assert len(c["title"]) * 17 * 0.55 <= inner, c["title"]
+        s.text(tx, y + 42, c["title"], size=17, weight="bold", fill=BLUE)
+        qx = tx + KGM_W + 20 if wide else tx        # wide cards: text right of the map
+        yy = y + (DY2 + 14 if wide else 64)
+        for ln in qb:
+            s.text(qx, yy, ln, size=14, style="italic")
+            yy += 14 * 1.28
+        dx_, dy_ = (tx, y + dy0) if wide else (tx + (inner - KGM_W) / 2, y + dy0)
+        hide = {"exp2"} if "callout" in c else c.get("hide", set())
+        pos = kg_map(s, dx_, dy_, lit_nodes=c["nodes"], lit_edges=c["edges"],
+                     dashed=c.get("dashed", ()), hide=hide, organisms=c.get("organisms"))
+        for n, ndx, ndy, t in c.get("notes", []):
+            nx, ny, _ = pos(n)
+            s.text(nx + ndx, ny + ndy, t, size=13, fill=BLUE, style="italic")
+        if "callout" in c:                          # the values one lit link carries
+            ex, ey = dx_ + 128, dy_ + 104           # right of the 'changes' link name
+            bx0, by0, bw, bh = dx_ + 48, dy_ + 124, KGM_W - 48, 3 * 15 + 8
+            s.add(f'<path d="M{ex},{ey + 2} V{by0}" stroke="{BLUE}" stroke-width="1.4" '
+                  f'stroke-dasharray="3 2"/>')
+            s.rect(bx0, by0, bw, bh, stroke=BLUE, fill=tint(BLUE, 0.07), rx=6, sw=1.4)
+            for j, t in enumerate(c["callout"]):
+                if j == 0 and t.startswith("hli"):   # gene name in italics
+                    s.add(f'<text x="{bx0 + 12}" y="{by0 + 17}" font-size="13" font-weight="bold" '
+                          f'fill="{INK}"><tspan font-style="italic">hli</tspan>'
+                          f'{escape(t[3:])}</text>')
+                    continue
+                s.text(bx0 + 12, by0 + 17 + j * 15, t, size=13,
+                       weight="bold" if j == 0 else "normal", fill=INK2 if j == 2 else INK)
+        if wide:
+            yy += 6
+        else:
+            yy = dy_ + KGM_H + 14
+            s.add(f'<path d="M{tx},{yy - 8} H{x + cw - 16}" stroke="{tint(BLUE, 0.4)}" '
+                  f'stroke-width="1"/>')
+            yy += 8
+        for ln in ab:
+            s.text(qx, yy, ln, size=13)
+            yy += 13 * 1.28
+        yy += 4
+        for ln in rb:
+            s.text(qx, yy, ln, size=13, fill=RED_TXT)
+            yy += 13 * 1.28
+        assert yy - 13 * 1.28 + 8 <= y + ch + 0.5, (c["title"], yy, y + ch)
+    cw = cw1
+
+    # ---- panel C: both organisms of one coculture, read from the same samples
+    s.text(x0, CY - 12, "C", size=18, weight="bold")
+    s.text(x0 + 22, CY - 12, "Both sides of a coculture", size=15, weight="bold",
+           fill=BLUE)
+    cwC = W - 2 * x0
+    card_frame(x0, CY, BLUE, cwC, CHC)
+    c = KGM_PAIR
+    s.add(f'<circle cx="{x0 + cwC - 22}" cy="{CY + 20}" r="11" fill="{BLUE}"/>')
+    s.text(x0 + cwC - 22, CY + 24.5, "6", size=13, weight="bold", fill="#fff", anchor="middle")
+    # the diagram (left): paper -> two experiments (same samples) -> genes -> one molecule
+    ox, oy = x0 + 24, CY + 16
+    NH = 24
+    P = {"paper": (255, 22, 170, "paper · one coculture", None),
+         "e1": (95, 80, 180, "experiment · organism 1", None),
+         "e2": (415, 80, 180, "experiment · organism 2", None),
+         "g1": (95, 140, 90, "gene", PHYTO), "g2": (415, 140, 90, "gene", BACT),
+         "mol": (255, 186, 100, "molecule", None)}
+
+    def P_at(n):
+        cx_, cy_, w_, *_ = P[n]
+        return ox + cx_, oy + cy_, w_
+
+    def P_edge(a, b, label, lx, ly, anchor, dash=None):
+        (ax_, ay_, aw), (bx_, by_, bw_) = P_at(a), P_at(b)
+        def brd(cx_, cy_, w_, tx_, ty_):
+            dx, dy = tx_ - cx_, ty_ - cy_
+            k = min((w_ / 2 + 2) / abs(dx) if dx else 1e9, (NH / 2 + 2) / abs(dy) if dy else 1e9)
+            return cx_ + dx * k, cy_ + dy * k
+        s.arrow([brd(ax_, ay_, aw, bx_, by_), brd(bx_, by_, bw_, ax_, ay_)], BLUE, sw=2.6, dash=dash)
+        if label:
+            tw = len(label) * 13 * 0.46 + 6
+            x_ = ox + lx
+            x0_ = x_ - tw / 2 if anchor == "middle" else (x_ - 3 if anchor == "start" else x_ - tw + 3)
+            s.rect(x0_, oy + ly - 11, tw, 15, stroke="none", fill=tint(BLUE, 0.06), rx=3)
+            s.text(x_, oy + ly, label, size=13, fill=BLUE, anchor=anchor, style="italic")
+
+    P_edge("paper", "e1", "has experiment", 150, 46, "end")
+    P_edge("paper", "e2", "has experiment", 360, 46, "start")
+    P_edge("e1", "g1", "changes expression of", 101, 114, "start")
+    P_edge("e2", "g2", "changes expression of", 409, 114, "end")
+    P_edge("g1", "mol", "makes", 168, 180, "end")
+    P_edge("g2", "mol", "moves", 342, 180, "start")
+    # the same samples: one coculture, both organisms measured
+    (e1x, e1y, e1w), (e2x, e2y, e2w) = P_at("e1"), P_at("e2")
+    s.add(f'<path d="M{e1x + e1w / 2 + 4},{e1y} H{e2x - e2w / 2 - 4}" stroke="{INK2}" '
+          f'stroke-width="1.3" stroke-dasharray="4 3"/>')
+    s.rect((e1x + e2x) / 2 - 52, e1y - 9, 104, 17, stroke="none", fill=tint(BLUE, 0.06), rx=3)
+    s.text((e1x + e2x) / 2, e1y + 4.5, "same samples", size=13, fill=INK2, anchor="middle",
+           style="italic")
+    for n, (cx_, cy_, w_, lab, org) in P.items():
+        x_, y_, _ = P_at(n)
+        stroke, fill = (org, tint(org, 0.18)) if org else (BLUE, tint(BLUE, 0.10))
+        if n != "mol":
+            for k in (2, 1):
+                s.rect(x_ - w_ / 2 + 3 * k, y_ - NH / 2 - 3 * k, w_, NH, stroke=stroke, fill=fill,
+                       rx=6, sw=1.2)
+        s.rect(x_ - w_ / 2, y_ - NH / 2, w_, NH, stroke=stroke, fill=fill, rx=6, sw=2.0)
+        s.text(x_, y_ + 4.5, lab, size=13, weight="bold", anchor="middle")
+    # the text (right)
+    tx = ox + 545
+    tw_ = x0 + cwC - 16 - tx
+    s.add(f'<text x="{tx}" y="{CY + 20}" font-size="13" letter-spacing="1.2" '
+          f'fill="{INK2}">{escape(c["tag"].upper())}</text>')
+    s.text(tx, CY + 42, c["title"], size=17, weight="bold", fill=BLUE)
+    yy = s.para(tx, CY + 64, f"“{c['q']}”", tw_, size=14, style="italic")
+    s.add(f'<path d="M{tx},{yy + 2} H{x0 + cwC - 16}" stroke="{tint(BLUE, 0.4)}" '
+          f'stroke-width="1"/>')
+    yy = s.para(tx, yy + 20, c["a"], tw_, size=13)
+    yy = s.para(tx, yy + 4, f"against: {c['against']}", tw_, size=13, fill=RED_TXT)
+    assert yy <= CY + CHC, ("panel C text", yy, CY + CHC)
+    s.add("</g>")
+    s.save("figKG_questions_map.svg")
+
+
 # ---------------------------------------------------------------- Overview figure
 # Spock's parts and how they fit (draft "Spock as a concept"). One red "against:" line per
 # part names the bias it answers. KG counts from release 0.1.0-alpha.10 (kg_release_info, built 2026-12-09).
@@ -2725,6 +3108,7 @@ def figure4_table():
 if __name__ == "__main__":
     figure1_cards("a")
     figure_kg()
+    figure_kg_map()
     figure_overview()
     figure_overview_detailed()
     figure2_safeguards()

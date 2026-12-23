@@ -1,0 +1,380 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1127" viewBox="0 0 960 1127" font-family="Helvetica, Arial, 'Segoe UI', sans-serif"><defs><marker id="m0b0b0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker><marker id="m0b7f99" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b7f99"/></marker><marker id="m0d7a53" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d7a53"/></marker><marker id="m1baf7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="m2a78d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="m3f9d4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f9d4a"/></marker><marker id="m4a5a6c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6c"/></marker><marker id="m52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker><marker id="m6250d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6250d6"/></marker><marker id="m8a6200" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6200"/></marker><marker id="m9a6a3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a6a3a"/></marker><marker id="mb0397a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b0397a"/></marker><marker id="mc9c8c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c9c8c2"/></marker><marker id="mdddcd6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dddcd6"/></marker><marker id="me34948" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e34948"/></marker><marker id="meb6834" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><g transform="translate(0,6)">
+<text x="12" y="18" font-size="18" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">A</text>
+<text x="34" y="18" font-size="15" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">The map: what the knowledge graph links</text>
+<rect x="78.0" y="111.0" width="277.2" height="64.0" rx="10" fill="none" stroke="#c9c8c2" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="88.0" y="167.0" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">organism 1</text>
+<rect x="428.8" y="111.0" width="289.45" height="64.0" rx="10" fill="none" stroke="#c9c8c2" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="708.25" y="167.0" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="end">organism 2</text>
+<path d="M140.0,63.0 L140.0,125.0" fill="none" stroke="#c9c8c2" stroke-width="1.6" marker-end="url(#mc9c8c2)"/>
+<path d="M194.0,138.0 L276.8,138.0" fill="none" stroke="#c9c8c2" stroke-width="1.6" marker-end="url(#mc9c8c2)"/>
+<path d="M165.11363636363637,63.0 L284.8863636363636,125.0" fill="none" stroke="#c9c8c2" stroke-width="1.6" marker-end="url(#mc9c8c2)"/>
+<path d="M310.0,125.0 L310.0,63.0" fill="none" stroke="#c9c8c2" stroke-width="1.6" marker-end="url(#mc9c8c2)"/>
+<path d="M333.6363636363636,125.0 L446.3636363636364,63.0" fill="none" stroke="#c9c8c2" stroke-width="1.6" marker-end="url(#mc9c8c2)"/>
+<path d="M470.0,125.0 L470.0,63.0" fill="none" stroke="#c9c8c2" stroke-width="1.6" marker-end="url(#mc9c8c2)"/>
+<path d="M586.0,138.0 L503.2,138.0" fill="none" stroke="#c9c8c2" stroke-width="1.6" marker-end="url(#mc9c8c2)"/>
+<rect x="47.28" y="87" width="89.72" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="134" y="98" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">has experiment</text>
+<rect x="172.20999999999998" y="154" width="131.58" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="238" y="165" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">changes expression of</text>
+<rect x="197.09" y="87" width="59.82" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="227" y="98" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">discusses</text>
+<rect x="229.24" y="69" width="77.76" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="304" y="80" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">has function</text>
+<rect x="336.17" y="87" width="107.66000000000001" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="390" y="98" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">in ortholog group</text>
+<rect x="489.21" y="154" width="131.58" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="555" y="165" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">changes expression of</text>
+<rect x="109.6" y="33.0" width="72.8" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="106.6" y="36.0" width="72.8" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="103.6" y="39.0" width="72.8" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.4"/>
+<text x="140" y="54.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">paper</text>
+<rect x="237.93" y="39.0" width="144.14" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.4"/>
+<text x="310" y="54.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">function, pathway</text>
+<rect x="402.4" y="39.0" width="135.20000000000002" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.4"/>
+<text x="470" y="54.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">ortholog group</text>
+<rect x="94.0" y="121.0" width="104.0" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="91.0" y="124.0" width="104.0" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="88.0" y="127.0" width="104.0" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.4"/>
+<text x="140" y="142.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
+<rect x="284.8" y="121.0" width="62.400000000000006" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="281.8" y="124.0" width="62.400000000000006" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="278.8" y="127.0" width="62.400000000000006" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.4"/>
+<text x="310" y="142.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="444.8" y="121.0" width="62.400000000000006" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="441.8" y="124.0" width="62.400000000000006" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="438.8" y="127.0" width="62.400000000000006" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.4"/>
+<text x="470" y="142.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="594.0" y="121.0" width="104.0" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="591.0" y="124.0" width="104.0" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.2"/>
+<rect x="588.0" y="127.0" width="104.0" height="22" rx="6" fill="#ffffff" stroke="#52514e" stroke-width="1.4"/>
+<text x="640" y="142.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
+<text x="738" y="56.0" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">Each question below lights one</text>
+<text x="738" y="73.92" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">walk on this map. A walk can</text>
+<text x="738" y="91.84" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">join results from many papers.</text>
+<path d="M738,119.75999999999999 L778,119.75999999999999" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<text x="786" y="123.75999999999999" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">a lit walk</text>
+<path d="M742,141.76 L778,141.76" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<text x="786" y="145.76" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">the rest of the map</text>
+<text x="12" y="211" font-size="18" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">B</text>
+<text x="34" y="211" font-size="15" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">Five questions, each one walk on the map</text>
+<rect x="12.0" y="223" width="304.0" height="358" rx="8" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="16.0" y="223" width="300.0" height="358" rx="8" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<rect x="12.0" y="223" width="304.0" height="358" rx="8" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="294.0" cy="243" r="11" fill="#2a78d6"/>
+<text x="294.0" y="247.5" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">1</text>
+<text x="28.0" y="243" font-size="13" letter-spacing="1.2" fill="#52514e">WITH CONTROLS</text>
+<text x="28.0" y="265" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">Specific to this treatment?</text>
+<text x="28.0" y="287" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“Do these genes respond to this</text>
+<text x="28.0" y="304.92" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">treatment only, or to any stress?”</text>
+<rect x="19.549999999999997" y="385.84000000000003" width="187.45" height="53.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="211.55" y="385.84000000000003" width="100.89999999999998" height="94.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M59.80555555555556,349.84000000000003 L66.19444444444444,395.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M113.45,408.84000000000003 L148.0,408.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M78.94444444444444,349.84000000000003 L153.05555555555554,395.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M167.5,395.84000000000003 L144.5,349.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M185.55555555555554,395.84000000000003 L226.44444444444446,349.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M259.30555555555554,395.84000000000003 L242.69444444444446,349.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M261.0,447.84000000000003 L263.0,421.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<rect x="37.06" y="365.84000000000003" width="23.94" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="58.0" y="376.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">has</text>
+<rect x="106.79499999999999" y="419.84000000000003" width="47.86" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="130.725" y="430.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">changes</text>
+<rect x="36.0" y="319.84000000000003" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="33.0" y="322.84000000000003" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="30.0" y="325.84000000000003" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="58.0" y="341.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">paper</text>
+<rect x="101.44" y="325.84000000000003" width="73.12" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="138.0" y="341.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">function</text>
+<rect x="180.76999999999998" y="325.84000000000003" width="114.46000000000001" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="238.0" y="341.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">ortholog group</text>
+<rect x="30.549999999999997" y="391.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="27.549999999999997" y="394.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="24.549999999999997" y="397.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="68.0" y="413.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
+<rect x="156.0" y="391.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="153.0" y="394.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="150.0" y="397.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="174.0" y="413.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="246.0" y="391.84000000000003" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="243.0" y="394.84000000000003" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="240.0" y="397.84000000000003" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="264.0" y="413.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">gene</text>
+<rect x="222.55" y="443.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="219.55" y="446.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="216.55" y="449.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="260.0" y="465.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">experiment</text>
+<text x="28.0" y="448.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">this treatment</text>
+<text x="28.0" y="465.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">controls: other treatments</text>
+<path d="M28.0,492.84000000000003 H300.0" stroke="#aac9ef" stroke-width="1"/>
+<text x="28.0" y="508.84000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">Only here, or also under other treatments</text>
+<text x="28.0" y="525.48" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">(negative controls): a general stress</text>
+<text x="28.0" y="542.12" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">response.</text>
+<text x="28.0" y="562.76" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">against: a stress response read as specific</text>
+<rect x="328.0" y="223" width="304.0" height="358" rx="8" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="332.0" y="223" width="300.0" height="358" rx="8" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<rect x="328.0" y="223" width="304.0" height="358" rx="8" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="610.0" cy="243" r="11" fill="#2a78d6"/>
+<text x="610.0" y="247.5" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">2</text>
+<text x="344.0" y="243" font-size="13" letter-spacing="1.2" fill="#52514e">ACROSS ORGANISMS</text>
+<text x="344.0" y="265" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">In other organisms too?</text>
+<text x="344.0" y="287" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“Do related organisms switch on the same</text>
+<text x="344.0" y="304.92" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">(ortholog) genes?”</text>
+<rect x="335.55" y="385.84000000000003" width="187.45" height="53.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="527.55" y="385.84000000000003" width="100.90000000000009" height="94.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M375.80555555555554,349.84000000000003 L382.19444444444446,395.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M429.45,408.84000000000003 L464.0,408.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M394.94444444444446,349.84000000000003 L469.05555555555554,395.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M483.5,395.84000000000003 L460.5,349.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M501.55555555555554,395.84000000000003 L542.4444444444445,349.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M575.3055555555555,395.84000000000003 L558.6944444444445,349.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M577.0,447.84000000000003 L579.0,421.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<rect x="525.0" y="367.84000000000003" width="53.84" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="528.0" y="378.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">ortholog</text>
+<rect x="527.14" y="425.84000000000003" width="47.86" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="572.0" y="436.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">changes</text>
+<rect x="352.0" y="319.84000000000003" width="56.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="349.0" y="322.84000000000003" width="56.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="346.0" y="325.84000000000003" width="56.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="374.0" y="341.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">paper</text>
+<rect x="417.44" y="325.84000000000003" width="73.12" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="454.0" y="341.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">function</text>
+<rect x="496.77" y="325.84000000000003" width="114.46000000000001" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="554.0" y="341.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">ortholog group</text>
+<rect x="346.55" y="391.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="343.55" y="394.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="340.55" y="397.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="384.0" y="413.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">experiment</text>
+<rect x="472.0" y="391.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="469.0" y="394.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="466.0" y="397.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="490.0" y="413.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="562.0" y="391.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="559.0" y="394.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="556.0" y="397.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="580.0" y="413.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="538.55" y="443.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="535.55" y="446.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="532.55" y="449.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="576.0" y="465.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
+<path d="M344.0,492.84000000000003 H616.0" stroke="#aac9ef" stroke-width="1"/>
+<text x="344.0" y="508.84000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">The same response across organisms, or one</text>
+<text x="344.0" y="525.48" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">organism’s quirk.</text>
+<text x="344.0" y="546.12" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">against: one organism standing for all</text>
+<rect x="644.0" y="223" width="304.0" height="358" rx="8" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="648.0" y="223" width="300.0" height="358" rx="8" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<rect x="644.0" y="223" width="304.0" height="358" rx="8" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="926.0" cy="243" r="11" fill="#2a78d6"/>
+<text x="926.0" y="247.5" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">3</text>
+<text x="660.0" y="243" font-size="13" letter-spacing="1.2" fill="#52514e">BEYOND THE PAPER</text>
+<text x="660.0" y="265" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">What was overlooked?</text>
+<text x="660.0" y="287" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“Which genes react strongly, but no</text>
+<text x="660.0" y="304.92" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">paper mentions them?”</text>
+<rect x="651.55" y="385.84000000000003" width="187.45000000000005" height="53.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="843.55" y="385.84000000000003" width="100.90000000000009" height="94.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M691.8055555555555,349.84000000000003 L698.1944444444445,395.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M745.45,408.84000000000003 L780.0,408.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M710.9444444444445,349.84000000000003 L785.0555555555555,395.84000000000003" fill="none" stroke="#2a78d6" stroke-width="2.6" stroke-dasharray="5 3" marker-end="url(#m2a78d6)"/>
+<path d="M799.5,395.84000000000003 L776.5,349.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M817.5555555555555,395.84000000000003 L858.4444444444445,349.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M891.3055555555555,395.84000000000003 L874.6944444444445,349.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M893.0,447.84000000000003 L895.0,421.84000000000003" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<rect x="669.06" y="365.84000000000003" width="23.94" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="690.0" y="376.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">has</text>
+<rect x="738.7950000000001" y="419.84000000000003" width="47.86" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="762.725" y="430.84000000000003" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">changes</text>
+<rect x="747.2944444444445" y="355.54" width="59.82" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="750.2944444444445" y="366.54" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">discusses</text>
+<rect x="668.0" y="319.84000000000003" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="665.0" y="322.84000000000003" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="662.0" y="325.84000000000003" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="690.0" y="341.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">paper</text>
+<rect x="733.44" y="325.84000000000003" width="73.12" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="770.0" y="341.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">function</text>
+<rect x="812.77" y="325.84000000000003" width="114.46000000000001" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="870.0" y="341.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">ortholog group</text>
+<rect x="662.55" y="391.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="659.55" y="394.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="656.55" y="397.84000000000003" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="700.0" y="413.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
+<rect x="788.0" y="391.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="785.0" y="394.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="782.0" y="397.84000000000003" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="806.0" y="413.34000000000003" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="878.0" y="391.84000000000003" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="875.0" y="394.84000000000003" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="872.0" y="397.84000000000003" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="896.0" y="413.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">gene</text>
+<rect x="854.55" y="443.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="851.55" y="446.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="848.55" y="449.84000000000003" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="892.0" y="465.34000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">experiment</text>
+<path d="M660.0,492.84000000000003 H932.0" stroke="#aac9ef" stroke-width="1"/>
+<text x="660.0" y="508.84000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">Genes the data flag but no paper discusses:</text>
+<text x="660.0" y="525.48" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">new candidates.</text>
+<text x="660.0" y="546.12" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">against: the paper’s narrative</text>
+<rect x="12.0" y="593" width="462.0" height="250" rx="8" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="16.0" y="593" width="458.0" height="250" rx="8" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<rect x="12.0" y="593" width="462.0" height="250" rx="8" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="452.0" cy="613" r="11" fill="#2a78d6"/>
+<text x="452.0" y="617.5" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">4</text>
+<text x="28.0" y="613" font-size="13" letter-spacing="1.2" fill="#52514e">BY FUNCTION</text>
+<text x="28.0" y="635" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">What do they do?</text>
+<text x="320.0" y="661" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“Which kinds of</text>
+<text x="320.0" y="678.92" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">genes react:</text>
+<text x="320.0" y="696.8399999999999" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">uptake, nutrient</text>
+<text x="320.0" y="714.7599999999999" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">use…?”</text>
+<rect x="19.549999999999997" y="716.0" width="187.45" height="53.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="211.55" y="716.0" width="100.89999999999998" height="94.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M59.80555555555556,680.0 L66.19444444444444,726.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M113.45,739.0 L148.0,739.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M78.94444444444444,680.0 L153.05555555555554,726.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M167.5,726.0 L144.5,680.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M185.55555555555554,726.0 L226.44444444444446,680.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M259.30555555555554,726.0 L242.69444444444446,680.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M261.0,778.0 L263.0,752.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<rect x="106.79499999999999" y="750.0" width="47.86" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="130.725" y="761.0" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">changes</text>
+<rect x="158.0" y="696.0" width="23.94" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="161.0" y="707.0" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">has</text>
+<rect x="36.0" y="650.0" width="56.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="33.0" y="653.0" width="56.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="30.0" y="656.0" width="56.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="58.0" y="671.5" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">paper</text>
+<rect x="101.44" y="656.0" width="73.12" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="138.0" y="671.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">function</text>
+<rect x="180.76999999999998" y="656.0" width="114.46000000000001" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="238.0" y="671.5" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">ortholog group</text>
+<rect x="30.549999999999997" y="722.0" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="27.549999999999997" y="725.0" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="24.549999999999997" y="728.0" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="68.0" y="743.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
+<rect x="156.0" y="722.0" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="153.0" y="725.0" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="150.0" y="728.0" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="174.0" y="743.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="246.0" y="722.0" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="243.0" y="725.0" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="240.0" y="728.0" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="264.0" y="743.5" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">gene</text>
+<rect x="222.55" y="774.0" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="219.55" y="777.0" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="216.55" y="780.0" width="86.9" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="260.0" y="795.5" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">experiment</text>
+<text x="320.0" y="738.6799999999998" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">The response summed</text>
+<text x="320.0" y="755.3199999999998" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">up by function, e.g.</text>
+<text x="320.0" y="771.9599999999998" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">mostly uptake.</text>
+<text x="320.0" y="792.5999999999998" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">against: a story</text>
+<text x="320.0" y="809.2399999999998" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">built from</text>
+<text x="320.0" y="825.8799999999998" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">hand-picked genes</text>
+<rect x="486.0" y="593" width="462.0" height="250" rx="8" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="490.0" y="593" width="458.0" height="250" rx="8" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<rect x="486.0" y="593" width="462.0" height="250" rx="8" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="926.0" cy="613" r="11" fill="#2a78d6"/>
+<text x="926.0" y="617.5" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">5</text>
+<text x="502.0" y="613" font-size="13" letter-spacing="1.2" fill="#52514e">TRACED TO SOURCE</text>
+<text x="502.0" y="635" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">Is every number grounded?</text>
+<text x="794.0" y="661" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“How big is the</text>
+<text x="794.0" y="678.92" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">change, how sure is</text>
+<text x="794.0" y="696.8399999999999" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">it, and which table</text>
+<text x="794.0" y="714.7599999999999" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">says so?”</text>
+<rect x="493.55" y="716.0" width="187.45" height="53.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="709.0" y="716.0" width="62.0" height="42.0" rx="10" fill="none" stroke="#dddcd6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M533.8055555555555,680.0 L540.1944444444445,726.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M587.45,739.0 L622.0,739.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<path d="M552.9444444444445,680.0 L627.0555555555555,726.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M641.5,726.0 L618.5,680.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M659.5555555555555,726.0 L700.4444444444445,680.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<path d="M733.3055555555555,726.0 L716.6944444444445,680.0" fill="none" stroke="#dddcd6" stroke-width="1.3" marker-end="url(#mdddcd6)"/>
+<rect x="511.06" y="696.0" width="23.94" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="532.0" y="707.0" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">has</text>
+<rect x="580.7950000000001" y="750.0" width="47.86" height="15" rx="3" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="604.725" y="761.0" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">changes</text>
+<rect x="510.0" y="650.0" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="507.0" y="653.0" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="504.0" y="656.0" width="56.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="532.0" y="671.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">paper</text>
+<rect x="575.44" y="656.0" width="73.12" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="612.0" y="671.5" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">function</text>
+<rect x="654.77" y="656.0" width="114.46000000000001" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="712.0" y="671.5" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">ortholog group</text>
+<rect x="504.55" y="722.0" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="501.55" y="725.0" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="498.55" y="728.0" width="86.9" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="542.0" y="743.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
+<rect x="630.0" y="722.0" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="627.0" y="725.0" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="624.0" y="728.0" width="48.0" height="22" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="648.0" y="743.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="720.0" y="722.0" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="717.0" y="725.0" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.2"/>
+<rect x="714.0" y="728.0" width="48.0" height="22" rx="6" fill="#ffffff" stroke="#dddcd6" stroke-width="1.4"/>
+<text x="738.0" y="743.5" font-size="13" font-weight="normal" font-style="normal" fill="#9e9d97" text-anchor="middle">gene</text>
+<path d="M630.0,753 V771" stroke="#2a78d6" stroke-width="1.4" stroke-dasharray="3 2"/>
+<rect x="550.0" y="771" width="224" height="53" rx="6" fill="#f0f6fc" stroke="#2a78d6" stroke-width="1.4"/>
+<text x="562.0" y="788" font-size="13" font-weight="bold" fill="#0b0b0b"><tspan font-style="italic">hli</tspan>, nitrogen starvation</text>
+<text x="562.0" y="803" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">log2FC 7.7 · padj 6×10⁻²⁷</text>
+<text x="562.0" y="818" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">rank 2 of 1,849 · paper’s own table</text>
+<text x="794.0" y="738.6799999999998" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">Any claim traces back</text>
+<text x="794.0" y="755.3199999999998" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">to a published table.</text>
+<text x="794.0" y="775.9599999999998" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">against: claims</text>
+<text x="794.0" y="792.5999999999998" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">without numbers</text>
+<text x="12" y="875" font-size="18" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">C</text>
+<text x="34" y="875" font-size="15" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">Both sides of a coculture</text>
+<rect x="12" y="887" width="936" height="222" rx="8" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="887" width="932" height="222" rx="8" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="887" width="936" height="222" rx="8" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="926" cy="907" r="11" fill="#2a78d6"/>
+<text x="926" y="911.5" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">6</text>
+<path d="M252.3793103448276,939.0 L169.6206896551724,969.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<rect x="99.28" y="938" width="89.72" height="15" rx="3" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="186" y="949" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">has experiment</text>
+<path d="M329.62068965517244,939.0 L412.37931034482756,969.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<rect x="393" y="938" width="89.72" height="15" rx="3" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="396" y="949" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">has experiment</text>
+<path d="M131.0,997.0 L131.0,1029.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<rect x="134" y="1006" width="131.58" height="15" rx="3" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="137" y="1017" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">changes expression of</text>
+<path d="M451.0,997.0 L451.0,1029.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<rect x="316.41999999999996" y="1006" width="131.58" height="15" rx="3" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="445" y="1017" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">changes expression of</text>
+<path d="M178.0,1056.5125 L242.30434782608694,1075.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<rect x="171.1" y="1072" width="35.900000000000006" height="15" rx="3" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="204" y="1083" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="end">makes</text>
+<path d="M404.0,1056.5125 L339.69565217391306,1075.0" fill="none" stroke="#2a78d6" stroke-width="2.6" marker-end="url(#m2a78d6)"/>
+<rect x="375" y="1072" width="35.900000000000006" height="15" rx="3" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="378" y="1083" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="start">moves</text>
+<path d="M225.0,983 H357.0" stroke="#52514e" stroke-width="1.3" stroke-dasharray="4 3"/>
+<rect x="239.0" y="974" width="104" height="17" rx="3" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="291.0" y="987.5" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">same samples</text>
+<rect x="212.0" y="907.0" width="170" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="209.0" y="910.0" width="170" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="206.0" y="913.0" width="170" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="291" y="929.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">paper · one coculture</text>
+<rect x="47.0" y="965.0" width="180" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="44.0" y="968.0" width="180" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="41.0" y="971.0" width="180" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="131" y="987.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment · organism 1</text>
+<rect x="367.0" y="965.0" width="180" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="364.0" y="968.0" width="180" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="1.2"/>
+<rect x="361.0" y="971.0" width="180" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="451" y="987.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment · organism 2</text>
+<rect x="92.0" y="1025.0" width="90" height="24" rx="6" fill="#dcedde" stroke="#3f9d4a" stroke-width="1.2"/>
+<rect x="89.0" y="1028.0" width="90" height="24" rx="6" fill="#dcedde" stroke="#3f9d4a" stroke-width="1.2"/>
+<rect x="86.0" y="1031.0" width="90" height="24" rx="6" fill="#dcedde" stroke="#3f9d4a" stroke-width="2.0"/>
+<text x="131" y="1047.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="412.0" y="1025.0" width="90" height="24" rx="6" fill="#ede4dc" stroke="#9a6a3a" stroke-width="1.2"/>
+<rect x="409.0" y="1028.0" width="90" height="24" rx="6" fill="#ede4dc" stroke="#9a6a3a" stroke-width="1.2"/>
+<rect x="406.0" y="1031.0" width="90" height="24" rx="6" fill="#ede4dc" stroke="#9a6a3a" stroke-width="2.0"/>
+<text x="451" y="1047.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
+<rect x="241.0" y="1077.0" width="100" height="24" rx="6" fill="#eaf2fb" stroke="#2a78d6" stroke-width="2.0"/>
+<text x="291" y="1093.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">molecule</text>
+<text x="581" y="907" font-size="13" letter-spacing="1.2" fill="#52514e">BOTH ORGANISMS, ONE STUDY</text>
+<text x="581" y="929" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">Who gives, who takes?</text>
+<text x="581" y="951.0" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“Same samples, two organisms: does one switch on</text>
+<text x="581" y="968.92" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">genes that make a molecule, the other genes that</text>
+<text x="581" y="986.84" font-size="14" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">take it up?”</text>
+<path d="M581,1006.76 H932" stroke="#aac9ef" stroke-width="1"/>
+<text x="581" y="1024.76" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">Both sides of an exchange, from one study and one set</text>
+<text x="581" y="1041.4" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">of samples.</text>
+<text x="581" y="1062.04" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">against: one side of the exchange read as the whole</text>
+</g></svg>
