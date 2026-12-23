@@ -134,6 +134,8 @@ across a stage, loads the same domain rules, writes scripts, data and figures, a
 factual run-manifest; it never interprets or commits. A fresh code reviewer, not the code's
 author, reads the method and statistics code against the plan and the data. The stage reviewer
 (`critic`) starts with no context on every pass, cannot edit, and checks each claim against the
-files. All work lives in files under git, where every approval is saved (ring, as in Figures 3
+files. The cold reader, a fresh general-purpose AI started for each new or rewritten Results,
+Discussion or Abstract section, reads only the paper, as a biologist would, and reports what it
+could not follow; the main AI fixes that before the researcher reads the section. All work lives in files under git, where every approval is saved (ring, as in Figures 3
 and 4); the knowledge graph (KG) is the only data source. Splitting doing from judging is
 Figure 3's *Separate the roles*: no single AI both produces a result and vouches for it.
