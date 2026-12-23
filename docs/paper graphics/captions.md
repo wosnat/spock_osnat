@@ -14,7 +14,9 @@ references/plan-phase.md, references/research-notebook.md) and `.claude/agents/k
 longer matches; update it in `CARDS` in `make_figures.py`.
 
 Order in the paper: Figure 1 overview, Figure 2 knowledge graph, Figure 3 safeguard cards,
-Figure 4 process, Supplementary Figure S1 agents. File names keep their drafting numbers.
+Figure 4 process (with an alternative version for showing around), Supplementary Figure S1
+agents. Older file names keep their drafting numbers. The retired detailed Figure 4 is
+`drafts/fig2_process_safeguards`.
 
 ## Figure 1 — figOV_overview (Spock at a glance)
 
@@ -42,8 +44,8 @@ illustrative: no result is claimed, and the values shown are invented.
 
 ## Figure 3 — fig1_concepts_cards (six safeguard cards)
 
-**How Spock guards AI-assisted research against hallucination and bias.** Six safeguards, labelled by the phase of the research process where each sits in Figure 4A
-(plan or run) and in the same left-to-right order. Each card names the safeguard, the danger it counters (red), a verbatim
+**How Spock guards AI-assisted research against hallucination and bias.** Six safeguards, labelled by the part of the research process where each mainly acts (plan or
+run; Figure 4 shows the phases). Each card names the safeguard, the danger it counters (red), a verbatim
 quote from the instructions Spock gives the AI, and, below the line, what Spock does in
 practice. **Look it up:** values, gene identities, the meaning of tools and fields, and the
 absence of data all come from a knowledge graph (KG) query; gaps are flagged, not filled from
@@ -67,39 +69,57 @@ the researcher, who approves every step: the AI never moves on alone, and every 
 work is kept. Quotes are verbatim from `.claude/skills/research-methodology/` (SKILL.md,
 references/plan-phase.md, references/research-notebook.md) and `.claude/agents/kg-coder.md`.
 
-## Figure 4 — fig2_process_safeguards (the process, with Figure 3's safeguards on it)
+## Figure 4 — fig4_process (how a Spock study runs)
 
-**Where each safeguard acts in the Spock research process.** **(A)** The researcher (orange,
-as in Figure 3's frame) poses a question and approves every step; the AI assistant does the
-work. Each AI step is drawn as the Figure 3 card it carries. In the plan: the AI shows what the
-knowledge graph (KG) holds (*Look it up*); checks with a throwaway test that the approach can
-work, which may send the approach back (*Scope first*); and, with the researcher, fixes the controls and decision rule
-(*Pre-register the test*, panel B); and a second AI, new to the work and unable to open the
-results, reviews the plan (*Separate the roles*). Each plan step is a short dialog that the researcher confirms before the next (orange
-two-way arrows). The researcher approves or asks for a
-revision, and the plan is then frozen. In an overview, where nothing is being tested, there is
-no framing and every result is reported as exploratory. The work then runs in three stages:
-building and testing the method, the analysis, and the evaluation, each through the same loop.
-The researcher agrees what the stage will do. A coding AI runs the code and returns files, not
-conclusions; the method is tested on toy data and against an answer built another way, by
-someone other than the coding AI (*Check the computation*). The main AI reads the files and judges what they show, numbers
-before interpretation (*Claims match evidence*). The researcher and the AI explore the results
-together; a pattern nobody planned for is tested only through a prediction recorded first.
-Before the stage is presented for approval, the method and statistics code is reviewed, a fresh AI
-re-checks the claims against the files, and another fresh AI reads each new section of the paper
-as its reader would (*Separate the roles*); the researcher then approves, or asks for a revision
-or a redo. Once the core result is approved, each further exploration gets its own check, over
-its own claims only, and its own approval. If the results contradict the frozen plan, the plan is
-reopened and the change recorded, never made silently. After the evaluation has approved the
-conclusions, the paper is polished in a write-up phase (3): each rewritten section is read cold
-by a fresh AI before the researcher sees it, and a rewrite that changes a number or a claim is
-re-checked by a fresh AI; the researcher then approves the paper. Every approval is saved and
-never overwritten (rings).
-**(B)** What the plan fixes before the result is seen, drawn as the frozen plan: the seven
-parts of a framing, each with a few words quoted from the skill (`references/plan-phase.md`),
-and the run order the skill prescribes. Positive controls show the data
-can reveal an effect at all; negative controls show what "no effect" looks like. Methods are
-settled on the controls first; the targets are scored once, last.
+**How Spock gets valid research done.** **(A)** A study runs in five phases. In the plan, the AI
+and the researcher turn the question into a test: the AI shows what the knowledge graph (KG)
+holds, checks with a throwaway test that the approach can work, and, step by step with the
+researcher, fixes the controls and decision rule (panel B); a second AI, new to the work and
+unable to open the results, reviews the plan. The plan is then frozen. The method is built and
+tested on toy data and against an answer built another way; the analysis runs the planned test,
+and anything outside the plan is reported as exploratory; the evaluation sets the results against
+the other studies in the KG; and the write-up polishes the paper. Icons mark the Figure 3
+safeguards at work in each phase. The researcher approves each phase before the next begins
+(rings); every approval is saved and never overwritten. If the results contradict the frozen plan,
+the plan is reopened and the change recorded, never made silently (dotted arrow). In an overview,
+where nothing is being tested, there is no framing and every result is reported as exploratory.
+**(B)** What the plan fixes before the result is seen: the seven parts of a framing, each with a
+few words quoted from the skill (`references/plan-phase.md`), and the run order the skill
+prescribes. Positive controls show the data can reveal an effect at all; negative controls show
+what "no effect" looks like. Methods are settled on the controls first; the targets are scored
+once, last.
+**(C)** Every phase runs through the same loop. The AI does the work: a coding AI runs the code
+and returns files, not conclusions, and the main AI reads the files and judges what they show,
+numbers before interpretation. A fresh AI with no prior context then checks it: the method and
+statistics code is reviewed, the claims are re-checked against the files, and each new or
+rewritten section of the paper is read cold, as its reader would read it; a rewrite that changes
+a number or a claim is re-checked. The researcher then approves, or asks for a revision or a redo.
+Once a phase's core result is approved, each further exploration gets its own check, over its own
+claims only, and its own approval; a pattern nobody planned for is tested only through a
+prediction recorded first.
+
+## Figure 4, alternative — fig4alt_process_lanes (who works, who checks, who decides)
+
+The same process as Figure 4, drawn by role instead of by loop; panel B is identical, so either
+version can be Figure 4.
+
+**How Spock gets valid research done: who does what.** **(A)** The five phases of a study
+(columns) and three roles (lanes). The researcher (orange) asks the question, agrees each step,
+explores the results with the AI, decides what they mean and approves each phase before the next
+begins (rings; every approval is saved and never overwritten). The AI does the work: it shows what
+the knowledge graph (KG) holds and drafts the plan, builds the method and tests it on toy data and
+against an answer built another way, runs the planned test with numbers before interpretation,
+sets the results against other studies in the KG, and drafts the paper. A fresh AI, new to the
+work, checks every phase: it reviews the plan without access to the results, reviews the code,
+re-checks every claim against the files and reads each section of the paper cold, as its reader
+would. Doing and checking are never done by the same AI: Figure 3's *Separate the roles* is the
+layout itself, and icons mark the other safeguards at work. The plan is frozen after phase 1; if
+the results contradict it, it is reopened and the change recorded, never made silently.
+**(B)** What the plan fixes before the result is seen: the seven parts of a framing, each with a
+few words quoted from the skill (`references/plan-phase.md`), and the run order the skill
+prescribes. Positive controls show the data can reveal an effect at all; negative controls show
+what "no effect" looks like. Methods are settled on the controls first; the targets are scored
+once, last.
 
 ## Supplementary Figure S1 — figS1_agents (how Spock's AIs are wired; for technical reviewers)
 

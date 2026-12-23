@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" font-family="Helvetica, Arial, 'Segoe UI', sans-serif"><defs><marker id="m0b0b0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker><marker id="m0b7f99" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b7f99"/></marker><marker id="m0d7a53" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d7a53"/></marker><marker id="m1baf7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="m2a78d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="m4a5a6c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6c"/></marker><marker id="m52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker><marker id="m6250d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6250d6"/></marker><marker id="m8a6200" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6200"/></marker><marker id="mb0397a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b0397a"/></marker><marker id="me34948" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e34948"/></marker><marker id="meb6834" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="305.0" y="32" font-size="14" font-weight="bold" font-style="normal" fill="#52514e" text-anchor="middle">The AI does</text>
+<text x="535.0" y="32" font-size="14" font-weight="bold" font-style="normal" fill="#6250d6" text-anchor="middle">A fresh AI checks</text>
+<text x="735.0" y="32" font-size="14" font-weight="bold" font-style="normal" fill="#b4461a" text-anchor="middle">The researcher</text>
+<text x="890.0" y="32" font-size="14" font-weight="bold" font-style="normal" fill="#52514e" text-anchor="middle">Safeguards</text>
+<rect x="30" y="44" width="920" height="54" rx="6" fill="#f6f6f6" stroke="none" stroke-width="1.5"/>
+<text x="42" y="76.0" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">1 · Plan</text>
+<text x="305.0" y="67.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">shows what the KG holds, tests the</text>
+<text x="305.0" y="83.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">approach, drafts the plan</text>
+<text x="535.0" y="67.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">reviews the plan, blind to the</text>
+<text x="535.0" y="83.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">results</text>
+<text x="735.0" y="67.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">asks the question, agrees</text>
+<text x="735.0" y="83.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">each step</text>
+<circle cx="820" cy="71.0" r="6" fill="#fff" stroke="#eb6834" stroke-width="2.6"/>
+<g transform="translate(855.2,59.0) scale(0.9)">
+<g fill="none" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="5" rx="7.5" ry="3"/><path d="M1.5,5 V18 a7.5,3 0 0 0 9,2.9"/><path d="M16.5,5 V9"/><path d="M1.5,11.5 a7.5,3 0 0 0 9,2.9"/></g><circle cx="16" cy="15" r="5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><path d="M19.5,18.5 L23.5,22.5" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(885.2,59.0) scale(0.9)">
+<g fill="#0b7f99"><rect x="3" y="13" width="4.5" height="8"/><rect x="10" y="7" width="4.5" height="14"/><rect x="17" y="2" width="4.5" height="19"/></g><path d="M1,22.5 H23" fill="none" stroke="#0b7f99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(915.2,59.0) scale(0.9)">
+<g fill="none" stroke="#4a5a6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="16" height="20" rx="2"/><rect x="7" y="1" width="8" height="4" rx="1" fill="#fff"/><path d="M7,10 H15 M7,14 H11"/><path d="M16,15 V13 a3,3 0 0 1 6,0 V15" fill="#fff"/></g><rect x="14" y="15" width="10" height="8" rx="1.5" fill="#4a5a6c"/>
+</g>
+<rect x="30" y="102" width="920" height="26" rx="4" fill="#0b0b0b" stroke="none" stroke-width="1.5"/>
+<text x="42" y="120" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="start">PLAN FROZEN</text>
+<text x="938" y="120" font-size="13" font-weight="normal" font-style="italic" fill="#fff" text-anchor="end">results that contradict it reopen it, and the change is recorded</text>
+<rect x="30" y="132" width="920" height="54" rx="6" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="42" y="164.0" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">2 · Build the method</text>
+<text x="305.0" y="155.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">builds the method, tests it on toy</text>
+<text x="305.0" y="171.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">data and an independent answer</text>
+<text x="535.0" y="163.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">reviews the code</text>
+<text x="735.0" y="163.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">agrees what the stage does</text>
+<circle cx="820" cy="159.0" r="6" fill="#fff" stroke="#eb6834" stroke-width="2.6"/>
+<g transform="translate(885.2,147.0) scale(0.9)">
+<g fill="none" stroke="#0d7a53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6,2 H14 M8,2 V9 L2,21 a1.5,1.5 0 0 0 1.4,2 H12 M12,2 V9 L14,13"/></g><circle cx="18" cy="18" r="6" fill="#0d7a53"/><path d="M15,18 L17.2,20.2 L21,15.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="30" y="190" width="920" height="54" rx="6" fill="#f6f6f6" stroke="none" stroke-width="1.5"/>
+<text x="42" y="222.0" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">3 · Analyse</text>
+<text x="305.0" y="213.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">runs the planned test; numbers before</text>
+<text x="305.0" y="229.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">interpretation</text>
+<text x="535.0" y="213.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">re-checks every claim against</text>
+<text x="535.0" y="229.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">the files</text>
+<text x="735.0" y="213.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">explores the results with</text>
+<text x="735.0" y="229.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">the AI</text>
+<circle cx="820" cy="217.0" r="6" fill="#fff" stroke="#eb6834" stroke-width="2.6"/>
+<g transform="translate(870.2,205.0) scale(0.9)">
+<g fill="none" stroke="#0d7a53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6,2 H14 M8,2 V9 L2,21 a1.5,1.5 0 0 0 1.4,2 H12 M12,2 V9 L14,13"/></g><circle cx="18" cy="18" r="6" fill="#0d7a53"/><path d="M15,18 L17.2,20.2 L21,15.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(900.2,205.0) scale(0.9)">
+<g fill="none" stroke="#8a6200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12,3 V22 M7,22 H17 M3,6 H21 M3,6 L0,14 M3,6 L6,14 M21,6 L18,14 M21,6 L24,14"/><path d="M0,14 a3,2.5 0 0 0 6,0 Z M18,14 a3,2.5 0 0 0 6,0 Z" fill="#8a6200"/></g>
+</g>
+<rect x="30" y="248" width="920" height="54" rx="6" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="42" y="280.0" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">4 · Evaluate</text>
+<text x="305.0" y="271.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">sets the results against other</text>
+<text x="305.0" y="287.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">studies</text>
+<text x="535.0" y="271.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">re-checks every claim against</text>
+<text x="535.0" y="287.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">the files</text>
+<text x="735.0" y="271.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">decides what the results</text>
+<text x="735.0" y="287.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">mean</text>
+<circle cx="820" cy="275.0" r="6" fill="#fff" stroke="#eb6834" stroke-width="2.6"/>
+<g transform="translate(885.2,263.0) scale(0.9)">
+<g fill="none" stroke="#8a6200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12,3 V22 M7,22 H17 M3,6 H21 M3,6 L0,14 M3,6 L6,14 M21,6 L18,14 M21,6 L24,14"/><path d="M0,14 a3,2.5 0 0 0 6,0 Z M18,14 a3,2.5 0 0 0 6,0 Z" fill="#8a6200"/></g>
+</g>
+<rect x="30" y="306" width="920" height="54" rx="6" fill="#f6f6f6" stroke="none" stroke-width="1.5"/>
+<text x="42" y="338.0" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">5 · Write up</text>
+<text x="305.0" y="337.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">drafts the paper</text>
+<text x="535.0" y="329.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">reads each section cold, as a</text>
+<text x="535.0" y="345.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">reader</text>
+<text x="735.0" y="329.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">reads and approves the</text>
+<text x="735.0" y="345.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">paper</text>
+<circle cx="820" cy="333.0" r="6" fill="#fff" stroke="#eb6834" stroke-width="2.6"/>
+<g transform="translate(885.2,321.0) scale(0.9)">
+<g fill="none" stroke="#8a6200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12,3 V22 M7,22 H17 M3,6 H21 M3,6 L0,14 M3,6 L6,14 M21,6 L18,14 M21,6 L24,14"/><path d="M0,14 a3,2.5 0 0 0 6,0 Z M18,14 a3,2.5 0 0 0 6,0 Z" fill="#8a6200"/></g>
+</g>
+<text x="30" y="386" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">○ the researcher approves each phase; every approval is saved</text></svg>

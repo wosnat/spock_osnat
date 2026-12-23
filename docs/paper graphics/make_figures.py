@@ -3,10 +3,11 @@
 Sized for HALF AN A4 PAGE: canvas 960 units wide, printed at 170 mm text width
 (1 unit ~ 0.177 mm). Font floor 13 units (~6.5 pt); body 14-16 (~7-8 pt).
 
-Fig 1  fig1_concepts_cards.svg - six safeguard cards (danger, verbatim quote, how).
-Fig 2  fig2_process_safeguards.svg - the process (Plan -> Run) with each AI step drawn as the
-                           Figure 1 card it carries; B = what "Pre-register the test" fixes.
-Fig S1 figS1_agents.svg   - supplementary: which AI may do what (.claude/agents/).
+Paper order: Fig 1 figOV_overview, Fig 2 figKG_questions, Fig 3 fig1_concepts_cards (six safeguard
+cards), Fig 4 fig4_process (the five phases, safeguards as icons; B = the frozen plan, C = the loop in
+every phase), Fig 4 alternative fig4alt_process_lanes (researcher / AI / fresh-AI lanes; same B),
+Fig S1 figS1_agents (which AI may do what). Older file names keep their drafting numbers;
+drafts/fig2_process_safeguards is the retired detailed Figure 4.
 
 Colours: dataviz reference palette (light). Role encoding fixed across figures:
   researcher = orange, kg-coder = aqua, critic = violet, KG = blue, commits / discipline = ink.
@@ -1306,7 +1307,7 @@ def figure2_safeguards():
                anchor="middle")
         cy += ch + 4
     assert cy <= by + bh + 4, (cy, by + bh)
-    s.save("fig2_process_safeguards.svg")
+    s.save("drafts/fig2_process_safeguards.svg")   # retired: the detailed Figure 4
 
 
 # ---------------------------------------------------------------- Figure 2
@@ -2421,12 +2422,311 @@ def figure_overview():
     s.save("figOV_overview.svg")
 
 
+F4_RH = 25                               # row height of the frozen-plan sheet
+F4_BH = 34 + len(FRAMING) * F4_RH + 30   # its height
+
+
+def f4_frozen_plan(s, bx, by, shw=600):
+    """Panel B of Figure 4 (both versions): the frozen plan, quoted from plan-phase.md."""
+    RH = F4_RH
+    pr = card("Pre-register the test")
+    c = pr["color"]
+    s.text(14, by + 24, "B", size=18, weight="bold")
+    s.rect(bx, by, shw, F4_BH, stroke=c, fill="#fff", rx=8, sw=1.5)
+    s.rect(bx, by, shw, 34, stroke="none", fill=c, rx=8)
+    s.rect(bx, by + 20, shw, 14, stroke="none", fill=c, rx=0)
+    s.add(f'<g transform="translate({bx + 12},{by + 6}) scale(0.92)">')
+    icon_cards(s, pr["icon"], 0, 0, "#fff")
+    s.add("</g>")
+    s.text(bx + 44, by + 23, "The frozen plan", size=16, weight="bold", fill="#fff")
+    s.text(bx + 44 + 15 * 16 * 0.5 + 8, by + 23, "— fixed before the result is seen", size=14,
+           fill="#fff")
+    stamp_l = bx + shw - 150
+    for i, (head, frag) in enumerate(FRAMING):
+        yy = by + 34 + i * RH
+        s.text(bx + 16, yy + 18, head, size=14, weight="bold")
+        assert bx + 196 + (len(frag) + 2) * 14 * 0.48 <= stamp_l, frag
+        s.text(bx + 196, yy + 18, f"“{frag}”", size=14, style="italic")
+        s.add(f'<path d="M{bx + 16},{yy + RH} H{bx + shw - 16}" stroke="{tint(c, 0.25)}"/>')
+    fy = by + 34 + len(FRAMING) * RH + 19
+    s.text(bx + 16, fy, "Run order", size=14, weight="bold")
+    s.text(bx + 196, fy, FRAMING_FOOTER.rstrip("."), size=14, style="italic")
+    scx, scy = bx + shw - 82, by + 34 + 3.5 * RH
+    s.add(f'<g transform="rotate(-10 {scx} {scy})">'
+          f'<rect x="{scx - 62}" y="{scy - 20}" width="124" height="40" rx="6" fill="#fff" '
+          f'fill-opacity="0.85" stroke="{c}" stroke-width="3"/>'
+          f'<text x="{scx}" y="{scy + 7}" font-size="20" font-weight="bold" fill="{c}" '
+          f'text-anchor="middle" letter-spacing="3">FROZEN</text></g>')
+
+
+# ---------------------------------------------------------------- Figure 4 (the process)
+# Premise: this is how valid research gets done. The process is the figure; the safeguards are
+# small Figure 3 icons on it (Figure 3 explains them). B = the frozen plan, C = the loop in every phase.
+def figure4_process():
+    W = 960
+    PY, PH = 44, 136                    # phase boxes: top, height
+    by = PY + PH + 118                  # panels B and C
+    bx, shw = 40, 600
+    bh = F4_BH
+    s = SVG(W, round(by + bh + 12))
+
+    def ring(x, y):
+        s.add(f'<circle cx="{x}" cy="{y}" r="6" fill="#fff" stroke="{ORANGE}" stroke-width="2.6"/>')
+
+    def diamond(cx, cy, hw=40, hh=24):
+        s.add(f'<polygon points="{cx},{cy - hh} {cx + hw},{cy} {cx},{cy + hh} {cx - hw},{cy}" '
+              f'fill="{tint(ORANGE, 0.14)}" stroke="{ORANGE}" stroke-width="1.6"/>')
+        s.text(cx, cy + 4.5, "approve?", size=13, weight="bold", anchor="middle")
+
+    def icons(cx, y, titles, k=0.9):
+        step = 30
+        x0 = cx - (len(titles) - 1) * step / 2
+        for i, ti in enumerate(titles):
+            cd = card(ti)
+            s.add(f'<g transform="translate({x0 + i * step - 12 * k},{y}) scale({k})">')
+            icon_cards(s, cd["icon"], 0, 0, cd["color"])
+            s.add("</g>")
+
+    # ================= panel A: the process
+    s.text(12, PY + 20, "A", size=18, weight="bold")
+    PHASES = [   # (name, purpose, safeguards at work)
+        ("1 · Plan", "turn the question into a test, fixed before any result",
+         ["Look it up", "Scope first", "Pre-register the test", "Separate the roles"]),
+        ("2 · Build the method", "test it on toy data and an independent answer",
+         ["Check the computation", "Separate the roles"]),
+        ("3 · Analyse", "run the planned test; the rest is exploratory",
+         ["Check the computation", "Claims match evidence", "Separate the roles"]),
+        ("4 · Evaluate", "weigh the results against other studies",
+         ["Claims match evidence", "Separate the roles"]),
+        ("5 · Write up", "the paper, polished and read cold",
+         ["Claims match evidence", "Separate the roles"]),
+    ]
+    G, PW = 26, 146                      # gap between phases (holds the approval ring), box width
+    xs, ws = [40], [PW]
+    BAR = (xs[0] + PW + G, 20)           # PLAN FROZEN bar
+    x = BAR[0] + BAR[1] + 14
+    for _ in range(4):
+        xs.append(x); ws.append(PW); x += PW + G
+    assert xs[-1] + ws[-1] + G <= W - 8, xs
+    ym = PY + PH / 2
+    for (name, purpose, sg), x, w in zip(PHASES, xs, ws):
+        s.rect(x, PY, w, PH, stroke=INK2, fill="#fff", rx=8)
+        s.text(x + w / 2, PY + 24, name, size=14, weight="bold", anchor="middle")
+        pl = wrap(purpose, w - 14, 13, k=0.48)
+        assert len(pl) <= 3, pl
+        for i, ln in enumerate(pl):
+            s.text(x + w / 2, PY + 46 + i * 16, ln, size=13, fill=INK2, anchor="middle")
+        s.add(f'<path d="M{x + 12},{PY + 96} H{x + w - 12}" stroke="{LINE}"/>')
+        icons(x + w / 2, PY + 104, sg)
+    # approvals between phases (and after the last), the frozen bar after the plan
+    s.rect(BAR[0], PY - 10, BAR[1], PH + 20, stroke="none", fill=INK, rx=4)
+    s.add(f'<text x="0" y="0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle" '
+          f'transform="translate({BAR[0] + 14.5},{ym}) rotate(-90)">PLAN FROZEN</text>')
+    s.arrow([(xs[0] + ws[0], ym), (BAR[0] - 1, ym)], INK, sw=2)
+    ring(xs[0] + ws[0] + 12, ym)
+    s.arrow([(BAR[0] + BAR[1], ym), (xs[1] - 1, ym)], INK, sw=2)
+    for i in range(1, 5):
+        a = xs[i] + ws[i]
+        end = xs[i + 1] - 1 if i < 4 else a + G - 4
+        s.arrow([(a, ym), (end, ym)], INK, sw=2)
+        ring(a + G / 2, ym)
+    # reopen: results that contradict the plan send it back, on the record
+    yr = PY + PH + 18
+    s.arrow([(xs[2] + ws[2] / 2, PY + PH), (xs[2] + ws[2] / 2, yr), (xs[0] + ws[0] / 2, yr),
+             (xs[0] + ws[0] / 2, PY + PH + 2)], INK, dash="2 3", sw=1.6)
+    s.text(xs[2] + ws[2] / 2 + 10, yr + 5, "results contradict the plan → plan reopened, change recorded",
+           size=13, fill=INK, style="italic")
+    ly = yr + 36
+    f4_legend(s, xs[0], W - 12, ly)
+    ring(xs[0] + 6, ly + 24.5)
+    s.text(xs[0] + 18, ly + 29, "the researcher approves the phase; every approval is saved",
+           size=13, fill=INK2)
+
+    f4_frozen_plan(s, bx, by, shw)
+
+    # ================= panel C: inside every phase
+    cx0 = bx + shw + 40
+    s.text(cx0 - 4, by + 24, "C", size=18, weight="bold")
+    s.text(cx0 + 18, by + 23, "Inside every phase", size=14, weight="bold")
+    bw, bxx = 196, cx0 + 44
+    mx = bxx + bw / 2
+    s.rect(bxx, by + 40, bw, 38, stroke=INK2, fill="#fff", rx=8)
+    s.text(mx, by + 64, "the AI does the work", size=13, anchor="middle")
+    s.arrow([(mx, by + 78), (mx, by + 99)])
+    sr = card("Separate the roles")
+    s.rect(bxx, by + 100, bw, 38, stroke=sr["color"], fill=tint(sr["color"], 0.06), rx=8)
+    s.add(f'<g transform="translate({bxx + 8},{by + 108}) scale(0.9)">')
+    icon_cards(s, sr["icon"], 0, 0, sr["color"])
+    s.add("</g>")
+    s.text(mx + 12, by + 124, "a fresh AI checks it", size=13, anchor="middle")
+    s.arrow([(mx, by + 138), (mx, by + 159)])
+    dy = by + 184
+    diamond(mx, dy)
+    s.arrow([(mx + 40, dy), (W - 14, dy)], INK, sw=2)
+    ring(mx + 40 + 22, dy)
+    s.text((mx + 40 + W - 14) / 2 + 8, dy - 12, "next phase", size=13, fill=INK2, anchor="middle",
+           style="italic")
+    s.arrow([(mx - 40, dy), (cx0 + 20, dy), (cx0 + 20, by + 59), (bxx - 1, by + 59)], dash="5 3")
+    s.text(cx0 + 26, dy + 22, "revise or redo", size=13, fill=INK2, style="italic")
+    assert dy + 40 <= by + bh + 12
+    s.save("fig4_process.svg")
+
+
+def f4_legend(s, x0, x1, y):
+    """One row: the six Figure 3 safeguards (icon + name), spread evenly from x0 to x1."""
+    from matplotlib.font_manager import FontProperties
+    from matplotlib.textpath import TextPath
+    fp = FontProperties(family="Arial", weight="bold")   # what Chrome draws for FONT on Windows
+    k, gap_min = 0.85, 14
+    x = x0
+    widths = [24 * k + 6 + TextPath((0, 0), c["title"], size=13, prop=fp).get_extents().width
+              for c in CARDS]
+    gap = (x1 - x - sum(widths)) / (len(CARDS) - 1)
+    assert gap >= gap_min, gap
+    for c, w in zip(CARDS, widths):
+        s.add(f'<g transform="translate({x},{y - 10}) scale({k})">')
+        icon_cards(s, c["icon"], 0, 0, c["color"])
+        s.add("</g>")
+        s.text(x + 24 * k + 6, y + 5, c["title"], size=13, weight="bold", fill=c["color"])
+        x += w + gap
+
+
+# Figure 4 mockups, options 2 (three lanes) and 3 (table): same content, panel A only.
+F4_ROWS = [  # name, AI does, fresh AI checks, researcher, safeguards (no Separate the roles: it is the layout)
+    ("1 · Plan", "shows what the KG holds, tests the approach, drafts the plan",
+     "reviews the plan, blind to the results", "asks the question, agrees each step",
+     ["Look it up", "Scope first", "Pre-register the test"]),
+    ("2 · Build the method", "builds the method, tests it on toy data and an independent answer",
+     "reviews the code", "agrees what the stage does", ["Check the computation"]),
+    ("3 · Analyse", "runs the planned test; numbers before interpretation",
+     "re-checks every claim against the files", "explores the results with the AI",
+     ["Check the computation", "Claims match evidence"]),
+    ("4 · Evaluate", "sets the results against other studies",
+     "re-checks every claim against the files", "decides what the results mean",
+     ["Claims match evidence"]),
+    ("5 · Write up", "drafts the paper", "reads each section cold, as a reader",
+     "reads and approves the paper", ["Claims match evidence"]),
+]
+
+
+def _f4_icons(s, cx, y, titles, k=0.9):
+    step = 30
+    x0 = cx - (len(titles) - 1) * step / 2
+    for i, ti in enumerate(titles):
+        cd = card(ti)
+        s.add(f'<g transform="translate({x0 + i * step - 12 * k},{y}) scale({k})">')
+        icon_cards(s, cd["icon"], 0, 0, cd["color"])
+        s.add("</g>")
+
+
+def _f4_lines(s, cx, y, text, w, size=13, fill=INK, max_lines=3):
+    ls = wrap(text, w, size, k=0.48)
+    assert len(ls) <= max_lines, ls
+    for i, ln in enumerate(ls):
+        s.text(cx, y + i * 16, ln, size=size, fill=fill, anchor="middle")
+
+
+def figure4_lanes():
+    """Figure 4, alternative: who works, who checks, who decides, phase by phase; same panel B."""
+    W = 960
+    by = 430
+    s = SVG(W, by + F4_BH + 12)
+    s.text(14, 38, "A", size=18, weight="bold")
+    sr = card("Separate the roles")
+    G = 14
+    bar = 104 + 150 + 8
+    cw = (W - 12 - (bar + 30) - 3 * G) / 4
+    xs = [104] + [bar + 30 + i * (cw + G) for i in range(4)]
+    ws = [150] + [cw] * 4
+    lanes = [("Researcher", ORANGE, 58, 82), ("AI", INK2, 148, 128), ("Fresh AI", sr["color"], 284, 66)]
+    for name, c, y, h in lanes:
+        s.rect(12, y, W - 24, h, stroke="none", fill=tint(c, 0.07), rx=0)
+        s.add(f'<rect x="12" y="{y}" width="4" height="{h}" fill="{c}"/>')
+        ls = name.split()
+        for i, ln in enumerate(ls):
+            s.text(56, y + h / 2 + 5 - (len(ls) - 1) * 8 + i * 16, ln, size=14, weight="bold", fill=c,
+                   anchor="middle")
+    for (name, ai, chk, res, sg), x, w in zip(F4_ROWS, xs, ws):
+        cx = x + w / 2
+        s.rect(x, 14, w, 34, stroke="none", fill=tint(INK2, 0.15), rx=6)
+        s.text(cx, 36, name, size=14, weight="bold", anchor="middle")
+        s.rect(x + 4, 66, w - 8, 52, stroke=ORANGE, fill=tint(ORANGE, 0.14), rx=8)
+        _f4_lines(s, cx, 87, res, w - 18, max_lines=2)
+        s.add(f'<circle cx="{x + w - 8}" cy="128" r="6" fill="#fff" stroke="{ORANGE}" stroke-width="2.6"/>')
+        s.rect(x + 4, 156, w - 8, 112, stroke=INK2, fill="#fff", rx=8)
+        _f4_lines(s, cx, 178, ai, w - 18, max_lines=4)
+        _f4_icons(s, cx, 236, sg)
+        s.rect(x + 4, 292, w - 8, 50, stroke=sr["color"], fill=tint(sr["color"], 0.06), rx=8)
+        _f4_lines(s, cx, 312, chk, w - 18, max_lines=2)
+    s.rect(bar, 58, 22, 292, stroke="none", fill=INK, rx=4)
+    s.add(f'<text x="0" y="0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle" '
+          f'transform="translate({bar + 15},{204}) rotate(-90)">PLAN FROZEN</text>')
+    f4_legend(s, 24, W - 24, 370)
+    s.add(f'<circle cx="30" cy="396" r="6" fill="#fff" stroke="{ORANGE}" stroke-width="2.6"/>')
+    s.text(42, 400.5, "the researcher approves the phase; every approval is saved", size=13, fill=INK2)
+    f4_frozen_plan(s, 40, by)
+    # the one way back: results that contradict the frozen plan reopen it, on the record
+    nx, nw = 680, W - 12 - 680
+    s.rect(nx, by + 40, nw, 112, stroke=INK, fill="#fff", rx=8, dash="2 3")
+    s.rect(nx + 14, by + 54, 12, 84, stroke="none", fill=INK, rx=3)
+    for i, ln in enumerate(["If the results contradict", "the frozen plan, it is", "reopened and the change",
+                            "recorded, never made", "silently."]):
+        s.text(nx + 40, by + 72 + i * 16, ln, size=13, fill=INK, style="italic")
+    s.save("fig4alt_process_lanes.svg")
+
+
+def figure4_table():
+    W = 960
+    cols = [("", 150), ("The AI does", 250), ("A fresh AI checks", 210),
+            ("The researcher", 190), ("Safeguards", 120)]
+    x0, RH, HY = 30, 58, 14
+    H = HY + 30 + 5 * RH + 30 + 40
+    s = SVG(W, H)
+    xs = [x0]
+    for _, w in cols[:-1]:
+        xs.append(xs[-1] + w)
+    assert xs[-1] + cols[-1][1] <= W - 8
+    sr = card("Separate the roles")
+    head_c = [INK, INK2, sr["color"], ORANGE_TXT, INK2]
+    for (h, w), x, c in zip(cols, xs, head_c):
+        if h:
+            s.text(x + w / 2, HY + 18, h, size=14, weight="bold", fill=c, anchor="middle")
+    y = HY + 30
+    for i, (name, ai, chk, res, sg) in enumerate(F4_ROWS):
+        if i == 1:                       # the frozen plan sits between the plan and the run
+            s.rect(x0, y, xs[-1] + cols[-1][1] - x0, 26, stroke="none", fill=INK, rx=4)
+            s.text(x0 + 12, y + 18, "PLAN FROZEN", size=13, weight="bold", fill="#fff")
+            s.text(xs[-1] + cols[-1][1] - 12, y + 18,
+                   "results that contradict it reopen it, and the change is recorded", size=13,
+                   fill="#fff", anchor="end", style="italic")
+            y += 30
+        fill = tint(INK2, 0.05) if i % 2 == 0 else "#fff"
+        s.rect(x0, y, xs[-1] + cols[-1][1] - x0, RH - 4, stroke="none", fill=fill, rx=6)
+        s.text(x0 + 12, y + RH / 2 + 3, name, size=14, weight="bold")
+        for txt, x, (_, w), c in ((ai, xs[1], cols[1], INK), (chk, xs[2], cols[2], INK),
+                                  (res, xs[3], cols[3], INK)):
+            ls = wrap(txt, w - 16, 13, k=0.48)
+            assert len(ls) <= 2, ls
+            y0 = y + RH / 2 - 2 - (len(ls) - 1) * 8 + 4
+            for j, ln in enumerate(ls):
+                s.text(x + w / 2, y0 + j * 16, ln, size=13, fill=c, anchor="middle")
+        s.add(f'<circle cx="{xs[4] - 10}" cy="{y + RH / 2 - 2}" r="6" fill="#fff" stroke="{ORANGE}" '
+              f'stroke-width="2.6"/>')
+        _f4_icons(s, xs[4] + cols[4][1] / 2 + 6, y + RH / 2 - 14, sg)
+        y += RH
+    s.text(x0, y + 22, "○ the researcher approves each phase; every approval is saved", size=13, fill=INK2)
+    s.save("drafts/fig4_option3_table.svg")
+
+
 if __name__ == "__main__":
     figure1_cards("a")
     figure_kg()
     figure_overview()
     figure_overview_detailed()
     figure2_safeguards()
+    figure4_process()
+    figure4_lanes()
+    figure4_table()
     figureS1()
     figure1()
     figure1b()
