@@ -1,27 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" font-family="Helvetica, Arial, 'Segoe UI', sans-serif"><defs><marker id="m0b0b0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker><marker id="m0b7f99" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b7f99"/></marker><marker id="m0d7a53" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d7a53"/></marker><marker id="m1baf7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="m2a78d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="m4a5a6c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6c"/></marker><marker id="m52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker><marker id="m6250d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6250d6"/></marker><marker id="m8a6200" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6200"/></marker><marker id="mb0397a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b0397a"/></marker><marker id="me34948" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e34948"/></marker><marker id="meb6834" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="12" y="28" font-size="20" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Spock: an AI research assistant grounded in a knowledge graph</text>
-<path d="M220,132 H375" stroke="#2a78d6" stroke-width="3"/>
-<text x="297.5" y="122" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">queries</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="Helvetica, Arial, 'Segoe UI', sans-serif"><defs><marker id="m0b0b0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker><marker id="m0b7f99" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b7f99"/></marker><marker id="m0d7a53" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d7a53"/></marker><marker id="m1baf7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="m2a78d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="m4a5a6c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6c"/></marker><marker id="m52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker><marker id="m6250d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6250d6"/></marker><marker id="m8a6200" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6200"/></marker><marker id="mb0397a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b0397a"/></marker><marker id="me34948" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e34948"/></marker><marker id="meb6834" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="12" y="28" font-size="20" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Spock: an AI research assistant grounded in a knowledge graph</text>
+<path d="M230,132 H375" stroke="#2a78d6" stroke-width="3"/>
+<text x="302.5" y="122" font-size="13" font-weight="normal" font-style="italic" fill="#2a78d6" text-anchor="middle">queries</text>
 <path d="M535,132 H760" stroke="#eb6834" stroke-width="3"/>
 <text x="647.5" y="122" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="middle">dialog</text>
-<circle cx="150" cy="132" r="70" fill="#e5effa" stroke="#2a78d6" stroke-width="2"/>
-<text x="150" y="230" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="middle">Knowledge graph</text>
-<text x="150" y="250" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">published results of 60 papers</text>
-<text x="150" y="270" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">340 experiments · 128 organisms</text>
-<text x="150" y="288" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">330,531 genes</text>
-<text x="150" y="308" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">Figure 2</text>
-<path d="M130,98 L104,112" stroke="#dddcd6" stroke-width="1.3"/><path d="M168,166 L196,152" stroke="#dddcd6" stroke-width="1.3"/>
-<rect x="91.0" y="101" width="22" height="22" rx="5" fill="#fff" stroke="#dddcd6" stroke-width="1.3"/>
-<rect x="187.0" y="141" width="22" height="22" rx="5" fill="#fff" stroke="#dddcd6" stroke-width="1.3"/>
-<path d="M150,103 L150,119" fill="none" stroke="#2a78d6" stroke-width="2.2" marker-end="url(#m2a78d6)"/>
-<path d="M150,143 L150,159" fill="none" stroke="#2a78d6" stroke-width="2.2" marker-end="url(#m2a78d6)"/>
-<rect x="124.0" y="81" width="52" height="22" rx="5" fill="#ffffff" stroke="#2a78d6" stroke-width="1.8"/>
-<text x="150" y="96.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">paper</text>
-<rect x="107.0" y="121" width="86" height="22" rx="5" fill="#ffffff" stroke="#2a78d6" stroke-width="1.8"/>
-<text x="150" y="136.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">experiment</text>
-<rect x="127.0" y="161" width="46" height="22" rx="5" fill="#ffffff" stroke="#2a78d6" stroke-width="1.8"/>
-<text x="150" y="176.5" font-size="13" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">gene</text>
-<circle cx="455" cy="132" r="80" fill="#eceafa" stroke="#6250d6" stroke-width="2"/>
-<text x="455" y="240" font-size="17" font-weight="bold" font-style="normal" fill="#6250d6" text-anchor="middle">AI agents + protocol</text>
+<circle cx="150" cy="132" r="80" fill="#e5effa" stroke="#2a78d6" stroke-width="2"/>
+<text x="150" y="240" font-size="17" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="middle">Knowledge graph</text>
+<text x="150" y="260" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">published results of 60 papers</text>
+<text x="150" y="280" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">340 experiments · 128 organisms</text>
+<text x="150" y="298" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">330,531 genes</text>
+<text x="150" y="318" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">Figure 2</text>
+<path d="M116,94 L180,76" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M180,76 L192,116" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M116,94 L90,126" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M90,126 L146,134" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M146,134 L118,178" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M146,134 L174,180" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M118,178 L174,180" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M174,180 L208,154" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M192,116 L208,154" stroke="#b4d0f1" stroke-width="1.6"/>
+<path d="M116,94 L146,134" stroke="#2a78d6" stroke-width="3"/>
+<path d="M146,134 L192,116" stroke="#2a78d6" stroke-width="3"/>
+<circle cx="116" cy="94" r="8" fill="#2a78d6"/>
+<circle cx="146" cy="134" r="8" fill="#2a78d6"/>
+<circle cx="192" cy="116" r="8" fill="#2a78d6"/>
+<circle cx="180" cy="76" r="7" fill="#fff" stroke="#94bcea" stroke-width="1.8"/>
+<circle cx="90" cy="126" r="7" fill="#fff" stroke="#94bcea" stroke-width="1.8"/>
+<circle cx="118" cy="178" r="7" fill="#fff" stroke="#94bcea" stroke-width="1.8"/>
+<circle cx="174" cy="180" r="7" fill="#fff" stroke="#94bcea" stroke-width="1.8"/>
+<circle cx="208" cy="154" r="7" fill="#fff" stroke="#94bcea" stroke-width="1.8"/>
+<text x="128" y="88" font-size="13" fill="#0b0b0b" text-anchor="start" stroke="#e5effa" stroke-width="4" paint-order="stroke">paper</text>
+<text x="146" y="158" font-size="13" fill="#0b0b0b" text-anchor="middle" stroke="#e5effa" stroke-width="4" paint-order="stroke">experiment</text>
+<text x="192" y="102" font-size="13" fill="#0b0b0b" text-anchor="middle" stroke="#e5effa" stroke-width="4" paint-order="stroke">gene</text>
+<circle cx="455" cy="132" r="80" fill="#eaeaea" stroke="#52514e" stroke-width="2"/>
+<text x="455" y="240" font-size="17" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">AI agents + protocol</text>
 <text x="455" y="260" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">rules and a plan they must follow</text>
 <text x="455" y="280" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">Figures 3–4, S1</text>
 <rect x="425.0" y="76" width="60" height="24" rx="6" fill="#fff" stroke="#0b0b0b" stroke-width="2"/>
@@ -48,7 +59,7 @@
 <text x="830" y="230" font-size="17" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">Researcher in charge</text>
 <text x="830" y="250" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">asks, explores, decides</text>
 <text x="830" y="270" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">Figure 4</text>
-<circle cx="830" cy="114" r="20" fill="#eb6834"/><path d="M794,172 a36,34 0 0 1 72,0 Z" fill="#eb6834"/>
+<circle cx="830" cy="116" r="17" fill="#fff" stroke="#eb6834" stroke-width="2.4"/><path d="M799,166 a31,29 0 0 1 62,0 Z" fill="#fff" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round"/>
 <path d="M527.4154679609267,166 L636,166 L636,232" fill="none" stroke="#52514e" stroke-width="2" marker-end="url(#m52514e)"/>
 <text x="594" y="158" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">writes</text>
 <path d="M768.8117658368866,166 L708,166 L708,276 L690,276" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#meb6834)"/>
@@ -71,5 +82,4 @@
 <circle cx="582" cy="294" r="6" fill="#fff" stroke="#eb6834" stroke-width="2.6"/>
 <circle cx="582" cy="318" r="6" fill="#fff" stroke="#eb6834" stroke-width="2.6"/>
 <text x="644" y="352" font-size="17" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">The record</text>
-<text x="644" y="372" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">every step on file</text>
-<text x="644" y="392" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">Figure 4</text></svg>
+<text x="644" y="372" font-size="14" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="middle">every step on file</text></svg>

@@ -2728,16 +2728,19 @@ def figure_overview_detailed():
     assert ry + 140 + 32 + 12 + 6 <= H
     s.save("drafts/figOV_overview_detailed.svg")
 
+KG_ICON = "dots"   # overview KG circle: "map" (Figure 2 outline) or "dots"
+
+
 def figure_overview():
     """First figure: Spock's three parts and the record, one line each, with a pointer to the
     figure that expands each part. Detail lives in those figures (detailed draft:
     figure_overview_detailed)."""
     import math
-    W, H, Y = 960, 404, 132
+    W, H, Y = 960, 400, 132
     s = SVG(W, H)
     s.text(12, 28, "Spock: an AI research assistant grounded in a knowledge graph", size=20,
            weight="bold")
-    KG_C, MID_C, RES_C = (150, Y, 70), (455, Y, 80), (830, Y, 70)
+    KG_C, MID_C, RES_C = (150, Y, 80), (455, Y, 80), (830, Y, 70)
 
     def part(c, color, title, line, fig, tcolor=None, extra=None):
         x, y, r = c
@@ -2766,24 +2769,55 @@ def figure_overview():
     part(KG_C, BLUE, "Knowledge graph", "published results of 60 papers", "Figure 2",
          extra=["340 experiments · 128 organisms", "330,531 genes"])
     x, y = KG_C[0], KG_C[1]
-    # a tiny Figure 2 map: one walk lit (paper -> experiment -> gene), the rest faded
-    def mini(cx, cy, w, lab, on=True):
-        s.rect(cx - w / 2, cy - 11, w, 22, stroke=BLUE if on else DIM_LINE,
-               fill=BG if on else "#fff", rx=5, sw=1.8 if on else 1.3)
-        if lab:
-            s.text(cx, cy + 4.5, lab, size=13, weight="bold", anchor="middle")
-    s.add(f'<path d="M{x - 20},{y - 34} L{x - 46},{y - 20}" stroke="{DIM_LINE}" stroke-width="1.3"/>'
-          f'<path d="M{x + 18},{y + 34} L{x + 46},{y + 20}" stroke="{DIM_LINE}" stroke-width="1.3"/>')
-    mini(x - 48, y - 20, 22, None, on=False)
-    mini(x + 48, y + 20, 22, None, on=False)
-    s.arrow([(x, y - 29), (x, y - 13)], BLUE, sw=2.2)
-    s.arrow([(x, y + 11), (x, y + 27)], BLUE, sw=2.2)
-    mini(x, y - 40, 52, "paper")
-    mini(x, y, 86, "experiment")
-    mini(x, y + 40, 46, "gene")
+    if KG_ICON == "map":
+        # a few of Figure 2's things, named, joined by one lit walk; the rest of the graph pale
+        NODES = {"paper": (-26, -46, 46, "paper"), "exp": (-26, 20, 80, "experiment"),
+                 "gene": (44, -12, 42, "gene"),
+                 "b1": (44, 34, 24, None), "b2": (2, 56, 24, None), "b3": (-60, -14, 20, None),
+                 "b4": (30, -54, 22, None)}
+        EDGES = [("paper", "exp", 1), ("exp", "gene", 1),
+                 ("paper", "gene", 0), ("gene", "b1", 0), ("b1", "b2", 0), ("exp", "b2", 0),
+                 ("paper", "b3", 0), ("exp", "b3", 0), ("gene", "b4", 0)]
+        for a, b, on in sorted(EDGES, key=lambda e: e[2]):
+            (ax_, ay_, *_), (bx_, by_, *_) = NODES[a], NODES[b]
+            s.add(f'<path d="M{x + ax_},{y + ay_} L{x + bx_},{y + by_}" '
+                  f'stroke="{BLUE if on else tint(BLUE, 0.35)}" stroke-width="{2.6 if on else 1.4}"/>')
+        for n, (nx, ny, w, lab) in NODES.items():
+            if lab:
+                s.rect(x + nx - w / 2, y + ny - 11, w, 22, stroke=BLUE, fill=BG, rx=5, sw=2)
+                s.text(x + nx, y + ny + 4.5, lab, size=13, weight="bold", anchor="middle")
+            else:
+                s.rect(x + nx - w / 2, y + ny - 7, w, 14, stroke=tint(BLUE, 0.5), fill="#fff",
+                       rx=4, sw=1.4)
+    else:
+        # a small graph, one walk lit in blue (Figure 2's idea) and named; the rest pale
+        N = {"p": (-34, -38), "e": (-4, 2), "g": (42, -16), "a": (30, -56), "b": (-60, -6),
+             "c": (-32, 46), "d": (24, 48), "f": (58, 22)}
+        E = [("p", "e"), ("e", "g"), ("p", "a"), ("a", "g"), ("p", "b"), ("b", "e"),
+             ("e", "c"), ("e", "d"), ("c", "d"), ("d", "f"), ("g", "f")]
+        WALK = {("p", "e"), ("e", "g")}
+        for u, v in sorted(E, key=lambda e: e in WALK):
+            on = (u, v) in WALK
+            (ux, uy), (vx, vy) = N[u], N[v]
+            s.add(f'<path d="M{x + ux},{y + uy} L{x + vx},{y + vy}" '
+                  f'stroke="{BLUE if on else tint(BLUE, 0.35)}" stroke-width="{3 if on else 1.6}"/>')
+        lit = {n for e in WALK for n in e}
+        for n, (nx, ny) in N.items():
+            if n in lit:
+                s.add(f'<circle cx="{x + nx}" cy="{y + ny}" r="8" fill="{BLUE}"/>')
+            else:
+                s.add(f'<circle cx="{x + nx}" cy="{y + ny}" r="7" fill="#fff" '
+                      f'stroke="{tint(BLUE, 0.5)}" stroke-width="1.8"/>')
+        for n, dx, dy, anchor, lab in (("p", 12, -6, "start", "paper"),
+                                       ("e", 0, 24, "middle", "experiment"),
+                                       ("g", 0, -14, "middle", "gene")):
+            nx, ny = N[n]
+            s.add(f'<text x="{x + nx + dx}" y="{y + ny + dy}" font-size="13" '
+                  f'fill="{INK}" text-anchor="{anchor}" stroke="{tint(BLUE, 0.12)}" '
+                  f'stroke-width="4" paint-order="stroke">{lab}</text>')
 
-    part(MID_C, VIOLET, "AI agents + protocol", "rules and a plan they must follow",
-         "Figures 3–4, S1")
+    part(MID_C, INK2, "AI agents + protocol", "rules and a plan they must follow",
+         "Figures 3–4, S1", INK)
     x, y = MID_C[0], MID_C[1]
     # the agents as a small flow (Figure S1 in brief): the main agent hands work out, gets it back
     def abox(cx, cy, w, lab, main=False):
@@ -2806,8 +2840,10 @@ def figure_overview():
 
     part(RES_C, ORANGE, "Researcher in charge", "asks, explores, decides", "Figure 4", INK)
     x, y = RES_C[0], RES_C[1]
-    s.add(f'<circle cx="{x}" cy="{y - 18}" r="20" fill="{ORANGE}"/>'
-          f'<path d="M{x - 36},{y + 40} a36,34 0 0 1 72,0 Z" fill="{ORANGE}"/>')
+    # one large person, drawn as line art like every other mark in the figure
+    s.add(f'<circle cx="{x}" cy="{y - 16}" r="17" fill="#fff" stroke="{ORANGE}" stroke-width="2.4"/>'
+          f'<path d="M{x - 31},{y + 34} a31,29 0 0 1 62,0 Z" fill="#fff" stroke="{ORANGE}" '
+          f'stroke-width="2.4" stroke-linejoin="round"/>')
 
     # the record: the agent writes it, the researcher reviews it
     rx, ry = 606, Y + 104
@@ -2833,8 +2869,7 @@ def figure_overview():
               f'stroke-width="2.6"/>')
     s.text(rx + 38, ry + 116, "The record", size=17, weight="bold", anchor="middle")
     s.text(rx + 38, ry + 136, "every step on file", size=14, anchor="middle")
-    s.text(rx + 38, ry + 156, "Figure 4", size=13, fill=INK2, anchor="middle", style="italic")
-    assert ry + 156 + 8 <= H
+    assert ry + 136 + 12 <= H
     s.save("figOV_overview.svg")
 
 
