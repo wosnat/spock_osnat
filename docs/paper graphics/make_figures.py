@@ -2733,7 +2733,7 @@ def figure_overview():
     figure that expands each part. Detail lives in those figures (detailed draft:
     figure_overview_detailed)."""
     import math
-    W, H, Y = 960, 400, 132
+    W, H, Y = 960, 404, 132
     s = SVG(W, H)
     s.text(12, 28, "Spock: an AI research assistant grounded in a knowledge graph", size=20,
            weight="bold")
@@ -2766,21 +2766,43 @@ def figure_overview():
     part(KG_C, BLUE, "Knowledge graph", "published results of 60 papers", "Figure 2",
          extra=["340 experiments · 128 organisms", "330,531 genes"])
     x, y = KG_C[0], KG_C[1]
-    nodes = [(x - 30, y - 16), (x + 22, y - 30), (x + 34, y + 16), (x - 18, y + 28), (x + 2, y - 2)]
-    for a, b in ((0, 1), (1, 2), (2, 3), (3, 0), (0, 4), (4, 2), (1, 4)):
-        s.add(f'<path d="M{nodes[a][0]},{nodes[a][1]} L{nodes[b][0]},{nodes[b][1]}" '
-              f'stroke="{BLUE}" stroke-width="2.2"/>')
-    for nx, ny in nodes:
-        s.add(f'<circle cx="{nx}" cy="{ny}" r="8" fill="{BLUE}"/>')
+    # a tiny Figure 2 map: one walk lit (paper -> experiment -> gene), the rest faded
+    def mini(cx, cy, w, lab, on=True):
+        s.rect(cx - w / 2, cy - 11, w, 22, stroke=BLUE if on else DIM_LINE,
+               fill=BG if on else "#fff", rx=5, sw=1.8 if on else 1.3)
+        if lab:
+            s.text(cx, cy + 4.5, lab, size=13, weight="bold", anchor="middle")
+    s.add(f'<path d="M{x - 20},{y - 34} L{x - 46},{y - 20}" stroke="{DIM_LINE}" stroke-width="1.3"/>'
+          f'<path d="M{x + 18},{y + 34} L{x + 46},{y + 20}" stroke="{DIM_LINE}" stroke-width="1.3"/>')
+    mini(x - 48, y - 20, 22, None, on=False)
+    mini(x + 48, y + 20, 22, None, on=False)
+    s.arrow([(x, y - 29), (x, y - 13)], BLUE, sw=2.2)
+    s.arrow([(x, y + 11), (x, y + 27)], BLUE, sw=2.2)
+    mini(x, y - 40, 52, "paper")
+    mini(x, y, 86, "experiment")
+    mini(x, y + 40, 46, "gene")
 
-    part(MID_C, VIOLET, "AI agent + protocol", "rules and a plan it must follow", "Figures 3–4")
+    part(MID_C, VIOLET, "AI agents + protocol", "rules and a plan they must follow",
+         "Figures 3–4, S1")
     x, y = MID_C[0], MID_C[1]
-    s.rect(x - 40, y - 46, 80, 46, stroke=INK, fill=BG, rx=8, sw=2)
-    s.text(x, y - 18, "AI agent", size=14, weight="bold", anchor="middle")
-    s.rect(x - 24, y + 8, 48, 44, stroke=VIOLET, fill=BG, rx=3, sw=2)
-    for j, w in enumerate((32, 32, 22)):
-        s.add(f'<path d="M{x - 16},{y + 19 + j * 10} H{x - 16 + w}" stroke="{VIOLET}" '
-              f'stroke-width="2"/>')
+    # the agents as a small flow (Figure S1 in brief): the main agent hands work out, gets it back
+    def abox(cx, cy, w, lab, main=False):
+        s.rect(cx - w / 2, cy - 12, w, 24, stroke=INK, fill="#fff", rx=6, sw=2 if main else 1.5)
+        s.text(cx, cy + 4.5, lab, size=13, weight="bold" if main else "normal", anchor="middle")
+    abox(x, y - 44, 60, "main", main=True)
+    for dx, lab in ((-38, "coder"), (38, "critic")):
+        s.arrow([(x + dx * 0.45, y - 31), (x + dx * 0.9, y - 13)], INK2, sw=1.5, both=True)
+        abox(x + dx, y + 0, 54, lab)
+    # the protocol: three of Figure 3's safeguard icons
+    for k, title in enumerate(("Pre-register the test", "Check the computation",
+                               "Claims match evidence")):
+        cd = card(title)
+        cx_, cy_ = x + (k - 1) * 32, y + 40
+        s.add(f'<circle cx="{cx_}" cy="{cy_}" r="13" fill="#fff" stroke="{cd["color"]}" '
+              f'stroke-width="1.6"/>')
+        s.add(f'<g transform="translate({cx_ - 9},{cy_ - 9}) scale(0.75)">')
+        icon_cards(s, cd["icon"], 0, 0, cd["color"])
+        s.add("</g>")
 
     part(RES_C, ORANGE, "Researcher in charge", "asks, explores, decides", "Figure 4", INK)
     x, y = RES_C[0], RES_C[1]
@@ -2803,9 +2825,16 @@ def figure_overview():
             s.add(f'<path d="M{rx + k * 10 + 10},{ry + k * 10 + 18 + j * 12} '
                   f'H{rx + k * 10 + (46 if j < 2 else 34)}" stroke="{tint(ORANGE, 0.5)}" '
                   f'stroke-width="2"/>')
+    # each approved step saved (the ring of Figures 4 and S1), a git-like line beside the pages
+    gx = rx - 24
+    s.add(f'<path d="M{gx},{ry + 10} V{ry + 82}" stroke="{ORANGE}" stroke-width="2"/>')
+    for k in range(4):
+        s.add(f'<circle cx="{gx}" cy="{ry + 10 + k * 24}" r="6" fill="#fff" stroke="{ORANGE}" '
+              f'stroke-width="2.6"/>')
     s.text(rx + 38, ry + 116, "The record", size=17, weight="bold", anchor="middle")
     s.text(rx + 38, ry + 136, "every step on file", size=14, anchor="middle")
-    assert ry + 136 + 12 <= H
+    s.text(rx + 38, ry + 156, "Figure 4", size=13, fill=INK2, anchor="middle", style="italic")
+    assert ry + 156 + 8 <= H
     s.save("figOV_overview.svg")
 
 
