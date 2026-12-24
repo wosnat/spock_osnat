@@ -2812,9 +2812,14 @@ def figure_overview():
                                        ("e", 0, 24, "middle", "experiment"),
                                        ("g", 0, -14, "middle", "gene")):
             nx, ny = N[n]
+            # Halo as a separate text under the label: Word ignores
+            # paint-order, so a stroke on the label itself hides the letters.
             s.add(f'<text x="{x + nx + dx}" y="{y + ny + dy}" font-size="13" '
-                  f'fill="{INK}" text-anchor="{anchor}" stroke="{tint(BLUE, 0.12)}" '
-                  f'stroke-width="4" paint-order="stroke">{lab}</text>')
+                  f'fill="{tint(BLUE, 0.12)}" text-anchor="{anchor}" '
+                  f'stroke="{tint(BLUE, 0.12)}" stroke-width="4" '
+                  f'stroke-linejoin="round">{lab}</text>')
+            s.add(f'<text x="{x + nx + dx}" y="{y + ny + dy}" font-size="13" '
+                  f'fill="{INK}" text-anchor="{anchor}">{lab}</text>')
 
     part(MID_C, INK2, "AI agents + protocol", "rules and a plan they must follow",
          "Figures 3–4, S1", INK)
