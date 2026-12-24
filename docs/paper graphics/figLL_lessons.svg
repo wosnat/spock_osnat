@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="747" viewBox="0 0 960 747" font-family="Helvetica, Arial, 'Segoe UI', sans-serif"><defs><marker id="m0b0b0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker><marker id="m0b7f99" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b7f99"/></marker><marker id="m0d7a53" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d7a53"/></marker><marker id="m1baf7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="m2a78d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="m4a5a6c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6c"/></marker><marker id="m52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker><marker id="m6250d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6250d6"/></marker><marker id="m8a6200" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6200"/></marker><marker id="mb0397a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b0397a"/></marker><marker id="me34948" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e34948"/></marker><marker id="meb6834" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="16" y="64" font-size="14" font-weight="bold" font-style="normal" fill="#52514e" text-anchor="start">Figure 3 point</text>
+<text x="250" y="64" font-size="14" font-weight="bold" font-style="normal" fill="#52514e" text-anchor="start">What went wrong (a real case)</text>
+<rect x="450.0" y="28" width="162.0" height="38" rx="6" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="44" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">Mar–May 2026</text>
+<text x="531.0" y="60" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">researcher alone</text>
+<rect x="618.0" y="28" width="162.0" height="38" rx="6" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="699.0" y="44" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">Jun–Oct</text>
+<text x="699.0" y="60" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">+ a fresh AI reviewer</text>
+<rect x="786.0" y="28" width="162.0" height="38" rx="6" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="44" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">Nov–Dec · Spock</text>
+<text x="867.0" y="60" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="middle">safeguards built in</text>
+<path d="M458,18 L942,18" fill="none" stroke="#52514e" stroke-width="1.4" marker-end="url(#m52514e)"/>
+<rect x="617.6800000000001" y="8" width="162.64" height="18" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="699.0" y="22.5" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="middle">how the error was caught</text>
+<rect x="12" y="76" width="936" height="69.92" rx="6" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="76" width="932" height="69.92" rx="6" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<g transform="translate(24,85)">
+<g fill="none" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="5" rx="7.5" ry="3"/><path d="M1.5,5 V18 a7.5,3 0 0 0 9,2.9"/><path d="M16.5,5 V9"/><path d="M1.5,11.5 a7.5,3 0 0 0 9,2.9"/></g><circle cx="16" cy="15" r="5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><path d="M19.5,18.5 L23.5,22.5" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="56" y="97" font-size="15" font-weight="bold" font-style="normal" fill="#2a78d6" text-anchor="start">Look it up</text>
+<text x="56" y="114" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">facts from memory</text>
+<text x="250" y="97" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">A paper credited to the wrong</text>
+<text x="250" y="113.64" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">authors; a tool option</text>
+<text x="250" y="130.28" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">‘remembered’ as missing.</text>
+<rect x="450.0" y="79" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g fill="#eb6834" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="467.0" cy="90" r="4.5"/><path d="M458.0,105 V102 a6,6 0 0 1 6,-6 H470.0 a6,6 0 0 1 6,6 V105 Z"/></g>
+<text x="484.0" y="97" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">caught by the</text>
+<text x="484.0" y="113.64" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">researcher, each</text>
+<text x="484.0" y="130.28" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">time</text>
+<rect x="618.0" y="79" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g transform="translate(624.0,84) scale(0.92)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15,15 L22,22" stroke-width="3"/></g>
+</g>
+<text x="652.0" y="97" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">a made-up field,</text>
+<text x="652.0" y="113.64" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">caught in review</text>
+<rect x="786.0" y="79" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="95" r="10.5" fill="#2a78d6"/><path d="M798.0,95.5 L801.5,99 L808.0,91.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="97" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">each finding tagged</text>
+<text x="820.0" y="113.64" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">KG, inference or gap</text>
+<rect x="12" y="147.92000000000002" width="936" height="86.56" rx="6" fill="#2a78d6" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="147.92000000000002" width="932" height="86.56" rx="6" fill="#f2f7fd" stroke="none" stroke-width="1.5"/>
+<text x="56" y="168.92000000000002" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">misread data</text>
+<text x="250" y="168.92000000000002" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">A null built on rank_up, a</text>
+<text x="250" y="185.56" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">field filled only for</text>
+<text x="250" y="202.2" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">significant genes (111 of</text>
+<text x="250" y="218.83999999999997" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">3,947).</text>
+<rect x="450.0" y="150.92000000000002" width="162.0" height="80.56" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<polygon points="467.0,156.92000000000002 478.0,175.92000000000002 456.0,175.92000000000002" fill="#e34948"/>
+<text x="467.0" y="173.42000000000002" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="484.0" y="168.92000000000002" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">missing genes read</text>
+<text x="484.0" y="185.56" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">as ‘not measured’</text>
+<rect x="618.0" y="150.92000000000002" width="162.0" height="80.56" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g transform="translate(624.0,155.92000000000002) scale(0.92)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15,15 L22,22" stroke-width="3"/></g>
+</g>
+<text x="652.0" y="168.92000000000002" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">caught in review of</text>
+<text x="652.0" y="185.56" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">the plan</text>
+<rect x="786.0" y="150.92000000000002" width="162.0" height="80.56" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="166.92000000000002" r="10.5" fill="#2a78d6"/><path d="M798.0,167.42000000000002 L801.5,170.92000000000002 L808.0,163.42000000000002" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="168.92000000000002" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">control QC drops bad</text>
+<text x="820.0" y="185.56" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">data before results</text>
+<rect x="12" y="242.48000000000002" width="936" height="69.92" rx="6" fill="#eb6834" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="242.48000000000002" width="932" height="69.92" rx="6" fill="#fef6f3" stroke="none" stroke-width="1.5"/>
+<g transform="translate(24,251.48000000000002)">
+<g fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="7" r="4.5"/><path d="M3,22 V19 a6,6 0 0 1 6,-6 H15 a6,6 0 0 1 6,6 V22 Z"/></g>
+</g>
+<text x="56" y="263.48" font-size="15" font-weight="bold" font-style="normal" fill="#eb6834" text-anchor="start">The researcher steers</text>
+<text x="56" y="280.48" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">the AI runs ahead</text>
+<text x="250" y="263.48" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">The researcher got lost in a</text>
+<text x="250" y="280.12" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">104 KB plan; the analysis was</text>
+<text x="250" y="296.76" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">paused.</text>
+<rect x="450.0" y="245.48000000000002" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<polygon points="467.0,251.48000000000002 478.0,270.48 456.0,270.48" fill="#e34948"/>
+<text x="467.0" y="267.98" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="484.0" y="263.48" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">paused for a</text>
+<text x="484.0" y="280.12" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">methodology rethink</text>
+<rect x="618.0" y="245.48000000000002" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g fill="#eb6834" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="635.0" cy="256.48" r="4.5"/><path d="M626.0,271.48 V268.48 a6,6 0 0 1 6,-6 H638.0 a6,6 0 0 1 6,6 V271.48 Z"/></g>
+<text x="652.0" y="263.48" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">approves each step;</text>
+<text x="652.0" y="280.12" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">plans still too long</text>
+<rect x="786.0" y="245.48000000000002" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="261.48" r="10.5" fill="#eb6834"/><path d="M798.0,261.98 L801.5,265.48 L808.0,257.98" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="263.48" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">five-step plan</text>
+<text x="820.0" y="280.12" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">dialog; decisions</text>
+<text x="820.0" y="296.76" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">log</text>
+<rect x="12" y="320.40000000000003" width="936" height="69.92" rx="6" fill="#4a5a6c" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="320.40000000000003" width="932" height="69.92" rx="6" fill="#f4f5f6" stroke="none" stroke-width="1.5"/>
+<g transform="translate(24,329.40000000000003)">
+<g fill="none" stroke="#4a5a6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="16" height="20" rx="2"/><rect x="7" y="1" width="8" height="4" rx="1" fill="#fff"/><path d="M7,10 H15 M7,14 H11"/><path d="M16,15 V13 a3,3 0 0 1 6,0 V15" fill="#fff"/></g><rect x="14" y="15" width="10" height="8" rx="1.5" fill="#4a5a6c"/>
+</g>
+<text x="56" y="341.40000000000003" font-size="15" font-weight="bold" font-style="normal" fill="#4a5a6c" text-anchor="start">The test is fixed first</text>
+<text x="56" y="358.40000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">criteria fitted to the result</text>
+<text x="250" y="341.40000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">Pathways spotted in the data</text>
+<text x="250" y="358.04" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">nearly joined the list fixed</text>
+<text x="250" y="374.68" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">in advance.</text>
+<rect x="450.0" y="323.40000000000003" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g fill="#eb6834" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="467.0" cy="334.40000000000003" r="4.5"/><path d="M458.0,349.40000000000003 V346.40000000000003 a6,6 0 0 1 6,-6 H470.0 a6,6 0 0 1 6,6 V349.40000000000003 Z"/></g>
+<text x="484.0" y="341.40000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">caught by the</text>
+<text x="484.0" y="358.04" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">researcher</text>
+<rect x="618.0" y="323.40000000000003" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g transform="translate(624.0,328.40000000000003) scale(0.92)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15,15 L22,22" stroke-width="3"/></g>
+</g>
+<text x="652.0" y="341.40000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">a post-hoc verdict,</text>
+<text x="652.0" y="358.04" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">caught in review</text>
+<rect x="786.0" y="323.40000000000003" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="339.40000000000003" r="10.5" fill="#4a5a6c"/><path d="M798.0,339.90000000000003 L801.5,343.40000000000003 L808.0,335.90000000000003" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="341.40000000000003" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">controls fixed; plan</text>
+<text x="820.0" y="358.04" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">reviewer blind to</text>
+<text x="820.0" y="374.68" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">results</text>
+<rect x="12" y="398.32000000000005" width="936" height="69.92" rx="6" fill="#6250d6" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="398.32000000000005" width="932" height="69.92" rx="6" fill="#f6f4fd" stroke="none" stroke-width="1.5"/>
+<g transform="translate(24,407.32000000000005)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="8" r="3"/><path d="M0,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M8,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="8" r="3"/><path d="M16,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+</g>
+<text x="56" y="419.32000000000005" font-size="15" font-weight="bold" font-style="normal" fill="#6250d6" text-anchor="start">Separate the roles</text>
+<text x="56" y="436.32000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">silent errors in code</text>
+<text x="250" y="419.32000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">bool(‘False’) is True: 27</text>
+<text x="250" y="435.96000000000004" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">tests passed while every gene</text>
+<text x="250" y="452.6" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">fell into one class.</text>
+<rect x="450.0" y="401.32000000000005" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g fill="#eb6834" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="467.0" cy="412.32000000000005" r="4.5"/><path d="M458.0,427.32000000000005 V424.32000000000005 a6,6 0 0 1 6,-6 H470.0 a6,6 0 0 1 6,6 V427.32000000000005 Z"/></g>
+<text x="484.0" y="419.32000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">a scoring bug, found</text>
+<text x="484.0" y="435.96000000000004" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">by the researcher</text>
+<rect x="618.0" y="401.32000000000005" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<polygon points="635.0,407.32000000000005 646.0,426.32000000000005 624.0,426.32000000000005" fill="#e34948"/>
+<text x="635.0" y="423.82000000000005" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="652.0" y="419.32000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">found after 27 tests</text>
+<text x="652.0" y="435.96000000000004" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">passed</text>
+<rect x="786.0" y="401.32000000000005" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="417.32000000000005" r="10.5" fill="#6250d6"/><path d="M798.0,417.82000000000005 L801.5,421.32000000000005 L808.0,413.82000000000005" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="419.32000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">real-format tests,</text>
+<text x="820.0" y="435.96000000000004" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">an answer built by</text>
+<text x="820.0" y="452.6" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">another AI</text>
+<rect x="12" y="470.24000000000007" width="936" height="69.92" rx="6" fill="#6250d6" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="470.24000000000007" width="932" height="69.92" rx="6" fill="#f6f4fd" stroke="none" stroke-width="1.5"/>
+<text x="56" y="491.24000000000007" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">wording beyond the evidence</text>
+<text x="250" y="491.24000000000007" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">‘All 5 N-stress genes clearly</text>
+<text x="250" y="507.88000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">UP’; the data file had them</text>
+<text x="250" y="524.5200000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">DOWN (glnB −2.58).</text>
+<rect x="450.0" y="473.24000000000007" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<polygon points="467.0,479.24000000000007 478.0,498.24000000000007 456.0,498.24000000000007" fill="#e34948"/>
+<text x="467.0" y="495.74000000000007" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="484.0" y="491.24000000000007" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">noticed two steps</text>
+<text x="484.0" y="507.88000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">later</text>
+<rect x="618.0" y="473.24000000000007" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g transform="translate(624.0,478.24000000000007) scale(0.92)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15,15 L22,22" stroke-width="3"/></g>
+</g>
+<text x="652.0" y="491.24000000000007" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">a wrong number in a</text>
+<text x="652.0" y="507.88000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">caveat, caught in</text>
+<text x="652.0" y="524.5200000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">review</text>
+<rect x="786.0" y="473.24000000000007" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="489.24000000000007" r="10.5" fill="#6250d6"/><path d="M798.0,489.74000000000007 L801.5,493.24000000000007 L808.0,485.74000000000007" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="491.24000000000007" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">wording self-check;</text>
+<text x="820.0" y="507.88000000000005" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">0 Blockers in review</text>
+<rect x="12" y="542.1600000000001" width="936" height="86.56" rx="6" fill="#6250d6" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="542.1600000000001" width="932" height="86.56" rx="6" fill="#f6f4fd" stroke="none" stroke-width="1.5"/>
+<text x="56" y="563.1600000000001" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">grading its own work</text>
+<text x="250" y="563.1600000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">12 subagent tasks: ‘correct</text>
+<text x="250" y="579.8000000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">outputs without</text>
+<text x="250" y="596.44" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">understanding’; analysis</text>
+<text x="250" y="613.08" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">rebuilt.</text>
+<rect x="450.0" y="545.1600000000001" width="162.0" height="80.56" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<polygon points="467.0,551.1600000000001 478.0,570.1600000000001 456.0,570.1600000000001" fill="#e34948"/>
+<text x="467.0" y="567.6600000000001" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="484.0" y="563.1600000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">no reviewer; rebuilt</text>
+<text x="484.0" y="579.8000000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">from scratch</text>
+<rect x="618.0" y="545.1600000000001" width="162.0" height="80.56" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g transform="translate(624.0,550.1600000000001) scale(0.92)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15,15 L22,22" stroke-width="3"/></g>
+</g>
+<text x="652.0" y="563.1600000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">fresh critic finds</text>
+<text x="652.0" y="579.8000000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">Blockers at every</text>
+<text x="652.0" y="596.44" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">stage</text>
+<rect x="786.0" y="545.1600000000001" width="162.0" height="80.56" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="561.1600000000001" r="10.5" fill="#6250d6"/><path d="M798.0,561.6600000000001 L801.5,565.1600000000001 L808.0,557.6600000000001" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="563.1600000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">coder returns files;</text>
+<text x="820.0" y="579.8000000000001" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">delta reviews; cold</text>
+<text x="820.0" y="596.44" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">reader</text>
+<rect x="12" y="636.72" width="936" height="69.92" rx="6" fill="#0b7f99" stroke="none" stroke-width="1.5"/>
+<rect x="16" y="636.72" width="932" height="69.92" rx="6" fill="#f0f7f9" stroke="none" stroke-width="1.5"/>
+<g transform="translate(24,645.72)">
+<path d="M19.50,12.00 L23.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,17.30 L19.78,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,19.50 L12.00,23.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,17.30 L4.22,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M4.50,12.00 L1.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,6.70 L4.22,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,4.50 L12.00,1.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,6.70 L19.78,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#0b7f99" stroke-width="2.2"/><circle cx="12" cy="12" r="2.8" fill="#0b7f99"/>
+</g>
+<text x="56" y="657.72" font-size="15" font-weight="bold" font-style="normal" fill="#0b7f99" text-anchor="start">Built into the structure</text>
+<text x="56" y="674.72" font-size="13" font-weight="normal" font-style="normal" fill="#b3261e" text-anchor="start">silent change</text>
+<text x="250" y="657.72" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">A KG upgrade changed results</text>
+<text x="250" y="674.36" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">with no error: 427 → 1,139</text>
+<text x="250" y="691.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">transporter genes.</text>
+<rect x="450.0" y="639.72" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<polygon points="467.0,645.72 478.0,664.72 456.0,664.72" fill="#e34948"/>
+<text x="467.0" y="662.22" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="484.0" y="657.72" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">results parsed in</text>
+<text x="484.0" y="674.36" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">chat, not</text>
+<text x="484.0" y="691.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">reproducible</text>
+<rect x="618.0" y="639.72" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<polygon points="635.0,645.72 646.0,664.72 624.0,664.72" fill="#e34948"/>
+<text x="635.0" y="662.22" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="652.0" y="657.72" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">found later, by</text>
+<text x="652.0" y="674.36" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">release testing</text>
+<rect x="786.0" y="639.72" width="162.0" height="63.92" rx="5" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<circle cx="803.0" cy="655.72" r="10.5" fill="#0b7f99"/><path d="M798.0,656.22 L801.5,659.72 L808.0,652.22" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820.0" y="657.72" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">versions pinned,</text>
+<text x="820.0" y="674.36" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">inputs frozen;</text>
+<text x="820.0" y="691.0" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">reruns agree</text>
+<g fill="#eb6834" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="27" cy="719.64" r="4.5"/><path d="M18,734.64 V731.64 a6,6 0 0 1 6,-6 H30 a6,6 0 0 1 6,6 V734.64 Z"/></g>
+<text x="46" y="729.64" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">caught by the researcher</text>
+<g transform="translate(218.64,713.64) scale(0.92)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M15,15 L22,22" stroke-width="3"/></g>
+</g>
+<text x="248.64" y="729.64" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">caught by a fresh AI reviewer</text>
+<circle cx="462.83" cy="724.64" r="10.5" fill="#52514e"/><path d="M457.83,725.14 L461.33,728.64 L467.83,721.14" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="481.83" y="729.64" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">prevented by design</text>
+<polygon points="634.92,714.64 645.92,733.64 623.92,733.64" fill="#e34948"/>
+<text x="634.92" y="731.14" font-size="13" font-weight="bold" font-style="normal" fill="#fff" text-anchor="middle">!</text>
+<text x="653.92" y="729.64" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">found late, or not at all</text></svg>

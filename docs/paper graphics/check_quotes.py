@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 CLAUDE = HERE.parents[1] / ".claude"
 sys.path.insert(0, str(HERE))
 
-from make_figures import CARDS, FRAMING, FRAMING_FOOTER, FRAMING_SOURCE  # noqa: E402
+from make_figures import CARDS, CARDS5, FRAMING, FRAMING_FOOTER, FRAMING_SOURCE  # noqa: E402
 
 QUOTE_MARKS = str.maketrans({"‘": '"', "’": '"', "“": '"', "”": '"', "'": '"'})
 
@@ -53,7 +53,7 @@ def main():
     texts = {p.relative_to(CLAUDE).as_posix(): norm(p.read_text(encoding="utf-8"))
              for p in CLAUDE.rglob("*.md") if "evals" not in p.relative_to(CLAUDE).parts}
     bad = 0
-    for card in CARDS:
+    for card in CARDS + CARDS5:
         src = texts.get(card["source"])
         missing = ["<source file not found>"] if src is None else in_order(parts(card["quote"]), src)
         if missing:

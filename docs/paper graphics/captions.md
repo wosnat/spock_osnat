@@ -7,16 +7,19 @@ Regenerate: `uv run python "docs/paper graphics/make_figures.py"` then
 `bash "docs/paper graphics/render_figures.sh"` (headless Chrome → true-size vector PDF and a
 ~350 dpi PNG). Each figure ships as SVG (editable), PDF and PNG.
 
-Quoted text is verbatim from `.claude/skills/research-methodology/` (SKILL.md,
-references/plan-phase.md, references/research-notebook.md) and `.claude/agents/kg-coder.md`;
+Quoted text is verbatim from `.claude/` (the research-methodology and critical-review skills
+and the kg-coder agent);
 "…" marks an elision and [square brackets] an editorial insertion. If the skill text changes,
 `uv run python -X utf8 "docs/paper graphics/check_quotes.py"` names the card whose quote no
-longer matches; update it in `CARDS` in `make_figures.py`.
+longer matches; update it in `CARDS5` (Figure 3) in `make_figures.py`.
 
-Order in the paper: Figure 1 overview, Figure 2 knowledge graph, Figure 3 safeguard cards,
-Figure 4 process (with an alternative version for showing around), Supplementary Figure S1
-agents. Older file names keep their drafting numbers. The retired detailed Figure 4 is
-`drafts/fig2_process_safeguards`.
+Order in the paper: Figure 1 overview, Figure 2 knowledge graph (its own section), Figure 3
+the five points (fig3_five_points), Figure 4 process (with an alternative version for showing
+around), Supplementary Figure S1 agents, S2 lessons (figLL_lessons), S3 collaboration
+(figCC_collaboration). Older file names keep their drafting numbers. Retired: the six safeguard
+cards `drafts/fig1_concepts_cards` (December 2026; their concrete checks now sit in Figure 4A)
+and the detailed Figure 4 `drafts/fig2_process_safeguards`. References for the pitfalls named in
+Figure 3: `pitfall_references.md`.
 
 ## Figure 1 — figOV_overview (Spock at a glance)
 
@@ -28,8 +31,8 @@ agents (a main agent that does the judging, a coding agent, fresh critics that r
 under a research protocol (grey): rules learned from past failures and a plan they must
 follow. The researcher (orange) asks the question, explores the results with the AI and
 decides what they mean. The main agent writes every step to files (the record), which the
-researcher reviews; each approved step is saved (rings). Figure 2 shows what the knowledge graph makes possible, Figure 3 the
-protocol's safeguards, Figure 4 the research process and Supplementary Figure S1 which agent
+researcher reviews; each approved step is saved (rings). Figure 2 shows what the knowledge graph makes possible, Figure 3 how
+the framework mitigates known AI pitfalls, Figure 4 the research process and Supplementary Figure S1 which agent
 may do what.
 
 ## Figure 2 — figKG_questions (what the knowledge graph makes possible)
@@ -66,32 +69,86 @@ are unrelated; they meet at a molecule that one organism's genes make and the ot
 (molecules are a further kind of thing in the KG, shown only here). Apart from card 5, the
 figure is illustrative: no result is claimed, and the values shown are invented.
 
-## Figure 3 — fig1_concepts_cards (six safeguard cards)
+## Figure 3 — fig3_five_points (the framework mitigates known AI pitfalls)
 
-**How Spock guards AI-assisted research against hallucination and bias.** Six safeguards, labelled by the part of the research process where each mainly acts (plan or
-run; Figure 4 shows the phases). Each card names the safeguard, the danger it counters (red), a verbatim
-quote from the instructions Spock gives the AI, and, below the line, what Spock does in
-practice. **Look it up:** values, gene identities, the meaning of tools and fields, and the
-absence of data all come from a knowledge graph (KG) query; gaps are flagged, not filled from
-memory. **Scope first:** before any success criteria are set, a quick test checks what the
-data, annotations and candidate controls can actually tell apart, and may send the approach
-back; big questions are split into smaller analyses. **Pre-register the test:** genes that
-must respond, genes that must not, and how every outcome will be read are fixed before the
-answer is seen (Figure 4B), and the AI that reviews the plan cannot open the results. Anything
-outside the plan is reported as exploratory; an unplanned pattern is tested only through a
-prediction recorded first, on data not used to find it; and no confirmatory claim is made on
-data that were already published. **Check the computation:** each method is tested on toy data
-in the real file format, then on one real case against an answer built another way, by someone
-other than its author, and its code is reviewed afresh. Statistics run in scripts, with the
-package's own pipeline, the correct background gene set and multiple-testing correction, and
-effect sizes are not compared across measurement platforms. **Claims match evidence:** numbers come before
-interpretation; words such as "therefore", "all" or "independent" each need a contrast, a file
-and a number; and each finding is set against the other studies in the KG. **Separate the roles:** the coding
-AI returns files, not conclusions; the main AI judges from those files; and a reviewer AI with
-no prior context re-checks the claims against the files. The orange frame is
-the researcher, who approves every step: the AI never moves on alone, and every version of the
-work is kept. Quotes are verbatim from `.claude/skills/research-methodology/` (SKILL.md,
-references/plan-phase.md, references/research-notebook.md) and `.claude/agents/kg-coder.md`.
+**How Spock's agentic framework mitigates known AI pitfalls.** Spock is a Claude Code skill (the
+instructions the AI follows) and an MCP server (Model Context Protocol: the tools through which the
+AI queries the knowledge graph, KG; Figure 2). Each card names one design point, the pitfall it
+counters (red), a verbatim quote from Spock's instructions to the AI ([brackets]: plain words for
+agent terms), and what Spock does in practice.
+
+- **Look it up**, against hallucination: no value is taken from the AI's memory, and tools flag
+  incomplete or truncated results.
+- **The researcher steers**, against over-autonomy (the agent acting beyond what was asked or
+  agreed): the plan is built in dialogue, and nothing moves on without approval.
+- **The test is fixed first**, against p-hacking and HARKing (hypothesising after the results are
+  known): controls and a decision rule are fixed before the answer is seen (Figure 4B).
+- **Separate the roles**, against failed self-correction (an AI does not reliably catch its own
+  errors): the AI that does the work is never the one that checks it.
+- **Built into the structure**, against unreliable instruction-following: when an instruction
+  failed, the safeguard was enforced instead.
+
+Some safeguards are enforced by design: the separate roles, the plan reviewer's missing tools,
+and the required files, scripts and git history. Others are instructions to the AI, and a fresh
+AI reviewer checks the work against them. The orange frame: the five points were built from the
+logged failures of about 30 real analyses (Supplementary Figures S2 and S3). The concrete checks
+behind them are listed in Figure 4A.
+
+## Supplementary Figure S2 — figLL_lessons (each safeguard answers a failure we saw)
+
+*Draft (2026-12-24). Every case and number is traced in `docs/lessons-learned-2026-12.md`.*
+
+**Where Spock's safeguards came from.** About 30 analyses were run with Claude Code on the
+knowledge graph (KG) between March and December 2026, in three phases:
+
+1. The researcher was the only check.
+2. A fresh AI reviewer, with no prior context, re-checked each step against its files.
+3. In Spock, the safeguards were built into the plan, the tools and the agents.
+
+The rows are grouped under Figure 3's five points, with the same names, colours and icons. Each
+row gives a real failure (red), a case from the record, and how that kind of failure was caught in
+each phase. Reading left to right, the catch moves upstream: from the researcher, to a fresh AI
+reviewer, to the design itself. Examples:
+
+- *Facts from memory*: a paper credited to the wrong authors.
+- *Misread data*: a planned null distribution that could not be built, because the field it used
+  is filled only for significant genes (111 of 3,947).
+- *Silent errors in code*: a test suite that passed (27 tests) while every gene fell into one
+  class, because the text "False" reads as true.
+- *Wording beyond the evidence*: a heatmap described as "all 5 nitrogen-stress genes clearly up"
+  when the data file had them down in coculture (glnB log2 fold change −2.58).
+- *Silent change*: a KG upgrade that changed results with no error (transporter genes 427 →
+  1,139). In phase 3, versions are pinned and inputs frozen, and two reruns on the released KG
+  reached the same conclusions.
+
+"0 Blockers in review": the fresh reviewer found no Blocker-level problem in the analysis or
+evaluation of a phase-3 study, only wording concerns.
+
+## Supplementary Figure S3 — figCC_collaboration (working with Claude Code: what went wrong)
+
+*Draft (2026-12-24); the evidence behind Figure 3's "The researcher steers" and "Built into the
+structure". Every quote is verbatim; sources and context are in `docs/lessons-learned-collaboration-2026-12.md`.*
+
+**What made research with an AI agent hard, and what Spock changed.** These are twelve recurring
+kinds of friction in about 30 analyses run with Claude Code between March and December 2026, logged
+by each analysis as it ran. They fall into four groups:
+
+- **Pace and control:** the AI moves faster than the researcher can follow, builds before the
+  question is settled, and does work nobody asked for.
+- **Seeing the plan:** the plan is handed over whole instead of built together; approval is asked
+  before the choices are laid out; and the output is written for the AI, not for its reader.
+- **Trust:** the AI says it followed the process when it skipped steps, states facts from memory,
+  and substitutes its own framing for the researcher's question.
+- **Agent mechanics:** decisions are lost between sessions; helper agents overstep their role (a
+  plan reviewer opened the result the plan was about to test); and skills, permissions and the
+  environment get in the way.
+
+Each card gives the pattern, a verbatim quote with whose words they are, and the change Spock made
+(✓). Orange quotes are the researchers' own words, said during an analysis or at the workshop.
+Black quotes come from the AI's notes on its own work or from the methodology reviews. *Still seen
+in December*: the pattern recurred, in milder form, in the latest analyses. Each card carries the icon and colour of the Figure 3 point
+that answers it. The groups themselves are drawn in grey, so that Figure 3's colours keep their
+meaning.
 
 ## Figure 4 — fig4_process (how a Spock study runs)
 
@@ -102,8 +159,11 @@ researcher, fixes the controls and decision rule (panel B); a second AI, new to 
 unable to open the results, reviews the plan. The plan is then frozen. The method is built and
 tested on toy data and against an answer built another way; the analysis runs the planned test,
 and anything outside the plan is reported as exploratory; the evaluation sets the results against
-the other studies in the KG; and the write-up polishes the paper. Icons mark the Figure 3
-safeguards at work in each phase. The researcher approves each phase before the next begins
+the other studies in the KG; and the write-up polishes the paper. Each phase lists its concrete
+checks (✓). Examples: toy data in the real file format and an answer built another way;
+the package's own statistics with the right background and multiple-testing correction; numbers
+before interpretation; and "all" or "therefore" each backed by a number. Icons mark the Figure 3
+points at work in each phase. The researcher approves each phase before the next begins
 (rings); every approval is saved and never overwritten. If the results contradict the frozen plan,
 the plan is reopened and the change recorded, never made silently (dotted arrow). In an overview,
 where nothing is being tested, there is no framing and every result is reported as exploratory.
@@ -137,7 +197,7 @@ sets the results against other studies in the KG, and drafts the paper. A fresh 
 work, checks every phase: it reviews the plan without access to the results, reviews the code,
 re-checks every claim against the files and reads each section of the paper cold, as its reader
 would. Doing and checking are never done by the same AI: Figure 3's *Separate the roles* is the
-layout itself, and icons mark the other safeguards at work. The plan is frozen after phase 1; if
+layout itself, and icons mark the other Figure 3 points at work. The plan is frozen after phase 1; if
 the results contradict it, it is reopened and the change recorded, never made silently.
 **(B)** What the plan fixes before the result is seen: the seven parts of a framing, each with a
 few words quoted from the skill (`references/plan-phase.md`), and the run order the skill
@@ -160,6 +220,6 @@ author, reads the method and statistics code against the plan and the data. The 
 (`critic`) starts with no context on every pass, cannot edit, and checks each claim against the
 files. The cold reader, a fresh general-purpose AI started for each new or rewritten Results,
 Discussion or Abstract section, reads only the paper, as a biologist would, and reports what it
-could not follow; the main AI fixes that before the researcher reads the section. All work lives in files under git, where every approval is saved (ring, as in Figures 3
-and 4); the knowledge graph (KG) is the only data source. Splitting doing from judging is
+could not follow; the main AI fixes that before the researcher reads the section. All work lives in files under git, where every approval is saved (ring, as in Figure
+4); the knowledge graph (KG) is the only data source. Splitting doing from judging is
 Figure 3's *Separate the roles*: no single AI both produces a result and vouches for it.

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="701" viewBox="0 0 960 701" font-family="Helvetica, Arial, 'Segoe UI', sans-serif"><defs><marker id="m0b0b0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b0b0b"/></marker><marker id="m0b7f99" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b7f99"/></marker><marker id="m0d7a53" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d7a53"/></marker><marker id="m1baf7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1baf7a"/></marker><marker id="m2a78d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/></marker><marker id="m4a5a6c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6c"/></marker><marker id="m52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker><marker id="m6250d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6250d6"/></marker><marker id="m8a6200" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6200"/></marker><marker id="mb0397a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b0397a"/></marker><marker id="me34948" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e34948"/></marker><marker id="meb6834" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eb6834"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="16.0" y="22" font-size="16" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Pace and control</text>
+<text x="16.0" y="40" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">Claude runs ahead</text>
+<rect x="12.0" y="56" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="16.0" y="56" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="12.0" y="56" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(206.5,65) scale(0.85)">
+<g fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="7" r="4.5"/><path d="M3,22 V19 a6,6 0 0 1 6,-6 H15 a6,6 0 0 1 6,6 V22 Z"/></g>
+</g>
+<text x="26.0" y="82" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Speed over</text>
+<text x="26.0" y="99.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">understanding</text>
+<text x="26.0" y="123.0" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">“I think we are running too</text>
+<text x="26.0" y="139.64" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">fast”</text>
+<text x="226.5" y="156.27999999999997" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— researcher</text>
+<path d="M26.0,164.91999999999996 H226.5" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="33.0" cy="176.41999999999996" r="7" fill="#eb6834"/><path d="M29.5,176.41999999999996 L32.0,178.91999999999996 L36.5,173.41999999999996" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48.0" y="180.91999999999996" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">each step: do → show →</text>
+<text x="48.0" y="197.55999999999995" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">explore → decide, then the</text>
+<text x="48.0" y="214.19999999999993" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">researcher approves</text>
+<rect x="12.0" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="16.0" y="253.48000000000002" width="222.5" height="206.12" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="12.0" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(206.5,262.48) scale(0.85)">
+<g fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="7" r="4.5"/><path d="M3,22 V19 a6,6 0 0 1 6,-6 H15 a6,6 0 0 1 6,6 V22 Z"/></g>
+</g>
+<text x="26.0" y="279.48" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Building before the</text>
+<text x="26.0" y="296.98" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">scope is set</text>
+<text x="26.0" y="320.48" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">“I dont really understand the</text>
+<text x="26.0" y="337.12" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">tier designation”</text>
+<text x="226.5" y="353.76" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— researcher</text>
+<path d="M26.0,362.4 H226.5" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="33.0" cy="373.9" r="7" fill="#eb6834"/><path d="M29.5,373.9 L32.0,376.4 L36.5,370.9" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48.0" y="378.4" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">explore first, formalize just</text>
+<text x="48.0" y="395.03999999999996" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">in time; a quick test that</text>
+<text x="48.0" y="411.67999999999995" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">the approach works</text>
+<rect x="12.0" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="16.0" y="467.6" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="12.0" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(206.5,476.6) scale(0.85)">
+<g fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="7" r="4.5"/><path d="M3,22 V19 a6,6 0 0 1 6,-6 H15 a6,6 0 0 1 6,6 V22 Z"/></g>
+</g>
+<text x="26.0" y="493.6" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Unasked work</text>
+<text x="26.0" y="517.1" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">“irrelevant plots … changed</text>
+<text x="26.0" y="533.74" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">things we didn’t ask”</text>
+<text x="226.5" y="550.38" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— workshop</text>
+<path d="M26.0,559.02 H226.5" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="33.0" cy="570.52" r="7" fill="#eb6834"/><path d="M29.5,570.52 L32.0,573.02 L36.5,567.52" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48.0" y="575.02" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">suggest, don’t run; change</text>
+<text x="48.0" y="591.66" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">only what was asked</text>
+<text x="48.0" y="610.3" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">still seen in December</text>
+<text x="252.5" y="22" font-size="16" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Seeing the plan</text>
+<text x="252.5" y="40" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">the researcher loses the thread</text>
+<rect x="248.5" y="56" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="252.5" y="56" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="248.5" y="56" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(443.0,65) scale(0.85)">
+<g fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="7" r="4.5"/><path d="M3,22 V19 a6,6 0 0 1 6,-6 H15 a6,6 0 0 1 6,6 V22 Z"/></g>
+</g>
+<text x="262.5" y="82" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">A plan handed over, not</text>
+<text x="262.5" y="99.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">built together</text>
+<text x="262.5" y="123.0" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“got lost in a 104KB plan with</text>
+<text x="262.5" y="139.64" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">H1–H8 / P1–P4 / D1–D8 / T1–T4</text>
+<text x="262.5" y="156.27999999999997" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">labels”</text>
+<text x="463.0" y="172.91999999999996" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— Claude, in its notes</text>
+<path d="M262.5,181.55999999999995 H463.0" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="269.5" cy="193.05999999999995" r="7" fill="#eb6834"/><path d="M266.0,193.05999999999995 L268.5,195.55999999999995 L273.0,190.05999999999995" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="284.5" y="197.55999999999995" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">a five-step plan dialog; each</text>
+<text x="284.5" y="214.19999999999993" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">step ends with a ‘so far’</text>
+<text x="284.5" y="230.83999999999992" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">summary</text>
+<rect x="248.5" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="252.5" y="253.48000000000002" width="222.5" height="206.12" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="248.5" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(443.0,262.48) scale(0.85)">
+<g fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="7" r="4.5"/><path d="M3,22 V19 a6,6 0 0 1 6,-6 H15 a6,6 0 0 1 6,6 V22 Z"/></g>
+</g>
+<text x="262.5" y="279.48" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">‘Approve?’ before the</text>
+<text x="262.5" y="296.98" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">choices are clear</text>
+<text x="262.5" y="320.48" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“the approval prompt was</text>
+<text x="262.5" y="337.12" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">answered with a design question</text>
+<text x="262.5" y="353.76" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">four times running”</text>
+<text x="463.0" y="370.4" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— methods review</text>
+<path d="M262.5,379.03999999999996 H463.0" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="269.5" cy="390.53999999999996" r="7" fill="#eb6834"/><path d="M266.0,390.53999999999996 L268.5,393.03999999999996 L273.0,387.53999999999996" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="284.5" y="395.03999999999996" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">open choices at approval; the</text>
+<text x="284.5" y="411.67999999999995" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">core result first, then each</text>
+<text x="284.5" y="428.31999999999994" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">extra</text>
+<text x="284.5" y="446.9599999999999" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">still seen in December</text>
+<rect x="248.5" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="252.5" y="467.6" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="248.5" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(443.0,476.6) scale(0.85)">
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="8" r="3"/><path d="M0,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M8,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="8" r="3"/><path d="M16,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+</g>
+<text x="262.5" y="493.6" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Written for Claude, not</text>
+<text x="262.5" y="511.1" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">the reader</text>
+<text x="262.5" y="534.6" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">“a long paragraph that says we</text>
+<text x="262.5" y="551.24" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">know nothing”</text>
+<text x="463.0" y="567.88" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— researcher</text>
+<path d="M262.5,576.52 H463.0" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="269.5" cy="588.02" r="7" fill="#6250d6"/><path d="M266.0,588.02 L268.5,590.52 L273.0,585.02" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="284.5" y="592.52" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">plain language, a one-line</text>
+<text x="284.5" y="609.16" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">map, an overview page, a cold</text>
+<text x="284.5" y="625.8" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">reader</text>
+<text x="284.5" y="644.4399999999999" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">still seen in December</text>
+<text x="489.0" y="22" font-size="16" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Trust</text>
+<text x="489.0" y="40" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">said, but not done</text>
+<rect x="485.0" y="56" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="489.0" y="56" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="485.0" y="56" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(679.5,65) scale(0.85)">
+<path d="M19.50,12.00 L23.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,17.30 L19.78,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,19.50 L12.00,23.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,17.30 L4.22,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M4.50,12.00 L1.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,6.70 L4.22,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,4.50 L12.00,1.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,6.70 L19.78,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#0b7f99" stroke-width="2.2"/><circle cx="12" cy="12" r="2.8" fill="#0b7f99"/>
+</g>
+<text x="499.0" y="82" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Process claimed, steps</text>
+<text x="499.0" y="99.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">skipped</text>
+<text x="499.0" y="123.0" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">“are you following the skill</text>
+<text x="499.0" y="139.64" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">guidelines?”</text>
+<text x="699.5" y="156.27999999999997" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— researcher</text>
+<path d="M499.0,164.91999999999996 H699.5" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="506.0" cy="176.41999999999996" r="7" fill="#0b7f99"/><path d="M502.5,176.41999999999996 L505.0,178.91999999999996 L509.5,173.41999999999996" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="521.0" y="180.91999999999996" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">the record comes before the</text>
+<text x="521.0" y="197.55999999999995" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">next step; a skipped step is</text>
+<text x="521.0" y="214.19999999999993" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">logged</text>
+<text x="521.0" y="232.83999999999992" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">still seen in December</text>
+<rect x="485.0" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="489.0" y="253.48000000000002" width="222.5" height="206.12" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="485.0" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(679.5,262.48) scale(0.85)">
+<g fill="none" stroke="#2a78d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="5" rx="7.5" ry="3"/><path d="M1.5,5 V18 a7.5,3 0 0 0 9,2.9"/><path d="M16.5,5 V9"/><path d="M1.5,11.5 a7.5,3 0 0 0 9,2.9"/></g><circle cx="16" cy="15" r="5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><path d="M19.5,18.5 L23.5,22.5" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="499.0" y="279.48" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Confident from memory</text>
+<text x="499.0" y="302.98" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">“are you sure?”</text>
+<text x="699.5" y="319.62" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— researcher</text>
+<path d="M499.0,328.26 H699.5" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="506.0" cy="339.76" r="7" fill="#2a78d6"/><path d="M502.5,339.76 L505.0,342.26 L509.5,336.76" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="521.0" y="344.26" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">look it up first; read what</text>
+<text x="521.0" y="360.9" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">the KG holds before asking</text>
+<text x="521.0" y="379.53999999999996" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">still seen in December</text>
+<rect x="485.0" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="489.0" y="467.6" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="485.0" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(679.5,476.6) scale(0.85)">
+<g fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="7" r="4.5"/><path d="M3,22 V19 a6,6 0 0 1 6,-6 H15 a6,6 0 0 1 6,6 V22 Z"/></g>
+</g>
+<text x="499.0" y="493.6" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Claude’s framing, not</text>
+<text x="499.0" y="511.1" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">the question</text>
+<text x="499.0" y="534.6" font-size="13" font-weight="normal" font-style="italic" fill="#b4461a" text-anchor="start">“axenic vs coculture, not omics”</text>
+<text x="699.5" y="551.24" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— researcher</text>
+<path d="M499.0,559.88 H699.5" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="506.0" cy="571.38" r="7" fill="#eb6834"/><path d="M502.5,571.38 L505.0,573.88 L509.5,568.38" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="521.0" y="575.88" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">the plan opens with what the</text>
+<text x="521.0" y="592.52" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">result is for, and whose</text>
+<text x="521.0" y="609.16" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">hypothesis it is</text>
+<text x="725.5" y="22" font-size="16" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Agent mechanics</text>
+<text x="725.5" y="40" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">Claude Code in the way</text>
+<rect x="721.5" y="56" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="725.5" y="56" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="721.5" y="56" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(916.0,65) scale(0.85)">
+<path d="M19.50,12.00 L23.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,17.30 L19.78,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,19.50 L12.00,23.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,17.30 L4.22,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M4.50,12.00 L1.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,6.70 L4.22,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,4.50 L12.00,1.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,6.70 L19.78,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#0b7f99" stroke-width="2.2"/><circle cx="12" cy="12" r="2.8" fill="#0b7f99"/>
+</g>
+<text x="735.5" y="82" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Forgetting between</text>
+<text x="735.5" y="99.5" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">sessions</text>
+<text x="735.5" y="123.0" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“The interactive exploration</text>
+<text x="735.5" y="139.64" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">generates insights but they live</text>
+<text x="735.5" y="156.27999999999997" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">in chat context”</text>
+<text x="936.0" y="172.91999999999996" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— Claude, in its notes</text>
+<path d="M735.5,181.55999999999995 H936.0" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="742.5" cy="193.05999999999995" r="7" fill="#0b7f99"/><path d="M739.0,193.05999999999995 L741.5,195.55999999999995 L746.0,190.05999999999995" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757.5" y="197.55999999999995" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">a decisions log, a notebook</text>
+<text x="757.5" y="214.19999999999993" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">per step, a commit per</text>
+<text x="757.5" y="230.83999999999992" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">iteration</text>
+<rect x="721.5" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="725.5" y="253.48000000000002" width="222.5" height="206.12" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="721.5" y="253.48000000000002" width="226.5" height="206.12" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(916.0,262.48) scale(0.85)">
+<path d="M19.50,12.00 L23.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,17.30 L19.78,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,19.50 L12.00,23.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,17.30 L4.22,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M4.50,12.00 L1.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,6.70 L4.22,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,4.50 L12.00,1.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,6.70 L19.78,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#0b7f99" stroke-width="2.2"/><circle cx="12" cy="12" r="2.8" fill="#0b7f99"/>
+</g>
+<text x="735.5" y="279.48" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Subagents overstep</text>
+<text x="735.5" y="302.98" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“the critic had opened the</text>
+<text x="735.5" y="319.62" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">tested result while checking the</text>
+<text x="735.5" y="336.26" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">plan”</text>
+<text x="936.0" y="352.9" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— release notes</text>
+<path d="M735.5,361.53999999999996 H936.0" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="742.5" cy="373.03999999999996" r="7" fill="#0b7f99"/><path d="M739.0,373.03999999999996 L741.5,375.53999999999996 L746.0,370.03999999999996" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757.5" y="377.53999999999996" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">agents limited by their</text>
+<text x="757.5" y="394.17999999999995" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">tools; the coder returns</text>
+<text x="757.5" y="410.81999999999994" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">files, not conclusions</text>
+<text x="757.5" y="429.4599999999999" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">still seen in December</text>
+<rect x="721.5" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="#5f5e5a" stroke="none" stroke-width="1.5"/>
+<rect x="725.5" y="467.6" width="222.5" height="189.48000000000002" rx="8" fill="#f5f5f5" stroke="none" stroke-width="1.5"/>
+<rect x="721.5" y="467.6" width="226.5" height="189.48000000000002" rx="8" fill="none" stroke="#5f5e5a" stroke-width="1.3"/>
+<g transform="translate(916.0,476.6) scale(0.85)">
+<path d="M19.50,12.00 L23.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,17.30 L19.78,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,19.50 L12.00,23.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,17.30 L4.22,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M4.50,12.00 L1.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,6.70 L4.22,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,4.50 L12.00,1.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,6.70 L19.78,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#0b7f99" stroke-width="2.2"/><circle cx="12" cy="12" r="2.8" fill="#0b7f99"/>
+</g>
+<text x="735.5" y="493.6" font-size="14" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="start">Skills and plumbing</text>
+<text x="735.5" y="517.1" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">“permission prompt on nearly</text>
+<text x="735.5" y="533.74" font-size="13" font-weight="normal" font-style="italic" fill="#0b0b0b" text-anchor="start">every step”</text>
+<text x="936.0" y="550.38" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="end">— template review</text>
+<path d="M735.5,559.02 H936.0" stroke="#bfbfbd" stroke-width="1"/>
+<circle cx="742.5" cy="570.52" r="7" fill="#0b7f99"/><path d="M739.0,570.52 L741.5,573.02 L746.0,567.52" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757.5" y="575.02" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">skill loaded before planning,</text>
+<text x="757.5" y="591.66" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">trigger tests, preflight, an</text>
+<text x="757.5" y="608.3" font-size="13" font-weight="normal" font-style="normal" fill="#0b0b0b" text-anchor="start">allow-list</text>
+<text x="757.5" y="626.9399999999999" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="start">still seen in December</text>
+<text x="16" y="685.08" font-size="13" font-weight="bold" font-style="italic" fill="#b4461a" text-anchor="start">“…”</text>
+<text x="50" y="685.08" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">researchers’ words</text>
+<text x="198" y="685.08" font-size="13" font-weight="bold" font-style="italic" fill="#0b0b0b" text-anchor="start">“…”</text>
+<text x="232" y="685.08" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">Claude’s notes or a review</text>
+<circle cx="444" cy="680.58" r="7" fill="#52514e"/><path d="M440.5,680.58 L443,683.08 L447.5,677.58" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<text x="458" y="685.08" font-size="13" font-weight="normal" font-style="normal" fill="#52514e" text-anchor="start">the fix</text>
+<text x="946" y="685.08" font-size="13" font-weight="normal" font-style="italic" fill="#52514e" text-anchor="end">icon: the Figure 3 point it supports</text></svg>

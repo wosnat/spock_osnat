@@ -50,13 +50,15 @@
 <g transform="translate(414,163) scale(0.75)">
 <g fill="none" stroke="#4a5a6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="16" height="20" rx="2"/><rect x="7" y="1" width="8" height="4" rx="1" fill="#fff"/><path d="M7,10 H15 M7,14 H11"/><path d="M16,15 V13 a3,3 0 0 1 6,0 V15" fill="#fff"/></g><rect x="14" y="15" width="10" height="8" rx="1.5" fill="#4a5a6c"/>
 </g>
-<circle cx="455" cy="172" r="13" fill="#fff" stroke="#0d7a53" stroke-width="1.6"/>
+<circle cx="455" cy="172" r="13" fill="#fff" stroke="#6250d6" stroke-width="1.6"/>
 <g transform="translate(446,163) scale(0.75)">
-<g fill="none" stroke="#0d7a53" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6,2 H14 M8,2 V9 L2,21 a1.5,1.5 0 0 0 1.4,2 H12 M12,2 V9 L14,13"/></g><circle cx="18" cy="18" r="6" fill="#0d7a53"/><path d="M15,18 L17.2,20.2 L21,15.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="8" r="3"/><path d="M0,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M8,21 V17 a4,4 0 0 1 8,0 V21"/></g>
+<g fill="none" stroke="#6250d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="8" r="3"/><path d="M16,21 V17 a4,4 0 0 1 8,0 V21"/></g>
 </g>
-<circle cx="487" cy="172" r="13" fill="#fff" stroke="#8a6200" stroke-width="1.6"/>
+<circle cx="487" cy="172" r="13" fill="#fff" stroke="#0b7f99" stroke-width="1.6"/>
 <g transform="translate(478,163) scale(0.75)">
-<g fill="none" stroke="#8a6200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12,3 V22 M7,22 H17 M3,6 H21 M3,6 L0,14 M3,6 L6,14 M21,6 L18,14 M21,6 L24,14"/><path d="M0,14 a3,2.5 0 0 0 6,0 Z M18,14 a3,2.5 0 0 0 6,0 Z" fill="#8a6200"/></g>
+<path d="M19.50,12.00 L23.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,17.30 L19.78,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,19.50 L12.00,23.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,17.30 L4.22,19.78" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M4.50,12.00 L1.00,12.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M6.70,6.70 L4.22,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M12.00,4.50 L12.00,1.00" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><path d="M17.30,6.70 L19.78,4.22" stroke="#0b7f99" stroke-width="3.4" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#0b7f99" stroke-width="2.2"/><circle cx="12" cy="12" r="2.8" fill="#0b7f99"/>
 </g>
 <circle cx="830" cy="132" r="70" fill="#fdede7" stroke="#eb6834" stroke-width="2"/>
 <text x="830" y="230" font-size="17" font-weight="bold" font-style="normal" fill="#0b0b0b" text-anchor="middle">Researcher in charge</text>

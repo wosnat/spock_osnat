@@ -4,10 +4,12 @@ Sized for HALF AN A4 PAGE: canvas 960 units wide, printed at 170 mm text width
 (1 unit ~ 0.177 mm). Font floor 13 units (~6.5 pt); body 14-16 (~7-8 pt).
 
 Paper order: Fig 1 figOV_overview, Fig 2 figKG_questions (alternative under review:
-figKG_questions_map, the KG map + one lit walk per question), Fig 3 fig1_concepts_cards (six safeguard
-cards), Fig 4 fig4_process (the five phases, safeguards as icons; B = the frozen plan, C = the loop in
-every phase), Fig 4 alternative fig4alt_process_lanes (researcher / AI / fresh-AI lanes; same B),
-Fig S1 figS1_agents (which AI may do what). Older file names keep their drafting numbers;
+figKG_questions_map, the KG map + one lit walk per question), Fig 3 fig3_five_points (the five
+points: the framework mitigates known AI pitfalls; CARDS5), Fig 4 fig4_process (the five phases, each
+with its concrete checks and the Fig 3 icons; B = the frozen plan, C = the loop in every phase), Fig 4
+alternative fig4alt_process_lanes (researcher / AI / fresh-AI lanes; same B), Fig S1 figS1_agents (which
+AI may do what), S2 figLL_lessons, S3 figCC_collaboration. The old six safeguard cards (CARDS) are
+retired to drafts/fig1_concepts_cards; S2 still uses their names. Older file names keep their drafting numbers;
 drafts/fig2_process_safeguards is the retired detailed Figure 4.
 
 Colours: dataviz reference palette (light). Role encoding fixed across figures:
@@ -342,6 +344,19 @@ def icon_cards(s, kind, x, y, c):
         for cx in (x + 4, x + 12, x + 20):
             s.add(f'<g {g}><circle cx="{cx}" cy="{y + 8}" r="3"/>'
                   f'<path d="M{cx - 4},{y + 21} V{y + 17} a4,4 0 0 1 8,0 V{y + 21}"/></g>')
+    elif kind == "person":
+        person_icon(s, x, y, c)
+    elif kind == "commits":
+        icon_commits(s, x, y, c)
+    elif kind == "gear":
+        import math
+        teeth = "".join(
+            f'<path d="M{x + 12 + 7.5 * math.cos(a):.2f},{y + 12 + 7.5 * math.sin(a):.2f} '
+            f'L{x + 12 + 11 * math.cos(a):.2f},{y + 12 + 11 * math.sin(a):.2f}" stroke="{c}" '
+            f'stroke-width="3.4" stroke-linecap="round"/>'
+            for a in (i * math.pi / 4 for i in range(8)))
+        s.add(teeth + f'<circle cx="{x + 12}" cy="{y + 12}" r="7.5" fill="none" stroke="{c}" '
+              f'stroke-width="2.2"/><circle cx="{x + 12}" cy="{y + 12}" r="2.8" fill="{c}"/>')
     else:
         icon(s, kind, x, y, c)
 
@@ -429,7 +444,7 @@ def figure1_cards(variant):
             assert yy - 13 * 1.28 + 8 <= y + h + 0.5, (card["title"], yy, y + h)
         y += h + gap
 
-    s.save("fig1_concepts_cards.svg")
+    s.save("drafts/fig1_concepts_cards.svg")
 
 
 def figure1b():
@@ -1075,7 +1090,7 @@ def figure2h():
 # docs/superpowers/specs/2026-11-22-paper-process-figure-design.md
 def card(title):
     """The Figure 1 card with this title (colour, icon, title stay in one place)."""
-    return {c["title"]: c for c in CARDS}[title]
+    return {**{c["title"]: c for c in CARDS}, **{c["title"]: c for c in CARDS5}}[title]
 
 
 def figure2_safeguards():
@@ -2833,8 +2848,8 @@ def figure_overview():
         s.arrow([(x + dx * 0.45, y - 31), (x + dx * 0.9, y - 13)], INK2, sw=1.5, both=True)
         abox(x + dx, y + 0, 54, lab)
     # the protocol: three of Figure 3's safeguard icons
-    for k, title in enumerate(("Pre-register the test", "Check the computation",
-                               "Claims match evidence")):
+    for k, title in enumerate(("The test is fixed first", "Separate the roles",
+                               "Built into the structure")):
         cd = card(title)
         cx_, cy_ = x + (k - 1) * 32, y + 40
         s.add(f'<circle cx="{cx_}" cy="{cy_}" r="13" fill="#fff" stroke="{cd["color"]}" '
@@ -2920,11 +2935,9 @@ def f4_frozen_plan(s, bx, by, shw=600):
 # small Figure 3 icons on it (Figure 3 explains them). B = the frozen plan, C = the loop in every phase.
 def figure4_process():
     W = 960
-    PY, PH = 44, 136                    # phase boxes: top, height
-    by = PY + PH + 118                  # panels B and C
+    PY = 44                             # phase boxes: top (height from their checklists, below)
     bx, shw = 40, 600
     bh = F4_BH
-    s = SVG(W, round(by + bh + 12))
 
     def ring(x, y):
         s.add(f'<circle cx="{x}" cy="{y}" r="6" fill="#fff" stroke="{ORANGE}" stroke-width="2.6"/>')
@@ -2944,20 +2957,36 @@ def figure4_process():
             s.add("</g>")
 
     # ================= panel A: the process
-    s.text(12, PY + 20, "A", size=18, weight="bold")
-    PHASES = [   # (name, purpose, safeguards at work)
-        ("1 · Plan", "turn the question into a test, fixed before any result",
-         ["Look it up", "Scope first", "Pre-register the test", "Separate the roles"]),
-        ("2 · Build the method", "test it on toy data and an independent answer",
-         ["Check the computation", "Separate the roles"]),
+    PHASES = [   # (name, purpose, the concrete checks, Figure 3 points at work)
+        ("1 · Plan", "turn the question into a test, built with the researcher",
+         ["show what the KG holds", "a throwaway test: can the approach work?",
+          "controls and decision rule fixed (B)", "plan reviewed by an AI blind to results"],
+         ["Look it up", "The researcher steers", "The test is fixed first", "Separate the roles"]),
+        ("2 · Build the method", "make the method and prove it works",
+         ["toy data in the real file format", "an answer built another way",
+          "a fresh review of the code"],
+         ["Separate the roles", "Built into the structure"]),
         ("3 · Analyse", "run the planned test; the rest is exploratory",
-         ["Check the computation", "Claims match evidence", "Separate the roles"]),
+         ["the package’s own statistics", "right background, multiple testing",
+          "numbers before interpretation"],
+         ["Look it up", "The test is fixed first", "Separate the roles"]),
         ("4 · Evaluate", "weigh the results against other studies",
-         ["Claims match evidence", "Separate the roles"]),
-        ("5 · Write up", "the paper, polished and read cold",
-         ["Claims match evidence", "Separate the roles"]),
+         ["each finding set against other KG studies", "labelled tested or exploratory",
+          "every claim re-checked against files"],
+         ["Look it up", "The test is fixed first", "Separate the roles"]),
+        ("5 · Write up", "the paper, written for its reader",
+         ["‘all’, ‘therefore’ need a number", "numbers re-checked since review",
+          "each section read cold"],
+         ["Separate the roles", "Built into the structure"]),
     ]
     G, PW = 26, 146                      # gap between phases (holds the approval ring), box width
+    CK = 13 * 1.22                       # checklist line height
+    cks = [[wrap(t, PW - 30, 13, k=0.47) for t in ph[2]] for ph in PHASES]
+    ck_h = max(sum(len(l) * CK + 5 for l in c) for c in cks)
+    PH = 96 + ck_h + 50                  # purpose, checklist, icon row
+    by = PY + PH + 118                   # panels B and C
+    s = SVG(W, round(by + bh + 12))
+    s.text(12, PY + 20, "A", size=18, weight="bold")
     xs, ws = [40], [PW]
     BAR = (xs[0] + PW + G, 20)           # PLAN FROZEN bar
     x = BAR[0] + BAR[1] + 14
@@ -2965,15 +2994,24 @@ def figure4_process():
         xs.append(x); ws.append(PW); x += PW + G
     assert xs[-1] + ws[-1] + G <= W - 8, xs
     ym = PY + PH / 2
-    for (name, purpose, sg), x, w in zip(PHASES, xs, ws):
+    for (name, purpose, _, sg), ck, x, w in zip(PHASES, cks, xs, ws):
         s.rect(x, PY, w, PH, stroke=INK2, fill="#fff", rx=8)
         s.text(x + w / 2, PY + 24, name, size=14, weight="bold", anchor="middle")
         pl = wrap(purpose, w - 14, 13, k=0.48)
         assert len(pl) <= 3, pl
         for i, ln in enumerate(pl):
             s.text(x + w / 2, PY + 46 + i * 16, ln, size=13, fill=INK2, anchor="middle")
-        s.add(f'<path d="M{x + 12},{PY + 96} H{x + w - 12}" stroke="{LINE}"/>')
-        icons(x + w / 2, PY + 104, sg)
+        s.add(f'<path d="M{x + 12},{PY + 90} H{x + w - 12}" stroke="{LINE}"/>')
+        yy = PY + 108
+        for lines in ck:
+            s.add(f'<path d="M{x + 11},{yy - 5} l3,3 l5,-6" fill="none" stroke="{INK2}" '
+                  f'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>')
+            for ln in lines:
+                s.text(x + 24, yy, ln, size=13)
+                yy += CK
+            yy += 5
+        s.add(f'<path d="M{x + 12},{PY + PH - 44} H{x + w - 12}" stroke="{LINE}"/>')
+        icons(x + w / 2, PY + PH - 36, sg)
     # approvals between phases (and after the last), the frozen bar after the plan
     s.rect(BAR[0], PY - 10, BAR[1], PH + 20, stroke="none", fill=INK, rx=4)
     s.add(f'<text x="0" y="0" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle" '
@@ -3029,17 +3067,17 @@ def figure4_process():
 
 
 def f4_legend(s, x0, x1, y):
-    """One row: the six Figure 3 safeguards (icon + name), spread evenly from x0 to x1."""
+    """One row: the five Figure 3 points (icon + name), spread evenly from x0 to x1."""
     from matplotlib.font_manager import FontProperties
     from matplotlib.textpath import TextPath
     fp = FontProperties(family="Arial", weight="bold")   # what Chrome draws for FONT on Windows
     k, gap_min = 0.85, 14
     x = x0
     widths = [24 * k + 6 + TextPath((0, 0), c["title"], size=13, prop=fp).get_extents().width
-              for c in CARDS]
-    gap = (x1 - x - sum(widths)) / (len(CARDS) - 1)
+              for c in CARDS5]
+    gap = (x1 - x - sum(widths)) / (len(CARDS5) - 1)
     assert gap >= gap_min, gap
-    for c, w in zip(CARDS, widths):
+    for c, w in zip(CARDS5, widths):
         s.add(f'<g transform="translate({x},{y - 10}) scale({k})">')
         icon_cards(s, c["icon"], 0, 0, c["color"])
         s.add("</g>")
@@ -3051,17 +3089,17 @@ def f4_legend(s, x0, x1, y):
 F4_ROWS = [  # name, AI does, fresh AI checks, researcher, safeguards (no Separate the roles: it is the layout)
     ("1 · Plan", "shows what the KG holds, tests the approach, drafts the plan",
      "reviews the plan, blind to the results", "asks the question, agrees each step",
-     ["Look it up", "Scope first", "Pre-register the test"]),
+     ["Look it up", "The researcher steers", "The test is fixed first"]),
     ("2 · Build the method", "builds the method, tests it on toy data and an independent answer",
-     "reviews the code", "agrees what the stage does", ["Check the computation"]),
+     "reviews the code", "agrees what the stage does", ["Built into the structure"]),
     ("3 · Analyse", "runs the planned test; numbers before interpretation",
      "re-checks every claim against the files", "explores the results with the AI",
-     ["Check the computation", "Claims match evidence"]),
+     ["Look it up", "The test is fixed first"]),
     ("4 · Evaluate", "sets the results against other studies",
      "re-checks every claim against the files", "decides what the results mean",
-     ["Claims match evidence"]),
+     ["Look it up", "The test is fixed first"]),
     ("5 · Write up", "drafts the paper", "reads each section cold, as a reader",
-     "reads and approves the paper", ["Claims match evidence"]),
+     "reads and approves the paper", ["Built into the structure"]),
 ]
 
 
@@ -3174,7 +3212,424 @@ def figure4_table():
     s.save("drafts/fig4_option3_table.svg")
 
 
+# ---------------------------------------------------------------- Lessons figure (draft)
+# Each safeguard set against a real failure from the record and how it was caught in each phase.
+# Source: docs/lessons-learned-2026-12.md (every case and number is traced there).
+LL_PHASES = [("Mar–May 2026", "researcher alone"),
+             ("Jun–Oct", "+ a fresh AI reviewer"),
+             ("Nov–Dec · Spock", "safeguards built in")]
+# marker: res = caught by the researcher, rev = caught by a fresh AI reviewer,
+#         built = prevented by design, late = found late or not at all
+LL_ROWS = [   # grouped under Figure 3's five points (CARDS5 titles); danger = this row's failure
+    dict(point="Look it up", danger="facts from memory",
+         case="A paper credited to the wrong authors; a tool option ‘remembered’ as missing.",
+         cells=[("res", "caught by the researcher, each time"),
+                ("rev", "a made-up field, caught in review"),
+                ("built", "each finding tagged KG, inference or gap")]),
+    dict(point="Look it up", danger="misread data",
+         case="A null built on rank_up, a field filled only for significant genes "
+              "(111 of 3,947).",
+         cells=[("late", "missing genes read as ‘not measured’"),
+                ("rev", "caught in review of the plan"),
+                ("built", "control QC drops bad data before results")]),
+    dict(point="The researcher steers", danger="the AI runs ahead",
+         case="The researcher got lost in a 104 KB plan; the analysis was paused.",
+         cells=[("late", "paused for a methodology rethink"),
+                ("res", "approves each step; plans still too long"),
+                ("built", "five-step plan dialog; decisions log")]),
+    dict(point="The test is fixed first", danger="criteria fitted to the result",
+         case="Pathways spotted in the data nearly joined the list fixed in advance.",
+         cells=[("res", "caught by the researcher"),
+                ("rev", "a post-hoc verdict, caught in review"),
+                ("built", "controls fixed; plan reviewer blind to results")]),
+    dict(point="Separate the roles", danger="silent errors in code",
+         case="bool(‘False’) is True: 27 tests passed while every gene fell into one class.",
+         cells=[("res", "a scoring bug, found by the researcher"),
+                ("late", "found after 27 tests passed"),
+                ("built", "real-format tests, an answer built by another AI")]),
+    dict(point="Separate the roles", danger="wording beyond the evidence",
+         case="‘All 5 N-stress genes clearly UP’; the data file had them DOWN (glnB −2.58).",
+         cells=[("late", "noticed two steps later"),
+                ("rev", "a wrong number in a caveat, caught in review"),
+                ("built", "wording self-check; 0 Blockers in review")]),
+    dict(point="Separate the roles", danger="grading its own work",
+         case="12 subagent tasks: ‘correct outputs without understanding’; analysis rebuilt.",
+         cells=[("late", "no reviewer; rebuilt from scratch"),
+                ("rev", "fresh critic finds Blockers at every stage"),
+                ("built", "coder returns files; delta reviews; cold reader")]),
+    dict(point="Built into the structure", danger="silent change",
+         case="A KG upgrade changed results with no error: 427 → 1,139 transporter genes.",
+         cells=[("late", "results parsed in chat, not reproducible"),
+                ("late", "found later, by release testing"),
+                ("built", "versions pinned, inputs frozen; reruns agree")]),
+]
+
+
+def person_icon(s, x, y, c, fill=False):
+    """24x24 person (the researcher), top-left at (x, y)."""
+    f = c if fill else "none"
+    s.add(f'<g fill="{f}" stroke="{c}" stroke-width="2" stroke-linejoin="round">'
+          f'<circle cx="{x + 12}" cy="{y + 7}" r="4.5"/>'
+          f'<path d="M{x + 3},{y + 22} V{y + 19} a6,6 0 0 1 6,-6 H{x + 15} a6,6 0 0 1 6,6 '
+          f'V{y + 22} Z"/></g>')
+
+
+def ll_marker(s, kind, x, y, c):
+    """Phase-cell marker, 22x22, top-left at (x, y)."""
+    if kind == "res":
+        person_icon(s, x - 1, y - 1, ORANGE, fill=True)
+    elif kind == "rev":
+        s.add(f'<g transform="translate({x},{y}) scale(0.92)">')
+        icon(s, "magnifier", 0, 0, VIOLET)
+        s.add('</g>')
+    elif kind == "built":
+        s.add(f'<circle cx="{x + 11}" cy="{y + 11}" r="10.5" fill="{c}"/>'
+              f'<path d="M{x + 6},{y + 11.5} L{x + 9.5},{y + 15} L{x + 16},{y + 7.5}" fill="none" '
+              f'stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>')
+    elif kind == "late":
+        warn_icon(s, x, y + 1)
+
+
+def figure_lessons():
+    """Lessons figure: rows = safeguards (Fig 3 colours / icons), a real failure, and how it was
+    caught in each of the three phases. Reads left to right: the catch moves upstream."""
+    W = 960
+    x0, aw, bw, gap = 12, 230, 192, 8
+    gx = x0 + aw + gap + bw + gap                       # first phase column
+    gw = (W - 12 - gx - 2 * 6) / 3                     # phase column width
+    tw = gw - 36                                       # text width in a phase cell
+    rows = []
+    for r in LL_ROWS:
+        c = card(r["point"])
+        r = dict(r, title=c["title"], icon=c["icon"], color=c["color"])
+        case = wrap(r["case"], bw - 6, 13, k=0.47)
+        cells = [wrap(t, tw, 13, k=0.47) for _, t in r["cells"]]
+        n = max(len(case), max(len(c) for c in cells), 2)
+        rows.append((r, case, cells, 16 + n * 13 * 1.28 + 4))
+    hy = 14                                            # header top
+    top = hy + 62
+    newgrp = [i == 0 or rows[i][0]["title"] != rows[i - 1][0]["title"] for i in range(len(rows))]
+    H = top + sum(h for *_, h in rows) + sum(8 if g else 2 for g in newgrp[1:]) + 40
+    s = SVG(W, round(H))
+
+    # headers
+    s.text(x0 + 4, top - 12, "Figure 3 point", size=14, weight="bold", fill=INK2)
+    s.text(x0 + aw + gap, top - 12, "What went wrong (a real case)", size=14, weight="bold",
+           fill=INK2)
+    for i, (when, who) in enumerate(LL_PHASES):
+        x = gx + i * (gw + 6)
+        s.rect(x, hy + 14, gw, 38, stroke="none", fill=tint(INK2, 0.08), rx=6)
+        s.text(x + gw / 2, hy + 30, when, size=14, weight="bold", anchor="middle")
+        s.text(x + gw / 2, hy + 46, who, size=13, fill=INK2, anchor="middle")
+    s.arrow([(gx + 8, hy + 4), (W - 18, hy + 4)], color=INK2, sw=1.4)
+    lbl = "how the error was caught"
+    lw = len(lbl) * 13 * 0.47 + 16
+    s.rect(gx + (W - 12 - gx) / 2 - lw / 2, hy - 6, lw, 18, stroke="none", fill=BG, rx=0)
+    s.text(gx + (W - 12 - gx) / 2, hy + 8.5, lbl, size=13, fill=INK2, anchor="middle",
+           style="italic")
+
+    y = top
+    for n_, (r, case, cells, h) in enumerate(rows):
+        if n_:
+            y += 8 if newgrp[n_] else 2
+        c = r["color"]
+        # row band: thick coloured left edge, faint tint, as on the Figure 3 cards
+        s.rect(x0, y, W - 24, h, stroke="none", fill=c, rx=6)
+        s.rect(x0 + 4, y, W - 28, h, stroke="none", fill=tint(c, 0.06), rx=6)
+        if newgrp[n_]:   # the point's name and icon only on the first row of its group
+            s.add(f'<g transform="translate({x0 + 12},{y + 9})">')
+            icon_cards(s, r["icon"], 0, 0, c)
+            s.add('</g>')
+            assert len(wrap(r["title"], aw - 46, 15, k=0.5)) == 1, r["title"]
+            s.text(x0 + 44, y + 21, r["title"], size=15, weight="bold", fill=c)
+            s.text(x0 + 44, y + 38, r["danger"], size=13, fill=RED_TXT)
+        else:
+            s.text(x0 + 44, y + 21, r["danger"], size=13, fill=RED_TXT)
+        yy = y + 21
+        for ln in case:
+            s.text(x0 + aw + gap, yy, ln, size=13)
+            yy += 13 * 1.28
+        for i, ((kind, _), lines) in enumerate(zip(r["cells"], cells)):
+            x = gx + i * (gw + 6)
+            s.rect(x, y + 3, gw, h - 6, stroke="none", fill=BG, rx=5)
+            ll_marker(s, kind, x + 6, y + 8, c)
+            yy = y + 21
+            for ln in lines:
+                s.text(x + 34, yy, ln, size=13, fill=INK)
+                yy += 13 * 1.28
+            assert yy - 13 * 1.28 + 6 <= y + h, (r["title"], i)
+        y += h
+
+    # legend
+    ly = y + 22
+    items = [("res", "caught by the researcher"), ("rev", "caught by a fresh AI reviewer"),
+             ("built", "prevented by design"), ("late", "found late, or not at all")]
+    x = x0 + 4
+    for kind, txt in items:
+        ll_marker(s, kind, x, ly - 15, INK2)
+        s.text(x + 30, ly + 1, txt, size=13, fill=INK2)
+        x += 30 + len(txt) * 13 * 0.47 + 26
+    s.save("figLL_lessons.svg")
+
+
+# ---------------------------------------------------------------- Figure 3 v2: five points (draft)
+# The five design points distilled from the lessons reports (docs/lessons-learned-*.md). Same card
+# format as fig1_concepts_cards; quotes verbatim (check_quotes.py checks CARDS5 too).
+CARDS5 = [
+    dict(stage="Data", title="Look it up", danger="hallucination; misread data",
+         quote="Never take data from memory … When the KG can’t answer, say so and log it "
+               "as a gap.",
+         source="skills/research-methodology/SKILL.md",
+         how="Every value comes from the KG through MCP tools, never from memory; the tools "
+             "flag truncated results and what each table can show. Gaps are logged, not filled.",
+         icon="kg_lookup", color=BLUE),
+    dict(stage="Researcher", title="The researcher steers", danger="over-autonomy",
+         quote="Suggest, don’t run. Do what was asked, only that.",
+         source="skills/research-methodology/SKILL.md",
+         how="The plan is built together in five steps, each closed by a ‘so far’ summary; "
+             "every result is shown and explored before it is approved.",
+         icon="person", color=ORANGE),
+    dict(stage="Plan", title="The test is fixed first", danger="p-hacking and HARKing",
+         quote="Thresholds and normalisation are tuned on controls and reference experiments, "
+               "never on targets.",
+         source="skills/research-methodology/references/plan-phase.md",
+         how="Positive and negative controls and a decision rule are fixed before the answer "
+             "is seen; every finding is labelled tested as planned or exploratory.",
+         icon="clipboard_lock", color=SLATE),
+    dict(stage="Agents", title="Separate the roles",
+         danger="failed self-correction",
+         quote="You execute; the [main AI] judges. You return [files], not conclusions.",
+         source="agents/kg-coder.md",
+         how="One AI runs the code, the main AI judges the files, and a fresh AI with no prior "
+             "context re-checks every claim, again after every change.",
+         icon="roles", color=VIOLET),
+    dict(stage="System", title="Built into the structure",
+         danger="unreliable instruction-following",
+         quote="[The plan reviewer] must not open the result the plan will test … So it [has] "
+               "no shell, no file writes …",
+         source="skills/critical-review/SKILL.md",
+         how="When telling the AI was not enough, Spock takes the option away: the plan "
+             "reviewer cannot run code, a script lists every number changed since review, and "
+             "each approved step is saved and cannot be overwritten.",
+         icon="gear", color=TEAL),
+]
+
+
+def icon_commits(s, x, y, c):
+    """24x24 git-style history: a line of commits, the last one approved (ring)."""
+    s.add(f'<path d="M{x + 1},{y + 12} H{x + 23}" stroke="{c}" stroke-width="2"/>'
+          f'<circle cx="{x + 4}" cy="{y + 12}" r="3" fill="{c}"/>'
+          f'<circle cx="{x + 12}" cy="{y + 12}" r="3" fill="{c}"/>'
+          f'<circle cx="{x + 20}" cy="{y + 12}" r="4" fill="#fff" stroke="{c}" stroke-width="2"/>'
+          f'<circle cx="{x + 20}" cy="{y + 12}" r="1.6" fill="{c}"/>')
+
+
+def figure_concepts5():
+    """Figure 3 v2: the five design points as cards (3 + 2) inside the researcher's frame."""
+    W, fx, fw, gap, pad = 960, 12, 936, 12, 16
+    rows_spec = [CARDS5[:3], CARDS5[3:]]
+    widths = [(fw - 2 * pad - (len(r) - 1) * gap) / len(r) for r in rows_spec]
+    lays = [[_card_layout(c, "a", w) for c in r] for r, w in zip(rows_spec, widths)]
+    rh = [max(h for _, h in row) - 14 for row in lays]   # no stage tag
+    fy = 22
+    H = fy + 26 + sum(rh) + gap + 16 + 6
+    s = SVG(W, round(H))
+    fh = H - fy - 6
+    s.rect(fx, fy, fw, fh, stroke=ORANGE, fill=BG, rx=18, sw=2.5)
+    txt = "Built from the logged failures of about 30 real analyses"
+    tw_ = len(txt) * 14 * 0.5 + 24
+    s.rect(fx + 22, fy - 13, tw_, 26, stroke=ORANGE, fill=tint(ORANGE, 0.14), rx=13, sw=1.5)
+    s.text(fx + 22 + tw_ / 2, fy + 5, txt, size=14, weight="bold", anchor="middle")
+    note = "quotes: Spock’s instructions to the AI"
+    nw = len(note) * 13 * 0.5 + 14
+    s.rect(fx + fw - 22 - nw, fy - 9, nw, 18, stroke="none", fill=BG, rx=0)
+    s.text(fx + fw - 22 - nw / 2, fy + 4.5, note, size=13, fill=INK, anchor="middle",
+           style="italic")
+    y = fy + 26
+    for row, lay, h, cw in zip(rows_spec, lays, rh, widths):
+        for i, (card, (blocks, _)) in enumerate(zip(row, lay)):
+            x, c = fx + pad + i * (cw + gap), card["color"]
+            tx = x + 16
+            s.rect(x, y, cw, h, stroke="none", fill=c)
+            s.rect(x + 4, y, cw - 4, h, stroke="none", fill=tint(c, 0.06))
+            s.rect(x, y, cw, h, stroke=c, fill="none", sw=1.5)
+            k = 1.45
+            s.add(f'<g transform="translate({x + cw - 14 - 24 * k},{y + 8}) scale({k})">')
+            icon_cards(s, card["icon"], 0, 0, c)
+            s.add('</g>')
+            s.text(tx, y + 30, card["title"], size=17, weight="bold", fill=c)
+            yy = y + 50
+            for ln in blocks["danger"]:
+                s.text(tx, yy, ln, size=13, fill=RED_TXT)
+                yy += 13 * 1.28
+            yy += 6
+            for ln in blocks["quote"]:
+                s.text(tx, yy, ln, size=14, style="italic")
+                yy += 14 * 1.28
+            s.add(f'<path d="M{tx},{yy - 6} H{x + cw - 16}" stroke="{tint(c, 0.4)}" '
+                  f'stroke-width="1"/>')
+            yy += 12
+            for ln in blocks["how"]:
+                s.text(tx, yy, ln, size=13, fill=INK)
+                yy += 13 * 1.28
+            assert yy - 13 * 1.28 + 8 <= y + h + 0.5, (card["title"], yy, y + h)
+        y += h + gap
+    s.save("fig3_five_points.svg")
+
+
+# ---------------------------------------------------------------- Collaboration figure (draft)
+# Twelve friction patterns of working with Claude Code, in four groups. Quotes are verbatim from
+# the gaps_and_friction files, reviews, CHANGELOG and commits; every one is traced in
+# docs/lessons-learned-collaboration-2026-12.md. who: R = researcher / workshop (orange), else grey.
+CC_GROUPS = [
+    ("Pace and control", "Claude runs ahead", BLUE, [
+        dict(t="Speed over understanding", q="I think we are running too fast", who="researcher",
+             fix="each step: do → show → explore → decide, then the researcher approves"),
+        dict(t="Building before the scope is set",
+             q="I dont really understand the tier designation", who="researcher",
+             fix="explore first, formalize just in time; a quick test that the approach works"),
+        dict(t="Unasked work", q="irrelevant plots … changed things we didn’t ask",
+             who="workshop", fix="suggest, don’t run; change only what was asked", dec=True),
+    ]),
+    ("Seeing the plan", "the researcher loses the thread", TEAL, [
+        dict(t="A plan handed over, not built together",
+             q="got lost in a 104KB plan with H1–H8 / P1–P4 / D1–D8 / T1–T4 labels",
+             who="Claude, in its notes",
+             fix="a five-step plan dialog; each step ends with a ‘so far’ summary"),
+        dict(t="‘Approve?’ before the choices are clear",
+             q="the approval prompt was answered with a design question four times running",
+             who="methods review",
+             fix="open choices at approval; the core result first, then each extra", dec=True),
+        dict(t="Written for Claude, not the reader",
+             q="a long paragraph that says we know nothing", who="researcher",
+             fix="plain language, a one-line map, an overview page, a cold reader", dec=True),
+    ]),
+    ("Trust", "said, but not done", OCHRE, [
+        dict(t="Process claimed, steps skipped", q="are you following the skill guidelines?",
+             who="researcher",
+             fix="the record comes before the next step; a skipped step is logged", dec=True),
+        dict(t="Confident from memory", q="are you sure?", who="researcher",
+             fix="look it up first; read what the KG holds before asking", dec=True),
+        dict(t="Claude’s framing, not the question", q="axenic vs coculture, not omics",
+             who="researcher",
+             fix="the plan opens with what the result is for, and whose hypothesis it is"),
+    ]),
+    ("Agent mechanics", "Claude Code in the way", SLATE, [
+        dict(t="Forgetting between sessions",
+             q="The interactive exploration generates insights but they live in chat context",
+             who="Claude, in its notes",
+             fix="a decisions log, a notebook per step, a commit per iteration"),
+        dict(t="Subagents overstep",
+             q="the critic had opened the tested result while checking the plan",
+             who="release notes",
+             fix="agents limited by their tools; the coder returns files, not conclusions",
+             dec=True),
+        dict(t="Skills and plumbing", q="permission prompt on nearly every step",
+             who="template review",
+             fix="skill loaded before planning, trigger tests, preflight, an allow-list",
+             dec=True),
+    ]),
+]
+
+
+CC_POINT = {   # card title -> the Figure 3 point it is evidence for (shown as that point's icon)
+    "Speed over understanding": "The researcher steers",
+    "Building before the scope is set": "The researcher steers",
+    "Unasked work": "The researcher steers",
+    "A plan handed over, not built together": "The researcher steers",
+    "‘Approve?’ before the choices are clear": "The researcher steers",
+    "Written for Claude, not the reader": "Separate the roles",
+    "Process claimed, steps skipped": "Built into the structure",
+    "Confident from memory": "Look it up",
+    "Claude’s framing, not the question": "The researcher steers",
+    "Forgetting between sessions": "Built into the structure",
+    "Subagents overstep": "Built into the structure",
+    "Skills and plumbing": "Built into the structure",
+}
+CC_NEUTRAL = "#5f5e5a"   # one neutral for every group: Figure 3's colours keep their meaning
+
+
+def _cc_card(c, tw):
+    title = wrap(c["t"], tw - 30, 14, k=0.52)
+    quote = wrap(f"“{c['q']}”", tw, 13, k=0.48)
+    fix = wrap(c["fix"], tw - 22, 13, k=0.47)
+    h = 14 + len(title) * 14 * 1.25 + 6 + len(quote) * 13 * 1.28 + 13 * 1.28 + 8 \
+        + len(fix) * 13 * 1.28 + (13 * 1.28 + 2 if c.get("dec") else 0) + 8
+    return title, quote, fix, h
+
+
+def figure_collab():
+    """Collaboration figure: four groups (columns) x three friction patterns (cards). Each card:
+    the pattern, a verbatim quote and whose words they are, and what fixed it."""
+    W, x0, gap = 960, 12, 10
+    cw = (W - 2 * x0 - 3 * gap) / 4
+    tw = cw - 26
+    lays = [[_cc_card(c, tw) for c in cards] for *_, cards in CC_GROUPS]
+    rh = [max(lays[g][r][3] for g in range(4)) for r in range(3)]
+    top = 56
+    H = top + sum(rh) + 2 * 8 + 44
+    s = SVG(W, round(H))
+    for g, (name, sub, _, cards) in enumerate(CC_GROUPS):
+        col = CC_NEUTRAL
+        x = x0 + g * (cw + gap)
+        s.text(x + 4, 22, name, size=16, weight="bold", fill=INK)
+        s.text(x + 4, 40, sub, size=13, fill=INK2, style="italic")
+        y = top
+        for r, (c, (title, quote, fix, _)) in enumerate(zip(cards, lays[g])):
+            h = rh[r]
+            s.rect(x, y, cw, h, stroke="none", fill=col)
+            s.rect(x + 4, y, cw - 4, h, stroke="none", fill=tint(col, 0.06))
+            s.rect(x, y, cw, h, stroke=col, fill="none", sw=1.3)
+            tx, yy = x + 14, y + 14 + 12
+            pc = card(CC_POINT[c["t"]])
+            s.add(f'<g transform="translate({x + cw - 32},{y + 9}) scale(0.85)">')
+            icon_cards(s, pc["icon"], 0, 0, pc["color"])
+            s.add('</g>')
+            for ln in title:
+                s.text(tx, yy, ln, size=14, weight="bold", fill=INK)
+                yy += 14 * 1.25
+            yy += 6
+            qc = ORANGE_TXT if c["who"] in ("researcher", "workshop") else INK
+            for ln in quote:
+                s.text(tx, yy, ln, size=13, fill=qc, style="italic")
+                yy += 13 * 1.28
+            s.text(cw + x - 12, yy, f"— {c['who']}", size=13, fill=INK2, anchor="end")
+            yy += 13 * 1.28
+            s.add(f'<path d="M{tx},{yy - 8} H{x + cw - 12}" stroke="{tint(col, 0.4)}" '
+                  f'stroke-width="1"/>')
+            yy += 8
+            s.add(f'<circle cx="{tx + 7}" cy="{yy - 4.5}" r="7" fill="{pc["color"]}"/>'
+                  f'<path d="M{tx + 3.5},{yy - 4.5} L{tx + 6},{yy - 2} L{tx + 10.5},{yy - 7.5}" '
+                  f'fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" '
+                  f'stroke-linejoin="round"/>')
+            for ln in fix:
+                s.text(tx + 22, yy, ln, size=13)
+                yy += 13 * 1.28
+            if c.get("dec"):
+                s.text(tx + 22, yy + 2, "still seen in December", size=13, fill=INK2,
+                       style="italic")
+                yy += 13 * 1.28 + 2
+            assert yy - 13 * 1.28 + 8 <= y + h + 0.5, c["t"]
+            y += h + 8
+    # legend
+    ly = H - 16
+    s.text(x0 + 4, ly, "“…”", size=13, fill=ORANGE_TXT, style="italic", weight="bold")
+    s.text(x0 + 38, ly, "researchers’ words", size=13, fill=INK2)
+    s.text(x0 + 186, ly, "“…”", size=13, fill=INK, style="italic", weight="bold")
+    s.text(x0 + 220, ly, "Claude’s notes or a review", size=13, fill=INK2)
+    s.add(f'<circle cx="{x0 + 432}" cy="{ly - 4.5}" r="7" fill="{INK2}"/>'
+          f'<path d="M{x0 + 428.5},{ly - 4.5} L{x0 + 431},{ly - 2} L{x0 + 435.5},{ly - 7.5}" '
+          f'fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>')
+    s.text(x0 + 446, ly, "the fix", size=13, fill=INK2)
+    s.text(W - 14, ly, "icon: the Figure 3 point it supports", size=13, fill=INK2,
+           anchor="end", style="italic")
+    s.save("figCC_collaboration.svg")
+
+
 if __name__ == "__main__":
+    figure_concepts5()
+    figure_collab()
+    figure_lessons()
     figure1_cards("a")
     figure_kg()
     figure_kg_map()
